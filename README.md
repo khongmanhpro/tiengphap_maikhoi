@@ -58,9 +58,9 @@ File được lưu ở `public/audio/<mã băm>.mp3`, tên file theo (giọng + 
 3. Authentication → URL Configuration: thêm `https://<domain>/auth/callback` và `http://localhost:3000/auth/callback` vào Redirect URLs.
 4. Điền `NEXT_PUBLIC_SUPABASE_URL` và `NEXT_PUBLIC_SUPABASE_ANON_KEY` vào `.env.local` khi dev, và vào `.env` trên VPS.
 
-## Triển khai lên VPS (Docker + Caddy, HTTPS tự động)
+## Triển khai lên VPS (Docker, cổng 2001)
 
-Cần một VPS Ubuntu/Debian (tối thiểu 1 vCPU, 1 GB RAM — nên thêm swap 2 GB vì bước build Next.js tốn RAM), mở cổng 80 và 443, và một tên miền có bản ghi **A** trỏ về IP của VPS.
+Cần một VPS Ubuntu/Debian (tối thiểu 1 vCPU, 1 GB RAM — nên thêm swap 2 GB vì bước build Next.js tốn RAM). Website chạy ở **cổng 2001**; mở cổng này trong tường lửa của nhà cung cấp VPS.
 
 **1. Cài Docker trên VPS** (một lần):
 
@@ -81,11 +81,11 @@ nano .env
 Trong `.env` đặt tối thiểu:
 
 ```
-DOMAIN=tiengphap.example.com
-NEXT_PUBLIC_SITE_URL=https://tiengphap.example.com
+APP_PORT=2001
+NEXT_PUBLIC_SITE_URL=http://<IP-VPS>:2001
 ```
 
-Chưa có tên miền thì đặt `DOMAIN=:80` và `NEXT_PUBLIC_SITE_URL=http://<IP-VPS>` để chạy tạm qua HTTP. Muốn bật đăng nhập Google thì điền thêm hai biến Supabase (xem mục trên) và thêm `https://<domain>/auth/callback` vào Redirect URLs của Supabase.
+Có tên miền thì đặt `NEXT_PUBLIC_SITE_URL` là địa chỉ thật (vd. `https://tiengphap.example.com`). Muốn bật đăng nhập Google thì điền thêm hai biến Supabase (xem mục trên) và thêm `<NEXT_PUBLIC_SITE_URL>/auth/callback` vào Redirect URLs của Supabase.
 
 **3. Chạy:**
 
@@ -93,7 +93,11 @@ Chưa có tên miền thì đặt `DOMAIN=:80` và `NEXT_PUBLIC_SITE_URL=http://
 docker compose up -d --build
 ```
 
-Caddy tự xin chứng chỉ Let's Encrypt cho `DOMAIN` ở lần chạy đầu. Xem log: `docker compose logs -f`.
+Mở `http://<IP-VPS>:2001`. Xem log: `docker compose logs -f`.
+
+**Gắn tên miền + HTTPS** — chọn một trong hai:
+- VPS đã có Nginx/aaPanel: tạo site cho tên miền, reverse proxy về `http://127.0.0.1:2001`, bật SSL ở đó.
+- VPS trống (cổng 80/443 chưa ai dùng): đặt `DOMAIN=<tên-miền>` trong `.env` rồi chạy `docker compose --profile https up -d --build`; Caddy tự xin chứng chỉ Let's Encrypt.
 
 **4. Cập nhật khi có code/bài học mới** (sau khi đã push lên GitHub):
 
@@ -104,7 +108,7 @@ Caddy tự xin chứng chỉ Let's Encrypt cho `DOMAIN` ở lần chạy đầu.
 Ghi chú:
 - Biến `NEXT_PUBLIC_*` được đóng vào mã lúc build, nên đổi chúng thì phải build lại (`docker compose up -d --build`).
 - File audio mp3 (`public/audio/`) được đóng gói vào image. Tạo audio ở máy cá nhân bằng `npm run audio`, commit cả `public/audio` và `content/audio-manifest.json`, rồi cập nhật VPS. Không cần đặt khoá ElevenLabs trên VPS.
-- Không dùng Docker? Có thể chạy trực tiếp bằng Node 22: `npm ci && npm run build`, rồi `cp -r public .next/standalone/ && cp -r .next/static .next/standalone/.next/ && cp -r content .next/standalone/`, chạy `node .next/standalone/server.js` (cổng 3000) sau Nginx/Caddy, giữ tiến trình bằng PM2 hoặc systemd.
+- Không dùng Docker? Có thể chạy trực tiếp bằng Node 22: `npm ci && npm run build`, rồi `cp -r public .next/standalone/ && cp -r .next/static .next/standalone/.next/ && cp -r content .next/standalone/`, chạy `PORT=2001 node .next/standalone/server.js`, giữ tiến trình bằng PM2 hoặc systemd.
 
 ## Lưu ý
 

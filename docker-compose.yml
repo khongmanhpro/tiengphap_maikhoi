@@ -1,4 +1,7 @@
 # Chạy trên VPS:  docker compose up -d --build
+#   → website ở http://<IP-VPS>:2001 (đổi bằng APP_PORT trong .env)
+# Muốn Caddy cấp HTTPS cho tên miền (chiếm cổng 80/443):
+#   docker compose --profile https up -d --build
 # Cấu hình lấy từ file .env cùng thư mục (xem .env.example)
 services:
   app:
@@ -10,12 +13,13 @@ services:
         NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY:-}
     image: manhkhoi-web:latest
     restart: unless-stopped
-    expose:
-      - "3000"
+    ports:
+      - "${APP_PORT:-2001}:3000"
 
-  # Reverse proxy + HTTPS tự động (Let's Encrypt)
+  # Tuỳ chọn: reverse proxy + HTTPS tự động (Let's Encrypt). Chỉ chạy khi thêm --profile https
   caddy:
     image: caddy:2-alpine
+    profiles: ["https"]
     restart: unless-stopped
     depends_on:
       - app
@@ -24,7 +28,7 @@ services:
       - "443:443"
       - "443:443/udp"
     environment:
-      DOMAIN: ${DOMAIN:?Cần đặt DOMAIN trong .env (vd. tiengphap.example.com, hoặc :80 nếu chưa có tên miền)}
+      DOMAIN: ${DOMAIN:-:80}
     volumes:
       - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy_data:/data
