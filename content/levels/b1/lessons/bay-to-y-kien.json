@@ -1,0 +1,181 @@
+{
+  "slug": "bay-to-y-kien",
+  "level": "b1",
+  "unit": "y-kien",
+  "title": "Bày tỏ ý kiến",
+  "titleFr": "Exprimer son opinion",
+  "summary": "Nói « tôi nghĩ rằng », « tôi không tin rằng », « cần phải » một cách tự nhiên: khi nào dùng indicatif, khi nào dùng subjonctif, và cách chia subjonctif présent.",
+  "minutes": 18,
+  "objectives": [
+    "Đưa ra ý kiến với je pense que, je crois que, je trouve que, à mon avis…",
+    "Phân biệt cấu trúc đi với indicatif và cấu trúc đi với subjonctif",
+    "Chia subjonctif présent của động từ có quy tắc và các động từ bất quy tắc thường gặp (être, avoir, faire, aller, pouvoir…)",
+    "Tham gia một cuộc thảo luận ngắn với bạn cùng lớp"
+  ],
+  "vocab": [
+    { "fr": "penser que", "vi": "nghĩ rằng", "ipa": "/pɑ̃.se kə/", "pos": "v", "example": { "fr": "Je pense que ce master est très sélectif.", "vi": "Tôi nghĩ rằng chương trình thạc sĩ này rất khó vào." } },
+    { "fr": "croire que", "vi": "tin rằng, cho rằng", "ipa": "/kʁwaʁ kə/", "pos": "v", "example": { "fr": "Je crois que le cours est annulé demain.", "vi": "Tôi cho là ngày mai buổi học bị huỷ." } },
+    { "fr": "trouver que", "vi": "thấy rằng (nhận xét cá nhân)", "ipa": "/tʁu.ve kə/", "pos": "v", "example": { "fr": "Je trouve que les Français parlent vite.", "vi": "Tôi thấy người Pháp nói nhanh." } },
+    { "fr": "à mon avis", "vi": "theo ý tôi", "ipa": "/a mɔ̃.n‿a.vi/", "pos": "expr", "example": { "fr": "À mon avis, il faut réviser chaque jour.", "vi": "Theo tôi, cần ôn bài mỗi ngày." } },
+    { "fr": "selon moi", "vi": "theo tôi", "ipa": "/sə.lɔ̃ mwa/", "pos": "expr", "example": { "fr": "Selon moi, la colocation est la meilleure solution.", "vi": "Theo tôi, ở ghép là giải pháp tốt nhất." } },
+    { "fr": "il me semble que", "vi": "tôi có cảm giác là, hình như", "ipa": "/il mə sɑ̃bl kə/", "pos": "expr", "example": { "fr": "Il me semble que tu as raison.", "vi": "Tôi thấy hình như bạn nói đúng." } },
+    { "fr": "point de vue", "vi": "quan điểm", "ipa": "/pwɛ̃ d(ə) vy/", "gender": "m", "pos": "n", "example": { "fr": "Je respecte ton point de vue.", "vi": "Tôi tôn trọng quan điểm của bạn." } },
+    { "fr": "opinion", "vi": "ý kiến", "ipa": "/ɔ.pi.njɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Quelle est ton opinion sur ce sujet ?", "vi": "Ý kiến của bạn về chủ đề này là gì?" } },
+    { "fr": "avoir raison", "vi": "nói đúng, có lý", "ipa": "/a.vwaʁ ʁɛ.zɔ̃/", "pos": "expr", "example": { "fr": "Tu as raison, c'est trop cher.", "vi": "Bạn nói đúng, đắt quá." } },
+    { "fr": "être d'accord", "vi": "đồng ý", "ipa": "/ɛtʁ da.kɔʁ/", "pos": "expr", "example": { "fr": "Je ne suis pas d'accord avec toi.", "vi": "Tôi không đồng ý với bạn." } },
+    { "fr": "il faut que", "vi": "cần phải (+ subjonctif)", "ipa": "/il fo kə/", "pos": "expr", "example": { "fr": "Il faut que je renouvelle mon titre de séjour.", "vi": "Tôi cần phải gia hạn thẻ cư trú." } },
+    { "fr": "vouloir que", "vi": "muốn (người khác) làm gì (+ subjonctif)", "ipa": "/vu.lwaʁ kə/", "pos": "v", "example": { "fr": "Mes parents veulent que je fasse un master.", "vi": "Bố mẹ tôi muốn tôi học thạc sĩ." } },
+    { "fr": "il est important que", "vi": "điều quan trọng là (+ subjonctif)", "ipa": "/il ɛ.t‿ɛ̃.pɔʁ.tɑ̃ kə/", "pos": "expr", "example": { "fr": "Il est important que tu sois à l'heure.", "vi": "Điều quan trọng là bạn phải đúng giờ." } },
+    { "fr": "douter que", "vi": "nghi ngờ rằng (+ subjonctif)", "ipa": "/du.te kə/", "pos": "v", "example": { "fr": "Je doute qu'il puisse finir à temps.", "vi": "Tôi nghi là anh ấy không thể xong kịp." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Indicatif hay subjonctif?",
+      "body": [
+        "Khi bạn **khẳng định** ý kiến của mình như một điều bạn tin là thật, dùng **indicatif** (thức trình bày, như thì hiện tại bình thường): **Je pense que ce cours est utile.**",
+        "**Subjonctif** là thức dùng sau những cấu trúc diễn tả **ý muốn, sự bắt buộc, cảm xúc, nghi ngờ** — tức là điều chưa chắc chắn hoặc chưa xảy ra: **Il faut que tu viennes.** **Je veux que vous soyez à l'heure.**",
+        "Điểm quan trọng: **penser, croire, trouver** ở thể **khẳng định** đi với indicatif, nhưng ở thể **phủ định** thì chuyển sang **subjonctif**, vì người nói đang nghi ngờ: **Je ne pense pas que ce cours soit utile.**",
+        "Nếu **hai vế cùng chủ ngữ**, không dùng que + subjonctif mà dùng **động từ nguyên mẫu**: **Je veux réussir.** (không nói « je veux que je réussisse »)."
+      ],
+      "table": {
+        "headers": ["Cấu trúc", "Thức", "Ví dụ"],
+        "rows": [
+          ["je pense que / je crois que / je trouve que", "indicatif", "Je pense que le cours est utile."],
+          ["il me semble que", "indicatif", "Il me semble que tu as raison."],
+          ["je ne pense pas que / je ne crois pas que", "subjonctif", "Je ne pense pas que le cours soit utile."],
+          ["il faut que / il est important que", "subjonctif", "Il faut que tu fasses tes devoirs."],
+          ["je veux que / je voudrais que", "subjonctif", "Je voudrais que vous veniez à l'heure."],
+          ["je doute que", "subjonctif", "Je doute qu'il puisse venir."]
+        ]
+      },
+      "tip": "Mẹo nhớ: **chắc chắn → indicatif**, **không chắc / mong muốn / bắt buộc → subjonctif**. « Je pense que… » = tôi tin điều đó là thật → indicatif. « Je ne pense pas que… » = tôi nghi ngờ → subjonctif."
+    },
+    {
+      "type": "grammar",
+      "title": "Cách chia subjonctif présent",
+      "body": [
+        "**Quy tắc chung**: lấy động từ chia ở ngôi **ils** thì hiện tại, bỏ **-ent**, rồi thêm đuôi **-e, -es, -e, -ions, -iez, -ent**. Ví dụ: ils finissent → que je **finisse**; ils prennent → que je **prenne**.",
+        "Ngôi **nous** và **vous** thường giống thì imparfait (lấy gốc từ ngôi nous ở hiện tại): nous prenons → que nous **prenions**, que vous **preniez**.",
+        "Một số động từ **bất quy tắc** rất hay gặp: **être** → que je sois, tu sois, il soit, nous soyons, vous soyez, ils soient; **avoir** → que j'aie, tu aies, il ait, nous ayons, vous ayez, ils aient; **faire** → que je fasse; **aller** → que j'aille, que nous allions; **pouvoir** → que je puisse; **savoir** → que je sache; **vouloir** → que je veuille, que nous voulions."
+      ],
+      "table": {
+        "headers": ["Ngôi", "parler", "finir", "prendre"],
+        "rows": [
+          ["que je (j')", "parle", "finisse", "prenne"],
+          ["que tu", "parles", "finisses", "prennes"],
+          ["qu'il / qu'elle", "parle", "finisse", "prenne"],
+          ["que nous", "parlions", "finissions", "prenions"],
+          ["que vous", "parliez", "finissiez", "preniez"],
+          ["qu'ils / qu'elles", "parlent", "finissent", "prennent"]
+        ]
+      },
+      "examples": [
+        { "fr": "Il faut que nous prenions rendez-vous à la préfecture.", "vi": "Chúng ta cần đặt lịch hẹn ở préfecture (cơ quan hành chính cấp tỉnh)." },
+        { "fr": "Mes parents veulent que je sois heureux en France.", "vi": "Bố mẹ tôi muốn tôi sống hạnh phúc ở Pháp." },
+        { "fr": "Je ne crois pas qu'elle sache la réponse.", "vi": "Tôi không nghĩ là cô ấy biết câu trả lời." }
+      ],
+      "tip": "Với động từ **-er**, các ngôi je, tu, il, ils ở subjonctif **phát âm y hệt** thì hiện tại (que je parle = je parle). Vậy bạn chỉ cần tập trung vào **nous/vous (-ions, -iez)** và **các động từ bất quy tắc** như être, avoir, faire, aller, pouvoir."
+    },
+    {
+      "type": "dialogue",
+      "title": "Có nên cấm điện thoại trong giảng đường?",
+      "context": "Sau giờ học, Mai (sinh viên Việt Nam năm hai ngành kinh tế) và Julien thảo luận về quyết định mới của giáo sư.",
+      "lines": [
+        { "speaker": "Julien", "fr": "Tu as vu ? Le prof veut interdire les téléphones en amphi. Qu'est-ce que tu en penses ?", "vi": "Cậu thấy chưa? Thầy muốn cấm điện thoại trong giảng đường. Cậu nghĩ sao?" },
+        { "speaker": "Mai", "fr": "Je pense que c'est une bonne idée. Beaucoup d'étudiants regardent les réseaux sociaux pendant le cours.", "vi": "Tớ nghĩ đó là ý hay. Nhiều sinh viên lướt mạng xã hội trong giờ học." },
+        { "speaker": "Julien", "fr": "Moi, je ne crois pas que ce soit nécessaire. On est adultes, chacun est responsable.", "vi": "Tớ thì không nghĩ là cần thiết. Mình là người lớn cả rồi, ai cũng tự chịu trách nhiệm." },
+        { "speaker": "Mai", "fr": "C'est vrai, mais il faut que tout le monde puisse se concentrer. Les notifications dérangent aussi les voisins.", "vi": "Đúng, nhưng cần để mọi người tập trung được. Thông báo điện thoại cũng làm phiền người ngồi cạnh." },
+        { "speaker": "Julien", "fr": "D'accord, mais moi, j'utilise mon téléphone pour traduire des mots. Les étudiants étrangers en ont besoin, non ?", "vi": "Ừ, nhưng tớ dùng điện thoại để dịch từ. Sinh viên nước ngoài cần cái đó mà, đúng không?" },
+        { "speaker": "Mai", "fr": "Là, tu as raison ! Moi aussi, je cherche souvent du vocabulaire. Il est important qu'on puisse utiliser un dictionnaire.", "vi": "Chỗ này thì cậu nói đúng! Tớ cũng hay tra từ. Điều quan trọng là mình được dùng từ điển." },
+        { "speaker": "Julien", "fr": "Alors je voudrais que le prof fasse une exception pour les dictionnaires.", "vi": "Vậy tớ muốn thầy cho ngoại lệ với từ điển." },
+        { "speaker": "Mai", "fr": "Bonne idée. Il faut qu'on aille lui en parler après le cours.", "vi": "Ý hay đấy. Mình phải đi nói chuyện với thầy sau giờ học." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Je pense que ce cours ___ intéressant.",
+      "options": ["soit", "est", "être", "sois"],
+      "answer": 1,
+      "explain": "« Je pense que » ở thể khẳng định → indicatif: est."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Je ne pense pas que ce cours ___ intéressant.",
+      "options": ["est", "sera", "soit", "es"],
+      "answer": 2,
+      "explain": "« Je ne pense pas que » diễn tả nghi ngờ → subjonctif: soit."
+    },
+    {
+      "type": "fill",
+      "sentence": "Il faut que tu ___ tes devoirs avant lundi.",
+      "answers": ["fasses"],
+      "vi": "Bạn cần làm bài tập trước thứ hai.",
+      "hint": "faire, subjonctif, ngôi tu",
+      "explain": "« Il faut que » + subjonctif. Faire bất quy tắc: que tu fasses."
+    },
+    {
+      "type": "fill",
+      "sentence": "Je veux que vous ___ à l'heure.",
+      "answers": ["veniez"],
+      "vi": "Tôi muốn các bạn đến đúng giờ.",
+      "hint": "venir, subjonctif, ngôi vous",
+      "explain": "Nous venons → que vous veniez."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "à mon avis", "vi": "theo ý tôi" },
+        { "fr": "il me semble que", "vi": "tôi có cảm giác là" },
+        { "fr": "avoir raison", "vi": "nói đúng" },
+        { "fr": "être d'accord", "vi": "đồng ý" },
+        { "fr": "douter que", "vi": "nghi ngờ rằng" }
+      ]
+    },
+    {
+      "type": "dictation",
+      "fr": "Je ne crois pas que ce soit une bonne idée.",
+      "vi": "Tôi không nghĩ đó là một ý hay."
+    },
+    {
+      "type": "reorder",
+      "fr": "Il faut que nous partions tôt.",
+      "vi": "Chúng ta cần đi sớm."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào ĐÚNG?",
+      "options": ["Je veux réussir l'examen.", "Je veux que je réussisse l'examen.", "Je veux que je réussis l'examen.", "Je veux de réussir l'examen."],
+      "answer": 0,
+      "explain": "Hai vế cùng chủ ngữ (je) → dùng động từ nguyên mẫu: Je veux réussir."
+    },
+    {
+      "type": "fill",
+      "sentence": "Il est important que nous ___ notre dossier à temps.",
+      "answers": ["finissions"],
+      "vi": "Điều quan trọng là chúng ta hoàn thành hồ sơ kịp hạn.",
+      "hint": "finir, subjonctif, ngôi nous",
+      "explain": "Ils finissent → gốc finiss- → que nous finissions."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Il me semble que tu as raison.",
+      "options": ["Tôi chắc chắn là bạn sai.", "Bạn phải có lý do.", "Tôi không nghĩ bạn đúng.", "Tôi thấy hình như bạn nói đúng."],
+      "answer": 3,
+      "explain": "« Il me semble que » = tôi có cảm giác là; « avoir raison » = nói đúng."
+    },
+    {
+      "type": "reorder",
+      "fr": "À mon avis, il a raison.",
+      "vi": "Theo tôi, anh ấy nói đúng."
+    },
+    {
+      "type": "speak",
+      "fr": "Je ne pense pas que ce soit nécessaire, mais je comprends ton point de vue.",
+      "vi": "Tôi không nghĩ điều đó là cần thiết, nhưng tôi hiểu quan điểm của bạn."
+    }
+  ]
+}

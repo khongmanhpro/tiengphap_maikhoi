@@ -1,0 +1,180 @@
+{
+  "slug": "gioi-thieu-ban-than",
+  "level": "a1",
+  "unit": "lam-quen",
+  "title": "Giới thiệu bản thân",
+  "titleFr": "Se présenter",
+  "summary": "Nói tên, tuổi, quốc tịch và nơi ở với ba động từ quan trọng nhất: être, avoir, s'appeler.",
+  "minutes": 13,
+  "objectives": [
+    "Giới thiệu tên, tuổi, quốc tịch và nơi mình sống",
+    "Chia động từ être, avoir, s'appeler ở ngôi số ít",
+    "Đổi tính từ quốc tịch theo giống: vietnamien / vietnamienne"
+  ],
+  "vocab": [
+    { "fr": "s'appeler", "vi": "tên là", "ipa": "/sa.ple/", "pos": "v", "example": { "fr": "Je m'appelle Linh.", "vi": "Tôi tên là Linh." } },
+    { "fr": "le nom", "vi": "họ; tên (nói chung)", "ipa": "/nɔ̃/", "gender": "m", "pos": "n", "example": { "fr": "Votre nom, s'il vous plaît ?", "vi": "Xin cho biết họ của bạn?" } },
+    { "fr": "le prénom", "vi": "tên (tên gọi)", "ipa": "/pʁe.nɔ̃/", "gender": "m", "pos": "n", "example": { "fr": "Mon prénom, c'est Minh.", "vi": "Tên tôi là Minh." } },
+    { "fr": "l'an", "vi": "năm (dùng khi nói tuổi)", "ipa": "/ɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "J'ai dix-neuf ans.", "vi": "Tôi 19 tuổi." } },
+    { "fr": "être", "vi": "là, thì, ở", "ipa": "/ɛtʁ/", "pos": "v", "example": { "fr": "Je suis étudiant.", "vi": "Tôi là sinh viên." } },
+    { "fr": "avoir", "vi": "có", "ipa": "/a.vwaʁ/", "pos": "v", "example": { "fr": "Tu as quel âge ?", "vi": "Bạn bao nhiêu tuổi?" } },
+    { "fr": "habiter", "vi": "sống, ở", "ipa": "/a.bi.te/", "pos": "v", "example": { "fr": "J'habite à Toulouse.", "vi": "Tôi sống ở Toulouse." } },
+    { "fr": "vietnamien, vietnamienne", "vi": "(người) Việt Nam (nam / nữ)", "ipa": "/vjɛt.na.mjɛ̃/ – /vjɛt.na.mjɛn/", "pos": "adj", "example": { "fr": "Elle est vietnamienne.", "vi": "Cô ấy là người Việt Nam." } },
+    { "fr": "français, française", "vi": "(người) Pháp (nam / nữ)", "ipa": "/fʁɑ̃.sɛ/ – /fʁɑ̃.sɛz/", "pos": "adj", "example": { "fr": "Thomas est français.", "vi": "Thomas là người Pháp." } },
+    { "fr": "l'étudiant", "vi": "sinh viên (nam)", "ipa": "/e.ty.djɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Je suis étudiant à Lyon.", "vi": "Tôi là sinh viên ở Lyon." } },
+    { "fr": "l'étudiante", "vi": "sinh viên (nữ)", "ipa": "/e.ty.djɑ̃t/", "gender": "f", "pos": "n", "example": { "fr": "Hà est étudiante en économie.", "vi": "Hà là sinh viên ngành kinh tế." } },
+    { "fr": "le Vietnam", "vi": "Việt Nam", "ipa": "/vjɛt.nam/", "gender": "m", "pos": "n", "example": { "fr": "Ma famille habite au Vietnam.", "vi": "Gia đình tôi sống ở Việt Nam." } },
+    { "fr": "enchanté, enchantée", "vi": "rất vui được gặp (nam / nữ nói)", "ipa": "/ɑ̃.ʃɑ̃.te/", "pos": "expr", "example": { "fr": "Enchantée, je m'appelle Mai.", "vi": "Rất vui được gặp bạn, mình tên là Mai." } },
+    { "fr": "la ville", "vi": "thành phố", "ipa": "/vil/", "gender": "f", "pos": "n", "example": { "fr": "Lyon est une belle ville.", "vi": "Lyon là một thành phố đẹp." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Ba động từ để giới thiệu: être, avoir, s'appeler",
+      "body": [
+        "Trong tiếng Việt, động từ không bao giờ đổi: tôi **là**, bạn **là**, anh ấy **là**. Trong tiếng Pháp, động từ **chia theo chủ ngữ**: je **suis**, tu **es**, il **est**. Ba động từ dưới đây bạn sẽ dùng mỗi ngày, hãy học thuộc lòng.",
+        "**je** biến thành **j'** trước nguyên âm hoặc h câm: **j'ai**, **j'habite** (không nói « je ai »).",
+        "**s'appeler** (tên là) có thêm một đại từ nhỏ **me / te / se** giữa chủ ngữ và động từ. Nghĩa đen: « tôi gọi mình là… ». Hỏi tên: **Tu t'appelles comment ?** (thân mật) hoặc **Vous vous appelez comment ?** (lịch sự).",
+        "Nói tuổi dùng **avoir** (có), không dùng être: **J'ai vingt ans** — nghĩa đen là « tôi có hai mươi năm ». Luôn phải có chữ **ans** ở cuối."
+      ],
+      "table": {
+        "headers": ["Ngôi", "être (là)", "avoir (có)", "s'appeler (tên là)"],
+        "rows": [
+          ["je (tôi)", "je suis", "j'ai", "je m'appelle"],
+          ["tu (bạn – thân mật)", "tu es", "tu as", "tu t'appelles"],
+          ["il / elle (anh ấy / cô ấy)", "il / elle est", "il / elle a", "il / elle s'appelle"],
+          ["vous (ông, bà – lịch sự)", "vous êtes", "vous avez", "vous vous appelez"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je m'appelle Minh. J'ai vingt et un ans.", "vi": "Tôi tên là Minh. Tôi 21 tuổi." },
+        { "fr": "Tu es vietnamienne ?", "vi": "Bạn là người Việt à?" },
+        { "fr": "Elle s'appelle Julie, elle a dix-huit ans.", "vi": "Cô ấy tên Julie, cô ấy 18 tuổi." }
+      ],
+      "tip": "« Je suis vingt ans » là lỗi kinh điển của người Việt (dịch từng chữ « tôi hai mươi tuổi »). Hãy nhớ công thức: tuổi = **avoir** + số + **ans** → « J'ai vingt ans »."
+    },
+    {
+      "type": "grammar",
+      "title": "Quốc tịch: giống đực và giống cái",
+      "body": [
+        "Tính từ quốc tịch đổi theo giống của người được nói đến: nam nói **je suis vietnamien**, nữ nói **je suis vietnamienne**. Thường chỉ cần thêm **-e** (français → française); với đuôi **-ien** thì thêm **-ne** (vietnamien → vietnamienne).",
+        "Thêm -e thường làm đổi cách đọc: phụ âm cuối vốn câm sẽ được đọc lên. français /fʁɑ̃.sɛ/ → française /fʁɑ̃.sɛz/; vietnamien (âm mũi /jɛ̃/) → vietnamienne (/jɛn/, đọc rõ « n »).",
+        "Sau **être**, quốc tịch và nghề nghiệp thường **không có mạo từ**: Je suis étudiant, Elle est française. Tính từ quốc tịch viết **thường**: vietnamien, français.",
+        "Nói nơi sống: **J'habite à** + thành phố (à Paris, à Lyon), **en** + nước giống cái (en France), **au** + nước giống đực (au Vietnam)."
+      ],
+      "table": {
+        "headers": ["Giống đực (nam)", "Giống cái (nữ)", "Nghĩa"],
+        "rows": [
+          ["vietnamien", "vietnamienne", "người Việt Nam"],
+          ["français", "française", "người Pháp"],
+          ["chinois", "chinoise", "người Trung Quốc"],
+          ["japonais", "japonaise", "người Nhật"],
+          ["coréen", "coréenne", "người Hàn Quốc"],
+          ["américain", "américaine", "người Mỹ"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je suis vietnamien, j'habite à Paris.", "vi": "Tôi là người Việt, tôi sống ở Paris." },
+        { "fr": "Je suis vietnamienne, mais j'habite en France.", "vi": "Tôi là người Việt (nữ), nhưng tôi sống ở Pháp." }
+      ],
+      "tip": "Tiếng Việt không có giống nên người Việt rất hay quên đổi. Các bạn nữ nhớ nói « vietnamienne », « étudiante » và viết « enchantée » (riêng « enchantée » thì -e chỉ thêm khi viết, đọc giống hệt « enchanté »)."
+    },
+    {
+      "type": "dialogue",
+      "title": "Ngày đầu ở lớp tiếng Pháp",
+      "context": "Hà, sinh viên Việt Nam mới sang Lyon, làm quen với Thomas trong giờ giải lao.",
+      "lines": [
+        { "speaker": "Thomas", "fr": "Salut ! Je m'appelle Thomas. Et toi, tu t'appelles comment ?", "vi": "Chào! Mình tên là Thomas. Còn cậu, cậu tên gì?" },
+        { "speaker": "Hà", "fr": "Salut, Thomas ! Je m'appelle Hà. Enchantée !", "vi": "Chào Thomas! Mình tên là Hà. Rất vui được gặp cậu!" },
+        { "speaker": "Thomas", "fr": "Enchanté ! Tu es chinoise ?", "vi": "Rất vui được gặp cậu! Cậu là người Trung Quốc à?" },
+        { "speaker": "Hà", "fr": "Non, je suis vietnamienne. Je suis de Hanoï.", "vi": "Không, mình là người Việt Nam. Mình ở Hà Nội." },
+        { "speaker": "Thomas", "fr": "Ah, super ! Tu as quel âge ?", "vi": "À, hay quá! Cậu bao nhiêu tuổi?" },
+        { "speaker": "Hà", "fr": "J'ai vingt ans. Je suis étudiante en économie. Et toi ?", "vi": "Mình 20 tuổi. Mình là sinh viên ngành kinh tế. Còn cậu?" },
+        { "speaker": "Thomas", "fr": "Moi, j'ai vingt-deux ans. Je suis français, j'habite à Lyon.", "vi": "Mình 22 tuổi. Mình là người Pháp, mình sống ở Lyon." },
+        { "speaker": "Hà", "fr": "Moi aussi, j'habite à Lyon, près de l'université !", "vi": "Mình cũng sống ở Lyon, gần trường đại học!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu đúng để nói « Tôi 20 tuổi »:",
+      "options": ["Je suis vingt ans.", "J'ai vingt ans.", "Je vingt ans.", "J'ai vingt."],
+      "answer": 1,
+      "explain": "Nói tuổi dùng avoir + số + ans: « J'ai vingt ans »."
+    },
+    {
+      "type": "fill",
+      "sentence": "Je ___ vietnamien.",
+      "answers": ["suis"],
+      "vi": "Tôi là người Việt Nam.",
+      "hint": "Động từ être, ngôi je",
+      "explain": "être chia với je là « suis »: je suis."
+    },
+    {
+      "type": "fill",
+      "sentence": "Tu ___ comment ?",
+      "answers": ["t'appelles", "t’appelles"],
+      "vi": "Bạn tên là gì?",
+      "hint": "Động từ s'appeler, ngôi tu",
+      "explain": "s'appeler với tu: « tu t'appelles » (có hai chữ l)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Linh là nữ. Cô ấy giới thiệu quốc tịch của mình:",
+      "options": ["Je suis vietnamien.", "Je suis vietnamiens.", "Je suis vietnamienne."],
+      "answer": 2,
+      "explain": "Nữ dùng giống cái: vietnamien → vietnamienne."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "je suis", "vi": "tôi là" },
+        { "fr": "j'ai", "vi": "tôi có" },
+        { "fr": "tu es", "vi": "bạn là" },
+        { "fr": "elle a", "vi": "cô ấy có" },
+        { "fr": "il s'appelle", "vi": "anh ấy tên là" }
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "J'habite ___ Paris.",
+      "answers": ["à"],
+      "vi": "Tôi sống ở Paris.",
+      "hint": "Giới từ đứng trước tên thành phố",
+      "explain": "Trước tên thành phố dùng « à »: à Paris, à Lyon."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn ý đúng:",
+      "audio": "Elle s'appelle Mai, elle est vietnamienne.",
+      "options": ["Mai là người Việt Nam.", "Mai là sinh viên người Pháp.", "Mai 20 tuổi.", "Mai sống ở Hà Nội."],
+      "answer": 0
+    },
+    {
+      "type": "dictation",
+      "fr": "J'ai vingt ans.",
+      "vi": "Tôi 20 tuổi."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je suis étudiante en France.",
+      "vi": "Tôi là sinh viên (nữ) ở Pháp."
+    },
+    {
+      "type": "reorder",
+      "fr": "Tu as quel âge ?",
+      "vi": "Bạn bao nhiêu tuổi?"
+    },
+    {
+      "type": "speak",
+      "fr": "Je m'appelle Linh, j'ai vingt ans.",
+      "vi": "Tôi tên là Linh, tôi 20 tuổi."
+    },
+    {
+      "type": "speak",
+      "fr": "Enchanté, je suis étudiant.",
+      "vi": "Rất vui được gặp bạn, tôi là sinh viên."
+    }
+  ]
+}

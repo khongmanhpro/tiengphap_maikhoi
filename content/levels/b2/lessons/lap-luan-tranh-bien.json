@@ -1,0 +1,183 @@
+{
+  "slug": "lap-luan-tranh-bien",
+  "level": "b2",
+  "unit": "lap-luan",
+  "title": "Từ nối lập luận",
+  "titleFr": "Les connecteurs logiques",
+  "summary": "Dùng các từ nối logic (nguyên nhân, hệ quả, mục đích, đối lập, bổ sung) để xây dựng một đoạn lập luận chặt chẽ theo yêu cầu của bài thi DELF B2.",
+  "minutes": 20,
+  "objectives": [
+    "Phân loại và dùng đúng các connecteurs chỉ nguyên nhân, hệ quả, mục đích, đối lập và bổ sung",
+    "Biết connecteur nào đi với indicatif, subjonctif hay động từ nguyên mẫu",
+    "Phân biệt các cặp dễ nhầm: en effet / en fait, afin de / afin que",
+    "Viết một đoạn lập luận hoàn chỉnh: ý chính – giải thích – ví dụ – kết đoạn"
+  ],
+  "vocab": [
+    { "fr": "en effet", "vi": "quả thật, thật vậy (dùng để giải thích, chứng minh ý vừa nêu)", "ipa": "/ɑ̃.n‿e.fɛ/", "pos": "expr", "example": { "fr": "Ce quartier est idéal pour les étudiants. En effet, il est proche du campus.", "vi": "Khu này rất lý tưởng cho sinh viên. Thật vậy, nó gần khuôn viên trường." } },
+    { "fr": "car", "vi": "vì (không đứng đầu câu)", "ipa": "/kaʁ/", "pos": "conj", "example": { "fr": "Je reste à la bibliothèque, car j'ai un partiel demain.", "vi": "Tôi ở lại thư viện, vì mai tôi có bài thi giữa kỳ." } },
+    { "fr": "étant donné que", "vi": "xét thấy rằng, bởi lẽ", "ipa": "/e.tɑ̃ dɔ.ne kə/", "pos": "conj", "example": { "fr": "Étant donné que les places sont limitées, il faut postuler tôt.", "vi": "Bởi lẽ số chỗ có hạn, cần nộp hồ sơ sớm." } },
+    { "fr": "par conséquent", "vi": "do đó, vì vậy", "ipa": "/paʁ kɔ̃.se.kɑ̃/", "pos": "adv", "example": { "fr": "La demande est forte ; par conséquent, les loyers augmentent.", "vi": "Nhu cầu cao; do đó, giá thuê nhà tăng." } },
+    { "fr": "c'est pourquoi", "vi": "chính vì vậy", "ipa": "/sɛ puʁ.kwa/", "pos": "expr", "example": { "fr": "Je veux travailler en France, c'est pourquoi j'apprends le français.", "vi": "Tôi muốn làm việc ở Pháp, chính vì vậy tôi học tiếng Pháp." } },
+    { "fr": "afin que", "vi": "để mà (+ subjonctif, hai chủ ngữ khác nhau)", "ipa": "/a.fɛ̃ kə/", "pos": "conj", "example": { "fr": "Le professeur parle lentement afin que tout le monde comprenne.", "vi": "Giáo sư nói chậm để mọi người đều hiểu." } },
+    { "fr": "afin de", "vi": "để (+ động từ nguyên mẫu, cùng chủ ngữ)", "ipa": "/a.fɛ̃ də/", "pos": "prep", "example": { "fr": "Je travaille le week-end afin de payer mon loyer.", "vi": "Tôi làm thêm cuối tuần để trả tiền thuê nhà." } },
+    { "fr": "néanmoins", "vi": "tuy nhiên, dù vậy", "ipa": "/ne.ɑ̃.mwɛ̃/", "pos": "adv", "example": { "fr": "Les frais d'inscription sont faibles. Néanmoins, la vie à Paris coûte cher.", "vi": "Học phí thấp. Tuy nhiên, sống ở Paris thì đắt đỏ." } },
+    { "fr": "pourtant", "vi": "thế mà, vậy mà", "ipa": "/puʁ.tɑ̃/", "pos": "adv", "example": { "fr": "Il a beaucoup révisé ; pourtant, il a échoué.", "vi": "Anh ấy ôn rất nhiều; vậy mà vẫn trượt." } },
+    { "fr": "en revanche", "vi": "ngược lại, trái lại", "ipa": "/ɑ̃ ʁə.vɑ̃ʃ/", "pos": "expr", "example": { "fr": "Les cours magistraux sont en ligne ; en revanche, les TD sont en présentiel.", "vi": "Các buổi giảng đại cương học trực tuyến; ngược lại, các buổi TD học trực tiếp." } },
+    { "fr": "d'ailleurs", "vi": "vả lại, hơn nữa (thêm một lý lẽ củng cố)", "ipa": "/da.jœʁ/", "pos": "adv", "example": { "fr": "Ce logement est trop loin. D'ailleurs, il est trop cher.", "vi": "Chỗ ở này quá xa. Vả lại, nó còn quá đắt." } },
+    { "fr": "de plus", "vi": "hơn nữa, ngoài ra", "ipa": "/də plys/", "pos": "adv", "example": { "fr": "De plus, les transports en commun sont pratiques.", "vi": "Hơn nữa, giao thông công cộng rất tiện lợi." } },
+    { "fr": "argument", "vi": "luận điểm, lý lẽ", "ipa": "/aʁ.ɡy.mɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Chaque argument doit être illustré par un exemple.", "vi": "Mỗi luận điểm cần được minh hoạ bằng một ví dụ." } },
+    { "fr": "problématique", "vi": "vấn đề đặt ra (câu hỏi trung tâm của bài)", "ipa": "/pʁɔ.ble.ma.tik/", "gender": "f", "pos": "n", "example": { "fr": "Dans l'introduction, il faut annoncer la problématique.", "vi": "Trong phần mở bài, cần nêu vấn đề đặt ra." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Năm nhóm connecteurs logiques",
+      "body": [
+        "Connecteurs logiques là các từ nối thể hiện **quan hệ giữa các ý**. Ở trình độ B2, giám khảo đánh giá rất cao việc bạn dùng **đa dạng và chính xác** các từ nối, thay vì chỉ lặp lại « et », « mais », « donc ».",
+        "Chú ý **cấu trúc theo sau**: phần lớn connecteurs đi với **indicatif**; **afin que, pour que, bien que** đi với **subjonctif**; **afin de, pour** đi với **động từ nguyên mẫu**; **grâce à, à cause de** đi với **danh từ**.",
+        "**Car** không bao giờ đứng đầu câu. **En effet** dùng để **chứng minh** ý vừa nói (« quả thật »), khác với **en fait** dùng để **đính chính** (« thực ra là »)."
+      ],
+      "table": {
+        "headers": ["Quan hệ", "Connecteurs", "Theo sau", "Ví dụ"],
+        "rows": [
+          ["Nguyên nhân", "car, en effet, étant donné que, puisque / grâce à, à cause de", "indicatif / danh từ", "Les loyers augmentent, car la demande est forte."],
+          ["Hệ quả", "donc, par conséquent, c'est pourquoi, si bien que", "indicatif", "Les places sont limitées ; par conséquent, la sélection est sévère."],
+          ["Mục đích", "afin de, pour / afin que, pour que", "nguyên mẫu / subjonctif", "L'université propose du tutorat afin que les étudiants étrangers s'intègrent mieux."],
+          ["Đối lập", "néanmoins, pourtant, cependant, en revanche / bien que", "indicatif / subjonctif", "Bien que les frais soient faibles, la vie à Paris coûte cher."],
+          ["Bổ sung", "de plus, d'ailleurs, en outre, par ailleurs", "indicatif", "De plus, les transports en commun sont pratiques."]
+        ]
+      },
+      "examples": [
+        { "fr": "Étant donné que je n'ai pas de garant, j'ai demandé la garantie Visale.", "vi": "Bởi lẽ tôi không có người bảo lãnh, tôi đã xin bảo lãnh Visale." },
+        { "fr": "Je prends des cours du soir afin d'améliorer mon niveau.", "vi": "Tôi học lớp buổi tối để nâng trình độ." },
+        { "fr": "Je pensais que le DELF B2 était facile ; en fait, il demande beaucoup de travail.", "vi": "Tôi tưởng DELF B2 dễ; thực ra nó đòi hỏi rất nhiều công sức." }
+      ],
+      "tip": "Người Việt rất hay nhầm **en effet** với **en fait** vì phát âm gần giống nhau. Mẹo: **en effet = « đúng vậy, vì… »** (xác nhận và giải thích), **en fait = « thực ra thì… »** (sửa lại một ý sai). Nếu câu sau **trái ngược** với câu trước, chắc chắn không dùng « en effet »."
+    },
+    {
+      "type": "grammar",
+      "title": "Cấu trúc một đoạn lập luận DELF B2",
+      "body": [
+        "Trong phần **production écrite** của DELF B2 (khoảng 1 giờ, tối thiểu 250 từ), bạn phải trình bày và bảo vệ quan điểm của mình. Bài viết gồm **mở bài** (dẫn dắt, nêu problématique, giới thiệu dàn ý), **thân bài** (2–3 đoạn, mỗi đoạn một luận điểm) và **kết bài** (tổng kết, mở rộng).",
+        "Mỗi đoạn thân bài nên theo khung **4 bước**: (1) **câu chủ đề** nêu luận điểm; (2) **giải thích** luận điểm; (3) **ví dụ cụ thể**; (4) **câu kết đoạn** hoặc chuyển ý.",
+        "Connecteurs giúp giám khảo « nhìn thấy » khung này: **Tout d'abord / En premier lieu** mở luận điểm, **En effet** dẫn vào giải thích, **Par exemple / C'est le cas de** dẫn vào ví dụ, **Par conséquent / Ainsi** để kết, **De plus / Par ailleurs** để chuyển sang luận điểm tiếp theo."
+      ],
+      "table": {
+        "headers": ["Bước", "Vai trò", "Câu mẫu"],
+        "rows": [
+          ["1. Câu chủ đề", "Nêu luận điểm", "Tout d'abord, les cours en ligne offrent une grande flexibilité."],
+          ["2. Giải thích", "Làm rõ vì sao", "En effet, ils permettent à chacun d'organiser son emploi du temps."],
+          ["3. Ví dụ", "Minh hoạ cụ thể", "Par exemple, un étudiant qui travaille le soir peut suivre le cours le lendemain."],
+          ["4. Kết đoạn", "Rút ra hệ quả, chuyển ý", "Par conséquent, ce format favorise l'accès aux études."]
+        ]
+      },
+      "examples": [
+        { "fr": "En premier lieu, vivre en colocation permet de réduire ses dépenses.", "vi": "Trước hết, ở ghép giúp giảm chi tiêu." },
+        { "fr": "C'est le cas de nombreux étudiants vietnamiens, qui partagent un appartement pour payer moins cher.", "vi": "Đó là trường hợp của nhiều sinh viên Việt Nam, những người thuê chung căn hộ để trả ít tiền hơn." },
+        { "fr": "Ainsi, la colocation est une solution à la fois économique et conviviale.", "vi": "Như vậy, ở ghép là giải pháp vừa tiết kiệm vừa vui vẻ." }
+      ],
+      "tip": "Đừng nhồi một connecteur vào **mọi** câu — bài sẽ nặng nề. Mỗi đoạn 3–4 từ nối đặt đúng chỗ là đủ. Ví dụ lấy từ chính trải nghiệm du học của bạn (tìm nhà, làm thêm, học nhóm) thường thuyết phục hơn số liệu bịa đặt."
+    },
+    {
+      "type": "dialogue",
+      "title": "Tranh luận: có nên phổ biến học trực tuyến ở đại học?",
+      "context": "Trong lớp luyện thi DELF B2 tại Bordeaux, cô Leroy cho Nam (sinh viên Việt Nam) và Sophie tranh luận để luyện phần thi nói.",
+      "lines": [
+        { "speaker": "Mme Leroy", "fr": "Aujourd'hui, nous débattons : faut-il généraliser les cours en ligne à l'université ? Nam, vous commencez ?", "vi": "Hôm nay chúng ta tranh luận: có nên phổ biến học trực tuyến ở đại học không? Nam, em bắt đầu nhé?" },
+        { "speaker": "Nam", "fr": "Oui. À mon avis, les cours en ligne présentent de réels avantages. En effet, ils permettent aux étudiants qui travaillent d'organiser leur emploi du temps. D'ailleurs, beaucoup d'étudiants étrangers ont un petit boulot pour payer leur loyer.", "vi": "Vâng. Theo em, học trực tuyến có những ưu điểm thật sự. Quả thật, nó giúp sinh viên đi làm sắp xếp thời gian biểu. Vả lại, nhiều sinh viên nước ngoài phải làm thêm để trả tiền thuê nhà." },
+        { "speaker": "Sophie", "fr": "Je comprends ton argument. Néanmoins, l'université n'est pas seulement un lieu où l'on transmet des connaissances : c'est aussi un lieu d'échanges.", "vi": "Mình hiểu lý lẽ của cậu. Tuy nhiên, đại học không chỉ là nơi truyền đạt kiến thức: đó còn là nơi giao lưu." },
+        { "speaker": "Nam", "fr": "Certes, mais les échanges peuvent aussi se faire en ligne, sur des forums ou en visioconférence.", "vi": "Đúng là vậy, nhưng giao lưu cũng có thể diễn ra trực tuyến, trên diễn đàn hoặc qua gọi video." },
+        { "speaker": "Sophie", "fr": "Pourtant, pendant la crise sanitaire, de nombreux étudiants se sont sentis isolés. Certains ont même abandonné leurs études.", "vi": "Vậy mà trong đại dịch, rất nhiều sinh viên đã cảm thấy bị cô lập. Một số người thậm chí đã bỏ học." },
+        { "speaker": "Mme Leroy", "fr": "Très bien. Sophie oppose un argument social à un argument pratique. Nam, comment pourriez-vous nuancer votre position ?", "vi": "Rất tốt. Sophie đưa ra một lý lẽ xã hội để phản bác một lý lẽ thực tiễn. Nam, em có thể điều chỉnh quan điểm của mình thế nào?" },
+        { "speaker": "Nam", "fr": "On pourrait combiner les deux : garder les travaux dirigés en présentiel afin que les étudiants restent en contact, et proposer les cours magistraux en ligne.", "vi": "Mình có thể kết hợp cả hai: giữ các buổi TD học trực tiếp để sinh viên vẫn gắn kết với nhau, và cho các buổi giảng đại cương học trực tuyến." },
+        { "speaker": "Sophie", "fr": "Là, je suis d'accord : un modèle hybride me paraît la meilleure solution.", "vi": "Chỗ này thì mình đồng ý: mô hình kết hợp có vẻ là giải pháp tốt nhất." },
+        { "speaker": "Mme Leroy", "fr": "Excellent. Remarquez que vous avez utilisé « en effet », « néanmoins », « pourtant » et « afin que » : c'est exactement ce que les examinateurs du DELF attendent.", "vi": "Xuất sắc. Các em để ý là mình đã dùng « en effet », « néanmoins », « pourtant » và « afin que »: đó chính là điều giám khảo DELF mong đợi." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Les loyers sont très élevés à Paris ; ___, beaucoup d'étudiants choisissent la colocation.",
+      "options": ["pourtant", "par conséquent", "bien que", "en revanche"],
+      "answer": 1,
+      "explain": "Vế sau là hệ quả của vế trước → « par conséquent »."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Connecteur nào diễn tả sự đối lập?",
+      "options": ["de plus", "en effet", "c'est pourquoi", "néanmoins"],
+      "answer": 3,
+      "explain": "« Néanmoins » = tuy nhiên (đối lập). « De plus » = bổ sung, « en effet » = giải thích, « c'est pourquoi » = hệ quả."
+    },
+    {
+      "type": "fill",
+      "sentence": "Bien que la vie en France ___ chère, je ne regrette pas mon choix.",
+      "answers": ["soit"],
+      "vi": "Mặc dù cuộc sống ở Pháp đắt đỏ, tôi không hối hận về lựa chọn của mình.",
+      "hint": "être, subjonctif",
+      "explain": "« Bien que » luôn đi với subjonctif: que la vie soit."
+    },
+    {
+      "type": "fill",
+      "sentence": "Le professeur parle lentement afin que les étudiants étrangers ___ tout.",
+      "answers": ["comprennent"],
+      "vi": "Giáo sư nói chậm để sinh viên nước ngoài hiểu hết.",
+      "hint": "comprendre, subjonctif, ngôi ils",
+      "explain": "« Afin que » + subjonctif: qu'ils comprennent."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "en effet", "vi": "quả thật (giải thích)" },
+        { "fr": "par conséquent", "vi": "do đó" },
+        { "fr": "afin que", "vi": "để mà" },
+        { "fr": "néanmoins", "vi": "tuy nhiên" },
+        { "fr": "d'ailleurs", "vi": "vả lại" },
+        { "fr": "en revanche", "vi": "ngược lại" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào dùng « en effet » ĐÚNG?",
+      "options": ["Je pensais rester un an. En effet, je suis resté cinq ans.", "On croit que le DELF est facile ; en effet, il demande beaucoup de travail.", "Ce logement est idéal. En effet, il est proche de la fac et peu cher.", "En effet, contrairement à ce que je croyais, il ne pleut pas souvent à Lyon."],
+      "answer": 2,
+      "explain": "« En effet » xác nhận và giải thích ý trước (nhà lý tưởng → vì gần trường, rẻ). Các câu còn lại diễn tả sự trái ngược/đính chính → phải dùng « en fait »."
+    },
+    {
+      "type": "dictation",
+      "fr": "Néanmoins, cette solution présente aussi des inconvénients.",
+      "vi": "Tuy nhiên, giải pháp này cũng có những bất lợi."
+    },
+    {
+      "type": "reorder",
+      "fr": "Par conséquent, la sélection est très sévère.",
+      "vi": "Do đó, việc tuyển chọn rất khắt khe."
+    },
+    {
+      "type": "fill",
+      "sentence": "Les places sont limitées ; c'est ___ il faut postuler tôt.",
+      "answers": ["pourquoi"],
+      "vi": "Số chỗ có hạn; chính vì vậy cần nộp hồ sơ sớm.",
+      "hint": "c'est … = chính vì vậy",
+      "explain": "« C'est pourquoi » giới thiệu hệ quả."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Trong một đoạn lập luận DELF B2, ngay sau câu chủ đề (nêu luận điểm), bước hợp lý nhất là:",
+      "options": ["Kết luận toàn bài", "Giải thích luận điểm, rồi đưa ví dụ cụ thể", "Chuyển sang một luận điểm hoàn toàn khác", "Chép lại nguyên văn đề bài"],
+      "answer": 1,
+      "explain": "Khung đoạn văn: câu chủ đề → giải thích (En effet…) → ví dụ (Par exemple…) → kết đoạn (Par conséquent…)."
+    },
+    {
+      "type": "reorder",
+      "fr": "De plus, les transports en commun sont pratiques.",
+      "vi": "Hơn nữa, giao thông công cộng rất tiện lợi."
+    },
+    {
+      "type": "speak",
+      "fr": "Certes, les cours en ligne sont pratiques ; néanmoins, ils peuvent isoler les étudiants.",
+      "vi": "Đúng là học trực tuyến tiện lợi; tuy nhiên, nó có thể khiến sinh viên bị cô lập."
+    }
+  ]
+}

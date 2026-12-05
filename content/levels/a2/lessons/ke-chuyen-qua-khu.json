@@ -1,0 +1,186 @@
+{
+  "slug": "ke-chuyen-qua-khu",
+  "level": "a2",
+  "unit": "qua-khu",
+  "title": "Cuối tuần trước",
+  "titleFr": "Raconter son week-end",
+  "summary": "Kể lại những gì bạn đã làm cuối tuần với thì passé composé: chọn đúng trợ động từ avoir hay être, tạo quá khứ phân từ và đặt câu phủ định.",
+  "minutes": 16,
+  "objectives": [
+    "Tạo thì passé composé với trợ động từ avoir và être",
+    "Nhớ quá khứ phân từ của động từ có quy tắc và các động từ bất quy tắc thông dụng",
+    "Hoà hợp phân từ với chủ ngữ khi dùng être",
+    "Đặt câu phủ định ở passé composé và kể một cuối tuần theo trình tự (d'abord, ensuite, enfin)"
+  ],
+  "vocab": [
+    { "fr": "week-end", "vi": "cuối tuần", "ipa": "/wi.kɛnd/", "gender": "m", "pos": "n", "example": { "fr": "Qu'est-ce que tu as fait ce week-end ?", "vi": "Cuối tuần này bạn đã làm gì?" } },
+    { "fr": "hier", "vi": "hôm qua", "ipa": "/jɛʁ/", "pos": "adv", "example": { "fr": "Hier, j'ai travaillé à la bibliothèque.", "vi": "Hôm qua tôi đã học ở thư viện." } },
+    { "fr": "samedi dernier", "vi": "thứ bảy tuần trước", "ipa": "/sam.di dɛʁ.nje/", "pos": "expr", "example": { "fr": "Samedi dernier, nous avons fêté l'anniversaire de Lan.", "vi": "Thứ bảy tuần trước, chúng tôi đã tổ chức sinh nhật Lan." } },
+    { "fr": "il y a", "vi": "cách đây (+ khoảng thời gian)", "ipa": "/il i a/", "pos": "expr", "example": { "fr": "Je suis arrivé en France il y a deux mois.", "vi": "Tôi đến Pháp cách đây hai tháng." } },
+    { "fr": "visiter", "vi": "tham quan (một nơi)", "ipa": "/vi.zi.te/", "pos": "v", "example": { "fr": "Nous avons visité le musée d'Orsay.", "vi": "Chúng tôi đã tham quan bảo tàng Orsay." } },
+    { "fr": "rendre visite à", "vi": "đến thăm (một người)", "ipa": "/ʁɑ̃dʁ vi.zit a/", "pos": "v", "example": { "fr": "Dimanche, j'ai rendu visite à ma tante à Marseille.", "vi": "Chủ nhật, tôi đã đến thăm dì tôi ở Marseille." } },
+    { "fr": "sortir", "vi": "ra ngoài, đi chơi", "ipa": "/sɔʁ.tiʁ/", "pos": "v", "example": { "fr": "Samedi soir, je suis sortie avec des amies.", "vi": "Tối thứ bảy, tôi (nữ) đã đi chơi với mấy bạn gái." } },
+    { "fr": "rentrer", "vi": "về nhà, trở về", "ipa": "/ʁɑ̃.tʁe/", "pos": "v", "example": { "fr": "Ils sont rentrés à minuit.", "vi": "Họ đã về nhà lúc nửa đêm." } },
+    { "fr": "faire les courses", "vi": "đi chợ, đi siêu thị", "ipa": "/fɛʁ le kuʁs/", "pos": "expr", "example": { "fr": "J'ai fait les courses au supermarché asiatique.", "vi": "Tôi đã đi mua đồ ở siêu thị châu Á." } },
+    { "fr": "se promener", "vi": "đi dạo", "ipa": "/sə pʁɔm.ne/", "pos": "v", "example": { "fr": "Nous nous sommes promenés au bord du Rhône.", "vi": "Chúng tôi đã đi dạo bên bờ sông Rhône." } },
+    { "fr": "d'abord", "vi": "trước hết, đầu tiên", "ipa": "/da.bɔʁ/", "pos": "adv", "example": { "fr": "D'abord, j'ai pris le petit-déjeuner.", "vi": "Đầu tiên, tôi đã ăn sáng." } },
+    { "fr": "ensuite", "vi": "sau đó, tiếp theo", "ipa": "/ɑ̃.sɥit/", "pos": "adv", "example": { "fr": "Ensuite, je suis allé au marché.", "vi": "Sau đó, tôi đã đi chợ." } },
+    { "fr": "enfin", "vi": "cuối cùng", "ipa": "/ɑ̃.fɛ̃/", "pos": "adv", "example": { "fr": "Enfin, nous avons regardé un film.", "vi": "Cuối cùng, chúng tôi đã xem một bộ phim." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Passé composé: trợ động từ + quá khứ phân từ",
+      "body": [
+        "**Passé composé** dùng để kể một hành động **đã xảy ra và đã kết thúc** trong quá khứ: hôm qua, cuối tuần trước, năm ngoái…",
+        "Cấu trúc: **trợ động từ avoir hoặc être (chia ở hiện tại) + quá khứ phân từ (participe passé)**. Phần lớn động từ dùng **avoir**: j'ai mangé, tu as mangé, il a mangé, nous avons mangé, vous avez mangé, ils ont mangé.",
+        "Cách tạo phân từ có quy tắc: động từ **-er → -é** (parler → parlé), động từ nhóm 2 **-ir → -i** (finir → fini). Nhiều động từ thông dụng là **bất quy tắc**, cần học thuộc (xem bảng).",
+        "Phủ định: **ne… pas kẹp lấy trợ động từ**, phân từ đứng sau: **Je n'ai pas travaillé.** / **Nous ne sommes pas sortis.**"
+      ],
+      "table": {
+        "headers": ["Nguyên mẫu", "Phân từ", "Ví dụ"],
+        "rows": [
+          ["regarder", "regardé", "J'ai regardé un film."],
+          ["finir", "fini", "Tu as fini tes devoirs ?"],
+          ["faire", "fait", "Nous avons fait les courses."],
+          ["prendre", "pris", "Elle a pris le TGV."],
+          ["voir", "vu", "J'ai vu mes amis."],
+          ["boire", "bu", "Ils ont bu un café."],
+          ["lire", "lu", "J'ai lu un roman."],
+          ["avoir / être", "eu / été", "J'ai eu un examen. / J'ai été malade."]
+        ]
+      },
+      "examples": [
+        { "fr": "Hier soir, j'ai mangé des bánh cuốn chez une amie.", "vi": "Tối qua tôi đã ăn bánh cuốn ở nhà một người bạn." },
+        { "fr": "Il n'a pas pris le bus, il a marché.", "vi": "Anh ấy đã không đi xe buýt, anh ấy đi bộ." }
+      ],
+      "tip": "Tiếng Việt chỉ cần thêm « đã » trước động từ, nhưng tiếng Pháp cần **hai phần**: trợ động từ + phân từ. Khi phủ định, người Việt hay đặt « pas » sau phân từ (« je n'ai vu pas » ✗). Nhớ: **ne + trợ động từ + pas + phân từ** → je n'ai pas vu ✓."
+    },
+    {
+      "type": "grammar",
+      "title": "Khi nào dùng être? Hoà hợp phân từ",
+      "body": [
+        "Một nhóm nhỏ động từ chỉ **sự di chuyển hoặc thay đổi trạng thái** dùng **être**: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, rentrer, devenir, revenir…",
+        "**Tất cả động từ phản thân** cũng dùng **être**: je me suis levé, elle s'est promenée.",
+        "Với **être**, phân từ **hoà hợp với chủ ngữ** như một tính từ: thêm **-e** nếu chủ ngữ giống cái, **-s** nếu số nhiều, **-es** nếu giống cái số nhiều."
+      ],
+      "table": {
+        "headers": ["Chủ ngữ", "aller", "se lever"],
+        "rows": [
+          ["je", "je suis allé(e)", "je me suis levé(e)"],
+          ["tu", "tu es allé(e)", "tu t'es levé(e)"],
+          ["il / elle", "il est allé / elle est allée", "il s'est levé / elle s'est levée"],
+          ["nous", "nous sommes allé(e)s", "nous nous sommes levé(e)s"],
+          ["vous", "vous êtes allé(e)(s)", "vous vous êtes levé(e)(s)"],
+          ["ils / elles", "ils sont allés / elles sont allées", "ils se sont levés / elles se sont levées"]
+        ]
+      },
+      "examples": [
+        { "fr": "Lan est partie à Paris samedi matin.", "vi": "Lan đã đi Paris sáng thứ bảy." },
+        { "fr": "Mes parents sont venus en France l'été dernier.", "vi": "Bố mẹ tôi đã sang Pháp mùa hè năm ngoái." },
+        { "fr": "Je ne suis pas sorti, je suis resté à la maison.", "vi": "Tôi đã không ra ngoài, tôi ở nhà." }
+      ],
+      "tip": "Hãy tưởng tượng một **ngôi nhà**: đến (arriver), vào (entrer), lên (monter), xuống (descendre), ra (sortir), đi (partir), ở lại (rester), ngã (tomber)… Những động từ « đi lại trong nhà » này dùng être. Bạn nữ nhớ thêm **-e** khi viết về mình: « je suis allée », « je suis arrivée »!"
+    },
+    {
+      "type": "dialogue",
+      "title": "Thứ hai ở trường",
+      "context": "Sáng thứ hai ở Đại học Lille, Lan gặp Thomas, bạn cùng lớp, và hai người kể cho nhau nghe về cuối tuần.",
+      "lines": [
+        { "speaker": "Thomas", "fr": "Salut, Lan ! Tu as passé un bon week-end ?", "vi": "Chào Lan! Cuối tuần của cậu vui chứ?" },
+        { "speaker": "Lan", "fr": "Oui, super ! Samedi, je suis allée à Paris avec deux amies vietnamiennes.", "vi": "Ừ, tuyệt lắm! Thứ bảy, tớ đã đi Paris với hai bạn gái người Việt." },
+        { "speaker": "Thomas", "fr": "Ah bon ? Qu'est-ce que vous avez fait ?", "vi": "Thế à? Các cậu đã làm gì?" },
+        { "speaker": "Lan", "fr": "D'abord, nous avons visité le musée d'Orsay. Ensuite, nous avons mangé un phở dans le 13e arrondissement.", "vi": "Đầu tiên, bọn tớ đi tham quan bảo tàng Orsay. Sau đó, bọn tớ ăn phở ở quận 13." },
+        { "speaker": "Thomas", "fr": "Vous êtes rentrées tard ?", "vi": "Các cậu về muộn không?" },
+        { "speaker": "Lan", "fr": "Oui, nous avons pris le dernier train et nous sommes arrivées à Lille à minuit. Et toi ?", "vi": "Có, bọn tớ đi chuyến tàu cuối và về đến Lille lúc nửa đêm. Còn cậu?" },
+        { "speaker": "Thomas", "fr": "Moi, je ne suis pas sorti. J'ai fait les courses et j'ai révisé pour l'examen.", "vi": "Tớ thì không ra ngoài. Tớ đi chợ và ôn thi." },
+        { "speaker": "Lan", "fr": "Courage ! Moi, je n'ai pas encore commencé à réviser…", "vi": "Cố lên! Tớ thì vẫn chưa bắt đầu ôn gì cả…" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chọn trợ động từ đúng: « Hier, elle ___ partie à huit heures. »",
+      "options": ["a", "est", "as", "es"],
+      "answer": 1,
+      "explain": "« Partir » là động từ chỉ sự di chuyển nên dùng être; phân từ « partie » hoà hợp với « elle »."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "j'ai fait", "vi": "tôi đã làm" },
+        { "fr": "j'ai pris", "vi": "tôi đã lấy / đã đi (xe)" },
+        { "fr": "j'ai vu", "vi": "tôi đã thấy" },
+        { "fr": "j'ai bu", "vi": "tôi đã uống" },
+        { "fr": "je suis venu", "vi": "tôi đã đến" }
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Nous ___ visité le château de Versailles.",
+      "answers": ["avons"],
+      "vi": "Chúng tôi đã tham quan lâu đài Versailles.",
+      "hint": "Trợ động từ avoir, ngôi nous",
+      "explain": "« Visiter » dùng avoir: nous avons visité."
+    },
+    {
+      "type": "fill",
+      "sentence": "Samedi, Lan est ___ au marché.",
+      "answers": ["allée"],
+      "vi": "Thứ bảy, Lan đã đi chợ.",
+      "hint": "Phân từ của « aller », chủ ngữ giống cái",
+      "explain": "Aller dùng être nên phân từ hoà hợp với chủ ngữ: Lan (nữ) → allée."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu phủ định đúng của « J'ai vu le film »:",
+      "options": ["Je n'ai vu pas le film.", "Je ne pas ai vu le film.", "Je n'ai pas vu le film.", "Pas je n'ai vu le film."],
+      "answer": 2,
+      "explain": "« ne… pas » kẹp trợ động từ: je n'ai pas vu."
+    },
+    {
+      "type": "dictation",
+      "fr": "Hier soir, nous sommes sortis avec des amis.",
+      "vi": "Tối qua, chúng tôi đã đi chơi với bạn bè."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je ne suis pas sorti ce week-end.",
+      "vi": "Cuối tuần này tôi đã không ra ngoài."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Elles sont rentrées très tard.",
+      "options": ["Họ (nữ) đã về nhà rất muộn.", "Họ (nữ) về nhà rất sớm.", "Họ (nữ) sẽ về nhà rất muộn.", "Họ (nam) đã ra ngoài rất muộn."],
+      "answer": 0,
+      "explain": "« Elles sont rentrées » là passé composé của « rentrer » (về nhà), chủ ngữ giống cái số nhiều."
+    },
+    {
+      "type": "fill",
+      "sentence": "Ce matin, je me suis ___ à six heures.",
+      "answers": ["levé", "levée"],
+      "vi": "Sáng nay tôi đã dậy lúc sáu giờ.",
+      "hint": "Phân từ của « se lever »",
+      "explain": "Động từ phản thân dùng être: je me suis levé (nam) / levée (nữ)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào SAI?",
+      "options": ["Ils sont allés au cinéma.", "Elle a pris le métro.", "Tu t'es promené au parc ?", "Nous avons arrivés à midi."],
+      "answer": 3,
+      "explain": "« Arriver » dùng être: Nous sommes arrivés à midi."
+    },
+    {
+      "type": "reorder",
+      "fr": "D'abord, nous avons visité le musée.",
+      "vi": "Đầu tiên, chúng tôi đã tham quan bảo tàng."
+    },
+    {
+      "type": "speak",
+      "fr": "Ce week-end, j'ai fait les courses et j'ai révisé.",
+      "vi": "Cuối tuần này, tôi đã đi chợ và ôn bài."
+    }
+  ]
+}

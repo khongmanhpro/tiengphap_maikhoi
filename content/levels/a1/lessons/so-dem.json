@@ -1,0 +1,196 @@
+{
+  "slug": "so-dem",
+  "level": "a1",
+  "unit": "con-so",
+  "title": "Số đếm 0–100",
+  "titleFr": "Les nombres de 0 à 100",
+  "summary": "Đếm từ 0 đến 100, chinh phục các số « làm toán » 70, 80, 90 và dùng số để nói tuổi, đọc số điện thoại, hỏi giá tiền.",
+  "minutes": 15,
+  "objectives": [
+    "Đếm và đọc đúng các số từ 0 đến 100",
+    "Hiểu cách ghép số 70–99: soixante-dix, quatre-vingts, quatre-vingt-dix",
+    "Hỏi và nói tuổi, đọc số điện thoại, hỏi và hiểu giá tiền"
+  ],
+  "vocab": [
+    { "fr": "zéro", "vi": "số 0", "ipa": "/ze.ʁo/", "pos": "num" },
+    { "fr": "un", "vi": "một", "ipa": "/œ̃/", "pos": "num", "example": { "fr": "J'ai un frère.", "vi": "Tôi có một anh/em trai." } },
+    { "fr": "deux", "vi": "hai", "ipa": "/dø/", "pos": "num", "example": { "fr": "Deux croissants, s'il vous plaît.", "vi": "Cho tôi hai cái bánh sừng bò." } },
+    { "fr": "trois", "vi": "ba", "ipa": "/tʁwa/", "pos": "num" },
+    { "fr": "dix", "vi": "mười", "ipa": "/dis/", "pos": "num", "example": { "fr": "Ça fait dix euros.", "vi": "Hết mười euro." } },
+    { "fr": "vingt", "vi": "hai mươi", "ipa": "/vɛ̃/", "pos": "num", "example": { "fr": "J'ai vingt ans.", "vi": "Tôi 20 tuổi." } },
+    { "fr": "soixante", "vi": "sáu mươi", "ipa": "/swa.sɑ̃t/", "pos": "num" },
+    { "fr": "soixante-dix", "vi": "bảy mươi (60 + 10)", "ipa": "/swa.sɑ̃t.dis/", "pos": "num", "example": { "fr": "Mon grand-père a soixante-dix ans.", "vi": "Ông tôi 70 tuổi." } },
+    { "fr": "quatre-vingts", "vi": "tám mươi (4 × 20)", "ipa": "/ka.tʁə.vɛ̃/", "pos": "num", "example": { "fr": "C'est quatre-vingts euros.", "vi": "Giá 80 euro." } },
+    { "fr": "quatre-vingt-dix", "vi": "chín mươi (4 × 20 + 10)", "ipa": "/ka.tʁə.vɛ̃.dis/", "pos": "num" },
+    { "fr": "cent", "vi": "một trăm", "ipa": "/sɑ̃/", "pos": "num", "example": { "fr": "Cent euros, c'est cher !", "vi": "Một trăm euro, đắt quá!" } },
+    { "fr": "l'euro", "vi": "đồng euro", "ipa": "/ø.ʁo/", "gender": "m", "pos": "n", "example": { "fr": "Ça fait trois euros cinquante.", "vi": "Hết 3,50 euro." } },
+    { "fr": "le numéro de téléphone", "vi": "số điện thoại", "ipa": "/ny.me.ʁo də te.le.fɔn/", "gender": "m", "pos": "n", "example": { "fr": "Votre numéro de téléphone, s'il vous plaît ?", "vi": "Cho tôi xin số điện thoại của bạn." } },
+    { "fr": "combien", "vi": "bao nhiêu", "ipa": "/kɔ̃.bjɛ̃/", "pos": "adv", "example": { "fr": "C'est combien ?", "vi": "Bao nhiêu tiền?" } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Số từ 0 đến 69",
+      "body": [
+        "Từ 0 đến 16 mỗi số có một tên riêng, bạn cần học thuộc. Từ 17 đến 19 thì ghép **dix + số**: dix-sept (17), dix-huit (18), dix-neuf (19).",
+        "Các số tròn chục: **vingt** (20), **trente** (30), **quarante** (40), **cinquante** (50), **soixante** (60).",
+        "Số lẻ ghép bằng gạch nối: vingt-deux (22), trente-cinq (35), cinquante-huit (58). Riêng các số tận cùng bằng 1 dùng **et**: **vingt et un** (21), trente et un (31), quarante et un (41), cinquante et un (51), soixante et un (61).",
+        "Chú ý phát âm: **cinq** /sɛ̃k/, **six** /sis/, **huit** /ɥit/, **dix** /dis/ — khi đứng một mình thì đọc rõ phụ âm cuối. Còn **vingt** /vɛ̃/ thì chữ t câm, nhưng lại đọc lên trong vingt-deux /vɛ̃t.dø/."
+      ],
+      "table": {
+        "headers": ["Số", "Tiếng Pháp", "Số", "Tiếng Pháp"],
+        "rows": [
+          ["0", "zéro", "11", "onze"],
+          ["1", "un", "12", "douze"],
+          ["2", "deux", "13", "treize"],
+          ["3", "trois", "14", "quatorze"],
+          ["4", "quatre", "15", "quinze"],
+          ["5", "cinq", "16", "seize"],
+          ["6", "six", "17", "dix-sept"],
+          ["7", "sept", "18", "dix-huit"],
+          ["8", "huit", "19", "dix-neuf"],
+          ["9", "neuf", "20", "vingt"],
+          ["10", "dix", "30", "trente"]
+        ]
+      },
+      "examples": [
+        { "fr": "Tu as quel âge ? – J'ai dix-neuf ans.", "vi": "Bạn bao nhiêu tuổi? – Mình 19 tuổi." },
+        { "fr": "Vous avez quel âge ? – J'ai vingt et un ans.", "vi": "Anh/chị bao nhiêu tuổi? – Tôi 21 tuổi." }
+      ],
+      "tip": "Các cặp số người Việt hay nghe nhầm: **deux** /dø/ (2) và **douze** /duz/ (12); **six** /sis/ (6) và **seize** /sɛz/ (16); **cinq** /sɛ̃k/ (5) và **cent** /sɑ̃/ (100). Hãy nghe kỹ âm cuối và độ tròn môi."
+    },
+    {
+      "type": "grammar",
+      "title": "Số từ 70 đến 100 — người Pháp « làm toán »",
+      "body": [
+        "Từ 70 trở đi, tiếng Pháp (ở Pháp) không có từ riêng cho 70, 80, 90 mà phải tính: **70 = 60 + 10** (soixante-dix), **80 = 4 × 20** (quatre-vingts), **90 = 4 × 20 + 10** (quatre-vingt-dix).",
+        "Vì vậy 71–79 là 60 + 11…19: soixante et onze (71), soixante-douze (72), soixante-dix-neuf (79). Và 91–99 là 80 + 11…19: quatre-vingt-onze (91), quatre-vingt-dix-neuf (99).",
+        "Hai chi tiết hay sai: (1) 71 có **et** (soixante et onze), nhưng 81 và 91 **không có et** (quatre-vingt-un, quatre-vingt-onze). (2) **quatre-vingts** chỉ có « s » khi đứng một mình; có số theo sau thì bỏ « s »: quatre-vingt-cinq.",
+        "Áp dụng hằng ngày: hỏi giá **C'est combien ?** / **Ça fait combien ?** – **Ça fait quatre euros cinquante** (4,50 €; người Pháp viết số thập phân bằng **dấu phẩy**). Số điện thoại có 10 chữ số, đọc theo **từng cặp**: 06 12 34 56 78 → zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit."
+      ],
+      "table": {
+        "headers": ["Số", "Tiếng Pháp", "Cách hiểu"],
+        "rows": [
+          ["70", "soixante-dix", "60 + 10"],
+          ["71", "soixante et onze", "60 + 11"],
+          ["75", "soixante-quinze", "60 + 15"],
+          ["79", "soixante-dix-neuf", "60 + 19"],
+          ["80", "quatre-vingts", "4 × 20"],
+          ["81", "quatre-vingt-un", "4 × 20 + 1"],
+          ["85", "quatre-vingt-cinq", "4 × 20 + 5"],
+          ["90", "quatre-vingt-dix", "4 × 20 + 10"],
+          ["91", "quatre-vingt-onze", "4 × 20 + 11"],
+          ["99", "quatre-vingt-dix-neuf", "4 × 20 + 19"],
+          ["100", "cent", "—"]
+        ]
+      },
+      "examples": [
+        { "fr": "C'est combien ? – Ça fait soixante-quinze euros.", "vi": "Bao nhiêu tiền? – Hết 75 euro." },
+        { "fr": "Mon numéro, c'est le zéro six, quatre-vingt-dix, soixante et onze, douze, vingt.", "vi": "Số của tôi là 06 90 71 12 20." }
+      ],
+      "tip": "Ở Bỉ và Thuỵ Sĩ người ta nói **septante** (70) và **nonante** (90) — dễ hơn nhiều! Nhưng ở Pháp và trong bài thi TCF/DELF, bạn sẽ nghe soixante-dix, quatre-vingts, quatre-vingt-dix. Mẹo luyện: mỗi lần thấy giá tiền, số nhà hay biển số xe, hãy đọc thầm bằng tiếng Pháp."
+    },
+    {
+      "type": "dialogue",
+      "title": "Đăng ký câu lạc bộ cầu lông",
+      "context": "Nam, sinh viên năm nhất ở Grenoble, đến đăng ký câu lạc bộ cầu lông của trường.",
+      "lines": [
+        { "speaker": "L'employée", "fr": "Bonjour ! C'est pour l'inscription au club de badminton ?", "vi": "Chào bạn! Bạn đến đăng ký câu lạc bộ cầu lông à?" },
+        { "speaker": "Nam", "fr": "Oui, bonjour. C'est combien ?", "vi": "Vâng, chào chị. Bao nhiêu tiền ạ?" },
+        { "speaker": "L'employée", "fr": "C'est quatre-vingt-dix euros pour l'année. Vous avez quel âge ?", "vi": "90 euro cho cả năm. Bạn bao nhiêu tuổi?" },
+        { "speaker": "Nam", "fr": "J'ai dix-neuf ans.", "vi": "Em 19 tuổi ạ." },
+        { "speaker": "L'employée", "fr": "Alors, pour les moins de vingt-cinq ans, c'est soixante-dix euros. Votre numéro de téléphone, s'il vous plaît ?", "vi": "Vậy với người dưới 25 tuổi thì là 70 euro. Cho chị xin số điện thoại của bạn." },
+        { "speaker": "Nam", "fr": "C'est le zéro six, soixante-dix-sept, quatre-vingt-un, quatorze, quatre-vingt-dix-neuf.", "vi": "Là 06 77 81 14 99 ạ." },
+        { "speaker": "L'employée", "fr": "Parfait. Et voilà votre carte, Nam !", "vi": "Tốt rồi. Thẻ của bạn đây, Nam!" },
+        { "speaker": "Nam", "fr": "Merci beaucoup, madame !", "vi": "Em cảm ơn chị nhiều ạ!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Số 70 trong tiếng Pháp (ở Pháp) là:",
+      "options": ["sept-dix", "soixante-dix", "quatre-vingts", "dix-sept"],
+      "answer": 1,
+      "explain": "70 = 60 + 10 → soixante-dix. « dix-sept » là 17, « quatre-vingts » là 80."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn số đúng:",
+      "audio": "quatre-vingt-quinze",
+      "options": ["75", "85", "95", "415"],
+      "answer": 2,
+      "explain": "quatre-vingt-quinze = 4 × 20 + 15 = 95."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "seize", "vi": "16" },
+        { "fr": "cinquante-cinq", "vi": "55" },
+        { "fr": "soixante et onze", "vi": "71" },
+        { "fr": "quatre-vingt-un", "vi": "81" },
+        { "fr": "quatre-vingt-dix", "vi": "90" },
+        { "fr": "cent", "vi": "100" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Cách viết đúng của số 80:",
+      "options": ["quatre-vingt", "quatre-vingts", "huit-dix", "quatre-vingt-dix"],
+      "answer": 1,
+      "explain": "80 đứng một mình viết « quatre-vingts » (có s). Khi có số theo sau thì bỏ s: quatre-vingt-trois."
+    },
+    {
+      "type": "fill",
+      "sentence": "21 = vingt ___ un",
+      "answers": ["et"],
+      "vi": "21 = hai mươi mốt",
+      "hint": "Từ nối dùng cho 21, 31, 41, 51, 61, 71",
+      "explain": "Các số 21, 31, 41, 51, 61 và 71 dùng « et »: vingt et un."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe giá tiền và chọn đáp án đúng:",
+      "audio": "Ça fait trois euros cinquante.",
+      "options": ["3,15 €", "13,50 €", "30,50 €", "3,50 €"],
+      "answer": 3,
+      "explain": "« trois euros cinquante » = 3,50 €. Phần lẻ (centimes) được đọc sau chữ « euros »."
+    },
+    {
+      "type": "fill",
+      "sentence": "Tu as quel ___ ?",
+      "answers": ["âge"],
+      "vi": "Bạn bao nhiêu tuổi?",
+      "hint": "Danh từ « tuổi », có dấu mũ",
+      "explain": "Hỏi tuổi: « Tu as quel âge ? » (thân mật) hoặc « Vous avez quel âge ? » (lịch sự)."
+    },
+    {
+      "type": "fill",
+      "sentence": "C'est ___ ? – Trois euros.",
+      "answers": ["combien"],
+      "vi": "Bao nhiêu tiền? – Ba euro.",
+      "hint": "« bao nhiêu »",
+      "explain": "Hỏi giá: « C'est combien ? » hoặc « Ça fait combien ? »."
+    },
+    {
+      "type": "dictation",
+      "fr": "J'ai dix-huit ans.",
+      "vi": "Tôi 18 tuổi."
+    },
+    {
+      "type": "reorder",
+      "fr": "Ça fait combien ?",
+      "vi": "Hết bao nhiêu tiền?"
+    },
+    {
+      "type": "speak",
+      "fr": "Soixante-dix, quatre-vingts, quatre-vingt-dix.",
+      "vi": "Bảy mươi, tám mươi, chín mươi."
+    },
+    {
+      "type": "speak",
+      "fr": "Ça fait quinze euros.",
+      "vi": "Hết mười lăm euro."
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "slug": "viet-thu-trang-trong",
+  "level": "b2",
+  "unit": "van-viet",
+  "title": "Viết thư trang trọng",
+  "titleFr": "Rédiger une lettre formelle",
+  "summary": "Bố cục chuẩn của một lettre formelle, các formule d'appel và formule de politesse, cùng conditionnel de politesse để viết thư cho trường, phòng tuyển sinh hay cơ quan hành chính.",
+  "minutes": 20,
+  "objectives": [
+    "Trình bày đúng bố cục một lettre formelle: người gửi, người nhận, nơi và ngày, objet, formule d'appel, thân thư, formule de politesse, chữ ký",
+    "Chọn formule d'appel và formule de politesse phù hợp với người nhận",
+    "Dùng conditionnel de politesse (je souhaiterais, pourriez-vous, je vous serais reconnaissant·e…) để đưa ra yêu cầu lịch sự",
+    "Viết một lá thư gửi phòng tuyển sinh của một trường đại học Pháp"
+  ],
+  "vocab": [
+    { "fr": "objet", "vi": "tiêu đề / trích yếu của thư (Objet : …)", "ipa": "/ɔb.ʒɛ/", "gender": "m", "pos": "n", "example": { "fr": "Objet : demande de report d'admission", "vi": "V/v: đề nghị bảo lưu kết quả trúng tuyển" } },
+    { "fr": "pièce jointe", "vi": "tài liệu đính kèm (viết tắt: PJ)", "ipa": "/pjɛs ʒwɛ̃t/", "gender": "f", "pos": "n", "example": { "fr": "Pièce jointe : relevé de notes de licence", "vi": "Đính kèm: bảng điểm cử nhân" } },
+    { "fr": "Madame, Monsieur,", "vi": "Kính gửi Ông/Bà (khi không biết tên người nhận)", "ipa": "/ma.dam mə.sjø/", "pos": "expr", "example": { "fr": "Madame, Monsieur, je me permets de vous écrire au sujet de ma candidature.", "vi": "Kính gửi Ông/Bà, tôi xin phép viết thư này về hồ sơ ứng tuyển của tôi." } },
+    { "fr": "formule de politesse", "vi": "câu chào kết thư theo nghi thức", "ipa": "/fɔʁ.myl də pɔ.li.tɛs/", "gender": "f", "pos": "n", "example": { "fr": "N'oubliez pas la formule de politesse à la fin de la lettre.", "vi": "Đừng quên câu chào kết ở cuối thư." } },
+    { "fr": "candidature", "vi": "hồ sơ ứng tuyển, việc ứng tuyển", "ipa": "/kɑ̃.di.da.tyʁ/", "gender": "f", "pos": "n", "example": { "fr": "J'ai déposé ma candidature sur la plateforme Études en France.", "vi": "Tôi đã nộp hồ sơ ứng tuyển trên nền tảng Études en France." } },
+    { "fr": "service des admissions", "vi": "phòng tuyển sinh", "ipa": "/sɛʁ.vis de.z‿ad.mi.sjɔ̃/", "gender": "m", "pos": "n", "example": { "fr": "J'ai écrit au service des admissions de l'université.", "vi": "Tôi đã viết thư cho phòng tuyển sinh của trường đại học." } },
+    { "fr": "relevé de notes", "vi": "bảng điểm", "ipa": "/ʁəl.ve də nɔt/", "gender": "m", "pos": "n", "example": { "fr": "Vous trouverez ci-joint mon relevé de notes traduit en français.", "vi": "Kèm theo đây là bảng điểm của tôi đã được dịch sang tiếng Pháp." } },
+    { "fr": "inscription", "vi": "việc ghi danh, đăng ký nhập học", "ipa": "/ɛ̃s.kʁip.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Je souhaiterais reporter mon inscription à la rentrée prochaine.", "vi": "Tôi mong muốn được hoãn nhập học sang kỳ khai giảng năm sau." } },
+    { "fr": "solliciter", "vi": "trân trọng đề nghị, xin", "ipa": "/sɔ.li.si.te/", "pos": "v", "example": { "fr": "Je me permets de solliciter un rendez-vous.", "vi": "Tôi xin phép đề nghị một cuộc hẹn." } },
+    { "fr": "se permettre de", "vi": "xin phép, mạn phép (làm gì)", "ipa": "/sə pɛʁ.mɛtʁ də/", "pos": "v", "example": { "fr": "Je me permets de vous contacter sur les conseils de Mme Martin.", "vi": "Tôi xin phép liên hệ với ông/bà theo lời khuyên của bà Martin." } },
+    { "fr": "je vous saurais gré de", "vi": "tôi sẽ rất biết ơn nếu ông/bà… (rất trang trọng)", "ipa": "/ʒə vu sɔ.ʁɛ ɡʁe də/", "pos": "expr", "example": { "fr": "Je vous saurais gré de bien vouloir me répondre avant le 15 janvier.", "vi": "Tôi sẽ rất biết ơn nếu ông/bà vui lòng trả lời trước ngày 15 tháng 1." } },
+    { "fr": "dans l'attente de", "vi": "trong khi chờ đợi…", "ipa": "/dɑ̃ la.tɑ̃t də/", "pos": "expr", "example": { "fr": "Dans l'attente de votre réponse, je reste à votre disposition.", "vi": "Trong khi chờ hồi âm, tôi luôn sẵn sàng cung cấp thêm thông tin." } },
+    { "fr": "veuillez agréer", "vi": "kính mong ông/bà nhận (mở đầu câu chào kết)", "ipa": "/vœ.je a.ɡʁe.e/", "pos": "expr", "example": { "fr": "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.", "vi": "Kính mong Ông/Bà nhận lời chào trân trọng của tôi." } },
+    { "fr": "ci-joint", "vi": "kèm theo đây", "ipa": "/si.ʒwɛ̃/", "pos": "adv", "example": { "fr": "Vous trouverez ci-joint mon CV et ma lettre de motivation.", "vi": "Kèm theo đây là CV và thư động lực của tôi." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Bố cục một lettre formelle",
+      "body": [
+        "Thư trang trọng ở Pháp có **bố cục rất cố định**. Giám khảo DELF và các phòng ban hành chính đều mong đợi bạn tuân thủ đúng thứ tự dưới đây.",
+        "**Formule d'appel** (câu mở đầu) kết thúc bằng **dấu phẩy**, và phải **lặp lại y hệt** trong formule de politesse cuối thư. Nếu không biết tên người nhận: **Madame, Monsieur,**. Nếu biết chức vụ: **Madame la Directrice,** / **Monsieur le Président,**. Không dùng « Cher Monsieur » với người bạn chưa từng liên hệ.",
+        "**Thân thư** thường gồm 3 đoạn: (1) **lý do viết thư** — bạn là ai, vì sao viết; (2) **trình bày** tình huống, chi tiết; (3) **yêu cầu** cụ thể và lời cảm ơn.",
+        "Với **email** trang trọng, bố cục gọn hơn (không cần địa chỉ), có thể mở bằng « Madame, Monsieur, » hoặc « Bonjour Madame, » và kết bằng « Cordialement » hay « Bien cordialement ». Nhưng với thư chính thức (PDF, thư giấy), hãy dùng formule de politesse đầy đủ."
+      ],
+      "table": {
+        "headers": ["Vị trí", "Nội dung", "Ví dụ"],
+        "rows": [
+          ["Góc trên bên trái", "Người gửi: họ tên, địa chỉ, điện thoại, email", "Hoa NGUYEN, 12 rue des Lilas, 69007 Lyon"],
+          ["Bên phải, thấp hơn", "Người nhận: cơ quan, phòng ban, địa chỉ", "Université de Bordeaux, Service des admissions"],
+          ["Bên phải", "Nơi viết và ngày", "Lyon, le 5 décembre 2026"],
+          ["Bên trái", "Objet (và Pièce jointe nếu có)", "Objet : demande de report d'admission"],
+          ["Đầu thư", "Formule d'appel", "Madame, Monsieur,"],
+          ["Thân thư", "3 đoạn: lý do – trình bày – yêu cầu", "Admise en master de sociologie, je me permets de vous écrire…"],
+          ["Cuối thư", "Formule de politesse", "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées."],
+          ["Dưới cùng bên phải", "Chữ ký và họ tên", "Hoa NGUYEN"]
+        ]
+      },
+      "examples": [
+        { "fr": "Admise en première année de master de sociologie, je me permets de vous écrire afin de solliciter un report de mon inscription.", "vi": "Là người đã trúng tuyển năm nhất thạc sĩ xã hội học, tôi xin phép viết thư này để đề nghị được hoãn nhập học." },
+        { "fr": "En effet, mon visa ne m'a pas encore été délivré, et je ne pourrai pas être présente à la rentrée.", "vi": "Thật vậy, tôi vẫn chưa được cấp visa, và tôi sẽ không thể có mặt vào ngày khai giảng." }
+      ],
+      "tip": "Người Pháp dễ nhầm đâu là họ, đâu là tên của người Việt. Trong thư hãy viết **tên trước, HỌ viết hoa sau**: « Hoa NGUYEN » — giống cách ghi trên hộ chiếu và hồ sơ Campus France. Và đừng quên: với chủ ngữ là nữ, các tính từ/phân từ phải hoà hợp (**admise**, **présente**, **reconnaissante**)."
+    },
+    {
+      "type": "grammar",
+      "title": "Conditionnel de politesse và các mẫu câu trang trọng",
+      "body": [
+        "**Conditionnel présent** được dùng để làm mềm yêu cầu, khiến lời đề nghị lịch sự hơn. Cách tạo: **gốc của thì futur + đuôi của imparfait** (-ais, -ais, -ait, -ions, -iez, -aient).",
+        "Các dạng hay dùng nhất trong thư: **vouloir → je voudrais**; **souhaiter → je souhaiterais**; **pouvoir → pourriez-vous**; **être → je vous serais reconnaissant(e)**; **savoir → je vous saurais gré**; **avoir → auriez-vous l'amabilité de…**",
+        "So sánh: « **Je veux** savoir la date limite. » (quá thẳng, gần như ra lệnh) → « **Je souhaiterais** connaître la date limite. » / « **Pourriez-vous** m'indiquer la date limite ? » (lịch sự, phù hợp thư trang trọng).",
+        "Các mẫu câu dưới đây có thể ghép lại thành một lá thư hoàn chỉnh."
+      ],
+      "table": {
+        "headers": ["Mục đích", "Mẫu câu"],
+        "rows": [
+          ["Mở đầu", "Je me permets de vous écrire afin de solliciter…"],
+          ["Nhắc liên hệ trước", "Suite à notre échange téléphonique du 2 décembre, …"],
+          ["Đưa ra yêu cầu", "Je vous serais reconnaissant(e) de bien vouloir m'envoyer…"],
+          ["Hỏi thông tin", "Pourriez-vous m'indiquer la date limite de dépôt des dossiers ?"],
+          ["Đính kèm", "Vous trouverez ci-joint mon relevé de notes."],
+          ["Cảm ơn trước", "Je vous remercie par avance de l'attention que vous porterez à ma demande."],
+          ["Kết thư", "Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."]
+        ]
+      },
+      "examples": [
+        { "fr": "Je souhaiterais savoir si une attestation de niveau B2 est suffisante.", "vi": "Tôi muốn biết liệu một chứng nhận trình độ B2 có đủ hay không." },
+        { "fr": "Auriez-vous l'amabilité de me confirmer la réception de mon dossier ?", "vi": "Ông/bà có thể vui lòng xác nhận đã nhận được hồ sơ của tôi không?" }
+      ],
+      "tip": "Không trộn lẫn hai kiểu kết thư: hoặc « **Veuillez agréer**, Madame, Monsieur, l'expression de mes salutations distinguées. » hoặc « **Je vous prie d'agréer**, Madame, Monsieur, … ». Tuyệt đối không viết thêm « Cordialement » sau một formule de politesse đầy đủ — như vậy là thừa."
+    },
+    {
+      "type": "dialogue",
+      "title": "Sửa thư cùng giáo viên",
+      "context": "Hoa đã trúng tuyển thạc sĩ ở Bordeaux nhưng visa bị chậm. Cô nhờ thầy Lefèvre ở Institut français de Hanoï xem lại lá thư xin hoãn nhập học gửi phòng tuyển sinh.",
+      "lines": [
+        { "speaker": "M. Lefèvre", "fr": "Alors, Hoa, vous avez commencé votre lettre au service des admissions ?", "vi": "Thế nào Hoa, em đã bắt đầu viết thư gửi phòng tuyển sinh chưa?" },
+        { "speaker": "Hoa", "fr": "Oui. J'ai commencé par « Cher Monsieur » et j'ai terminé par « Cordialement ». C'est correct ?", "vi": "Rồi ạ. Em mở đầu bằng « Cher Monsieur » và kết thúc bằng « Cordialement ». Như vậy có đúng không ạ?" },
+        { "speaker": "M. Lefèvre", "fr": "Pour une lettre officielle à un service que vous ne connaissez pas, écrivez plutôt « Madame, Monsieur, ». Et à la fin, utilisez une formule complète : « Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées. »", "vi": "Với thư chính thức gửi một phòng ban em chưa quen, em nên viết « Madame, Monsieur, ». Và cuối thư, hãy dùng câu chào kết đầy đủ: « Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées. »" },
+        { "speaker": "Hoa", "fr": "D'accord. Et pour l'objet, j'ai noté : « Demande de report d'admission ».", "vi": "Vâng ạ. Còn phần tiêu đề, em ghi: « Đề nghị bảo lưu kết quả trúng tuyển »." },
+        { "speaker": "M. Lefèvre", "fr": "Parfait, c'est clair et précis. En revanche, votre phrase « Je veux reporter mon inscription » est un peu trop directe.", "vi": "Hoàn hảo, rõ ràng và chính xác. Ngược lại, câu « Je veux reporter mon inscription » của em hơi thẳng quá." },
+        { "speaker": "Hoa", "fr": "Je pourrais écrire : « Je souhaiterais reporter mon inscription à la rentrée prochaine » ?", "vi": "Em có thể viết: « Je souhaiterais reporter mon inscription à la rentrée prochaine » được không ạ?" },
+        { "speaker": "M. Lefèvre", "fr": "Oui, le conditionnel est plus poli. Vous pouvez aussi ajouter : « Je vous serais reconnaissante de bien vouloir examiner ma demande. »", "vi": "Được, dùng conditionnel lịch sự hơn. Em cũng có thể thêm: « Je vous serais reconnaissante de bien vouloir examiner ma demande. »" },
+        { "speaker": "Hoa", "fr": "« Reconnaissante » avec un « e », parce que je suis une femme, c'est ça ?", "vi": "« Reconnaissante » có thêm « e » vì em là nữ, đúng không ạ?" },
+        { "speaker": "M. Lefèvre", "fr": "Exactement. Et n'oubliez pas de joindre un justificatif et d'indiquer « Pièce jointe » sous l'objet.", "vi": "Chính xác. Và đừng quên đính kèm giấy tờ chứng minh, ghi « Pièce jointe » ngay dưới tiêu đề." },
+        { "speaker": "Hoa", "fr": "Merci beaucoup, je vous envoie la nouvelle version ce soir.", "vi": "Em cảm ơn thầy nhiều, tối nay em gửi thầy bản mới ạ." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Bạn viết thư cho phòng tuyển sinh và không biết tên người nhận. Formule d'appel phù hợp là:",
+      "options": ["Cher ami,", "Salut,", "Madame, Monsieur,", "Coucou,"],
+      "answer": 2,
+      "explain": "Khi không biết tên người nhận, dùng « Madame, Monsieur, »."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Formule de politesse nào ĐÚNG cho một lettre formelle?",
+      "options": ["Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.", "Veuillez agréer, Madame, Monsieur, mes bisous distingués.", "Je vous prie agréer mes salutations.", "Bien à toi, salutations distinguées."],
+      "answer": 0,
+      "explain": "Câu chuẩn: « Veuillez agréer, [formule d'appel], l'expression de mes salutations distinguées. » « Je vous prie agréer » thiếu « d' »."
+    },
+    {
+      "type": "fill",
+      "sentence": "Vous trouverez ___ mon relevé de notes et mon CV.",
+      "answers": ["ci-joint", "ci-joints"],
+      "vi": "Kèm theo đây là bảng điểm và CV của tôi.",
+      "hint": "Kèm theo đây (có dấu gạch nối)",
+      "explain": "« Vous trouverez ci-joint… » là mẫu câu cố định để giới thiệu tài liệu đính kèm."
+    },
+    {
+      "type": "fill",
+      "sentence": "___-vous m'indiquer la date limite de dépôt des dossiers ?",
+      "answers": ["Pourriez", "pourriez"],
+      "vi": "Ông/bà có thể cho tôi biết hạn chót nộp hồ sơ không?",
+      "hint": "pouvoir, conditionnel, ngôi vous",
+      "explain": "Pouvoir → gốc futur « pourr- » + « -iez » → pourriez-vous."
+    },
+    {
+      "type": "fill",
+      "sentence": "Je vous ___ reconnaissante de bien vouloir examiner ma demande.",
+      "answers": ["serais"],
+      "vi": "Tôi sẽ rất biết ơn nếu ông/bà vui lòng xem xét đề nghị của tôi.",
+      "hint": "être, conditionnel, ngôi je",
+      "explain": "Être → gốc futur « ser- » + « -ais » → je serais."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "objet", "vi": "tiêu đề thư" },
+        { "fr": "pièce jointe", "vi": "tài liệu đính kèm" },
+        { "fr": "relevé de notes", "vi": "bảng điểm" },
+        { "fr": "candidature", "vi": "hồ sơ ứng tuyển" },
+        { "fr": "service des admissions", "vi": "phòng tuyển sinh" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào lịch sự nhất để hỏi thông tin trong thư trang trọng?",
+      "options": ["Je veux savoir la date de la rentrée.", "Dites-moi la date de la rentrée.", "C'est quand, la rentrée ?", "Je souhaiterais connaître la date de la rentrée."],
+      "answer": 3,
+      "explain": "Conditionnel « je souhaiterais » làm mềm yêu cầu. Các câu khác quá thẳng hoặc quá thân mật."
+    },
+    {
+      "type": "dictation",
+      "fr": "Je vous remercie par avance de l'attention que vous porterez à ma demande.",
+      "vi": "Tôi xin cảm ơn trước sự quan tâm của ông/bà đối với đề nghị của tôi."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je me permets de solliciter votre aide.",
+      "vi": "Tôi xin phép đề nghị sự giúp đỡ của ông/bà."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Trong lettre formelle, dòng « Objet : … » được đặt ở đâu?",
+      "options": ["Sau chữ ký", "Dưới nơi viết và ngày, trước formule d'appel", "Ở giữa đoạn kết", "Không cần ghi"],
+      "answer": 1,
+      "explain": "Objet nằm bên trái, sau phần nơi viết/ngày và trước « Madame, Monsieur, »."
+    },
+    {
+      "type": "reorder",
+      "fr": "Dans l'attente de votre réponse, je reste disponible.",
+      "vi": "Trong khi chờ hồi âm của ông/bà, tôi luôn sẵn sàng."
+    },
+    {
+      "type": "speak",
+      "fr": "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+      "vi": "Kính mong Ông/Bà nhận lời chào trân trọng của tôi."
+    }
+  ]
+}

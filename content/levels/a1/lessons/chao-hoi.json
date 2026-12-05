@@ -1,0 +1,143 @@
+{
+  "slug": "chao-hoi",
+  "level": "a1",
+  "unit": "lam-quen",
+  "title": "Chào hỏi & tạm biệt",
+  "titleFr": "Saluer et dire au revoir",
+  "summary": "Những câu chào đầu tiên, cách hỏi thăm sức khoẻ và khi nào dùng « tu » hay « vous ».",
+  "minutes": 12,
+  "objectives": [
+    "Chào hỏi đúng lúc: buổi sáng, buổi tối, khi gặp và khi chia tay",
+    "Hỏi và trả lời « Bạn khoẻ không? »",
+    "Phân biệt cách nói thân mật (tu) và lịch sự (vous)"
+  ],
+  "vocab": [
+    { "fr": "bonjour", "vi": "xin chào (ban ngày)", "ipa": "/bɔ̃.ʒuʁ/", "pos": "expr", "example": { "fr": "Bonjour, madame !", "vi": "Chào bà/cô ạ!" } },
+    { "fr": "bonsoir", "vi": "chào buổi tối", "ipa": "/bɔ̃.swaʁ/", "pos": "expr", "example": { "fr": "Bonsoir, monsieur.", "vi": "Chào ông buổi tối." } },
+    { "fr": "salut", "vi": "chào (thân mật, khi gặp hoặc chia tay)", "ipa": "/sa.ly/", "pos": "expr", "example": { "fr": "Salut, Paul !", "vi": "Chào Paul!" } },
+    { "fr": "au revoir", "vi": "tạm biệt", "ipa": "/o ʁə.vwaʁ/", "pos": "expr", "example": { "fr": "Au revoir et bonne journée !", "vi": "Tạm biệt và chúc một ngày tốt lành!" } },
+    { "fr": "à bientôt", "vi": "hẹn sớm gặp lại", "ipa": "/a bjɛ̃.to/", "pos": "expr" },
+    { "fr": "merci", "vi": "cảm ơn", "ipa": "/mɛʁ.si/", "pos": "expr", "example": { "fr": "Merci beaucoup !", "vi": "Cảm ơn nhiều!" } },
+    { "fr": "s'il vous plaît", "vi": "làm ơn (lịch sự)", "ipa": "/sil vu plɛ/", "pos": "expr" },
+    { "fr": "monsieur", "vi": "ông, anh (lịch sự)", "ipa": "/mə.sjø/", "gender": "m", "pos": "n" },
+    { "fr": "madame", "vi": "bà, cô, chị (lịch sự)", "ipa": "/ma.dam/", "gender": "f", "pos": "n" },
+    { "fr": "Ça va ?", "vi": "Khoẻ không? / Ổn chứ?", "ipa": "/sa va/", "pos": "expr", "example": { "fr": "Salut ! Ça va ?", "vi": "Chào! Khoẻ không?" } },
+    { "fr": "très bien", "vi": "rất tốt", "ipa": "/tʁɛ bjɛ̃/", "pos": "expr" },
+    { "fr": "Comment allez-vous ?", "vi": "Ông/bà có khoẻ không? (lịch sự)", "ipa": "/kɔ.mɑ̃.ta.le.vu/", "pos": "expr" }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "« Tu » hay « vous »?",
+      "body": [
+        "Tiếng Pháp có hai cách nói « bạn ». **Tu** dùng với bạn bè, người trong gia đình, trẻ em và người cùng tuổi khi đã thân.",
+        "**Vous** dùng với người lạ, người lớn tuổi hơn, thầy cô, nhân viên phục vụ, và khi nói với nhiều người.",
+        "Khi chưa chắc, hãy luôn dùng **vous**. Người Pháp sẽ đề nghị « On peut se tutoyer ? » (Mình xưng « tu » nhé?) khi họ muốn thân mật hơn."
+      ],
+      "table": {
+        "headers": ["Tình huống", "Thân mật (tu)", "Lịch sự (vous)"],
+        "rows": [
+          ["Chào", "Salut !", "Bonjour, madame."],
+          ["Hỏi thăm", "Ça va ?", "Comment allez-vous ?"],
+          ["Trả lời", "Ça va bien, et toi ?", "Très bien, merci. Et vous ?"],
+          ["Chia tay", "Salut ! / À plus !", "Au revoir, monsieur."]
+        ]
+      },
+      "tip": "Ở Pháp, khi bước vào cửa hàng hay lên xe buýt, người ta luôn nói « Bonjour » với người bán hàng hoặc tài xế. Không chào bị coi là bất lịch sự!"
+    },
+    {
+      "type": "grammar",
+      "title": "Chào theo thời điểm trong ngày",
+      "body": [
+        "**Bonjour** dùng từ sáng đến khoảng 18 giờ. Sau đó chuyển sang **bonsoir**.",
+        "**Bonne nuit** (chúc ngủ ngon) chỉ dùng khi đi ngủ, không dùng để chào.",
+        "Khi chia tay, người ta hay chúc thêm: **Bonne journée !** (chúc ngày tốt lành) vào ban ngày và **Bonne soirée !** (chúc buổi tối vui vẻ) vào buổi tối."
+      ],
+      "examples": [
+        { "fr": "Bonjour ! Un café, s'il vous plaît.", "vi": "Xin chào! Cho tôi một ly cà phê." },
+        { "fr": "Merci, au revoir ! Bonne journée !", "vi": "Cảm ơn, tạm biệt! Chúc một ngày tốt lành!" }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "Gặp nhau ở trường",
+      "context": "Linh, sinh viên Việt Nam, gặp bạn cùng lớp Lucas và cô giáo Martin.",
+      "lines": [
+        { "speaker": "Lucas", "fr": "Salut, Linh ! Ça va ?", "vi": "Chào Linh! Khoẻ không?" },
+        { "speaker": "Linh", "fr": "Salut, Lucas ! Ça va bien, merci. Et toi ?", "vi": "Chào Lucas! Mình khoẻ, cảm ơn. Còn cậu?" },
+        { "speaker": "Lucas", "fr": "Très bien ! Oh, voilà madame Martin.", "vi": "Rất khoẻ! Ồ, cô Martin kìa." },
+        { "speaker": "Linh", "fr": "Bonjour, madame. Comment allez-vous ?", "vi": "Chào cô ạ. Cô có khoẻ không ạ?" },
+        { "speaker": "Mme Martin", "fr": "Très bien, merci, Linh. Et vous ?", "vi": "Cô rất khoẻ, cảm ơn em Linh. Còn em?" },
+        { "speaker": "Linh", "fr": "Bien, merci. Au revoir, madame. Bonne journée !", "vi": "Em khoẻ ạ, cảm ơn cô. Em chào cô. Chúc cô một ngày tốt lành!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Bây giờ là 20 giờ. Bạn bước vào nhà hàng và chào nhân viên:",
+      "options": ["Bonjour !", "Bonsoir !", "Bonne nuit !", "Salut !"],
+      "answer": 1,
+      "explain": "Sau khoảng 18 giờ dùng « bonsoir ». « Bonne nuit » chỉ dùng khi đi ngủ, « salut » quá thân mật với nhân viên."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "merci", "vi": "cảm ơn" },
+        { "fr": "au revoir", "vi": "tạm biệt" },
+        { "fr": "à bientôt", "vi": "hẹn sớm gặp lại" },
+        { "fr": "s'il vous plaît", "vi": "làm ơn" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Bạn muốn hỏi thăm giáo sư của mình một cách lịch sự:",
+      "options": ["Ça va ?", "Comment allez-vous ?", "Salut, ça va ?"],
+      "answer": 1,
+      "explain": "Với thầy cô, người lớn tuổi, dùng cách lịch sự « Comment allez-vous ? »."
+    },
+    {
+      "type": "fill",
+      "sentence": "Très bien, merci. Et ___ ?",
+      "answers": ["vous"],
+      "vi": "Rất khoẻ, cảm ơn. Còn ông/bà? (lịch sự)",
+      "hint": "Đại từ lịch sự",
+      "explain": "Trong tình huống lịch sự, hỏi lại bằng « Et vous ? »."
+    },
+    {
+      "type": "dictation",
+      "fr": "Bonjour, madame.",
+      "vi": "Chào bà/cô."
+    },
+    {
+      "type": "reorder",
+      "fr": "Ça va bien, merci.",
+      "vi": "Mình khoẻ, cảm ơn."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "À bientôt !",
+      "options": ["Chúc ngủ ngon!", "Hẹn sớm gặp lại!", "Cảm ơn nhiều!", "Chào buổi tối!"],
+      "answer": 1
+    },
+    {
+      "type": "fill",
+      "sentence": "Salut, Lucas ! Ça va bien, et ___ ?",
+      "answers": ["toi"],
+      "vi": "Chào Lucas! Mình khoẻ, còn cậu?",
+      "hint": "Đại từ thân mật",
+      "explain": "Với bạn bè dùng « Et toi ? »."
+    },
+    {
+      "type": "speak",
+      "fr": "Bonjour, comment allez-vous ?",
+      "vi": "Xin chào, ông/bà có khoẻ không?"
+    },
+    {
+      "type": "reorder",
+      "fr": "Au revoir et bonne journée !",
+      "vi": "Tạm biệt và chúc một ngày tốt lành!"
+    }
+  ]
+}

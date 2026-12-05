@@ -1,0 +1,185 @@
+{
+  "slug": "delf-b2-ce-1",
+  "exam": "delf",
+  "title": "Đề luyện DELF B2 – Đọc hiểu số 1",
+  "level": "B2",
+  "description": "Hai bài đọc nghị luận theo phong cách báo chí Pháp — về giảng dạy đại học và làm việc từ xa — với 12 câu trắc nghiệm kiểm tra ý chính, lập luận, quan điểm tác giả và nghĩa từ theo ngữ cảnh. Làm trong khoảng 30 phút. Kèm một đề viết essai argumenté và một đề nói B2.",
+  "minutes": 30,
+  "parts": [
+    {
+      "title": "Compréhension écrite — Document 1",
+      "kind": "reading",
+      "instructions": "Đọc bài báo dưới đây rồi trả lời 6 câu hỏi. Ở trình độ B2, câu hỏi không chỉ hỏi thông tin mà còn hỏi quan điểm của tác giả và cách lập luận. Mẹo: đọc lướt toàn bài một lượt để nắm ý chính của từng đoạn, sau đó mới đọc câu hỏi và quay lại tìm chi tiết.",
+      "items": [
+        {
+          "stimulus": "Le cours magistral a-t-il encore un avenir ?\n\nImaginez un amphithéâtre de quatre cents places, un enseignant au micro et, dans les gradins, des rangées d'écrans d'ordinateurs portables. Pour beaucoup d'étudiants, cette scène résume l'université. Elle est pourtant de plus en plus contestée. À l'heure où les cours peuvent être filmés et visionnés à volonté, à quoi bon se déplacer pour écouter, pendant deux heures, un exposé que l'on pourrait suivre depuis son canapé ?\n\nLes critiques ne datent pas d'hier. De nombreux travaux en sciences de l'éducation montrent que l'attention d'un auditeur passif décroît rapidement au bout d'une vingtaine de minutes. Le cours magistral favoriserait ainsi une mémorisation superficielle, centrée sur la prise de notes plutôt que sur la compréhension. Dans ce contexte, certaines universités expérimentent la « classe inversée » : les étudiants découvrent le contenu théorique chez eux, grâce à des vidéos ou à des lectures, et le temps passé en salle est consacré à des exercices, à des débats ou à des projets en petits groupes.\n\nLes premiers résultats sont encourageants, mais ils doivent être nuancés. La classe inversée suppose en effet que chacun ait fait le travail préparatoire, ce qui avantage les étudiants déjà autonomes et bien organisés. Ceux qui occupent un emploi à côté de leurs études, ou qui disposent de mauvaises conditions de travail chez eux, risquent au contraire d'être pénalisés. Par ailleurs, ce modèle exige des enseignants un investissement considérable : concevoir des activités interactives prend bien plus de temps que préparer un exposé.\n\nFaut-il alors défendre le cours magistral tel qu'il existe ? Pas nécessairement. Ses partisans rappellent cependant qu'un bon cours n'est pas une simple transmission d'informations : c'est aussi une manière de penser qui se donne à voir, un raisonnement qui se construit devant l'auditoire, avec ses hésitations et ses détours. Aucune vidéo ne remplace tout à fait cette présence. Le cours en amphithéâtre est en outre un moment collectif, qui rythme la semaine et crée un sentiment d'appartenance, ce dont les étudiants isolés ont particulièrement besoin.\n\nPlutôt que d'opposer les deux modèles, de plus en plus d'établissements cherchent donc à les articuler : un cours magistral plus court, ponctué de questions, complété par des séances de travail en groupe. La véritable question n'est peut-être pas de savoir s'il faut supprimer l'amphithéâtre, mais ce que l'on choisit d'y faire.",
+          "questions": [
+            {
+              "prompt": "Quel est le sujet principal de cet article ?",
+              "options": [
+                "L'augmentation du nombre d'étudiants dans les universités.",
+                "La remise en question du cours magistral et ses alternatives.",
+                "Le coût des équipements numériques à l'université.",
+                "La formation pédagogique des enseignants."
+              ],
+              "answer": 1,
+              "explain": "Ngay tiêu đề và đoạn 1 đặt câu hỏi về tương lai của bài giảng truyền thống (cours magistral), các đoạn sau bàn về « classe inversée » như một giải pháp thay thế. Các phương án khác chỉ là chi tiết phụ hoặc không có trong bài."
+            },
+            {
+              "prompt": "Selon les travaux cités, quel est le principal défaut du cours magistral ?",
+              "options": [
+                "Il coûte trop cher aux universités.",
+                "Il est trop court pour traiter un sujet en profondeur.",
+                "L'attention baisse vite et l'apprentissage reste superficiel.",
+                "Il oblige les étudiants à travailler en groupe."
+              ],
+              "answer": 2,
+              "explain": "Đoạn 2: « l'attention… décroît rapidement au bout d'une vingtaine de minutes » và « une mémorisation superficielle ». Lưu ý động từ ở conditionnel « favoriserait » — tác giả thuật lại ý kiến của nghiên cứu, chưa khẳng định."
+            },
+            {
+              "prompt": "Dans la « classe inversée », le temps passé en salle sert surtout à…",
+              "options": [
+                "écouter un exposé théorique.",
+                "passer des contrôles écrits.",
+                "regarder des vidéos ensemble.",
+                "pratiquer et échanger en petits groupes."
+              ],
+              "answer": 3,
+              "explain": "« le temps passé en salle est consacré à des exercices, à des débats ou à des projets en petits groupes ». Phần lý thuyết (vidéos, lectures) được làm ở nhà — đó chính là ý « inversé » (đảo ngược)."
+            },
+            {
+              "prompt": "Pourquoi l'auteur nuance-t-il les résultats de la classe inversée ?",
+              "options": [
+                "Parce qu'elle peut désavantager les étudiants peu autonomes ou qui travaillent.",
+                "Parce que les étudiants la trouvent ennuyeuse.",
+                "Parce que plusieurs universités l'ont interdite.",
+                "Parce qu'elle réduit la charge de travail des enseignants."
+              ],
+              "answer": 0,
+              "explain": "Đoạn 3: mô hình này « avantage les étudiants déjà autonomes » còn người đi làm thêm hoặc thiếu điều kiện học « risquent… d'être pénalisés ». Phương án D sai ngược: mô hình đòi hỏi giảng viên đầu tư NHIỀU hơn."
+            },
+            {
+              "prompt": "D'après les défenseurs du cours magistral, qu'est-ce qu'une vidéo ne peut pas totalement remplacer ?",
+              "options": [
+                "La possibilité de revoir le cours plusieurs fois.",
+                "La présence d'un raisonnement qui se construit devant le public.",
+                "La distribution de documents écrits.",
+                "La rapidité de l'exposé."
+              ],
+              "answer": 1,
+              "explain": "« un raisonnement qui se construit devant l'auditoire… Aucune vidéo ne remplace tout à fait cette présence. » Phương án A thực ra là ưu điểm của video, không phải của bài giảng trực tiếp."
+            },
+            {
+              "prompt": "Quelle conclusion l'auteur propose-t-il ?",
+              "options": [
+                "Supprimer progressivement les amphithéâtres.",
+                "Conserver le cours magistral traditionnel sans rien changer.",
+                "Associer un cours magistral rénové et du travail en groupe.",
+                "Laisser chaque étudiant libre d'assister ou non aux cours."
+              ],
+              "answer": 2,
+              "explain": "Đoạn cuối: « Plutôt que d'opposer les deux modèles… les articuler » — kết hợp bài giảng ngắn hơn, có đặt câu hỏi, với giờ làm việc nhóm. Câu kết chuyển trọng tâm sang « ce que l'on choisit d'y faire »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compréhension écrite — Document 2",
+      "kind": "reading",
+      "instructions": "Đọc bài báo về làm việc từ xa rồi trả lời 6 câu hỏi. Chú ý các từ nối báo hiệu bước ngoặt lập luận (toutefois, d'abord, ensuite, enfin, pour autant) — chúng giúp bạn xác định nhanh mỗi đoạn nói về điều gì.",
+      "items": [
+        {
+          "stimulus": "Télétravail : la liberté a un prix\n\nIl y a quelques années encore, travailler depuis chez soi relevait du privilège ou de l'exception. Aujourd'hui, pour une partie importante des salariés de bureau, deux ou trois jours de télétravail par semaine font partie du quotidien. Ceux qui en bénéficient en vantent volontiers les avantages : finies les heures perdues dans les transports, place à une organisation plus souple, qui permet de concilier vie professionnelle et vie familiale. Beaucoup affirment même être plus efficaces loin du bruit des open spaces.\n\nCe tableau idyllique mérite toutefois d'être nuancé. D'abord, le télétravail n'est pas accessible à tous : caissiers, infirmières ou ouvriers ne peuvent évidemment pas exercer leur métier à distance. Cette inégalité nourrit un sentiment d'injustice dans certaines entreprises, où les équipes « de terrain » ont parfois l'impression que d'autres jouissent d'un confort qui leur est refusé.\n\nEnsuite, la frontière entre temps de travail et temps personnel tend à s'effacer. Lorsque le bureau se trouve à deux mètres du canapé, il devient tentant de répondre à un dernier message à vingt-deux heures ou de consulter sa messagerie le week-end. Le droit à la déconnexion, en vigueur en France depuis 2017, reste difficile à faire respecter dans les faits.\n\nEnfin, et c'est sans doute le point le plus préoccupant, le travail à distance peut isoler. Les échanges informels autour de la machine à café, qui semblaient anodins, jouent en réalité un rôle essentiel : ils permettent de transmettre des savoir-faire, de résoudre rapidement de petits problèmes et de tisser des liens de confiance. Les jeunes recrues, qui n'ont pas encore de réseau dans l'entreprise, sont les premières à en pâtir.\n\nFaut-il pour autant revenir au « tout présentiel », comme le souhaitent certains dirigeants ? Ce serait sans doute une erreur, tant les salariés sont attachés à cette nouvelle liberté. L'enjeu est plutôt de repenser l'organisation collective : définir des jours de présence communs, former les managers à encadrer des équipes à distance, faire du bureau un lieu de rencontre plutôt qu'un simple poste de travail. Le télétravail n'est ni une solution miracle ni une menace : c'est un outil, et tout dépend de l'usage que l'on en fait.",
+          "questions": [
+            {
+              "prompt": "Quels avantages du télétravail sont mentionnés dans le premier paragraphe ?",
+              "options": [
+                "Un salaire plus élevé et davantage de congés.",
+                "Moins de temps dans les transports et une organisation plus flexible.",
+                "Des bureaux plus modernes et plus confortables.",
+                "Des relations plus fortes avec les collègues."
+              ],
+              "answer": 1,
+              "explain": "« finies les heures perdues dans les transports, place à une organisation plus souple » — « souple » đồng nghĩa với « flexible ». Phương án D thậm chí trái ngược với đoạn 4."
+            },
+            {
+              "prompt": "Pourquoi le télétravail peut-il créer un sentiment d'injustice ?",
+              "options": [
+                "Parce qu'il coûte cher aux entreprises.",
+                "Parce que les télétravailleurs sont mieux payés.",
+                "Parce que les cadres travaillent moins que les autres.",
+                "Parce que de nombreux métiers ne peuvent pas s'exercer à distance."
+              ],
+              "answer": 3,
+              "explain": "Đoạn 2: thu ngân, y tá, công nhân « ne peuvent évidemment pas exercer leur métier à distance » — sự bất bình đẳng này tạo cảm giác bất công. Bài không nói gì về lương."
+            },
+            {
+              "prompt": "Selon l'auteur, le droit à la déconnexion…",
+              "options": [
+                "est difficile à appliquer concrètement.",
+                "n'existe pas encore en France.",
+                "a réglé le problème des messages tardifs.",
+                "ne concerne que les fonctionnaires."
+              ],
+              "answer": 0,
+              "explain": "« reste difficile à faire respecter dans les faits » — luật đã có (en vigueur depuis 2017) nhưng khó áp dụng trong thực tế. « Dans les faits » ≈ « concrètement »."
+            },
+            {
+              "prompt": "L'expression « en pâtir » (quatrième paragraphe) signifie…",
+              "options": ["en profiter.", "s'en moquer.", "en souffrir.", "s'en souvenir."],
+              "answer": 2,
+              "explain": "« Pâtir de quelque chose » = chịu thiệt hại vì điều gì. Ngữ cảnh: nhân viên mới chưa có mối quan hệ nên là người đầu tiên chịu ảnh hưởng xấu của sự cô lập."
+            },
+            {
+              "prompt": "D'après l'auteur, quel rôle jouent les échanges informels au bureau ?",
+              "options": [
+                "Ils font perdre du temps aux salariés.",
+                "Ils favorisent la transmission des savoir-faire et la confiance.",
+                "Ils servent uniquement à se détendre.",
+                "Ils remplacent les réunions officielles."
+              ],
+              "answer": 1,
+              "explain": "« qui semblaient anodins, jouent en réalité un rôle essentiel : ils permettent de transmettre des savoir-faire… de tisser des liens de confiance ». Cấu trúc « semblaient… en réalité » báo hiệu tác giả bác bỏ ấn tượng ban đầu."
+            },
+            {
+              "prompt": "Quelle est la position finale de l'auteur ?",
+              "options": [
+                "Le télétravail devrait être interdit.",
+                "Le télétravail résout tous les problèmes du monde du travail.",
+                "Il faut revenir au travail entièrement sur site.",
+                "Le télétravail est utile s'il est bien organisé collectivement."
+              ],
+              "answer": 3,
+              "explain": "Đoạn cuối: quay lại « tout présentiel » là sai lầm; cần « repenser l'organisation collective ». Câu kết: télétravail là công cụ, « tout dépend de l'usage que l'on en fait »."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "productionPrompts": [
+    {
+      "kind": "writing",
+      "prompt": "Production écrite (essai argumenté, 250 mots minimum) — Dans le courrier des lecteurs d'un magazine étudiant, on peut lire : « Les études supérieures devraient être entièrement gratuites, y compris pour les étudiants étrangers. C'est un investissement pour toute la société. » Vous écrivez au magazine pour donner votre opinion sur cette question. Vous présentez des arguments précis, illustrés d'exemples.",
+      "tips": [
+        "DELF B2 yêu cầu tối thiểu 250 từ và chấm cả hình thức: thư gửi tạp chí cần có lời gọi (Madame, Monsieur,), kết thư trang trọng (Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.) và chữ ký.",
+        "Bố cục gợi ý: mở bài (nêu ý kiến của độc giả kia + quan điểm của bạn) → 2–3 đoạn lập luận, mỗi đoạn một ý + một ví dụ cụ thể → đoạn nhượng bộ (Certes…, il n'en reste pas moins que…) → kết luận.",
+        "Ví dụ có thể lấy từ trải nghiệm thật của bạn: chi phí du học, học bổng, so sánh Việt Nam – Pháp. Giám khảo đánh giá cao ví dụ cá nhân, cụ thể.",
+        "Đa dạng từ nối và cấu trúc B2: non seulement… mais aussi, dans la mesure où, en revanche, il est indispensable que + subjonctif, si + imparfait → conditionnel.",
+        "Dành 5 phút cuối soát lỗi hợp giống – số và dấu câu (khoảng trắng trước « : ; ? ! » trong tiếng Pháp)."
+      ]
+    },
+    {
+      "kind": "speaking",
+      "prompt": "Production orale B2 (préparation : 30 minutes ; épreuve : environ 20 minutes) — Document : « De plus en plus de villes européennes limitent, voire interdisent, la circulation automobile dans leur centre. Pour les uns, c'est une avancée pour la santé et le climat ; pour les autres, une mesure qui pénalise les habitants des périphéries et les commerçants. » Dégagez le problème soulevé par ce document, puis présentez votre point de vue de manière argumentée. Vous défendrez ensuite votre position au cours d'un débat avec l'examinateur.",
+      "tips": [
+        "Mở đầu bằng cách nêu chủ đề và đặt vấn đề dưới dạng câu hỏi: « Ce document aborde la question de… On peut se demander si… »",
+        "Trình bày theo dàn ý rõ ràng, nói trước cho giám khảo biết: « Dans un premier temps…, ensuite…, enfin… ». Ghi dàn ý ra giấy nháp, đừng viết cả bài để đọc.",
+        "Dùng ví dụ từ Việt Nam để bài nói có cá tính: xe máy ở Hà Nội, phố đi bộ, ô nhiễm không khí, so sánh với thành phố Pháp bạn biết.",
+        "Trong phần tranh luận, giám khảo sẽ cố tình phản bác — hãy giữ lập trường nhưng thừa nhận ý đối phương: « Je comprends votre point de vue, mais… », « C'est vrai, toutefois… ».",
+        "Nếu cần thời gian suy nghĩ, dùng câu đệm tự nhiên: « C'est une question intéressante… », « Comment dire… » thay vì im lặng."
+      ]
+    }
+  ]
+}

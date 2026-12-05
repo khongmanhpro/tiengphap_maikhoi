@@ -1,0 +1,50 @@
+{
+  "level": "b1",
+  "title": "B1 · Trung cấp",
+  "subtitle": "Tự lập khi sống ở Pháp",
+  "description": "Xử lý hầu hết tình huống khi sống và học ở Pháp, bày tỏ ý kiến, kể lại trải nghiệm và hiểu ý chính của báo chí, video.",
+  "canDo": [
+    "Thuê nhà, mở tài khoản ngân hàng, làm thủ tục hành chính",
+    "Bày tỏ và bảo vệ ý kiến cá nhân đơn giản",
+    "Kể lại trải nghiệm, mơ ước, dự định",
+    "Hiểu ý chính bài báo, podcast về chủ đề quen thuộc"
+  ],
+  "units": [
+    {
+      "slug": "song-o-phap",
+      "title": "Sống ở Pháp",
+      "titleFr": "Vivre en France",
+      "lessons": [
+        { "slug": "tim-nha-o", "title": "Tìm nhà & đi xem phòng" },
+        { "slug": "thu-tuc-hanh-chinh", "title": "Thủ tục hành chính (CAF, ngân hàng)" }
+      ]
+    },
+    {
+      "slug": "y-kien",
+      "title": "Ý kiến & tranh luận",
+      "titleFr": "Donner son avis",
+      "lessons": [
+        { "slug": "bay-to-y-kien", "title": "Bày tỏ ý kiến (subjonctif cơ bản)" },
+        { "slug": "dong-y-phan-doi", "title": "Đồng ý, phản đối, nhượng bộ" }
+      ]
+    },
+    {
+      "slug": "trai-nghiem",
+      "title": "Trải nghiệm & giả định",
+      "titleFr": "Expériences et hypothèses",
+      "lessons": [
+        { "slug": "neu-thi", "title": "Câu điều kiện (si + imparfait, conditionnel)" },
+        { "slug": "dai-tu-quan-he", "title": "Đại từ quan hệ (qui, que, où, dont)" }
+      ]
+    },
+    {
+      "slug": "hoc-tap",
+      "title": "Học tập",
+      "titleFr": "Les études",
+      "lessons": [
+        { "slug": "he-thong-dai-hoc", "title": "Hệ thống đại học Pháp (LMD)" },
+        { "slug": "phong-van-campus-france", "title": "Phỏng vấn Campus France" }
+      ]
+    }
+  ]
+}

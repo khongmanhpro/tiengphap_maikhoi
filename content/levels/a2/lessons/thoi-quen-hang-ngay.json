@@ -1,0 +1,185 @@
+{
+  "slug": "thoi-quen-hang-ngay",
+  "level": "a2",
+  "unit": "ngay-cua-toi",
+  "title": "Thói quen hằng ngày",
+  "titleFr": "Ma routine quotidienne",
+  "summary": "Kể một ngày bình thường của bạn ở Pháp: thức dậy, tắm, mặc đồ, đi học, đi ngủ — với động từ phản thân, cách nói giờ và các trạng từ tần suất.",
+  "minutes": 15,
+  "objectives": [
+    "Chia và dùng động từ phản thân ở thì hiện tại: se lever, se doucher, s'habiller…",
+    "Nói giờ giấc trong đời sống hằng ngày (et quart, et demie, moins le quart)",
+    "Diễn tả mức độ thường xuyên với toujours, souvent, parfois, ne… jamais",
+    "Kể lại thói quen buổi sáng và buổi tối của mình"
+  ],
+  "vocab": [
+    { "fr": "se réveiller", "vi": "thức giấc, tỉnh dậy", "ipa": "/sə ʁe.ve.je/", "pos": "v", "example": { "fr": "Je me réveille à six heures et demie.", "vi": "Tôi thức giấc lúc sáu giờ rưỡi." } },
+    { "fr": "se lever", "vi": "dậy, ra khỏi giường", "ipa": "/sə lə.ve/", "pos": "v", "example": { "fr": "Elle se lève tout de suite après le réveil.", "vi": "Cô ấy dậy ngay sau khi chuông báo thức reo." } },
+    { "fr": "réveil", "vi": "đồng hồ báo thức", "ipa": "/ʁe.vɛj/", "gender": "m", "pos": "n", "example": { "fr": "Mon réveil sonne à sept heures.", "vi": "Đồng hồ báo thức của tôi reo lúc bảy giờ." } },
+    { "fr": "se doucher", "vi": "tắm (vòi sen)", "ipa": "/sə du.ʃe/", "pos": "v", "example": { "fr": "Je me douche le matin, avant le petit-déjeuner.", "vi": "Tôi tắm vào buổi sáng, trước bữa sáng." } },
+    { "fr": "se brosser les dents", "vi": "đánh răng", "ipa": "/sə bʁɔ.se le dɑ̃/", "pos": "v", "example": { "fr": "Tu te brosses les dents après le repas ?", "vi": "Bạn có đánh răng sau bữa ăn không?" } },
+    { "fr": "s'habiller", "vi": "mặc quần áo", "ipa": "/sa.bi.je/", "pos": "v", "example": { "fr": "Je m'habille vite parce que j'ai cours à huit heures.", "vi": "Tôi mặc đồ nhanh vì tám giờ tôi có tiết học." } },
+    { "fr": "se dépêcher", "vi": "vội, nhanh lên", "ipa": "/sə de.pe.ʃe/", "pos": "v", "example": { "fr": "Dépêche-toi, le tram arrive !", "vi": "Nhanh lên, tàu điện đến rồi kìa!" } },
+    { "fr": "se coucher", "vi": "đi ngủ, lên giường", "ipa": "/sə ku.ʃe/", "pos": "v", "example": { "fr": "En semaine, nous nous couchons vers onze heures.", "vi": "Ngày thường, chúng tôi đi ngủ khoảng mười một giờ." } },
+    { "fr": "d'habitude", "vi": "thường thì, theo thói quen", "ipa": "/da.bi.tyd/", "pos": "adv", "example": { "fr": "D'habitude, je déjeune au restaurant universitaire.", "vi": "Thường thì tôi ăn trưa ở căng-tin trường đại học." } },
+    { "fr": "toujours", "vi": "luôn luôn", "ipa": "/tu.ʒuʁ/", "pos": "adv", "example": { "fr": "Il arrive toujours en retard.", "vi": "Anh ấy luôn đến muộn." } },
+    { "fr": "souvent", "vi": "thường xuyên, hay", "ipa": "/su.vɑ̃/", "pos": "adv", "example": { "fr": "Je téléphone souvent à ma famille au Vietnam.", "vi": "Tôi hay gọi điện cho gia đình ở Việt Nam." } },
+    { "fr": "parfois", "vi": "thỉnh thoảng", "ipa": "/paʁ.fwa/", "pos": "adv", "example": { "fr": "Parfois, je cuisine des nems pour mes amis.", "vi": "Thỉnh thoảng tôi làm nem rán cho bạn bè." } },
+    { "fr": "ne… jamais", "vi": "không bao giờ", "ipa": "/nə ʒa.mɛ/", "pos": "adv", "example": { "fr": "Je ne bois jamais de café le soir.", "vi": "Tôi không bao giờ uống cà phê vào buổi tối." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Động từ phản thân (verbes pronominaux)",
+      "body": [
+        "Động từ phản thân là động từ đi kèm một **đại từ phản thân** (me, te, se, nous, vous, se) chỉ chính người làm hành động. Ví dụ: **je me lève** = tôi (tự) dậy, **elle s'habille** = cô ấy (tự) mặc đồ.",
+        "Đại từ phản thân luôn **cùng ngôi với chủ ngữ** và đứng **ngay trước động từ**. Trước nguyên âm hoặc h câm, me/te/se rút gọn thành **m'/t'/s'**: je m'habille, tu t'habilles, il s'habille.",
+        "Lưu ý **se lever**: ở các ngôi je, tu, il/elle/on, ils/elles, chữ e trong gốc đổi thành **è** (je me lève, ils se lèvent), nhưng nous/vous giữ nguyên (nous nous levons, vous vous levez).",
+        "Câu phủ định: **ne** đứng trước đại từ phản thân, **pas** đứng sau động từ: **Je ne me lève pas tôt le dimanche.**"
+      ],
+      "table": {
+        "headers": ["Chủ ngữ", "se lever (dậy)", "s'habiller (mặc đồ)"],
+        "rows": [
+          ["je", "je me lève", "je m'habille"],
+          ["tu", "tu te lèves", "tu t'habilles"],
+          ["il / elle / on", "il se lève", "elle s'habille"],
+          ["nous", "nous nous levons", "nous nous habillons"],
+          ["vous", "vous vous levez", "vous vous habillez"],
+          ["ils / elles", "ils se lèvent", "elles s'habillent"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je me réveille à sept heures, mais je me lève à sept heures et quart.", "vi": "Tôi thức giấc lúc bảy giờ, nhưng bảy giờ mười lăm mới ra khỏi giường." },
+        { "fr": "Nous nous dépêchons parce que le bus part dans cinq minutes.", "vi": "Chúng tôi vội vì năm phút nữa xe buýt chạy." },
+        { "fr": "Il ne se couche pas avant minuit.", "vi": "Anh ấy không đi ngủ trước nửa đêm." }
+      ],
+      "tip": "Tiếng Việt chỉ nói « tôi dậy », « tôi tắm » nên người Việt hay quên đại từ phản thân và nói nhầm « je lève ». Hãy so sánh: **je lave la voiture** (tôi rửa xe) và **je me lave** (tôi tắm rửa cho mình). Khi hành động quay lại chính mình, phải có me/te/se!"
+    },
+    {
+      "type": "grammar",
+      "title": "Giờ giấc và trạng từ tần suất",
+      "body": [
+        "Hỏi giờ: **Il est quelle heure ?** hoặc lịch sự hơn **Quelle heure est-il ?** Trả lời: **Il est huit heures.** Muốn nói « lúc mấy giờ » dùng **à**: **J'ai cours à dix heures.**",
+        "Trong đời sống hằng ngày người Pháp hay nói: **et quart** (mười lăm phút), **et demie** (rưỡi), **moins le quart** (kém mười lăm), **midi** (12 giờ trưa), **minuit** (12 giờ đêm). Lịch tàu, lịch học thường dùng hệ 24 giờ: **18 h 45** = dix-huit heures quarante-cinq.",
+        "Trạng từ tần suất (toujours, souvent, parfois…) thường đứng **ngay sau động từ đã chia**: **Je me lève toujours à sept heures.** Riêng **d'habitude** và **parfois** hay đứng đầu câu.",
+        "**Jamais** đi theo cấu trúc **ne… jamais**, giống ne… pas: **Je ne me couche jamais avant minuit.**"
+      ],
+      "table": {
+        "headers": ["Trạng từ", "Mức độ", "Ví dụ"],
+        "rows": [
+          ["toujours", "100% – luôn luôn", "Je prends toujours le tram."],
+          ["d'habitude", "thường lệ", "D'habitude, je me douche le matin."],
+          ["souvent", "thường xuyên", "Je me couche souvent tard."],
+          ["parfois", "thỉnh thoảng", "Parfois, je me lève à midi le dimanche."],
+          ["ne… jamais", "0% – không bao giờ", "Je ne me lève jamais avant six heures."]
+        ]
+      },
+      "examples": [
+        { "fr": "Il est sept heures et demie : je me dépêche !", "vi": "Bảy giờ rưỡi rồi: tôi phải nhanh lên!" },
+        { "fr": "Le cours commence à neuf heures moins le quart.", "vi": "Tiết học bắt đầu lúc chín giờ kém mười lăm (8 giờ 45)." },
+        { "fr": "Le samedi, je fais souvent la grasse matinée.", "vi": "Thứ bảy, tôi thường ngủ nướng." }
+      ],
+      "tip": "Ở Pháp, giờ được viết **8 h 30** hoặc **8h30**, không viết « 8:30 ». Và **le samedi** (có mạo từ) nghĩa là « mỗi thứ bảy », còn **samedi** (không mạo từ) là « thứ bảy này »."
+    },
+    {
+      "type": "dialogue",
+      "title": "Ai dùng phòng tắm trước?",
+      "context": "Minh, sinh viên Việt Nam ở Lyon, vừa chuyển vào một căn hộ ở ghép. Cậu nói chuyện với Chloé, bạn cùng nhà, để sắp xếp giờ dùng phòng tắm.",
+      "lines": [
+        { "speaker": "Chloé", "fr": "Minh, tu te lèves à quelle heure demain ?", "vi": "Minh ơi, mai cậu dậy lúc mấy giờ?" },
+        { "speaker": "Minh", "fr": "D'habitude, je me lève à six heures et demie. J'ai cours à huit heures.", "vi": "Thường thì tớ dậy lúc sáu giờ rưỡi. Tám giờ tớ có tiết." },
+        { "speaker": "Chloé", "fr": "Six heures et demie ! Tu te lèves toujours aussi tôt ?", "vi": "Sáu giờ rưỡi! Lúc nào cậu cũng dậy sớm thế à?" },
+        { "speaker": "Minh", "fr": "Oui, en semaine. Je me douche, je m'habille et je prends le tram à sept heures et quart.", "vi": "Ừ, vào ngày thường. Tớ tắm, mặc đồ rồi bắt tàu điện lúc bảy giờ mười lăm." },
+        { "speaker": "Chloé", "fr": "Moi, je me lève à sept heures, mais je me douche le soir. Donc la salle de bains est libre pour toi le matin.", "vi": "Tớ thì dậy lúc bảy giờ, nhưng tớ tắm buổi tối. Vậy buổi sáng phòng tắm trống cho cậu." },
+        { "speaker": "Minh", "fr": "Super ! Et le week-end, tu te réveilles tard ?", "vi": "Tuyệt! Còn cuối tuần, cậu có dậy muộn không?" },
+        { "speaker": "Chloé", "fr": "Oui, le samedi, je ne me réveille jamais avant dix heures !", "vi": "Có, thứ bảy thì tớ không bao giờ dậy trước mười giờ!" },
+        { "speaker": "Minh", "fr": "Moi aussi, le samedi, je me lève souvent vers dix heures.", "vi": "Tớ cũng vậy, thứ bảy tớ hay dậy khoảng mười giờ." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu đúng cho « Chúng tôi dậy lúc bảy giờ »:",
+      "options": ["Nous levons à sept heures.", "Nous nous levons à sept heures.", "Nous se levons à sept heures.", "Nous nous lèvons à sept heures."],
+      "answer": 1,
+      "explain": "Với nous, đại từ phản thân là « nous », và gốc se lever không đổi e → è ở ngôi nous: « nous nous levons »."
+    },
+    {
+      "type": "fill",
+      "sentence": "Le matin, elle ___ douche rapidement.",
+      "answers": ["se"],
+      "vi": "Buổi sáng, cô ấy tắm nhanh.",
+      "hint": "Đại từ phản thân ngôi thứ ba",
+      "explain": "Il/elle/on đi với đại từ phản thân « se »: elle se douche."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "toujours", "vi": "luôn luôn" },
+        { "fr": "souvent", "vi": "thường xuyên" },
+        { "fr": "parfois", "vi": "thỉnh thoảng" },
+        { "fr": "ne… jamais", "vi": "không bao giờ" },
+        { "fr": "d'habitude", "vi": "thường thì" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn giờ đúng:",
+      "audio": "Il est huit heures moins le quart.",
+      "options": ["8 giờ 15", "8 giờ 45", "7 giờ 15", "7 giờ 45"],
+      "answer": 3,
+      "explain": "« Huit heures moins le quart » = tám giờ kém mười lăm, tức 7 giờ 45."
+    },
+    {
+      "type": "fill",
+      "sentence": "Tu ___ couches à quelle heure ?",
+      "answers": ["te"],
+      "vi": "Bạn đi ngủ lúc mấy giờ?",
+      "hint": "Đại từ phản thân đi với « tu »",
+      "explain": "Tu → te: tu te couches."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je me lève toujours à sept heures.",
+      "vi": "Tôi luôn dậy lúc bảy giờ."
+    },
+    {
+      "type": "dictation",
+      "fr": "Je me douche et je m'habille.",
+      "vi": "Tôi tắm và mặc quần áo."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu phủ định đúng của « Je me couche tard »:",
+      "options": ["Je ne couche me pas tard.", "Je me ne couche pas tard.", "Je ne me couche pas tard.", "Ne je me couche pas tard."],
+      "answer": 2,
+      "explain": "« ne » đứng trước đại từ phản thân, « pas » đứng sau động từ: Je ne me couche pas tard."
+    },
+    {
+      "type": "fill",
+      "sentence": "Nous ___ dépêchons : le cours commence !",
+      "answers": ["nous"],
+      "vi": "Chúng tôi phải nhanh lên: tiết học bắt đầu rồi!",
+      "hint": "Đại từ phản thân đi với « nous »",
+      "explain": "Với nous, đại từ phản thân cũng là « nous »: nous nous dépêchons."
+    },
+    {
+      "type": "mcq",
+      "prompt": "« Je ne me lève jamais avant midi le dimanche. » nghĩa là:",
+      "options": ["Vào ngày chủ nhật, tôi không bao giờ dậy trước 12 giờ trưa.", "Chủ nhật tôi luôn dậy trước 12 giờ trưa.", "Chủ nhật này tôi sẽ dậy lúc nửa đêm.", "Chủ nhật tôi thỉnh thoảng đi ngủ lúc 12 giờ trưa."],
+      "answer": 0,
+      "explain": "« ne… jamais » = không bao giờ; « le dimanche » (có mạo từ) = mọi ngày chủ nhật."
+    },
+    {
+      "type": "reorder",
+      "fr": "Elle ne se couche jamais avant minuit.",
+      "vi": "Cô ấy không bao giờ đi ngủ trước nửa đêm."
+    },
+    {
+      "type": "speak",
+      "fr": "D'habitude, je me lève à sept heures et demie.",
+      "vi": "Thường thì tôi dậy lúc bảy giờ rưỡi."
+    }
+  ]
+}

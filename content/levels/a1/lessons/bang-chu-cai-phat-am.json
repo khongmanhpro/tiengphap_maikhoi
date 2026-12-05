@@ -1,0 +1,194 @@
+{
+  "slug": "bang-chu-cai-phat-am",
+  "level": "a1",
+  "unit": "am-thanh",
+  "title": "Bảng chữ cái & quy tắc phát âm",
+  "titleFr": "L'alphabet et la prononciation",
+  "summary": "26 chữ cái, các tổ hợp chữ quan trọng (ou, u, eu, oi, ch, gn…), dấu é/è/ê và vì sao nhiều chữ cuối từ lại không được đọc.",
+  "minutes": 15,
+  "objectives": [
+    "Đọc đúng 26 chữ cái và đánh vần được tên của mình",
+    "Nhận ra và đọc đúng các tổ hợp chữ: ou, u, eu, oi, ch, gn, é, è, ê",
+    "Biết khi nào phụ âm cuối và chữ « h » không được đọc"
+  ],
+  "vocab": [
+    { "fr": "l'alphabet", "vi": "bảng chữ cái", "ipa": "/al.fa.bɛ/", "gender": "m", "pos": "n", "example": { "fr": "L'alphabet français a vingt-six lettres.", "vi": "Bảng chữ cái tiếng Pháp có 26 chữ cái." } },
+    { "fr": "la lettre", "vi": "chữ cái; lá thư", "ipa": "/lɛtʁ/", "gender": "f", "pos": "n", "example": { "fr": "C'est quelle lettre ?", "vi": "Đó là chữ cái nào?" } },
+    { "fr": "bonjour", "vi": "xin chào (« ou » đọc như « u » tiếng Việt)", "ipa": "/bɔ̃.ʒuʁ/", "pos": "expr", "example": { "fr": "Bonjour, monsieur !", "vi": "Chào ông!" } },
+    { "fr": "tu", "vi": "bạn, cậu (« u » chu môi, lưỡi như « i »)", "ipa": "/ty/", "pos": "pron", "example": { "fr": "Tu es étudiant ?", "vi": "Bạn là sinh viên à?" } },
+    { "fr": "deux", "vi": "hai (« eu » như « ơ » nhưng tròn môi)", "ipa": "/dø/", "pos": "num", "example": { "fr": "Deux cafés, s'il vous plaît.", "vi": "Cho hai ly cà phê." } },
+    { "fr": "moi", "vi": "tôi (« oi » đọc là « oa »)", "ipa": "/mwa/", "pos": "pron", "example": { "fr": "Et moi ?", "vi": "Còn tôi thì sao?" } },
+    { "fr": "le chat", "vi": "con mèo (« ch » như « sh » tiếng Anh)", "ipa": "/ʃa/", "gender": "m", "pos": "n", "example": { "fr": "Le chat est noir.", "vi": "Con mèo màu đen." } },
+    { "fr": "la montagne", "vi": "núi (« gn » đọc như « nh »)", "ipa": "/mɔ̃.taɲ/", "gender": "f", "pos": "n", "example": { "fr": "La montagne est belle.", "vi": "Ngọn núi đẹp." } },
+    { "fr": "le café", "vi": "cà phê (« é » như « ê »)", "ipa": "/ka.fe/", "gender": "m", "pos": "n", "example": { "fr": "Un café, s'il vous plaît.", "vi": "Cho tôi một ly cà phê." } },
+    { "fr": "la mère", "vi": "mẹ (« è » như « e »)", "ipa": "/mɛʁ/", "gender": "f", "pos": "n", "example": { "fr": "Ma mère est à Hanoï.", "vi": "Mẹ tôi ở Hà Nội." } },
+    { "fr": "la fête", "vi": "lễ hội, bữa tiệc (« ê » như « e »)", "ipa": "/fɛt/", "gender": "f", "pos": "n", "example": { "fr": "Bonne fête !", "vi": "Chúc mừng ngày lễ!" } },
+    { "fr": "l'hôtel", "vi": "khách sạn (« h » không đọc)", "ipa": "/o.tɛl/", "gender": "m", "pos": "n", "example": { "fr": "L'hôtel est à Paris.", "vi": "Khách sạn ở Paris." } },
+    { "fr": "Paris", "vi": "Paris (chữ « s » cuối không đọc)", "ipa": "/pa.ʁi/", "pos": "n", "example": { "fr": "J'habite à Paris.", "vi": "Tôi sống ở Paris." } },
+    { "fr": "le français", "vi": "tiếng Pháp (« ç » đọc là « s », « s » cuối câm)", "ipa": "/fʁɑ̃.sɛ/", "gender": "m", "pos": "n", "example": { "fr": "J'apprends le français.", "vi": "Tôi học tiếng Pháp." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "26 chữ cái và cách đánh vần",
+      "body": [
+        "Tiếng Pháp dùng 26 chữ cái Latinh giống tiếng Việt, nhưng **tên chữ cái đọc khác**. Bạn sẽ cần đánh vần rất thường xuyên ở Pháp: khi làm hồ sơ nhập học, ở préfecture, ngân hàng, khi đặt lịch hẹn qua điện thoại…",
+        "Những chữ dễ nhầm nhất: **E** đọc là « ơ », **I** đọc là « i »; **G** đọc là « giê » /ʒe/ còn **J** đọc là « gi » /ʒi/ (ngược với tiếng Anh!); **U** đọc chu môi /y/; **R** đọc /ɛʁ/ với âm r từ cổ họng; **W** là « double vé », **Y** là « i grec ».",
+        "Khi đánh vần chữ có dấu, người Pháp nói tên dấu sau chữ cái: **é** = « e accent aigu », **è** = « e accent grave », **ê** = « e accent circonflexe », **ç** = « c cédille ». Hai chữ giống nhau liền nhau thì nói « deux »: « ll » = « deux l »."
+      ],
+      "table": {
+        "headers": ["Chữ", "Cách đọc", "Chữ", "Cách đọc"],
+        "rows": [
+          ["A", "/a/", "N", "/ɛn/"],
+          ["B", "/be/", "O", "/o/"],
+          ["C", "/se/", "P", "/pe/"],
+          ["D", "/de/", "Q", "/ky/"],
+          ["E", "/ə/", "R", "/ɛʁ/"],
+          ["F", "/ɛf/", "S", "/ɛs/"],
+          ["G", "/ʒe/", "T", "/te/"],
+          ["H", "/aʃ/", "U", "/y/"],
+          ["I", "/i/", "V", "/ve/"],
+          ["J", "/ʒi/", "W", "/du.blə.ve/"],
+          ["K", "/ka/", "X", "/iks/"],
+          ["L", "/ɛl/", "Y", "/i.ɡʁɛk/"],
+          ["M", "/ɛm/", "Z", "/zɛd/"]
+        ]
+      },
+      "examples": [
+        { "fr": "Ça s'écrit comment ?", "vi": "Viết như thế nào?" },
+        { "fr": "Vous pouvez épeler, s'il vous plaît ?", "vi": "Anh/chị đánh vần giúp được không?" }
+      ],
+      "tip": "Trên giấy tờ Pháp, tên Việt được viết không dấu và họ thường viết in hoa: NGUYEN Van Minh. Hãy tập đánh vần thật trôi chảy họ và tên của mình trước khi sang Pháp, vì câu « Ça s'écrit comment ? » bạn sẽ nghe hằng ngày trong những tuần đầu."
+    },
+    {
+      "type": "grammar",
+      "title": "Các âm và tổ hợp chữ cơ bản",
+      "body": [
+        "Tiếng Pháp có nhiều chữ cái ghép lại để tạo **một âm duy nhất**. Đừng đọc từng chữ một: « ou » không phải « o » + « u », mà là một âm /u/.",
+        "**Phụ âm cuối từ thường không đọc**: Paris /pa.ʁi/, petit /pə.ti/, deux /dø/, vous /vu/. Ngoại lệ hay gặp là các chữ **c, r, f, l** (mẹo nhớ: « CaReFuL »): avec /a.vɛk/, bonjour /bɔ̃.ʒuʁ/, neuf /nœf/, hôtel /o.tɛl/. Tuy nhiên đuôi **-er** của động từ thì không đọc « r »: parler /paʁ.le/.",
+        "Chữ **e** không dấu ở cuối từ cũng không đọc, nhưng nó làm cho phụ âm đứng trước **được đọc lên**: petit /pə.ti/ → petite /pə.tit/, madame /ma.dam/.",
+        "Chữ **h** trong tiếng Pháp **không bao giờ được đọc**: hôtel /o.tɛl/, homme /ɔm/, habiter /a.bi.te/. Vì vậy người ta viết « l'hôtel », « j'habite » như thể từ bắt đầu bằng nguyên âm."
+      ],
+      "table": {
+        "headers": ["Chữ viết", "Âm", "Ví dụ", "Gợi ý cho người Việt"],
+        "rows": [
+          ["ou", "/u/", "bonjour, vous", "như « u » tiếng Việt"],
+          ["u", "/y/", "tu, salut, rue", "môi chu tròn như « u », lưỡi đặt như « i » — tiếng Việt không có"],
+          ["eu", "/ø/", "deux, bleu", "như « ơ » nhưng môi tròn lại"],
+          ["oi", "/wa/", "moi, trois", "như « oa »"],
+          ["au, eau", "/o/", "au revoir, beau", "như « ô »"],
+          ["ch", "/ʃ/", "chat, chocolat", "như « sh » trong tiếng Anh « she », không phải « ch » tiếng Việt"],
+          ["gn", "/ɲ/", "montagne, Espagne", "như « nh » trong « nhà »"],
+          ["é", "/e/", "café, été", "như « ê »"],
+          ["è, ê", "/ɛ/", "mère, fête", "như « e »"],
+          ["ç", "/s/", "français, ça", "luôn đọc là « s »"],
+          ["h", "(câm)", "hôtel, homme", "không đọc"]
+        ]
+      },
+      "examples": [
+        { "fr": "Tu habites à Paris ?", "vi": "Bạn sống ở Paris à?" },
+        { "fr": "Il est petit. Elle est petite.", "vi": "Anh ấy thấp bé. Cô ấy thấp bé." }
+      ],
+      "tip": "Ba lỗi người Việt hay mắc: (1) đọc « u » thành « ou » — nhưng « tu » (bạn) khác « tout » (tất cả), « rue » (phố) khác « roue » (bánh xe); (2) đọc cả phụ âm câm, ví dụ « Paris » thành « pa-rít »; (3) ngược lại, nuốt mất phụ âm cuối cần đọc như trong « petite », « madame » — hãy bật rõ âm « t », « m » ở cuối."
+    },
+    {
+      "type": "dialogue",
+      "title": "Đánh vần tên ở văn phòng khoa",
+      "context": "Minh vừa sang Pháp, đến văn phòng khoa để làm thủ tục nhập học (inscription).",
+      "lines": [
+        { "speaker": "La secrétaire", "fr": "Bonjour ! Votre nom, s'il vous plaît ?", "vi": "Chào em! Cho tôi xin họ của em." },
+        { "speaker": "Minh", "fr": "Bonjour, madame. Nguyen.", "vi": "Em chào cô ạ. Nguyễn ạ." },
+        { "speaker": "La secrétaire", "fr": "Pardon ? Ça s'écrit comment ?", "vi": "Xin lỗi? Viết thế nào em?" },
+        { "speaker": "Minh", "fr": "N-G-U-Y-E-N.", "vi": "N-G-U-Y-E-N. (đọc: en – giê – uy – i grếch – ơ – en)" },
+        { "speaker": "La secrétaire", "fr": "Merci. Et votre prénom ?", "vi": "Cảm ơn em. Còn tên của em?" },
+        { "speaker": "Minh", "fr": "Minh : M-I-N-H, avec un « h » à la fin.", "vi": "Minh: M-I-N-H, có chữ « h » ở cuối ạ." },
+        { "speaker": "La secrétaire", "fr": "Parfait. Bienvenue à l'université, Minh !", "vi": "Tốt rồi. Chào mừng em đến trường, Minh!" },
+        { "speaker": "Minh", "fr": "Merci beaucoup, madame. Au revoir !", "vi": "Em cảm ơn cô nhiều ạ. Em chào cô!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chữ cái nào được đọc là /ʒi/?",
+      "options": ["G", "J", "I", "Y"],
+      "answer": 1,
+      "explain": "J đọc là /ʒi/, còn G đọc là /ʒe/ — ngược với tiếng Anh. I đọc /i/, Y đọc « i grec »."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn từ đúng:",
+      "audio": "tu",
+      "options": ["tout", "toi", "tu"],
+      "answer": 2,
+      "explain": "« tu » /ty/: môi tròn, lưỡi như « i ». « tout » /tu/ đọc như « u » tiếng Việt, « toi » /twa/ đọc như « toa »."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "ou", "vi": "đọc như « u » (bonjour)" },
+        { "fr": "oi", "vi": "đọc như « oa » (moi)" },
+        { "fr": "gn", "vi": "đọc như « nh » (montagne)" },
+        { "fr": "é", "vi": "đọc như « ê » (café)" },
+        { "fr": "è", "vi": "đọc như « e » (mère)" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Trong từ nào phụ âm cuối ĐƯỢC đọc?",
+      "options": ["Paris", "petit", "deux", "avec"],
+      "answer": 3,
+      "explain": "« avec » /a.vɛk/ — chữ c cuối thường được đọc (mẹo CaReFuL). Các chữ s, t, x cuối trong Paris, petit, deux đều câm."
+    },
+    {
+      "type": "fill",
+      "sentence": "Bonj___r, madame !",
+      "answers": ["ou"],
+      "vi": "Chào bà!",
+      "hint": "Hai chữ cái ghép lại cho âm /u/",
+      "explain": "Âm /u/ (như « u » tiếng Việt) được viết bằng « ou »: bonjour."
+    },
+    {
+      "type": "mcq",
+      "prompt": "« ch » trong « chat » được đọc như thế nào?",
+      "options": ["như « ch » trong « chào »", "như « sh » trong tiếng Anh « she »", "như « k »"],
+      "answer": 1,
+      "explain": "« ch » tiếng Pháp là âm /ʃ/, giống « sh » tiếng Anh. Đừng đọc như « ch » tiếng Việt."
+    },
+    {
+      "type": "fill",
+      "sentence": "Un caf___, s'il vous plaît.",
+      "answers": ["é"],
+      "vi": "Cho tôi một ly cà phê.",
+      "hint": "Âm /e/ (như « ê »), có dấu",
+      "explain": "Âm /e/ cuối từ thường viết là « é » (e accent aigu): café."
+    },
+    {
+      "type": "mcq",
+      "prompt": "« gn » trong « montagne » đọc giống âm nào của tiếng Việt?",
+      "options": ["nh", "g + n", "ng", "n"],
+      "answer": 0,
+      "explain": "« gn » là âm /ɲ/, giống hệt « nh » trong « nhà »: montagne /mɔ̃.taɲ/."
+    },
+    {
+      "type": "dictation",
+      "fr": "Tu habites à Paris ?",
+      "vi": "Bạn sống ở Paris à?"
+    },
+    {
+      "type": "reorder",
+      "fr": "Ça s'écrit comment ?",
+      "vi": "Viết như thế nào?"
+    },
+    {
+      "type": "speak",
+      "fr": "Deux cafés, s'il vous plaît.",
+      "vi": "Cho hai ly cà phê."
+    },
+    {
+      "type": "speak",
+      "fr": "La montagne est belle.",
+      "vi": "Ngọn núi đẹp."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "topics": [
+    {
+      "slug": "u-va-ou",
+      "title": "Chữ « u » và « ou »",
+      "sound": "/y/ – /u/",
+      "explain": [
+        "Đây là cặp âm làm khó người Việt nhất. Chữ **ou** trong tiếng Pháp đọc là /u/, gần giống hệt chữ « u » tiếng Việt trong « thu », « mù ». Còn chữ **u** tiếng Pháp lại là âm /y/ — một âm hoàn toàn không có trong tiếng Việt.",
+        "Nếu đọc « u » tiếng Pháp giống « u » tiếng Việt, bạn sẽ biến « tu » (bạn) thành « tout » (tất cả), « rue » (con phố) thành « roue » (bánh xe). Người Pháp sẽ hiểu sai nghĩa, không chỉ là nghe « giọng lạ ».",
+        "Bí quyết: /y/ là âm « i » được nói với đôi môi tròn. Lưỡi ở vị trí của « i » (đầu lưỡi chạm nhẹ sau răng cửa dưới, mặt lưỡi nâng cao về phía trước), còn môi chu tròn và đẩy ra trước như khi nói « u »."
+      ],
+      "tip": "Nói « iiii » thật dài, giữ nguyên lưỡi, rồi từ từ chu môi tròn lại như đang huýt sáo — âm phát ra chính là /y/. Soi gương: với /y/ và /u/ môi đều tròn, khác nhau ở lưỡi (/y/ lưỡi ở trước như « i », /u/ lưỡi lùi về sau như « u » tiếng Việt). Âm « uy » trong « thuý » nhưng không trượt sang « i » cũng là một cách hình dung gần đúng.",
+      "pairs": [
+        { "a": { "fr": "tu", "vi": "bạn (ngôi thứ hai)" }, "b": { "fr": "tout", "vi": "tất cả" } },
+        { "a": { "fr": "vu", "vi": "đã thấy" }, "b": { "fr": "vous", "vi": "các bạn, ông/bà" } },
+        { "a": { "fr": "rue", "vi": "con phố" }, "b": { "fr": "roue", "vi": "bánh xe" } },
+        { "a": { "fr": "dessus", "vi": "bên trên" }, "b": { "fr": "dessous", "vi": "bên dưới" } },
+        { "a": { "fr": "pur", "vi": "tinh khiết" }, "b": { "fr": "pour", "vi": "để, cho" } }
+      ],
+      "practice": [
+        { "fr": "Tu as vu la rue ?", "vi": "Bạn đã thấy con phố chưa?" },
+        { "fr": "Je voudrais du jus, s'il vous plaît.", "vi": "Cho tôi xin nước ép, làm ơn." },
+        { "fr": "Où est la voiture ?", "vi": "Xe ô tô ở đâu?" },
+        { "fr": "Il est sûr que tout va bien.", "vi": "Anh ấy chắc chắn rằng mọi thứ đều ổn." },
+        { "fr": "La lune est au-dessus du toit.", "vi": "Mặt trăng ở phía trên mái nhà." }
+      ]
+    },
+    {
+      "slug": "am-r",
+      "title": "Âm « r » tiếng Pháp",
+      "sound": "/ʁ/",
+      "explain": [
+        "Chữ **r** tiếng Pháp chuẩn không phải « r » rung lưỡi kiểu miền Nam, cũng không phải « r » đọc như « z » kiểu miền Bắc. Đó là âm /ʁ/, phát ra ở cuối khoang miệng, chỗ lưỡi gà (phần thịt mềm treo ở cuối vòm họng).",
+        "Tin vui: tiếng Việt có một âm rất gần — chữ **g** trong « ga », « gà », « ghế ». Âm « g » tiếng Việt là âm xát (hơi thoát ra liên tục), chỉ cần lùi điểm phát âm sâu hơn một chút về phía họng là bạn có /ʁ/.",
+        "Sau phụ âm vô thanh (p, t, k, f) hoặc ở cuối từ, /ʁ/ nhẹ và « khàn » hơn, nghe gần giống « kh » tiếng Việt: « trois », « quatre », « mer ». Đừng bỏ hẳn nó, nhưng cũng đừng nhấn mạnh."
+      ],
+      "tip": "Đặt đầu lưỡi tì vào sau răng cửa dưới và giữ yên ở đó suốt khi nói — đầu lưỡi không được cong lên. Nói « gờ… » kéo dài như chữ g trong « gà », rồi lùi âm vào sâu hơn như khi súc miệng nhẹ. Luyện chuỗi: « ga – ra », « gô – rô », rồi đến từ thật: « Paris », « merci », « rouge ».",
+      "pairs": [
+        { "a": { "fr": "riz", "vi": "gạo, cơm" }, "b": { "fr": "lit", "vi": "cái giường" } },
+        { "a": { "fr": "rire", "vi": "cười" }, "b": { "fr": "lire", "vi": "đọc" } },
+        { "a": { "fr": "roi", "vi": "nhà vua" }, "b": { "fr": "loi", "vi": "luật" } },
+        { "a": { "fr": "rond", "vi": "tròn" }, "b": { "fr": "long", "vi": "dài" } }
+      ],
+      "practice": [
+        { "fr": "Je voudrais un croissant, s'il vous plaît.", "vi": "Cho tôi một cái bánh sừng bò, làm ơn." },
+        { "fr": "Il fait froid à Paris en hiver.", "vi": "Mùa đông ở Paris trời lạnh." },
+        { "fr": "Robert regarde la mer.", "vi": "Robert ngắm biển." },
+        { "fr": "Je rentre à quatre heures.", "vi": "Tôi về nhà lúc bốn giờ." },
+        { "fr": "Trois gros rats gris dans trois gros trous ronds.", "vi": "Ba con chuột xám to trong ba cái lỗ tròn to (câu luyện lưỡi)." }
+      ]
+    },
+    {
+      "slug": "am-mui",
+      "title": "Nguyên âm mũi",
+      "sound": "/ɑ̃/ – /ɔ̃/ – /ɛ̃/",
+      "explain": [
+        "Tiếng Pháp có ba nguyên âm mũi chính: **an/en** /ɑ̃/ (enfant, temps), **on** /ɔ̃/ (bon, maison) và **in/ain/ein/un** /ɛ̃/ (vin, pain, un). Ngày nay phần lớn người Pháp đọc « un » giống « in », nên bạn chỉ cần nắm ba âm.",
+        "Lỗi phổ biến của người Việt là thêm âm cuối « ng » hoặc « n »: đọc « bon » thành « bông », « vin » thành « vanh ». Thực ra chữ n hay m sau nguyên âm mũi **không được đọc** — lưỡi không chạm vào đâu cả, chỉ có luồng hơi đi qua cả mũi và miệng cùng lúc.",
+        "Nguyên âm mũi phân biệt nghĩa: « sans » (không có) khác « son » (âm thanh), « vent » (gió) khác « vin » (rượu vang). Còn nếu sau n/m có thêm một nguyên âm (bonne, une, ami) thì âm không còn mũi nữa và chữ n/m được đọc rõ."
+      ],
+      "tip": "So sánh với tiếng Việt: /ɑ̃/ gần « ăng » nhưng miệng mở to như « a » và không đóng « ng » ở cuối; /ɔ̃/ gần « ông » bỏ « ng », môi tròn; /ɛ̃/ gần « eng » bỏ « ng », miệng bè. Mẹo kiểm tra: bịt nhẹ hai lỗ mũi khi nói — nếu âm thay đổi rõ rệt là bạn đã đưa hơi qua mũi. Và luôn giữ đầu lưỡi nằm yên sau răng dưới cho đến hết âm.",
+      "pairs": [
+        { "a": { "fr": "sans", "vi": "không có" }, "b": { "fr": "son", "vi": "âm thanh" } },
+        { "a": { "fr": "lent", "vi": "chậm" }, "b": { "fr": "long", "vi": "dài" } },
+        { "a": { "fr": "vent", "vi": "gió" }, "b": { "fr": "vin", "vi": "rượu vang" } },
+        { "a": { "fr": "blanc", "vi": "trắng" }, "b": { "fr": "blond", "vi": "vàng hoe (tóc)" } },
+        { "a": { "fr": "banc", "vi": "ghế dài" }, "b": { "fr": "bain", "vi": "bồn tắm, việc tắm" } }
+      ],
+      "practice": [
+        { "fr": "Un bon vin blanc.", "vi": "Một chai vang trắng ngon." },
+        { "fr": "Il y a du vent ce matin.", "vi": "Sáng nay có gió." },
+        { "fr": "Les parents de Jean sont grands.", "vi": "Bố mẹ của Jean cao." },
+        { "fr": "Le pain est bon et pas cher.", "vi": "Bánh mì ngon mà không đắt." },
+        { "fr": "C'est loin, le train ?", "vi": "Ga tàu có xa không?" }
+      ]
+    },
+    {
+      "slug": "e-e-e",
+      "title": "Ba chữ « e »: é, è/ê và e",
+      "sound": "/e/ – /ɛ/ – /ə/",
+      "explain": [
+        "Chữ e trong tiếng Pháp có ba cách đọc chính, và dấu trên chữ cho bạn biết cách đọc. **é** (accent aigu) là /e/ khép, rất giống « ê » tiếng Việt: café, été, étudiant. Đuôi -er, -ez của động từ (parler, parlez) cũng đọc /e/.",
+        "**è** và **ê** là /ɛ/ mở, giống « e » tiếng Việt trong « xe », « mẹ »: père, mère, fête, forêt. Nhóm chữ -ai, -ei, và e đứng trước hai phụ âm (merci, elle) cũng thường đọc /ɛ/.",
+        "**e** không dấu ở cuối âm tiết là /ə/ (e caduc), gần « ơ » tiếng Việt nhưng môi hơi tròn: le, de, je, petit. Âm này rất hay bị « nuốt » khi nói nhanh: « samedi » nghe như « sam'di », « je ne sais pas » nghe như « j'sais pas ». Chữ e ở cuối từ (table, France) thì câm.",
+        "Người Việt hay đọc mọi chữ e thành « e » hoặc « ê » một cách tùy tiện. Nhưng « le » (mạo từ số ít) và « les » (số nhiều), « je » và « j'ai » chỉ khác nhau ở chính nguyên âm này!"
+      ],
+      "tip": "Nhớ ba « đồ vật » tiếng Việt: é = « ê » (miệng hơi bè, mép kéo sang hai bên như cười mỉm); è/ê = « e » (miệng mở rộng hơn, cằm hạ xuống); e = « ơ » nhưng chu môi tròn nhẹ, thả lỏng. Đặt tay dưới cằm: từ é sang è, bạn phải thấy cằm hạ xuống một chút.",
+      "pairs": [
+        { "a": { "fr": "le", "vi": "mạo từ giống đực số ít" }, "b": { "fr": "les", "vi": "mạo từ số nhiều" } },
+        { "a": { "fr": "de", "vi": "của, từ" }, "b": { "fr": "des", "vi": "mạo từ không xác định số nhiều" } },
+        { "a": { "fr": "je", "vi": "tôi" }, "b": { "fr": "j'ai", "vi": "tôi có" } },
+        { "a": { "fr": "ce", "vi": "này (số ít)" }, "b": { "fr": "ces", "vi": "những … này" } },
+        { "a": { "fr": "fée", "vi": "nàng tiên" }, "b": { "fr": "fait", "vi": "sự việc; đã làm" } }
+      ],
+      "practice": [
+        { "fr": "J'ai acheté du café.", "vi": "Tôi đã mua cà phê." },
+        { "fr": "Mon père préfère la mer.", "vi": "Bố tôi thích biển hơn." },
+        { "fr": "Il est né en été.", "vi": "Anh ấy sinh vào mùa hè." },
+        { "fr": "Je me lève tôt le mercredi.", "vi": "Tôi dậy sớm vào thứ Tư." },
+        { "fr": "Le premier élève de la classe est très fier.", "vi": "Học sinh đứng đầu lớp rất tự hào." }
+      ]
+    },
+    {
+      "slug": "phu-am-cuoi",
+      "title": "Phụ âm cuối câm & quy tắc CaReFuL",
+      "sound": "CaReFuL (c, r, f, l)",
+      "explain": [
+        "Phần lớn phụ âm ở cuối từ tiếng Pháp **không được đọc**: -s, -t, -d, -x, -z, -p thường câm. Ví dụ: petit /pə.ti/, grand /ɡʁɑ̃/, prix /pʁi/, nez /ne/, trop /tʁo/, vous /vu/.",
+        "Ngoại lệ dễ nhớ là bốn chữ trong từ **CaReFuL**: c, r, f, l ở cuối từ thường được đọc: avec, sac, bonjour, neuf, sel, avril. Lưu ý: đuôi -er của động từ nguyên mẫu (parler, manger) và nhiều danh từ (boulanger, premier) thì r lại câm, đọc /e/.",
+        "Khi thêm -e ở cuối (thường là dạng giống cái), phụ âm trước đó « sống lại »: petit /pə.ti/ → petite /pə.tit/, grand → grande /ɡʁɑ̃d/. Đây là cách nghe phân biệt giống đực – giống cái trong văn nói.",
+        "Với người Việt còn có lỗi ngược lại: khi phụ âm cuối CÓ đọc, ta lại « nuốt » nó như các âm cuối -c, -t, -p của tiếng Việt (ngậm lại mà không bật hơi). Trong tiếng Pháp, phụ âm cuối phải được bật ra rõ ràng."
+      ],
+      "tip": "Khi đọc phụ âm cuối như trong « avec », « petite », « sac », hãy thả nhẹ một chút hơi sau phụ âm, như thể có một chữ « ơ » rất ngắn và rất nhẹ theo sau (« a-vếc(ờ) »), nhưng không biến nó thành một âm tiết mới. Ngược lại, với từ có phụ âm câm, dừng hẳn ở nguyên âm: « petit » kết thúc bằng « ti », không phải « tít ».",
+      "pairs": [
+        { "a": { "fr": "petit", "vi": "nhỏ (giống đực)" }, "b": { "fr": "petite", "vi": "nhỏ (giống cái)" } },
+        { "a": { "fr": "grand", "vi": "to, cao (giống đực)" }, "b": { "fr": "grande", "vi": "to, cao (giống cái)" } },
+        { "a": { "fr": "français", "vi": "người/tiếng Pháp (giống đực)" }, "b": { "fr": "française", "vi": "người Pháp (giống cái)" } },
+        { "a": { "fr": "chaud", "vi": "nóng (giống đực)" }, "b": { "fr": "chaude", "vi": "nóng (giống cái)" } },
+        { "a": { "fr": "vert", "vi": "xanh lá (giống đực)" }, "b": { "fr": "verte", "vi": "xanh lá (giống cái)" } }
+      ],
+      "practice": [
+        { "fr": "Il est petit, elle est petite.", "vi": "Cậu ấy nhỏ con, cô ấy nhỏ nhắn." },
+        { "fr": "Mon ami est grand et fort.", "vi": "Bạn tôi cao lớn và khoẻ mạnh." },
+        { "fr": "Le chef a un sac noir.", "vi": "Ông bếp trưởng có một cái túi màu đen." },
+        { "fr": "Je vais parler avec le professeur.", "vi": "Tôi sẽ nói chuyện với giáo sư." },
+        { "fr": "Il boit un café sans sucre.", "vi": "Anh ấy uống cà phê không đường." }
+      ]
+    },
+    {
+      "slug": "noi-am",
+      "title": "Nối âm: liaison & enchaînement",
+      "sound": "liaison & enchaînement",
+      "explain": [
+        "Tiếng Việt là ngôn ngữ đơn âm tiết: mỗi chữ tách bạch. Tiếng Pháp thì ngược lại, các từ trong một cụm ý được nối liền thành một chuỗi, như một từ dài. Nếu bạn đọc từng từ rời rạc, câu sẽ nghe rất « robot » và khó hiểu với người Pháp.",
+        "**Enchaînement** (nối âm): phụ âm cuối vốn được đọc sẽ nối sang nguyên âm đầu của từ sau. « il a » đọc /i.la/, « une amie » đọc /y.na.mi/, « avec elle » đọc /a.vɛ.kɛl/.",
+        "**Liaison** (luyến âm): một phụ âm cuối vốn CÂM lại được đọc lên khi từ sau bắt đầu bằng nguyên âm hoặc h câm. -s, -x đọc thành /z/ (les amis /le.za.mi/, deux heures /dø.zœʁ/), -d đọc thành /t/ (un grand homme /œ̃.ɡʁɑ̃.tɔm/), -n được đọc rõ (un ami /œ̃.na.mi/, on a /ɔ̃.na/).",
+        "Liaison bắt buộc giữa mạo từ/tính từ sở hữu và danh từ (mes enfants), giữa đại từ và động từ (vous avez, ils ont), sau « très », « en », « chez ». Liaison bị cấm sau « et » (et / après), trước h « bật hơi » (les héros, les haricots) và sau danh từ số ít."
+      ],
+      "tip": "Luyện bằng cách viết lại câu theo cách nghe: « vous avez » → « vu-za-vê », « les enfants » → « lê-zăng-făng ». Đọc chậm từng âm tiết đã gộp, rồi tăng tốc dần mà không ngắt hơi giữa các từ. Đánh dấu dấu nối (‿) bằng bút chì vào văn bản trước khi đọc to.",
+      "pairs": [
+        { "a": { "fr": "ils ont", "vi": "họ có (liaison /z/)" }, "b": { "fr": "ils sont", "vi": "họ là (âm /s/)" } },
+        { "a": { "fr": "nous avons", "vi": "chúng tôi có" }, "b": { "fr": "nous savons", "vi": "chúng tôi biết" } },
+        { "a": { "fr": "les auteurs", "vi": "các tác giả (có liaison)" }, "b": { "fr": "les hauteurs", "vi": "những vùng cao (h bật hơi, không liaison)" } }
+      ],
+      "practice": [
+        { "fr": "Les enfants ont un ami anglais.", "vi": "Bọn trẻ có một người bạn Anh." },
+        { "fr": "Vous êtes étudiant ?", "vi": "Bạn là sinh viên à?" },
+        { "fr": "Il habite à Paris avec une amie.", "vi": "Anh ấy sống ở Paris với một người bạn gái." },
+        { "fr": "C'est un grand hôtel.", "vi": "Đó là một khách sạn lớn." },
+        { "fr": "Mes amis arrivent en avance.", "vi": "Các bạn tôi đến sớm." },
+        { "fr": "Elle est très intelligente.", "vi": "Cô ấy rất thông minh." }
+      ]
+    }
+  ]
+}

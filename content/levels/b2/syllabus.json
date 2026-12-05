@@ -1,0 +1,50 @@
+{
+  "level": "b2",
+  "title": "B2 · Trung cao cấp",
+  "subtitle": "Sẵn sàng giảng đường",
+  "description": "Đủ trình độ vào đại học Pháp: lập luận chặt chẽ, viết văn bản trang trọng, theo kịp bài giảng và thảo luận chuyên môn.",
+  "canDo": [
+    "Lập luận, phản biện có cấu trúc rõ ràng",
+    "Viết thư trang trọng, bài nghị luận (essai argumenté)",
+    "Hiểu bài giảng, phóng sự, tranh luận dài",
+    "Đạt DELF B2 / TCF B2 cho hồ sơ du học"
+  ],
+  "units": [
+    {
+      "slug": "lap-luan",
+      "title": "Nghệ thuật lập luận",
+      "titleFr": "L'art d'argumenter",
+      "lessons": [
+        { "slug": "lap-luan-tranh-bien", "title": "Từ nối lập luận (connecteurs logiques)" },
+        { "slug": "nhuong-bo-doi-lap", "title": "Nhượng bộ & đối lập (bien que, malgré…)" }
+      ]
+    },
+    {
+      "slug": "van-viet",
+      "title": "Văn viết trang trọng",
+      "titleFr": "L'écrit formel",
+      "lessons": [
+        { "slug": "viet-thu-trang-trong", "title": "Viết thư trang trọng (lettre formelle)" },
+        { "slug": "bai-nghi-luan", "title": "Bài nghị luận DELF B2" }
+      ]
+    },
+    {
+      "slug": "giang-duong",
+      "title": "Trên giảng đường",
+      "titleFr": "À l'université",
+      "lessons": [
+        { "slug": "nghe-bai-giang", "title": "Nghe bài giảng & ghi chép" },
+        { "slug": "thuyet-trinh", "title": "Thuyết trình (exposé)" }
+      ]
+    },
+    {
+      "slug": "xa-hoi",
+      "title": "Vấn đề xã hội",
+      "titleFr": "Débats de société",
+      "lessons": [
+        { "slug": "moi-truong", "title": "Môi trường & phát triển bền vững" },
+        { "slug": "cong-nghe-xa-hoi", "title": "Công nghệ & xã hội" }
+      ]
+    }
+  ]
+}

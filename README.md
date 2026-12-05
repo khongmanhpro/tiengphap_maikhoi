@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Bonjour Bạn — Học tiếng Pháp từ con số 0 đến B2
 
-## Getting Started
+Website học tiếng Pháp **miễn phí** cho người Việt muốn du học Pháp: lộ trình A1 → B2, bài học có audio, 6 dạng bài tập, flashcard FSRS, luyện phát âm có chấm điểm, đề luyện TCF/DELF và cẩm nang du học.
 
-First, run the development server:
+> "Bonjour Bạn" là tên tạm — đổi trong `src/lib/site.ts` và `src/components/layout/Logo.tsx`.
+
+## Chạy thử
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local   # điền khi cần, website vẫn chạy khi để trống
+npm run dev                  # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Lệnh | Việc |
+| --- | --- |
+| `npm run dev` | Chạy môi trường phát triển |
+| `npm run validate` | Kiểm tra toàn bộ nội dung trong `content/` theo schema (tự chạy trước `build`) |
+| `npm run build` | Build production (sinh tĩnh mọi bài học) |
+| `npm run audio -- --dry-run` | Đếm số câu cần tạo audio và số ký tự |
+| `npm run audio` | Tạo mp3 còn thiếu bằng ElevenLabs |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Công nghệ
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Next.js 15 (App Router) · TypeScript · Tailwind CSS 4 · Zod · ts-fsrs · Supabase (tuỳ chọn) · Web Speech API.
 
-## Learn More
+- **Không cần tài khoản:** tiến độ, XP, chuỗi ngày học và thẻ ôn tập lưu trong `localStorage`.
+- **Có Supabase:** người học đăng nhập Google, tiến độ trên máy được gộp với tài khoản (không mất dữ liệu) rồi đồng bộ tự động.
 
-To learn more about Next.js, take a look at the following resources:
+## Nội dung
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Toàn bộ nội dung nằm trong `content/`, viết bằng JSON/Markdown để duyệt qua git diff:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+content/levels/<a1|a2|b1|b2>/syllabus.json   # khung lộ trình; bài chưa có file hiện "Sắp ra mắt"
+content/levels/<level>/lessons/<slug>.json   # bài học (schema: src/lib/content/schema.ts)
+content/placement.json                       # bài kiểm tra đầu vào
+content/pronunciation.json                   # chủ đề luyện phát âm
+content/exams/*.json                         # đề luyện TCF/DELF (tự biên soạn)
+content/guides/*.mdx                         # cẩm nang du học (Markdown + frontmatter)
+content/audio-manifest.json                  # do `npm run audio` sinh ra
+```
 
-## Deploy on Vercel
+**Thêm bài mới:** tạo `content/levels/<level>/lessons/<slug>.json` với `slug` trùng một bài trong `syllabus.json`, chạy `npm run validate`, rồi `npm run audio`. Xem `content/levels/a1/lessons/chao-hoi.json` làm mẫu.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Audio bằng ElevenLabs
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Tạo API key tại elevenlabs.io → điền `ELEVENLABS_API_KEY` vào `.env.local`.
+2. Chọn hai giọng tiếng Pháp (một nữ, một nam) trong Voice Library, copy **Voice ID** vào `ELEVENLABS_VOICE_FEMALE` / `ELEVENLABS_VOICE_MALE`.
+3. `npm run audio -- --dry-run` để xem số ký tự (≈ chi phí), rồi `npm run audio`.
+
+File được lưu ở `public/audio/<mã băm>.mp3`, tên file theo (giọng + câu) nên câu đã có audio không bị tạo lại. Câu chưa có mp3 sẽ tự dùng giọng đọc tiếng Pháp của trình duyệt.
+
+## Bật đăng nhập (Supabase)
+
+1. Tạo project tại supabase.com, chạy SQL trong `supabase/migrations/0001_user_progress.sql` (SQL Editor).
+2. Authentication → Providers → bật **Google** (cần Google OAuth Client ID/Secret).
+3. Authentication → URL Configuration: thêm `https://<domain>/auth/callback` và `http://localhost:3000/auth/callback` vào Redirect URLs.
+4. Điền `NEXT_PUBLIC_SUPABASE_URL` và `NEXT_PUBLIC_SUPABASE_ANON_KEY` vào `.env.local` (và biến môi trường trên Vercel).
+
+## Deploy
+
+Đẩy lên GitHub rồi import vào Vercel, đặt các biến môi trường như `.env.example` (nhớ `NEXT_PUBLIC_SITE_URL` = domain thật).
+
+## Lưu ý
+
+- Chấm phát âm dùng Web Speech API: chạy trên Chrome, Edge, Safari; Firefox chưa hỗ trợ.
+- Cẩm nang du học có thông tin thủ tục có thể thay đổi — cần đối chiếu Campus France Việt Nam / France-Visas trước khi công bố.
+- Đề luyện thi là đề tự biên soạn theo format, không phải đề thi chính thức.

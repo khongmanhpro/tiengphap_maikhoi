@@ -1,0 +1,175 @@
+{
+  "slug": "tim-nha-o",
+  "level": "b1",
+  "unit": "song-o-phap",
+  "title": "Tìm nhà & đi xem phòng",
+  "titleFr": "Chercher un logement",
+  "summary": "Từ vựng thiết yếu để thuê nhà ở Pháp (loyer, charges, caution, garant, bail, état des lieux…) và cách đặt câu hỏi lịch sự khi đi xem phòng, đặc biệt là câu hỏi đảo ngữ.",
+  "minutes": 18,
+  "objectives": [
+    "Hiểu các thuật ngữ trong một tin cho thuê nhà và một hợp đồng thuê",
+    "Đặt câu hỏi ở ba mức độ: lên giọng, est-ce que và đảo ngữ",
+    "Tạo câu hỏi đảo ngữ đúng, kể cả với -t- và với chủ ngữ là danh từ",
+    "Hỏi chủ nhà những thông tin quan trọng khi đi xem phòng"
+  ],
+  "vocab": [
+    { "fr": "loyer", "vi": "tiền thuê nhà", "ipa": "/lwa.je/", "gender": "m", "pos": "n", "example": { "fr": "Le loyer est de 550 euros par mois, charges comprises.", "vi": "Tiền thuê là 550 euro mỗi tháng, đã gồm phí dịch vụ." } },
+    { "fr": "charges", "vi": "phí dịch vụ đi kèm tiền thuê (nước, sưởi chung, rác…), thường dùng số nhiều", "ipa": "/ʃaʁʒ/", "gender": "f", "pos": "n", "example": { "fr": "Les charges comprennent l'eau froide et le chauffage collectif.", "vi": "Phí dịch vụ bao gồm nước lạnh và hệ thống sưởi chung." } },
+    { "fr": "caution", "vi": "tiền đặt cọc (tên chính thức: dépôt de garantie)", "ipa": "/ko.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Le propriétaire demande une caution d'un mois de loyer.", "vi": "Chủ nhà yêu cầu tiền cọc bằng một tháng tiền thuê." } },
+    { "fr": "garant", "vi": "người bảo lãnh (trả tiền thay nếu bạn không trả được)", "ipa": "/ɡa.ʁɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Je n'ai pas de garant en France, alors j'utilise la garantie Visale.", "vi": "Tôi không có người bảo lãnh ở Pháp nên tôi dùng bảo lãnh Visale." } },
+    { "fr": "colocation", "vi": "việc ở ghép, thuê chung nhà", "ipa": "/kɔ.lɔ.ka.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Je cherche une chambre en colocation près de la fac.", "vi": "Tôi tìm một phòng ở ghép gần trường đại học." } },
+    { "fr": "colocataire", "vi": "bạn ở ghép (le/la colocataire)", "ipa": "/kɔ.lɔ.ka.tɛʁ/", "gender": "m", "pos": "n", "example": { "fr": "Mes colocataires sont étudiants en droit.", "vi": "Các bạn ở ghép của tôi là sinh viên luật." } },
+    { "fr": "propriétaire", "vi": "chủ nhà (le/la propriétaire)", "ipa": "/pʁɔ.pʁi.je.tɛʁ/", "gender": "m", "pos": "n", "example": { "fr": "J'ai rendez-vous avec le propriétaire à 18 heures.", "vi": "Tôi có hẹn với chủ nhà lúc 18 giờ." } },
+    { "fr": "bail", "vi": "hợp đồng thuê nhà", "ipa": "/baj/", "gender": "m", "pos": "n", "example": { "fr": "Nous avons signé le bail hier.", "vi": "Chúng tôi đã ký hợp đồng thuê hôm qua." } },
+    { "fr": "état des lieux", "vi": "biên bản hiện trạng nhà (lập khi nhận và khi trả nhà)", "ipa": "/e.ta de ljø/", "gender": "m", "pos": "n", "example": { "fr": "Prenez des photos pendant l'état des lieux d'entrée.", "vi": "Hãy chụp ảnh trong lúc lập biên bản hiện trạng khi vào ở." } },
+    { "fr": "meublé", "vi": "có sẵn nội thất", "ipa": "/mœ.ble/", "pos": "adj", "example": { "fr": "C'est un studio meublé de 20 m².", "vi": "Đây là một căn studio 20 m² có sẵn nội thất." } },
+    { "fr": "agence immobilière", "vi": "công ty môi giới nhà đất", "ipa": "/a.ʒɑ̃s i.mɔ.bi.ljɛʁ/", "gender": "f", "pos": "n", "example": { "fr": "L'agence immobilière demande des frais de dossier.", "vi": "Công ty môi giới thu phí làm hồ sơ." } },
+    { "fr": "dossier de location", "vi": "hồ sơ thuê nhà", "ipa": "/do.sje də lɔ.ka.sjɔ̃/", "gender": "m", "pos": "n", "example": { "fr": "Mon dossier de location contient mon passeport, mon visa et mon attestation de bourse.", "vi": "Hồ sơ thuê nhà của tôi gồm hộ chiếu, visa và giấy xác nhận học bổng." } },
+    { "fr": "aide au logement", "vi": "trợ cấp nhà ở do CAF chi trả (sinh viên hay gọi chung là « les APL »)", "ipa": "/ɛd o lɔʒ.mɑ̃/", "gender": "f", "pos": "n", "example": { "fr": "J'ai fait une demande d'aide au logement auprès de la CAF.", "vi": "Tôi đã nộp đơn xin trợ cấp nhà ở tại CAF." } },
+    { "fr": "assurance habitation", "vi": "bảo hiểm nhà ở (bắt buộc với người thuê)", "ipa": "/a.sy.ʁɑ̃s a.bi.ta.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Il faut une assurance habitation avant la remise des clés.", "vi": "Cần có bảo hiểm nhà ở trước khi nhận chìa khoá." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Ba cách đặt câu hỏi khi đi xem phòng",
+      "body": [
+        "Tiếng Pháp có ba cách đặt câu hỏi, khác nhau về **mức độ trang trọng**:",
+        "1. **Lên giọng** ở cuối câu (thân mật, văn nói): **Le studio est meublé ?**",
+        "2. Thêm **est-ce que** ở đầu câu (trung tính, dùng được trong hầu hết tình huống): **Est-ce que le studio est meublé ?**",
+        "3. **Đảo ngữ**: đảo động từ lên trước đại từ chủ ngữ, nối bằng dấu gạch nối (trang trọng, dùng trong email, thư, khi nói với chủ nhà hoặc agence): **Le studio est-il meublé ?**",
+        "Với từ để hỏi (quand, combien, où, comment…), ta đặt từ để hỏi ở đầu rồi đảo ngữ: **Quand peut-on visiter ?** **Combien coûte le loyer ?**"
+      ],
+      "table": {
+        "headers": ["Thân mật (lên giọng)", "Trung tính (est-ce que)", "Trang trọng (đảo ngữ)"],
+        "rows": [
+          ["Le studio est meublé ?", "Est-ce que le studio est meublé ?", "Le studio est-il meublé ?"],
+          ["Vous demandez un garant ?", "Est-ce que vous demandez un garant ?", "Demandez-vous un garant ?"],
+          ["On peut visiter quand ?", "Quand est-ce qu'on peut visiter ?", "Quand peut-on visiter ?"],
+          ["Il y a une machine à laver ?", "Est-ce qu'il y a une machine à laver ?", "Y a-t-il une machine à laver ?"],
+          ["Les charges sont comprises ?", "Est-ce que les charges sont comprises ?", "Les charges sont-elles comprises ?"]
+        ]
+      },
+      "tip": "Khi gửi email hỏi về một tin cho thuê trên Leboncoin hay qua agence, hãy dùng **est-ce que** hoặc **đảo ngữ**: bạn sẽ tạo ấn tượng nghiêm túc. Và một lời khuyên sống còn: **không bao giờ chuyển tiền cọc trước khi đi xem nhà và ký bail** — đây là chiêu lừa đảo (arnaque) rất phổ biến nhắm vào sinh viên nước ngoài."
+    },
+    {
+      "type": "grammar",
+      "title": "Quy tắc đảo ngữ",
+      "body": [
+        "**Đại từ chủ ngữ**: đảo động từ và đại từ, thêm dấu gạch nối: vous demandez → **demandez-vous ?**; on peut → **peut-on ?**",
+        "**Thêm -t-** khi động từ tận cùng bằng nguyên âm (-e, -a) và chủ ngữ là **il, elle, on**, để dễ đọc: il a → **a-t-il ?**; elle accepte → **accepte-t-elle ?**; il y a → **y a-t-il ?**",
+        "**Chủ ngữ là danh từ**: giữ danh từ ở đầu câu, thêm đại từ **il/elle/ils/elles** tương ứng sau động từ: Le quartier est calme → **Le quartier est-il calme ?**; Les charges sont comprises → **Les charges sont-elles comprises ?**",
+        "**Passé composé**: chỉ đảo trợ động từ: **Avez-vous déjà fait l'état des lieux ?** Với **je**, gần như chỉ dùng vài dạng cố định như **puis-je** (tôi có thể… không?)."
+      ],
+      "examples": [
+        { "fr": "Le propriétaire accepte-t-il les étudiants étrangers ?", "vi": "Chủ nhà có nhận sinh viên nước ngoài không?" },
+        { "fr": "Le quartier est-il bien desservi par les transports ?", "vi": "Khu này có thuận tiện giao thông công cộng không?" },
+        { "fr": "Quand l'appartement sera-t-il disponible ?", "vi": "Khi nào căn hộ sẽ trống?" },
+        { "fr": "Puis-je visiter le logement samedi matin ?", "vi": "Tôi có thể đến xem nhà sáng thứ bảy được không?" },
+        { "fr": "Avez-vous reçu mon dossier de location ?", "vi": "Ông/bà đã nhận được hồ sơ thuê nhà của tôi chưa?" }
+      ],
+      "tip": "Người Việt hay quên **-t-** và viết « Y a-il ? » ✗. Hãy đọc to: nếu hai nguyên âm đứng sát nhau (a-il, accepte-elle) nghe vấp, đó là lúc cần **-t-**: y a-t-il ✓, accepte-t-elle ✓."
+    },
+    {
+      "type": "dialogue",
+      "title": "Đi xem một căn studio",
+      "context": "Huy sắp vào năm nhất thạc sĩ ở Toulouse. Cậu đến xem một căn studio của bà Durand, đã thấy tin đăng trên mạng.",
+      "lines": [
+        { "speaker": "Mme Durand", "fr": "Bonjour, vous êtes Huy ? Entrez, je vous en prie. Voici le studio.", "vi": "Chào cậu, cậu là Huy phải không? Mời vào. Đây là căn studio." },
+        { "speaker": "Huy", "fr": "Bonjour, madame. Il est très lumineux ! Quelle est sa surface ?", "vi": "Cháu chào bà. Phòng sáng quá! Diện tích bao nhiêu ạ?" },
+        { "speaker": "Mme Durand", "fr": "Il fait 22 m². Il est entièrement meublé, avec une kitchenette et une salle d'eau.", "vi": "Rộng 22 m². Có đầy đủ nội thất, có bếp nhỏ và phòng tắm." },
+        { "speaker": "Huy", "fr": "Le loyer est-il de 520 euros charges comprises ?", "vi": "Tiền thuê là 520 euro đã gồm phí dịch vụ phải không ạ?" },
+        { "speaker": "Mme Durand", "fr": "Oui : 470 euros de loyer et 50 euros de charges. Elles comprennent l'eau et le chauffage.", "vi": "Đúng vậy: 470 euro tiền thuê và 50 euro phí dịch vụ. Phí này gồm nước và sưởi." },
+        { "speaker": "Huy", "fr": "Demandez-vous un garant ? Je suis étudiant étranger et je n'ai pas de famille en France.", "vi": "Bà có yêu cầu người bảo lãnh không ạ? Cháu là sinh viên nước ngoài và không có người thân ở Pháp." },
+        { "speaker": "Mme Durand", "fr": "J'accepte la garantie Visale, c'est gratuit pour les étudiants. Je demande aussi une caution d'un mois de loyer.", "vi": "Tôi chấp nhận bảo lãnh Visale, cái này miễn phí cho sinh viên. Tôi cũng lấy tiền cọc một tháng tiền thuê." },
+        { "speaker": "Huy", "fr": "Très bien. Quand le studio sera-t-il disponible ?", "vi": "Vâng ạ. Khi nào căn studio sẽ trống ạ?" },
+        { "speaker": "Mme Durand", "fr": "Le 1er septembre. Nous ferons l'état des lieux ce jour-là, à la remise des clés.", "vi": "Ngày 1 tháng 9. Hôm đó chúng ta sẽ lập biên bản hiện trạng khi giao chìa khoá." },
+        { "speaker": "Huy", "fr": "Parfait. Puis-je vous envoyer mon dossier de location par e-mail ce soir ?", "vi": "Tuyệt quá. Tối nay cháu gửi hồ sơ thuê nhà cho bà qua email được không ạ?" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Trong tin cho thuê, « 600 € charges comprises » nghĩa là:",
+      "options": ["Tổng 600 € đã bao gồm phí dịch vụ.", "Phải trả thêm phí dịch vụ ngoài 600 €.", "600 € là tiền đặt cọc.", "Nhà không có phí dịch vụ."],
+      "answer": 0,
+      "explain": "« Charges comprises » (CC) = đã gồm phí dịch vụ. Ngược lại là « hors charges » (HC)."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "loyer", "vi": "tiền thuê nhà" },
+        { "fr": "caution", "vi": "tiền đặt cọc" },
+        { "fr": "garant", "vi": "người bảo lãnh" },
+        { "fr": "bail", "vi": "hợp đồng thuê nhà" },
+        { "fr": "état des lieux", "vi": "biên bản hiện trạng nhà" },
+        { "fr": "colocation", "vi": "việc ở ghép" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu hỏi đảo ngữ ĐÚNG:",
+      "options": ["Y a-il un ascenseur ?", "Il y a-t-il un ascenseur ?", "Y a-t-il un ascenseur ?", "Y il a un ascenseur ?"],
+      "answer": 2,
+      "explain": "« Il y a » đảo thành « y a-t-il » — cần thêm -t- giữa hai nguyên âm."
+    },
+    {
+      "type": "fill",
+      "sentence": "Le propriétaire accepte-___-il les étudiants étrangers ?",
+      "answers": ["t"],
+      "vi": "Chủ nhà có nhận sinh viên nước ngoài không?",
+      "hint": "Chữ cái chen vào giữa hai nguyên âm",
+      "explain": "« accepte » tận cùng bằng nguyên âm và chủ ngữ là « il » nên cần -t-: accepte-t-il."
+    },
+    {
+      "type": "fill",
+      "sentence": "___-vous un garant ?",
+      "answers": ["Demandez", "demandez"],
+      "vi": "Ông/bà có yêu cầu người bảo lãnh không?",
+      "hint": "Động từ « demander », ngôi vous, đảo ngữ",
+      "explain": "Vous demandez → Demandez-vous ?"
+    },
+    {
+      "type": "dictation",
+      "fr": "Le studio est-il meublé ?",
+      "vi": "Căn studio có sẵn nội thất không?"
+    },
+    {
+      "type": "reorder",
+      "fr": "Quand le studio sera-t-il disponible ?",
+      "vi": "Khi nào căn studio sẽ trống?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chuyển « Est-ce que vous acceptez la garantie Visale ? » sang đảo ngữ:",
+      "options": ["Vous acceptez-vous la garantie Visale ?", "Accepte-vous la garantie Visale ?", "Acceptez-t-vous la garantie Visale ?", "Acceptez-vous la garantie Visale ?"],
+      "answer": 3,
+      "explain": "Đảo động từ đã chia (acceptez) và đại từ (vous). Chỉ thêm -t- với il/elle/on."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Một người trên mạng yêu cầu bạn chuyển tiền cọc trước khi đi xem phòng « vì có nhiều người muốn thuê ». Bạn nên:",
+      "options": ["Chuyển ngay để giữ phòng.", "Từ chối: không trả tiền khi chưa xem nhà và chưa ký bail.", "Gửi ảnh hộ chiếu để chứng minh thiện chí.", "Đề nghị gửi tiền mặt qua bưu điện."],
+      "answer": 1,
+      "explain": "Đây là dấu hiệu lừa đảo (arnaque) điển hình. Chỉ trả tiền sau khi đã xem nhà, gặp chủ nhà hoặc agence và ký bail."
+    },
+    {
+      "type": "fill",
+      "sentence": "Nous ferons l'état des ___ le jour de la remise des clés.",
+      "answers": ["lieux"],
+      "vi": "Chúng ta sẽ lập biên bản hiện trạng vào ngày giao chìa khoá.",
+      "hint": "Số nhiều của « lieu »",
+      "explain": "Thuật ngữ cố định: l'état des lieux."
+    },
+    {
+      "type": "reorder",
+      "fr": "Les charges sont-elles comprises dans le loyer ?",
+      "vi": "Phí dịch vụ có được tính trong tiền thuê không?"
+    },
+    {
+      "type": "speak",
+      "fr": "Bonjour, je vous appelle pour l'annonce. Le studio est-il encore disponible ?",
+      "vi": "Xin chào, tôi gọi về tin cho thuê. Căn studio còn trống không ạ?"
+    }
+  ]
+}

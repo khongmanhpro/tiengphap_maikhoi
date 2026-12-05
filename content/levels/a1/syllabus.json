@@ -1,0 +1,61 @@
+{
+  "level": "a1",
+  "title": "A1 · Khởi đầu",
+  "subtitle": "Từ con số 0 đến những câu đầu tiên",
+  "description": "Làm quen âm thanh tiếng Pháp, chào hỏi, giới thiệu bản thân và xử lý những tình huống đơn giản nhất hằng ngày.",
+  "canDo": [
+    "Đọc đúng bảng chữ cái và các âm cơ bản",
+    "Chào hỏi, giới thiệu tên, tuổi, quốc tịch, nghề nghiệp",
+    "Đếm số, nói giờ, hỏi giá",
+    "Gọi món ở quán cà phê, hỏi đường đơn giản"
+  ],
+  "units": [
+    {
+      "slug": "am-thanh",
+      "title": "Âm thanh tiếng Pháp",
+      "titleFr": "Les sons du français",
+      "lessons": [
+        { "slug": "bang-chu-cai-phat-am", "title": "Bảng chữ cái & quy tắc phát âm" },
+        { "slug": "am-mui-va-noi-am", "title": "Âm mũi và nối âm (liaison)" }
+      ]
+    },
+    {
+      "slug": "lam-quen",
+      "title": "Làm quen",
+      "titleFr": "Faire connaissance",
+      "lessons": [
+        { "slug": "chao-hoi", "title": "Chào hỏi & tạm biệt" },
+        { "slug": "gioi-thieu-ban-than", "title": "Giới thiệu bản thân" },
+        { "slug": "quoc-tich-nghe-nghiep", "title": "Quốc tịch & nghề nghiệp" }
+      ]
+    },
+    {
+      "slug": "con-so",
+      "title": "Con số & thời gian",
+      "titleFr": "Les nombres et le temps",
+      "lessons": [
+        { "slug": "so-dem", "title": "Số đếm 0–100" },
+        { "slug": "gio-va-ngay", "title": "Giờ giấc, ngày, tháng" }
+      ]
+    },
+    {
+      "slug": "gia-dinh-ban-be",
+      "title": "Gia đình & bạn bè",
+      "titleFr": "La famille et les amis",
+      "lessons": [
+        { "slug": "gia-dinh", "title": "Gia đình tôi" },
+        { "slug": "mieu-ta-nguoi", "title": "Miêu tả ngoại hình & tính cách" }
+      ]
+    },
+    {
+      "slug": "doi-song",
+      "title": "Cuộc sống hằng ngày",
+      "titleFr": "La vie quotidienne",
+      "lessons": [
+        { "slug": "o-quan-ca-phe", "title": "Ở quán cà phê" },
+        { "slug": "di-cho-mua-sam", "title": "Đi chợ & mua sắm" },
+        { "slug": "hoi-duong", "title": "Hỏi đường trong thành phố" }
+      ]
+    }
+  ]
+}

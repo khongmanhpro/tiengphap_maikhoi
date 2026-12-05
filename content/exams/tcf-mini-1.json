@@ -1,0 +1,254 @@
+{
+  "slug": "tcf-mini-1",
+  "exam": "tcf",
+  "title": "Đề luyện TCF mini số 1",
+  "level": "A2–B2",
+  "description": "Đề rút gọn mô phỏng phần trắc nghiệm của TCF: 6 bài nghe và 5 bài đọc, độ khó tăng dần từ A2 lên B2. Làm trong khoảng 25 phút để làm quen nhịp độ thi thật, kèm đề viết và nói để tự luyện.",
+  "minutes": 25,
+  "parts": [
+    {
+      "title": "Compréhension orale",
+      "kind": "listening",
+      "instructions": "Bạn sẽ nghe 6 đoạn ghi âm (thông báo, tin nhắn thoại, hội thoại, tin radio), độ khó tăng dần. Mỗi đoạn chỉ nghe một lần như trong phòng thi thật — hãy đọc câu hỏi trước khi bấm nghe. Chọn đáp án đúng duy nhất. Transcript sẽ hiện sau khi bạn nộp bài.",
+      "items": [
+        {
+          "stimulus": "Mesdames et messieurs, votre attention, s'il vous plaît. Le train TER numéro 86412 à destination de Rouen partira voie 3 avec un retard d'environ vingt minutes. Nous vous prions de nous excuser pour la gêne occasionnée.",
+          "questions": [
+            {
+              "prompt": "Quel est le problème annoncé ?",
+              "options": ["Le train est annulé.", "Le train change de voie.", "Le train a du retard.", "Le train est complet."],
+              "answer": 2,
+              "explain": "« partira… avec un retard d'environ vingt minutes » = tàu sẽ khởi hành trễ khoảng 20 phút. Không có thông tin tàu bị huỷ (annulé) hay đổi đường ray."
+            },
+            {
+              "prompt": "De quelle voie part le train ?",
+              "options": ["Voie 3", "Voie 8", "Voie 13", "Voie 20"],
+              "answer": 0,
+              "explain": "« partira voie 3 » — tàu chạy từ đường ray số 3. Đừng nhầm với « vingt minutes » (20 phút)."
+            }
+          ]
+        },
+        {
+          "stimulus": "Bonjour, c'est Claire, de l'agence Immo Sud. Je vous appelle au sujet de l'appartement de la rue Victor-Hugo. Le propriétaire est d'accord pour une visite jeudi à dix-huit heures. Merci de me rappeler pour confirmer. Bonne journée !",
+          "questions": [
+            {
+              "prompt": "Pourquoi Claire appelle-t-elle ?",
+              "options": ["Pour annuler un rendez-vous.", "Pour proposer une visite d'appartement.", "Pour demander un paiement.", "Pour vendre une voiture."],
+              "answer": 1,
+              "explain": "Claire làm ở công ty bất động sản (agence) và báo chủ nhà đồng ý cho đi xem căn hộ (une visite) vào thứ Năm lúc 18 giờ."
+            },
+            {
+              "prompt": "Qu'est-ce que la personne doit faire ?",
+              "options": ["Envoyer un e-mail à l'agence.", "Aller à l'agence jeudi matin.", "Rappeler Claire pour confirmer.", "Signer le contrat de location."],
+              "answer": 2,
+              "explain": "« Merci de me rappeler pour confirmer » = vui lòng gọi lại cho tôi để xác nhận. « Rappeler » nghĩa là gọi điện lại."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Excusez-moi, je voudrais m'inscrire à la bibliothèque.\n— Bien sûr. Vous êtes étudiant à l'université ?\n— Oui, en première année de master.\n— Alors l'inscription est gratuite. Il me faut simplement votre carte d'étudiant et une photo.\n— Ah, je n'ai pas de photo sur moi…\n— Ce n'est pas grave, on peut la prendre ici, avec la webcam.",
+          "questions": [
+            {
+              "prompt": "Combien coûte l'inscription pour cet étudiant ?",
+              "options": ["Dix euros.", "Elle dépend du niveau d'études.", "Vingt euros par an.", "Elle est gratuite."],
+              "answer": 3,
+              "explain": "« Alors l'inscription est gratuite » — vì là sinh viên của trường nên đăng ký miễn phí."
+            },
+            {
+              "prompt": "Comment le problème de la photo est-il résolu ?",
+              "options": ["L'étudiant reviendra demain avec une photo.", "On prend la photo sur place.", "La photo n'est pas nécessaire.", "L'étudiant envoie une photo par e-mail."],
+              "answer": 1,
+              "explain": "« on peut la prendre ici, avec la webcam » — chụp ảnh ngay tại chỗ bằng webcam. « Sur place » = tại chỗ."
+            }
+          ]
+        },
+        {
+          "stimulus": "Bonne nouvelle pour les cyclistes : à partir du 1er mars, la métropole ouvrira douze nouvelles stations de vélos en libre-service, principalement près des universités et des gares. Les étudiants bénéficieront d'un abonnement à moitié prix sur simple présentation de leur carte.",
+          "questions": [
+            {
+              "prompt": "Quelle est l'information principale ?",
+              "options": ["La ville ferme des stations de vélos.", "Les transports en commun deviennent gratuits.", "Les universités interdisent les vélos.", "De nouvelles stations de vélos vont ouvrir."],
+              "answer": 3,
+              "explain": "« la métropole ouvrira douze nouvelles stations de vélos » — thành phố sẽ mở 12 trạm xe đạp công cộng mới."
+            },
+            {
+              "prompt": "Quel avantage est prévu pour les étudiants ?",
+              "options": ["Un abonnement gratuit.", "Un vélo offert.", "Une réduction de 50 %.", "Un parking réservé."],
+              "answer": 2,
+              "explain": "« un abonnement à moitié prix » = vé tháng giảm một nửa giá, tức giảm 50 %. Không phải miễn phí (gratuit)."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Vous vivez depuis un an chez une dame de quatre-vingts ans. Comment ça se passe ?\n— Très bien ! Je paie un loyer très modeste et, en échange, je fais quelques courses et je passe deux soirées par semaine avec elle. Au début, j'avais peur de perdre ma liberté, mais finalement, on se respecte beaucoup. Elle m'a même appris à cuisiner !",
+          "questions": [
+            {
+              "prompt": "Qu'est-ce que l'étudiant donne en échange d'un loyer modeste ?",
+              "options": ["Des cours de cuisine.", "Tout son salaire.", "De l'aide et de la compagnie.", "Des travaux de rénovation."],
+              "answer": 2,
+              "explain": "Anh ấy đi chợ giúp (faire quelques courses) và dành hai buổi tối mỗi tuần với bà cụ — tức là giúp đỡ và bầu bạn. Chính bà cụ mới là người dạy nấu ăn."
+            },
+            {
+              "prompt": "Quelle était son inquiétude au départ ?",
+              "options": ["Ne pas bien manger.", "Perdre son indépendance.", "Payer trop cher.", "Ne pas se faire d'amis."],
+              "answer": 1,
+              "explain": "« j'avais peur de perdre ma liberté » — sợ mất tự do, tức mất sự độc lập. Đề thi TCF thường diễn đạt lại bằng từ đồng nghĩa (liberté → indépendance)."
+            }
+          ]
+        },
+        {
+          "stimulus": "Depuis quelques années, les universités multiplient les cours en ligne. Si cette formule séduit par sa souplesse, elle n'est pas sans risque : selon plusieurs enseignants, les étudiants les plus fragiles, ceux qui manquent d'autonomie ou de bonnes conditions de travail à la maison, décrochent plus facilement. Les spécialistes ne plaident donc pas pour un retour en arrière, mais pour un modèle hybride, dans lequel le présentiel resterait le cœur de la formation.",
+          "questions": [
+            {
+              "prompt": "Selon le document, qui est le plus touché par les risques des cours en ligne ?",
+              "options": ["Les étudiants qui ont un emploi.", "Les enseignants les plus âgés.", "Les étudiants peu autonomes.", "Les étudiants étrangers."],
+              "answer": 2,
+              "explain": "« ceux qui manquent d'autonomie ou de bonnes conditions de travail » — những sinh viên thiếu tự chủ hoặc thiếu điều kiện học ở nhà dễ bỏ học (décrocher)."
+            },
+            {
+              "prompt": "Que proposent les spécialistes ?",
+              "options": [
+                "Généraliser l'enseignement à distance.",
+                "Supprimer tous les cours en ligne.",
+                "Réduire le nombre d'étudiants par cours.",
+                "Combiner cours en ligne et cours en présentiel, en privilégiant le présentiel."
+              ],
+              "answer": 3,
+              "explain": "« pas… un retour en arrière, mais un modèle hybride » — không quay lại như cũ mà kết hợp, trong đó học trực tiếp (présentiel) vẫn là phần chính. Cấu trúc « ne… pas X, mais Y » rất hay gặp ở câu hỏi B2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compréhension écrite",
+      "kind": "reading",
+      "instructions": "Đọc 5 văn bản (biển báo, email, tin rao, bài báo), độ khó tăng dần. Mỗi câu hỏi chỉ có một đáp án đúng. Mẹo: đọc câu hỏi trước, rồi quét văn bản tìm thông tin; ở các bài khó, đáp án đúng thường được diễn đạt bằng từ khác với văn bản.",
+      "items": [
+        {
+          "stimulus": "PISCINE MUNICIPALE\nBonnet de bain obligatoire.\nShort de bain interdit.\nFermée le lundi.",
+          "questions": [
+            {
+              "prompt": "Qu'est-ce qu'on doit porter dans cette piscine ?",
+              "options": ["Un short de bain.", "Un bonnet de bain.", "Des lunettes de natation.", "Un tee-shirt."],
+              "answer": 1,
+              "explain": "« Bonnet de bain obligatoire » = bắt buộc đội mũ bơi. Quần short bơi thì bị cấm (interdit) — quy định quen thuộc ở hồ bơi công cộng Pháp."
+            },
+            {
+              "prompt": "Quel jour la piscine est-elle fermée ?",
+              "options": ["Le lundi.", "Le dimanche.", "Le samedi.", "Le mercredi."],
+              "answer": 0,
+              "explain": "« Fermée le lundi » = đóng cửa vào thứ Hai."
+            }
+          ]
+        },
+        {
+          "stimulus": "Objet : Changement de salle\n\nBonjour à tous,\n\nLe cours de littérature comparée du mardi 14 octobre n'aura pas lieu en salle B204, mais dans l'amphithéâtre C, en raison de travaux. L'horaire reste inchangé (10 h – 12 h). Pensez à apporter le texte étudié la semaine dernière.\n\nCordialement,\nM. Durand",
+          "questions": [
+            {
+              "prompt": "Qu'est-ce qui change ?",
+              "options": ["L'heure du cours.", "Le professeur.", "Le lieu du cours.", "Le texte étudié."],
+              "answer": 2,
+              "explain": "Lớp chuyển từ phòng B204 sang giảng đường C. « L'horaire reste inchangé » = giờ học giữ nguyên."
+            },
+            {
+              "prompt": "Pour quelle raison ?",
+              "options": ["Le professeur est malade.", "Il y a des travaux.", "Il y a trop d'étudiants.", "La salle est réservée pour un examen."],
+              "answer": 1,
+              "explain": "« en raison de travaux » = do đang sửa chữa/thi công."
+            }
+          ]
+        },
+        {
+          "stimulus": "CHERCHE COLOCATAIRE\nAppartement de 80 m² à 10 minutes à pied du campus. Chambre meublée de 14 m², cuisine et salle de bains partagées.\nLoyer : 420 € charges comprises.\nNon-fumeur de préférence.\nDisponible à partir du 1er septembre.\nContact : Léa, par e-mail uniquement.",
+          "questions": [
+            {
+              "prompt": "Que comprend le loyer ?",
+              "options": ["Seulement la chambre, sans les charges.", "La chambre et les repas.", "Une place de parking.", "La chambre et les charges."],
+              "answer": 3,
+              "explain": "« 420 € charges comprises » = 420 € đã bao gồm phí dịch vụ (nước, sưởi, rác…). Cụm « charges comprises » (CC) rất hay gặp trong tin thuê nhà."
+            },
+            {
+              "prompt": "Comment faut-il contacter Léa ?",
+              "options": ["Par téléphone.", "Par e-mail.", "En passant à l'appartement.", "Par le secrétariat de l'université."],
+              "answer": 1,
+              "explain": "« par e-mail uniquement » = chỉ liên hệ qua email."
+            }
+          ]
+        },
+        {
+          "stimulus": "Ouvrir les bibliothèques universitaires le soir et le dimanche : c'est le pari de plusieurs universités cette année. Objectif : offrir aux étudiants un lieu calme pour réviser, notamment à ceux qui vivent dans de petits logements ou qui travaillent la journée. Premier bilan positif : la fréquentation du dimanche a dépassé les prévisions. Reste une question : le financement des heures supplémentaires du personnel, assurées pour le moment par des étudiants recrutés à temps partiel.",
+          "questions": [
+            {
+              "prompt": "Quel est l'objectif de cette mesure ?",
+              "options": ["Proposer un espace de travail calme aux étudiants.", "Organiser des événements culturels le week-end.", "Réduire le coût de fonctionnement des bibliothèques.", "Remplacer les cours du dimanche."],
+              "answer": 0,
+              "explain": "« offrir aux étudiants un lieu calme pour réviser » — tạo nơi yên tĩnh để ôn bài, đặc biệt cho người ở nhà chật hoặc đi làm ban ngày."
+            },
+            {
+              "prompt": "Quel problème reste à régler ?",
+              "options": ["Le manque d'étudiants le dimanche.", "Le bruit dans les bibliothèques.", "Le financement du personnel supplémentaire.", "Le manque de livres récents."],
+              "answer": 2,
+              "explain": "« Reste une question : le financement des heures supplémentaires du personnel » — vấn đề còn lại là tiền trả cho giờ làm thêm của nhân viên. Lượng người đến ngày Chủ nhật thì lại vượt dự kiến."
+            }
+          ]
+        },
+        {
+          "stimulus": "On présente souvent le numérique comme une solution « immatérielle », donc écologique : moins de papier, moins de déplacements. Cette image est pourtant trompeuse. La fabrication de nos appareils exige des métaux rares dont l'extraction pollue, et les centres de données consomment d'énormes quantités d'électricité. Faut-il pour autant renoncer aux outils numériques ? Certainement pas. Mais il serait temps d'adopter une forme de sobriété : garder son téléphone plus longtemps, limiter le streaming en haute définition, faire le tri dans ses données stockées en ligne. Autant de gestes simples qui, multipliés par des millions d'utilisateurs, pèseraient réellement.",
+          "questions": [
+            {
+              "prompt": "Selon l'auteur, l'idée que le numérique est écologique est…",
+              "options": ["justifiée.", "récente.", "trompeuse.", "scientifiquement prouvée."],
+              "answer": 2,
+              "explain": "« Cette image est pourtant trompeuse » — hình ảnh đó gây hiểu lầm. Tác giả dẫn chứng kim loại hiếm và điện năng của trung tâm dữ liệu."
+            },
+            {
+              "prompt": "Quelle est la position de l'auteur ?",
+              "options": ["Il faut abandonner les outils numériques.", "Il faut utiliser le numérique de façon plus modérée.", "Les gestes individuels sont inutiles.", "Seules les entreprises doivent agir."],
+              "answer": 1,
+              "explain": "« Faut-il pour autant renoncer… ? Certainement pas. Mais… sobriété » — không từ bỏ, mà dùng tiết chế hơn. Câu cuối khẳng định hành động cá nhân có tác động thật (pèseraient réellement)."
+            },
+            {
+              "prompt": "Dans ce texte, le mot « sobriété » signifie…",
+              "options": ["tristesse.", "absence d'alcool.", "efficacité.", "modération."],
+              "answer": 3,
+              "explain": "« Sobriété » vốn có nghĩa « không say rượu », nhưng ở đây (sobriété numérique) là sự tiết chế, dùng vừa đủ. Câu hỏi nghĩa của từ theo ngữ cảnh là dạng đặc trưng của trình độ B2."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "productionPrompts": [
+    {
+      "kind": "writing",
+      "prompt": "Tâche 1 (A2–B1) — Vous venez d'arriver dans une nouvelle ville en France pour vos études. Écrivez un message à un ami français pour lui décrire votre logement et votre quartier, et pour l'inviter à venir vous voir. (60 à 120 mots)",
+      "tips": [
+        "Bắt đầu bằng lời chào thân mật (Salut Thomas !, Coucou !) và kết bằng « À bientôt ! », « Bises » — đây là thư cho bạn bè nên dùng « tu ».",
+        "Đủ 3 ý đề yêu cầu: mô tả nhà ở, mô tả khu phố, lời mời (Tu veux venir le week-end prochain ?). Thiếu một ý sẽ bị trừ điểm nặng.",
+        "Dùng passé composé cho việc vừa xảy ra (Je suis arrivé lundi) và présent để mô tả (Mon studio est petit mais lumineux).",
+        "Đếm số từ: dưới 60 hoặc quá 120 từ đều bị trừ điểm."
+      ]
+    },
+    {
+      "kind": "writing",
+      "prompt": "Sujet argumentatif (B1–B2) — Sur un forum d'étudiants, on débat de la question suivante : « Faut-il rendre obligatoire un stage en entreprise pendant les études universitaires ? » Donnez votre opinion de façon argumentée, avec des exemples. (120 à 180 mots)",
+      "tips": [
+        "Bố cục 3 phần: mở bài nêu vấn đề và quan điểm, thân bài 2–3 lập luận có ví dụ, kết luận ngắn.",
+        "Dùng từ nối để bài mạch lạc: d'abord, ensuite, de plus, en revanche, cependant, en conclusion.",
+        "Nên nhắc đến quan điểm trái chiều rồi phản bác (Certes…, mais…) — đây là dấu hiệu rõ của trình độ B2.",
+        "Thể hiện ngữ pháp B2: subjonctif sau « il faut que », « bien que »; conditionnel để đưa đề xuất (il serait utile de…)."
+      ]
+    },
+    {
+      "kind": "speaking",
+      "prompt": "Tâche 2 (interaction) — Vous cherchez une chambre en colocation. Vous appelez la personne qui a publié l'annonce. Posez-lui des questions pour obtenir le plus d'informations possible : loyer, charges, transports, équipements, règles de la colocation… (environ 5 minutes)",
+      "tips": [
+        "Chuẩn bị sẵn nhiều dạng câu hỏi: Est-ce que… ?, Combien coûte… ?, Est-ce qu'il y a… ?, Comment est-ce qu'on va… ?, Qu'est-ce qui est compris dans… ?",
+        "Dùng « vous » lịch sự và mở đầu tự nhiên: « Bonjour, je vous appelle au sujet de l'annonce pour la chambre. »",
+        "Phản hồi câu trả lời của giám khảo (Ah, d'accord ! C'est pratique.) rồi mới hỏi tiếp — đây là hội thoại, không phải danh sách câu hỏi.",
+        "Nếu không hiểu, đừng im lặng: « Pardon, vous pouvez répéter, s'il vous plaît ? »"
+      ]
+    }
+  ]
+}

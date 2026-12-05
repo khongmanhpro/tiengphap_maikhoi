@@ -1,0 +1,182 @@
+{
+  "slug": "gia-dinh",
+  "level": "a1",
+  "unit": "gia-dinh-ban-be",
+  "title": "Gia đình tôi",
+  "titleFr": "Ma famille",
+  "summary": "Gọi tên các thành viên trong gia đình, dùng tính từ sở hữu mon/ma/mes, ton/ta/tes, son/sa/ses và nói về anh chị em của mình.",
+  "minutes": 14,
+  "objectives": [
+    "Gọi tên các thành viên trong gia đình và nhớ giống của từng từ",
+    "Dùng đúng tính từ sở hữu mon/ma/mes, ton/ta/tes, son/sa/ses",
+    "Hỏi và trả lời « Bạn có anh chị em không? »"
+  ],
+  "vocab": [
+    { "fr": "la famille", "vi": "gia đình", "ipa": "/fa.mij/", "gender": "f", "pos": "n", "example": { "fr": "Ma famille habite à Hô Chi Minh-Ville.", "vi": "Gia đình tôi sống ở Thành phố Hồ Chí Minh." } },
+    { "fr": "le père", "vi": "bố, cha", "ipa": "/pɛʁ/", "gender": "m", "pos": "n", "example": { "fr": "Mon père s'appelle Hùng.", "vi": "Bố tôi tên là Hùng." } },
+    { "fr": "la mère", "vi": "mẹ", "ipa": "/mɛʁ/", "gender": "f", "pos": "n", "example": { "fr": "Ma mère a cinquante ans.", "vi": "Mẹ tôi 50 tuổi." } },
+    { "fr": "les parents", "vi": "bố mẹ", "ipa": "/pa.ʁɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Mes parents habitent au Vietnam.", "vi": "Bố mẹ tôi sống ở Việt Nam." } },
+    { "fr": "le frère", "vi": "anh trai, em trai", "ipa": "/fʁɛʁ/", "gender": "m", "pos": "n", "example": { "fr": "J'ai un petit frère.", "vi": "Tôi có một em trai." } },
+    { "fr": "la sœur", "vi": "chị gái, em gái", "ipa": "/sœʁ/", "gender": "f", "pos": "n", "example": { "fr": "Ma grande sœur s'appelle Lan.", "vi": "Chị gái tôi tên là Lan." } },
+    { "fr": "le grand-père", "vi": "ông", "ipa": "/ɡʁɑ̃.pɛʁ/", "gender": "m", "pos": "n", "example": { "fr": "Mon grand-père a quatre-vingts ans.", "vi": "Ông tôi 80 tuổi." } },
+    { "fr": "la grand-mère", "vi": "bà", "ipa": "/ɡʁɑ̃.mɛʁ/", "gender": "f", "pos": "n" },
+    { "fr": "le fils", "vi": "con trai", "ipa": "/fis/", "gender": "m", "pos": "n", "example": { "fr": "Mon oncle a un fils.", "vi": "Chú tôi có một con trai." } },
+    { "fr": "la fille", "vi": "con gái; cô gái", "ipa": "/fij/", "gender": "f", "pos": "n", "example": { "fr": "Ma tante a deux filles.", "vi": "Dì tôi có hai con gái." } },
+    { "fr": "l'oncle", "vi": "bác, chú, cậu, dượng", "ipa": "/ɔ̃kl/", "gender": "m", "pos": "n", "example": { "fr": "Mon oncle habite à Paris.", "vi": "Chú tôi sống ở Paris." } },
+    { "fr": "la tante", "vi": "cô, dì, bác gái, thím, mợ", "ipa": "/tɑ̃t/", "gender": "f", "pos": "n" },
+    { "fr": "le mari", "vi": "chồng", "ipa": "/ma.ʁi/", "gender": "m", "pos": "n", "example": { "fr": "Son mari est français.", "vi": "Chồng cô ấy là người Pháp." } },
+    { "fr": "la femme", "vi": "vợ; người phụ nữ", "ipa": "/fam/", "gender": "f", "pos": "n", "example": { "fr": "Ta femme est vietnamienne ?", "vi": "Vợ cậu là người Việt à?" } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Tính từ sở hữu: mon, ma, mes…",
+      "body": [
+        "Tiếng Việt nói « bố **của tôi** », « mẹ **của tôi** » — chữ « của tôi » không bao giờ đổi. Tiếng Pháp đặt tính từ sở hữu **trước** danh từ, và nó đổi theo **giống và số của người/vật được sở hữu**: **mon** père, **ma** mère, **mes** parents.",
+        "Quan trọng: tính từ sở hữu **không** cho biết người sở hữu là nam hay nữ. **sa mère** có thể là « mẹ của anh ấy » hoặc « mẹ của cô ấy »; **son père** có thể là « bố của anh ấy » hoặc « bố của cô ấy ». Chọn son hay sa chỉ dựa vào giống của père/mère.",
+        "Trước danh từ giống cái bắt đầu bằng **nguyên âm hoặc h câm**, dùng mon/ton/son thay cho ma/ta/sa để dễ đọc: **mon amie**, **ton école**, **son université**."
+      ],
+      "table": {
+        "headers": ["Của ai", "Giống đực (m)", "Giống cái (f)", "Số nhiều"],
+        "rows": [
+          ["je (của tôi)", "mon père", "ma mère", "mes parents"],
+          ["tu (của bạn)", "ton frère", "ta sœur", "tes frères"],
+          ["il / elle (của anh ấy / cô ấy)", "son oncle", "sa tante", "ses cousins"]
+        ]
+      },
+      "examples": [
+        { "fr": "Mon père s'appelle Hùng et ma mère s'appelle Hoa.", "vi": "Bố tôi tên là Hùng và mẹ tôi tên là Hoa." },
+        { "fr": "Marie adore son père. Paul adore sa mère.", "vi": "Marie rất yêu bố cô ấy. Paul rất yêu mẹ anh ấy." },
+        { "fr": "Mon amie Claire est française.", "vi": "Bạn (gái) tôi Claire là người Pháp." }
+      ],
+      "tip": "Vì giống của danh từ quyết định mon hay ma, hãy luôn học từ kèm mạo từ: đừng học « famille » mà học « **la** famille » → « **ma** famille ». Người Việt hay nói « mon famille » chỉ vì không nhớ famille là giống cái."
+    },
+    {
+      "type": "grammar",
+      "title": "Anh chị em: avoir des frères et sœurs",
+      "body": [
+        "Tiếng Việt phân biệt anh/em theo tuổi, tiếng Pháp thì không: **frère** = anh trai hoặc em trai, **sœur** = chị gái hoặc em gái. Muốn nói rõ hơn: **grand frère** (anh trai), **petit frère** (em trai), **grande sœur** (chị gái), **petite sœur** (em gái).",
+        "Hỏi: **Tu as des frères et sœurs ?** (Bạn có anh chị em không?). Trả lời: **Oui, j'ai un frère et deux sœurs.**",
+        "Nếu không có: **Non, je n'ai pas de frères et sœurs. Je suis fils unique** (nam) / **fille unique** (nữ). Sau phủ định **ne… pas**, un/une/des đổi thành **de** (d' trước nguyên âm).",
+        "Hầu hết từ chỉ người thân đi thành cặp đực/cái. Hãy học theo cặp như bảng dưới."
+      ],
+      "table": {
+        "headers": ["Giống đực (m)", "Giống cái (f)", "Nghĩa"],
+        "rows": [
+          ["le père", "la mère", "bố / mẹ"],
+          ["le frère", "la sœur", "anh em trai / chị em gái"],
+          ["le fils", "la fille", "con trai / con gái"],
+          ["le grand-père", "la grand-mère", "ông / bà"],
+          ["l'oncle", "la tante", "chú, bác, cậu / cô, dì, bác gái"],
+          ["le cousin", "la cousine", "anh em họ (nam / nữ)"],
+          ["le mari", "la femme", "chồng / vợ"]
+        ]
+      },
+      "examples": [
+        { "fr": "J'ai une grande sœur et un petit frère.", "vi": "Tôi có một chị gái và một em trai." },
+        { "fr": "Je n'ai pas de frères et sœurs.", "vi": "Tôi không có anh chị em nào." }
+      ],
+      "tip": "Tiếng Việt có cả hệ thống « bác, chú, cậu, cô, dì, thím, mợ… », còn tiếng Pháp chỉ có **oncle** và **tante**. Tương tự, mọi anh chị em họ đều là **cousin / cousine**. Nếu muốn nói rõ bên nội hay bên ngoại: « mon oncle du côté de mon père » (chú/bác bên nội)."
+    },
+    {
+      "type": "dialogue",
+      "title": "Xem ảnh gia đình",
+      "context": "Lan, sinh viên Việt Nam ở Bordeaux, cho bạn cùng nhà người Pháp là Claire xem ảnh gia đình.",
+      "lines": [
+        { "speaker": "Claire", "fr": "C'est qui, sur la photo ?", "vi": "Ai trong ảnh vậy?" },
+        { "speaker": "Lan", "fr": "C'est ma famille, au Vietnam. Voilà mon père et ma mère.", "vi": "Gia đình mình ở Việt Nam đấy. Đây là bố và mẹ mình." },
+        { "speaker": "Claire", "fr": "Et le garçon, c'est ton frère ?", "vi": "Còn cậu bé này, là em trai cậu à?" },
+        { "speaker": "Lan", "fr": "Oui, c'est mon petit frère, Huy. Il a quinze ans.", "vi": "Ừ, em trai mình, tên Huy. Nó 15 tuổi." },
+        { "speaker": "Claire", "fr": "Tu as aussi des sœurs ?", "vi": "Cậu có chị em gái nữa không?" },
+        { "speaker": "Lan", "fr": "Oui, j'ai une grande sœur. Elle est mariée, et son mari est très gentil.", "vi": "Có, mình có một chị gái. Chị ấy đã lập gia đình, và chồng chị ấy rất tốt bụng." },
+        { "speaker": "Claire", "fr": "Moi, je n'ai pas de frères et sœurs. Je suis fille unique.", "vi": "Mình thì không có anh chị em nào. Mình là con một." },
+        { "speaker": "Lan", "fr": "Ah bon ? Chez nous, au Vietnam, les familles sont souvent grandes !", "vi": "Thế à? Ở bên mình, ở Việt Nam, các gia đình thường đông người lắm!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "« Sa mère » có thể có nghĩa là:",
+      "options": ["mẹ của anh ấy", "mẹ của cô ấy", "cả hai đều đúng", "mẹ của tôi"],
+      "answer": 2,
+      "explain": "« sa » hợp với « mère » (giống cái), không cho biết người sở hữu là nam hay nữ."
+    },
+    {
+      "type": "fill",
+      "sentence": "___ père s'appelle Hùng.",
+      "answers": ["Mon", "mon"],
+      "vi": "Bố tôi tên là Hùng.",
+      "hint": "« của tôi », père là giống đực",
+      "explain": "père là giống đực → « mon père »."
+    },
+    {
+      "type": "fill",
+      "sentence": "C'est ___ sœur ?",
+      "answers": ["ta"],
+      "vi": "Đây là chị/em gái của cậu à?",
+      "hint": "« của bạn » (thân mật), sœur là giống cái",
+      "explain": "sœur là giống cái, nói với bạn thân dùng « ta »: ta sœur."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "le père", "vi": "bố" },
+        { "fr": "la sœur", "vi": "chị/em gái" },
+        { "fr": "le grand-père", "vi": "ông" },
+        { "fr": "la tante", "vi": "cô, dì" },
+        { "fr": "le fils", "vi": "con trai" },
+        { "fr": "les parents", "vi": "bố mẹ" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn cách nói đúng « bạn gái của tôi » (amie là giống cái):",
+      "options": ["mon amie", "ma amie", "mes amie"],
+      "answer": 0,
+      "explain": "Trước danh từ giống cái bắt đầu bằng nguyên âm, dùng « mon » thay cho « ma »: mon amie."
+    },
+    {
+      "type": "fill",
+      "sentence": "Il adore ___ université.",
+      "answers": ["son"],
+      "vi": "Anh ấy rất thích trường đại học của mình.",
+      "hint": "« université » là giống cái nhưng bắt đầu bằng nguyên âm",
+      "explain": "Trước nguyên âm dùng « son » dù danh từ là giống cái: son université."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn ý đúng:",
+      "audio": "J'ai deux frères et une sœur.",
+      "options": ["Tôi có hai chị/em gái và một anh/em trai.", "Tôi có hai anh/em trai.", "Tôi là con một.", "Tôi có hai anh/em trai và một chị/em gái."],
+      "answer": 3
+    },
+    {
+      "type": "mcq",
+      "prompt": "« Em trai tôi » nói thế nào?",
+      "options": ["mon grand frère", "mon petit frère", "ma petite sœur", "ma grande sœur"],
+      "answer": 1,
+      "explain": "Em trai = petit frère; frère là giống đực nên dùng « mon »."
+    },
+    {
+      "type": "dictation",
+      "fr": "C'est ma famille.",
+      "vi": "Đây là gia đình tôi."
+    },
+    {
+      "type": "reorder",
+      "fr": "Tu as des frères et sœurs ?",
+      "vi": "Bạn có anh chị em không?"
+    },
+    {
+      "type": "reorder",
+      "fr": "Je suis fille unique.",
+      "vi": "Tôi là con một (nữ)."
+    },
+    {
+      "type": "speak",
+      "fr": "Voilà mon père et ma mère.",
+      "vi": "Đây là bố và mẹ tôi."
+    }
+  ]
+}

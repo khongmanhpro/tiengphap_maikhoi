@@ -1,0 +1,51 @@
+{
+  "level": "a2",
+  "title": "A2 · Sơ cấp",
+  "subtitle": "Kể chuyện, mô tả, xoay xở hằng ngày",
+  "description": "Nói về thói quen, kể lại việc đã xảy ra, lên kế hoạch và giao tiếp trong các dịch vụ quen thuộc.",
+  "canDo": [
+    "Kể về một ngày của mình và thói quen hằng ngày",
+    "Kể lại sự việc trong quá khứ (passé composé, imparfait)",
+    "Đặt phòng, mua vé, đi khám bác sĩ",
+    "Viết tin nhắn, email ngắn"
+  ],
+  "units": [
+    {
+      "slug": "ngay-cua-toi",
+      "title": "Một ngày của tôi",
+      "titleFr": "Ma journée",
+      "lessons": [
+        { "slug": "thoi-quen-hang-ngay", "title": "Thói quen hằng ngày (động từ phản thân)" },
+        { "slug": "so-thich-thoi-gian-ranh", "title": "Sở thích & thời gian rảnh" }
+      ]
+    },
+    {
+      "slug": "qua-khu",
+      "title": "Kể chuyện quá khứ",
+      "titleFr": "Raconter le passé",
+      "lessons": [
+        { "slug": "ke-chuyen-qua-khu", "title": "Cuối tuần trước (passé composé)" },
+        { "slug": "ky-niem-tuoi-tho", "title": "Kỷ niệm tuổi thơ (imparfait)" }
+      ]
+    },
+    {
+      "slug": "dich-vu",
+      "title": "Dịch vụ & di chuyển",
+      "titleFr": "Services et transports",
+      "lessons": [
+        { "slug": "di-tau-xe", "title": "Đi tàu, metro, xe buýt" },
+        { "slug": "kham-benh", "title": "Đi khám bệnh" },
+        { "slug": "dat-phong-khach-san", "title": "Đặt phòng khách sạn" }
+      ]
+    },
+    {
+      "slug": "ke-hoach",
+      "title": "Dự định & tương lai",
+      "titleFr": "Projets et avenir",
+      "lessons": [
+        { "slug": "tuong-lai-gan", "title": "Tương lai gần (futur proche)" },
+        { "slug": "viet-email-ngan", "title": "Viết email ngắn" }
+      ]
+    }
+  ]
+}

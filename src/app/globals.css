@@ -1,26 +1,306 @@
 @import "tailwindcss";
 
+/* ===== Bonjour Bạn — design tokens =====
+   Hướng thiết kế: "sổ tay du học" vui nhộn — nền giấy kem, mực xanh đêm,
+   ba màu cờ Pháp phá cách (xanh lam, đỏ anh túc, vàng bơ croissant),
+   nút bấm dày kiểu đồ chơi có bóng đổ cứng. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --paper: #fff8ec;
+  --paper-2: #fdeed3;
+  --ink: #1b1f3b;
+  --ink-soft: #545a7c;
+  --line: #1b1f3b;
+  --bleu: #2f5bea;
+  --bleu-soft: #dfe7ff;
+  --rouge: #f0503c;
+  --rouge-soft: #ffe1db;
+  --beurre: #ffc94a;
+  --beurre-soft: #fff1c7;
+  --menthe: #19b37d;
+  --menthe-soft: #d6f5e8;
+  --lavande: #9b7bf0;
+  --card: #ffffff;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-bleu: var(--bleu);
+  --color-bleu-soft: var(--bleu-soft);
+  --color-rouge: var(--rouge);
+  --color-rouge-soft: var(--rouge-soft);
+  --color-beurre: var(--beurre);
+  --color-beurre-soft: var(--beurre-soft);
+  --color-menthe: var(--menthe);
+  --color-menthe-soft: var(--menthe-soft);
+  --color-lavande: var(--lavande);
+  --color-card: var(--card);
+  --font-display: var(--font-baloo);
+  --font-sans: var(--font-bevietnam);
+  --font-hand: var(--font-patrick);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-bevietnam), system-ui, sans-serif;
+  /* giấy kẻ chấm */
+  background-image: radial-gradient(rgba(27, 31, 59, 0.09) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+::selection {
+  background: var(--beurre);
+  color: var(--ink);
+}
+
+/* ===== Thành phần dùng chung ===== */
+@layer components {
+  .font-display {
+    font-family: var(--font-baloo), system-ui, sans-serif;
+  }
+  .font-hand {
+    font-family: var(--font-patrick), cursive;
+  }
+
+  /* Thẻ kiểu sticker: viền mực + bóng cứng */
+  .sticker {
+    background: var(--card);
+    border: 2.5px solid var(--line);
+    border-radius: 1.25rem;
+    box-shadow: 5px 5px 0 0 var(--line);
+  }
+  .sticker-sm {
+    background: var(--card);
+    border: 2px solid var(--line);
+    border-radius: 0.9rem;
+    box-shadow: 3px 3px 0 0 var(--line);
+  }
+
+  /* Nút đồ chơi: ấn xuống khi click */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-family: var(--font-baloo), system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    line-height: 1;
+    padding: 0.85rem 1.4rem;
+    border: 2.5px solid var(--line);
+    border-radius: 999px;
+    box-shadow: 0 4px 0 0 var(--line);
+    transition: transform 0.08s ease, box-shadow 0.08s ease, background-color 0.15s;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+  }
+  .btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 0 0 var(--line);
+  }
+  .btn:active {
+    transform: translateY(4px);
+    box-shadow: 0 0 0 0 var(--line);
+  }
+  .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: 0 4px 0 0 var(--line);
+  }
+  .btn-primary {
+    background: var(--bleu);
+    color: #fff;
+  }
+  .btn-rouge {
+    background: var(--rouge);
+    color: #fff;
+  }
+  .btn-beurre {
+    background: var(--beurre);
+    color: var(--ink);
+  }
+  .btn-menthe {
+    background: var(--menthe);
+    color: #fff;
+  }
+  .btn-ghost {
+    background: var(--card);
+    color: var(--ink);
+  }
+  .btn-sm {
+    font-size: 0.9rem;
+    padding: 0.55rem 0.95rem;
+    box-shadow: 0 3px 0 0 var(--line);
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.25rem 0.65rem;
+    border: 2px solid var(--line);
+    border-radius: 999px;
+    background: var(--card);
+  }
+
+  /* Lựa chọn trong bài tập */
+  .choice {
+    width: 100%;
+    text-align: left;
+    padding: 0.9rem 1.1rem;
+    background: var(--card);
+    border: 2.5px solid var(--line);
+    border-radius: 1rem;
+    box-shadow: 0 4px 0 0 var(--line);
+    font-weight: 600;
+    transition: transform 0.08s, box-shadow 0.08s, background-color 0.15s;
+  }
+  .choice:hover:not(:disabled) {
+    background: var(--bleu-soft);
+  }
+  .choice:active:not(:disabled) {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 0 var(--line);
+  }
+  .choice[data-state="selected"] {
+    background: var(--bleu-soft);
+    border-color: var(--bleu);
+    box-shadow: 0 4px 0 0 var(--bleu);
+  }
+  .choice[data-state="correct"] {
+    background: var(--menthe-soft);
+    border-color: var(--menthe);
+    box-shadow: 0 4px 0 0 var(--menthe);
+  }
+  .choice[data-state="wrong"] {
+    background: var(--rouge-soft);
+    border-color: var(--rouge);
+    box-shadow: 0 4px 0 0 var(--rouge);
+  }
+
+  .input-field {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    background: var(--card);
+    border: 2.5px solid var(--line);
+    border-radius: 1rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    outline: none;
+  }
+  .input-field:focus {
+    border-color: var(--bleu);
+    box-shadow: 0 0 0 4px var(--bleu-soft);
+  }
+
+  /* Gạch chân kiểu bút dạ quang */
+  .highlight {
+    background: linear-gradient(transparent 58%, var(--beurre) 58%, var(--beurre) 92%, transparent 92%);
+    padding: 0 0.1em;
+  }
+
+  /* Nội dung bài viết (cẩm nang) */
+  .prose-guide h2 {
+    font-family: var(--font-baloo), system-ui, sans-serif;
+    font-size: 1.6rem;
+    font-weight: 800;
+    margin: 2rem 0 0.75rem;
+  }
+  .prose-guide h3 {
+    font-family: var(--font-baloo), system-ui, sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 1.5rem 0 0.5rem;
+  }
+  .prose-guide p {
+    margin: 0.75rem 0;
+    line-height: 1.75;
+  }
+  .prose-guide ul,
+  .prose-guide ol {
+    margin: 0.75rem 0;
+    padding-left: 1.4rem;
+    line-height: 1.75;
+  }
+  .prose-guide ul {
+    list-style: disc;
+  }
+  .prose-guide ol {
+    list-style: decimal;
+  }
+  .prose-guide li {
+    margin: 0.3rem 0;
+  }
+  .prose-guide a {
+    color: var(--bleu);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .prose-guide strong {
+    font-weight: 700;
+  }
+  .prose-guide blockquote {
+    border: 2px solid var(--line);
+    background: var(--beurre-soft);
+    padding: 0.75rem 1rem;
+    border-radius: 0.9rem;
+    margin: 1rem 0;
+  }
+  .prose-guide table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.95rem;
+  }
+  .prose-guide th,
+  .prose-guide td {
+    border: 2px solid var(--line);
+    padding: 0.5rem 0.7rem;
+    text-align: left;
+  }
+  .prose-guide th {
+    background: var(--bleu-soft);
+  }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+.animate-wiggle {
+  animation: wiggle 2.4s ease-in-out infinite;
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0.6); opacity: 0; }
+  70% { transform: scale(1.08); opacity: 1; }
+  100% { transform: scale(1); }
+}
+.animate-pop {
+  animation: pop-in 0.4s cubic-bezier(.2,.9,.3,1.3) both;
+}
+
+@keyframes rise {
+  from { transform: translateY(18px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.animate-rise {
+  animation: rise 0.6s cubic-bezier(.2,.8,.2,1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-wiggle, .animate-pop, .animate-rise { animation: none; }
+  html { scroll-behavior: auto; }
 }

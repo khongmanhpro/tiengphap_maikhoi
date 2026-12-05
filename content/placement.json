@@ -1,0 +1,148 @@
+{
+  "questions": [
+    {
+      "level": "a1",
+      "prompt": "Một người hỏi bạn: « Bonjour ! Comment tu t'appelles ? » Bạn trả lời thế nào?",
+      "options": ["J'ai vingt ans.", "Je m'appelle Linh.", "Je suis de Hanoï.", "Ça va bien, merci."],
+      "answer": 1
+    },
+    {
+      "level": "a1",
+      "prompt": "Nghe và chọn giờ bạn vừa nghe.",
+      "audio": "Il est huit heures.",
+      "options": ["2 giờ", "10 giờ", "8 giờ", "12 giờ"],
+      "answer": 2
+    },
+    {
+      "level": "a1",
+      "prompt": "Chọn từ đúng: « Nous ___ étudiants. »",
+      "options": ["sommes", "êtes", "sont", "suis"],
+      "answer": 0
+    },
+    {
+      "level": "a1",
+      "prompt": "Complétez : « ___ pomme est rouge. »",
+      "options": ["Les", "Le", "L'", "La"],
+      "answer": 3
+    },
+    {
+      "level": "a1",
+      "prompt": "Chọn giới từ đúng: « Elle habite ___ Paris. »",
+      "options": ["au", "à", "en", "aux"],
+      "answer": 1
+    },
+    {
+      "level": "a2",
+      "prompt": "Complétez : « Hier, nous ___ au cinéma. »",
+      "options": ["avons allé", "allons", "sommes allés", "irons"],
+      "answer": 2
+    },
+    {
+      "level": "a2",
+      "prompt": "Nghe thông báo. Tàu đi Lyon khởi hành lúc mấy giờ?",
+      "audio": "Le train à destination de Lyon partira du quai numéro sept à quatorze heures trente.",
+      "options": ["7h00", "13h30", "4h30", "14h30"],
+      "answer": 3
+    },
+    {
+      "level": "a2",
+      "prompt": "« Tu connais Marie ? — Oui, je ___ connais bien. »",
+      "options": ["la", "lui", "leur", "en"],
+      "answer": 0
+    },
+    {
+      "level": "a2",
+      "prompt": "Complétez : « Quand j'étais petit, je ___ souvent chez mes grands-parents. »",
+      "options": ["suis allé", "allais", "irai", "vais aller"],
+      "answer": 1
+    },
+    {
+      "level": "a2",
+      "prompt": "Câu nào có nghĩa « Tôi chưa bao giờ đến Pháp »?",
+      "options": [
+        "Je n'ai jamais allé en France.",
+        "Je ne vais plus en France.",
+        "Je ne suis jamais allé en France.",
+        "Je ne suis pas allé jamais en France."
+      ],
+      "answer": 2
+    },
+    {
+      "level": "b1",
+      "prompt": "Complétez : « Si j'avais plus de temps, j'___ le piano. »",
+      "options": ["apprendrais", "apprends", "apprendrai", "apprenne"],
+      "answer": 0
+    },
+    {
+      "level": "b1",
+      "prompt": "Complétez : « Il faut que tu ___ ce dossier avant vendredi. »",
+      "options": ["finis", "finiras", "finissais", "finisses"],
+      "answer": 3
+    },
+    {
+      "level": "b1",
+      "prompt": "Écoutez le message. Pourquoi la personne ne viendra-t-elle pas à la réunion ?",
+      "audio": "Je suis désolée, je ne pourrai pas venir à la réunion demain, parce que je dois accompagner ma fille chez le médecin.",
+      "options": [
+        "Elle est malade.",
+        "Elle doit emmener sa fille chez le médecin.",
+        "Elle a un autre rendez-vous professionnel.",
+        "Elle a oublié la date de la réunion."
+      ],
+      "answer": 1
+    },
+    {
+      "level": "b1",
+      "prompt": "Complétez : « C'est le livre ___ je t'ai parlé. »",
+      "options": ["que", "qui", "dont", "où"],
+      "answer": 2
+    },
+    {
+      "level": "b1",
+      "prompt": "Chọn từ nối phù hợp: « Il pleuvait beaucoup ; ___, le match a été maintenu. »",
+      "options": ["donc", "par conséquent", "pourtant", "puisque"],
+      "answer": 2
+    },
+    {
+      "level": "b2",
+      "prompt": "Complétez : « Bien qu'il ___ beaucoup travaillé, il n'a pas réussi l'examen. »",
+      "options": ["avait", "aurait", "a", "ait"],
+      "answer": 3
+    },
+    {
+      "level": "b2",
+      "prompt": "Từ nào gần nghĩa nhất với « néanmoins »?",
+      "options": ["cependant", "ainsi", "d'ailleurs", "en effet"],
+      "answer": 0
+    },
+    {
+      "level": "b2",
+      "prompt": "Écoutez l'extrait. Que suggèrent les chercheurs ?",
+      "audio": "Selon une récente enquête, près d'un étudiant sur deux exerce une activité rémunérée pendant ses études, ce qui, d'après les chercheurs, n'est pas sans conséquence sur la réussite aux examens.",
+      "options": [
+        "Le travail étudiant améliore les résultats aux examens.",
+        "Le travail étudiant peut nuire à la réussite universitaire.",
+        "La moitié des étudiants échouent à leurs examens.",
+        "Les étudiants travaillent de moins en moins."
+      ],
+      "answer": 1
+    },
+    {
+      "level": "b2",
+      "prompt": "Câu nào dịch đúng: « Nếu hôm qua bạn đến sớm hơn thì bạn đã gặp được anh ấy »?",
+      "options": [
+        "Si tu serais venu plus tôt hier, tu l'aurais rencontré.",
+        "Si tu venais plus tôt hier, tu l'as rencontré.",
+        "Si tu étais venu plus tôt hier, tu l'aurais rencontré.",
+        "Si tu es venu plus tôt hier, tu l'aurais rencontré."
+      ],
+      "answer": 2
+    },
+    {
+      "level": "b2",
+      "prompt": "Dans la phrase « Loin de résoudre le problème, cette mesure l'a aggravé », l'expression « loin de » exprime…",
+      "options": ["une cause", "un but", "une condition", "une opposition"],
+      "answer": 3
+    }
+  ]
+}

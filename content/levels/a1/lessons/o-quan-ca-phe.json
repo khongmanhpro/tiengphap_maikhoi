@@ -1,0 +1,178 @@
+{
+  "slug": "o-quan-ca-phe",
+  "level": "a1",
+  "unit": "doi-song",
+  "title": "Ở quán cà phê",
+  "titleFr": "Au café",
+  "summary": "Gọi đồ uống và món ăn nhẹ thật lịch sự với « Je voudrais… », dùng đúng un/une/des, làm quen với du/de la, hỏi giá và xin thanh toán.",
+  "minutes": 13,
+  "objectives": [
+    "Gọi đồ uống, món ăn lịch sự với « Je voudrais… » và « …, s'il vous plaît »",
+    "Dùng đúng mạo từ un/une/des và nhận ra du/de la/de l'",
+    "Hỏi giá, xin hoá đơn và thanh toán"
+  ],
+  "vocab": [
+    { "fr": "le café", "vi": "cà phê (espresso); quán cà phê", "ipa": "/ka.fe/", "gender": "m", "pos": "n", "example": { "fr": "Un café, s'il vous plaît.", "vi": "Cho tôi một tách cà phê." } },
+    { "fr": "le thé", "vi": "trà", "ipa": "/te/", "gender": "m", "pos": "n", "example": { "fr": "Je voudrais un thé au citron.", "vi": "Tôi muốn một tách trà chanh." } },
+    { "fr": "l'eau", "vi": "nước", "ipa": "/o/", "gender": "f", "pos": "n", "example": { "fr": "Une carafe d'eau, s'il vous plaît.", "vi": "Cho tôi một bình nước lọc." } },
+    { "fr": "le jus d'orange", "vi": "nước cam", "ipa": "/ʒy dɔ.ʁɑ̃ʒ/", "gender": "m", "pos": "n", "example": { "fr": "Un jus d'orange pour moi.", "vi": "Cho tôi một ly nước cam." } },
+    { "fr": "le croissant", "vi": "bánh sừng bò", "ipa": "/kʁwa.sɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Deux croissants, s'il vous plaît.", "vi": "Cho tôi hai cái bánh sừng bò." } },
+    { "fr": "le sandwich", "vi": "bánh mì kẹp", "ipa": "/sɑ̃d.witʃ/", "gender": "m", "pos": "n", "example": { "fr": "Un sandwich au jambon, s'il vous plaît.", "vi": "Cho tôi một bánh mì kẹp giăm bông." } },
+    { "fr": "le chocolat chaud", "vi": "sô-cô-la nóng", "ipa": "/ʃɔ.kɔ.la ʃo/", "gender": "m", "pos": "n" },
+    { "fr": "le sucre", "vi": "đường", "ipa": "/sykʁ/", "gender": "m", "pos": "n", "example": { "fr": "Vous voulez du sucre ?", "vi": "Bạn có muốn dùng đường không?" } },
+    { "fr": "le serveur", "vi": "người phục vụ (nam)", "ipa": "/sɛʁ.vœʁ/", "gender": "m", "pos": "n", "example": { "fr": "Le serveur est très sympa.", "vi": "Anh phục vụ rất dễ mến." } },
+    { "fr": "la carte", "vi": "thực đơn; thẻ ngân hàng", "ipa": "/kaʁt/", "gender": "f", "pos": "n", "example": { "fr": "La carte, s'il vous plaît.", "vi": "Cho tôi xem thực đơn." } },
+    { "fr": "l'addition", "vi": "hoá đơn (ở quán, nhà hàng)", "ipa": "/a.di.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "L'addition, s'il vous plaît !", "vi": "Cho tôi thanh toán!" } },
+    { "fr": "je voudrais", "vi": "tôi muốn (lịch sự)", "ipa": "/ʒə vu.dʁɛ/", "pos": "expr", "example": { "fr": "Je voudrais un croissant.", "vi": "Tôi muốn một cái bánh sừng bò." } },
+    { "fr": "C'est combien ?", "vi": "Bao nhiêu tiền?", "ipa": "/sɛ kɔ̃.bjɛ̃/", "pos": "expr", "example": { "fr": "Le sandwich, c'est combien ?", "vi": "Bánh mì kẹp bao nhiêu tiền?" } },
+    { "fr": "payer", "vi": "trả tiền", "ipa": "/pe.je/", "pos": "v", "example": { "fr": "Je peux payer par carte ?", "vi": "Tôi trả bằng thẻ được không?" } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Gọi món lịch sự và mạo từ un, une, des",
+      "body": [
+        "**Je voudrais…** (tôi muốn…) là cách gọi món lịch sự nhất. « Je veux » cũng nghĩa là « tôi muốn » nhưng nghe như ra lệnh, giống trẻ con đòi quà — tránh dùng với người phục vụ.",
+        "Cách ngắn gọn mà vẫn lịch sự: **Un café, s'il vous plaît.** hoặc **Pour moi, un thé, s'il vous plaît.** Đừng quên « s'il vous plaît » ở cuối!",
+        "Tiếng Việt dùng loại từ: một **ly** cà phê, một **cái** bánh. Tiếng Pháp dùng **mạo từ**, và mạo từ cho biết giống của danh từ: **un** croissant (giống đực), **une** bière (giống cái), **des** croissants (số nhiều).",
+        "Số nhiều thường thêm **-s** khi viết nhưng không đọc: un café → deux cafés (« café » và « cafés » đọc giống nhau)."
+      ],
+      "table": {
+        "headers": ["Mạo từ", "Dùng với", "Ví dụ"],
+        "rows": [
+          ["un", "danh từ giống đực, số ít", "un café, un croissant"],
+          ["une", "danh từ giống cái, số ít", "une bière, une carafe d'eau"],
+          ["des", "danh từ số nhiều (đực hoặc cái)", "des croissants, des frites"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je voudrais un café et un croissant, s'il vous plaît.", "vi": "Tôi muốn một tách cà phê và một cái bánh sừng bò." },
+        { "fr": "Pour moi, un chocolat chaud, s'il vous plaît.", "vi": "Cho tôi một ly sô-cô-la nóng." }
+      ],
+      "tip": "Ở Pháp, « un café » là một tách espresso nhỏ và đậm. Muốn cà phê sữa, hãy gọi **un café crème** hoặc **un café au lait**. Nước lọc máy được miễn phí ở nhà hàng: chỉ cần xin **une carafe d'eau**."
+    },
+    {
+      "type": "grammar",
+      "title": "Một ít…: du, de la, de l' — hỏi giá và thanh toán",
+      "body": [
+        "Với những thứ **không đếm được** (đường, sữa, nước…), tiếng Pháp dùng mạo từ bộ phận, nghĩa là « một ít »: **du** (giống đực), **de la** (giống cái), **de l'** (trước nguyên âm hoặc h câm).",
+        "Ở bài này bạn chỉ cần **nhận ra** chúng khi người phục vụ hỏi: « Vous voulez **du** sucre ? », « Avec **du** lait ? ». So sánh: **un café** = một tách cà phê (đếm được), **du café** = (một ít) cà phê nói chung.",
+        "Hỏi giá: **C'est combien ?** – **Ça fait cinq euros.** Gọi tính tiền: **L'addition, s'il vous plaît !** Hỏi trả bằng thẻ: **Je peux payer par carte ?**"
+      ],
+      "table": {
+        "headers": ["Mạo từ", "Dùng với", "Ví dụ"],
+        "rows": [
+          ["du", "danh từ giống đực", "du sucre, du lait"],
+          ["de la", "danh từ giống cái", "de la crème, de la confiture"],
+          ["de l'", "danh từ bắt đầu bằng nguyên âm / h câm", "de l'eau"]
+        ]
+      },
+      "examples": [
+        { "fr": "Vous voulez du sucre ? – Non, merci.", "vi": "Bạn có muốn dùng đường không? – Không, cảm ơn." },
+        { "fr": "Excusez-moi, l'addition, s'il vous plaît.", "vi": "Xin lỗi, cho tôi thanh toán." }
+      ],
+      "tip": "Ở Pháp, người phục vụ sẽ không tự mang hoá đơn ra, vì như vậy giống như đuổi khách. Bạn có thể ngồi bao lâu tuỳ thích; khi muốn về, hãy ra hiệu và nói « L'addition, s'il vous plaît ! ». Tiền phục vụ đã tính sẵn trong giá (service compris), nên tiền tip là không bắt buộc."
+    },
+    {
+      "type": "dialogue",
+      "title": "Ở quán cà phê gần trường",
+      "context": "Quang, sinh viên Việt Nam ở Montpellier, đi cà phê với bạn cùng lớp là Léa sau giờ học.",
+      "lines": [
+        { "speaker": "Le serveur", "fr": "Bonjour ! Qu'est-ce que je vous sers ?", "vi": "Chào hai bạn! Hai bạn dùng gì ạ?" },
+        { "speaker": "Quang", "fr": "Bonjour ! Je voudrais un café crème et un croissant, s'il vous plaît.", "vi": "Chào anh! Cho tôi một cà phê sữa và một bánh sừng bò." },
+        { "speaker": "Léa", "fr": "Pour moi, un thé, s'il vous plaît.", "vi": "Cho tôi một tách trà." },
+        { "speaker": "Le serveur", "fr": "Un thé… avec du lait ou du citron ?", "vi": "Một tách trà… thêm sữa hay chanh ạ?" },
+        { "speaker": "Léa", "fr": "Avec du citron, merci. Et une carafe d'eau, s'il vous plaît.", "vi": "Thêm chanh, cảm ơn anh. Và cho một bình nước lọc nữa." },
+        { "speaker": "Quang", "fr": "Excusez-moi ! L'addition, s'il vous plaît. C'est combien ?", "vi": "Anh ơi! Cho tôi thanh toán. Bao nhiêu tiền ạ?" },
+        { "speaker": "Le serveur", "fr": "Ça fait huit euros vingt, s'il vous plaît.", "vi": "Của bạn hết 8,20 euro." },
+        { "speaker": "Quang", "fr": "Voilà, je paie par carte. Merci, bonne journée !", "vi": "Đây, tôi trả bằng thẻ. Cảm ơn anh, chúc anh một ngày tốt lành!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Cách gọi món lịch sự nhất với người phục vụ:",
+      "options": ["Je veux un café.", "Un café !", "Donne-moi un café.", "Je voudrais un café, s'il vous plaît."],
+      "answer": 3,
+      "explain": "« Je voudrais…, s'il vous plaît » là cách lịch sự. « Je veux » nghe như ra lệnh, « Donne-moi » dùng « tu » nên quá suồng sã với người phục vụ."
+    },
+    {
+      "type": "fill",
+      "sentence": "Je voudrais ___ croissant, s'il vous plaît.",
+      "answers": ["un"],
+      "vi": "Tôi muốn một cái bánh sừng bò.",
+      "hint": "croissant là giống đực",
+      "explain": "Danh từ giống đực số ít dùng « un »: un croissant."
+    },
+    {
+      "type": "fill",
+      "sentence": "___ carafe d'eau, s'il vous plaît.",
+      "answers": ["Une", "une"],
+      "vi": "Cho tôi một bình nước lọc.",
+      "hint": "carafe là giống cái",
+      "explain": "Danh từ giống cái số ít dùng « une »: une carafe d'eau."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "le thé", "vi": "trà" },
+        { "fr": "l'addition", "vi": "hoá đơn" },
+        { "fr": "la carte", "vi": "thực đơn" },
+        { "fr": "le serveur", "vi": "người phục vụ" },
+        { "fr": "le jus d'orange", "vi": "nước cam" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn mạo từ đúng: « Je voudrais ___ eau, s'il vous plaît. » (một ít nước)",
+      "options": ["du", "de la", "de l'", "des"],
+      "answer": 2,
+      "explain": "« eau » bắt đầu bằng nguyên âm nên dùng « de l' »: de l'eau."
+    },
+    {
+      "type": "fill",
+      "sentence": "Vous voulez ___ sucre ?",
+      "answers": ["du"],
+      "vi": "Bạn có muốn dùng (một ít) đường không?",
+      "hint": "sucre là giống đực, không đếm được",
+      "explain": "Danh từ giống đực không đếm được dùng « du »: du sucre."
+    },
+    {
+      "type": "fill",
+      "sentence": "L'___, s'il vous plaît !",
+      "answers": ["addition"],
+      "vi": "Cho tôi thanh toán!",
+      "hint": "Hoá đơn ở quán, nhà hàng",
+      "explain": "Xin hoá đơn ở quán cà phê, nhà hàng: « L'addition, s'il vous plaît ! »."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn giá đúng:",
+      "audio": "Ça fait six euros quarante.",
+      "options": ["6,14 €", "6,40 €", "16,40 €", "60,40 €"],
+      "answer": 1,
+      "explain": "« six euros quarante » = 6,40 €. (6,14 € là « six euros quatorze ».)"
+    },
+    {
+      "type": "dictation",
+      "fr": "Un thé, s'il vous plaît.",
+      "vi": "Cho tôi một tách trà."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je voudrais un café crème.",
+      "vi": "Tôi muốn một cà phê sữa."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je peux payer par carte ?",
+      "vi": "Tôi trả bằng thẻ được không?"
+    },
+    {
+      "type": "speak",
+      "fr": "L'addition, s'il vous plaît.",
+      "vi": "Cho tôi thanh toán."
+    }
+  ]
+}
