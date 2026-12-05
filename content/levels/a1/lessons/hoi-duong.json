@@ -1,0 +1,193 @@
+{
+  "slug": "hoi-duong",
+  "level": "a1",
+  "unit": "doi-song",
+  "title": "Hỏi đường trong thành phố",
+  "titleFr": "Demander son chemin",
+  "summary": "Hỏi đường lịch sự, hiểu chỉ dẫn bằng câu mệnh lệnh (tournez, allez, prenez…) và mô tả vị trí với à côté de, en face de, près de.",
+  "minutes": 15,
+  "objectives": [
+    "Hỏi đường lịch sự: « Où est… ? », « Il y a… près d'ici ? »",
+    "Hiểu và đưa ra chỉ dẫn bằng câu mệnh lệnh: Tournez à gauche, Allez tout droit",
+    "Mô tả vị trí với à côté de, en face de, près de, loin de",
+    "Dùng đúng dạng rút gọn au / du (à + le, de + le)"
+  ],
+  "vocab": [
+    { "fr": "la rue", "vi": "con phố, đường phố", "ipa": "/ʁy/", "gender": "f", "pos": "n", "example": { "fr": "J'habite rue Victor-Hugo.", "vi": "Tôi sống ở phố Victor-Hugo." } },
+    { "fr": "la gare", "vi": "nhà ga (tàu hoả)", "ipa": "/ɡaʁ/", "gender": "f", "pos": "n", "example": { "fr": "Où est la gare, s'il vous plaît ?", "vi": "Làm ơn cho hỏi nhà ga ở đâu?" } },
+    { "fr": "la pharmacie", "vi": "hiệu thuốc", "ipa": "/faʁ.ma.si/", "gender": "f", "pos": "n", "example": { "fr": "Il y a une pharmacie près d'ici ?", "vi": "Gần đây có hiệu thuốc nào không?" } },
+    { "fr": "la banque", "vi": "ngân hàng", "ipa": "/bɑ̃k/", "gender": "f", "pos": "n", "example": { "fr": "La banque est en face de la gare.", "vi": "Ngân hàng ở đối diện nhà ga." } },
+    { "fr": "le musée", "vi": "bảo tàng", "ipa": "/my.ze/", "gender": "m", "pos": "n", "example": { "fr": "Le musée est à côté du parc.", "vi": "Bảo tàng ở cạnh công viên." } },
+    { "fr": "la station de métro", "vi": "ga tàu điện ngầm", "ipa": "/sta.sjɔ̃ də me.tʁo/", "gender": "f", "pos": "n", "example": { "fr": "La station de métro est derrière la banque.", "vi": "Ga tàu điện ngầm ở phía sau ngân hàng." } },
+    { "fr": "le feu", "vi": "đèn giao thông", "ipa": "/fø/", "gender": "m", "pos": "n", "example": { "fr": "Au feu, tournez à droite.", "vi": "Đến đèn giao thông thì rẽ phải." } },
+    { "fr": "à droite", "vi": "bên phải; rẽ phải", "ipa": "/a dʁwat/", "pos": "expr", "example": { "fr": "La gare est à droite.", "vi": "Nhà ga ở bên phải." } },
+    { "fr": "à gauche", "vi": "bên trái; rẽ trái", "ipa": "/a ɡoʃ/", "pos": "expr", "example": { "fr": "Tournez à gauche.", "vi": "Rẽ trái." } },
+    { "fr": "tout droit", "vi": "thẳng phía trước", "ipa": "/tu dʁwa/", "pos": "expr", "example": { "fr": "Allez tout droit.", "vi": "Đi thẳng." } },
+    { "fr": "tourner", "vi": "rẽ, quẹo", "ipa": "/tuʁ.ne/", "pos": "v", "example": { "fr": "Tournez à droite après la banque.", "vi": "Rẽ phải sau ngân hàng." } },
+    { "fr": "traverser", "vi": "băng qua, đi qua", "ipa": "/tʁa.vɛʁ.se/", "pos": "v", "example": { "fr": "Traversez la place.", "vi": "Băng qua quảng trường." } },
+    { "fr": "loin", "vi": "xa", "ipa": "/lwɛ̃/", "pos": "adv", "example": { "fr": "C'est loin ?", "vi": "Có xa không?" } },
+    { "fr": "près de", "vi": "gần", "ipa": "/pʁɛ də/", "pos": "prep", "example": { "fr": "J'habite près de la gare.", "vi": "Tôi sống gần nhà ga." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Hỏi đường và chỉ đường bằng câu mệnh lệnh",
+      "body": [
+        "Hỏi đường luôn bắt đầu bằng một lời chào hoặc xin lỗi: **Excusez-moi, madame / monsieur…**, rồi hỏi: **Où est la gare, s'il vous plaît ?** (Nhà ga ở đâu?), **Pour aller à la gare, s'il vous plaît ?** (Đi đến nhà ga thế nào?), hoặc **Il y a une pharmacie près d'ici ?** (Gần đây có hiệu thuốc không?). **Il y a** nghĩa là « có » (có cái gì ở đâu đó).",
+        "Người được hỏi sẽ chỉ đường bằng **câu mệnh lệnh** (impératif). Với « vous », cách tạo rất dễ: lấy động từ đã chia với vous rồi **bỏ chữ vous**: vous tournez → **Tournez !**, vous traversez → **Traversez !**, vous continuez → **Continuez !**. Hai động từ bất quy tắc hay gặp: vous allez → **Allez** tout droit, vous prenez → **Prenez** la première rue.",
+        "Để chỉ rõ con phố nào, dùng số thứ tự: **la première** rue (phố thứ nhất), **la deuxième** (thứ hai), **la troisième** (thứ ba). Nối các bước với nhau bằng **puis** hoặc **et après** (sau đó).",
+        "**à** gặp **le** sẽ gộp thành **au**: à + le feu → **au feu** (đến đèn giao thông), à + le carrefour → **au carrefour** (đến ngã tư). Với la, l' thì giữ nguyên: **à la** gare, **à l'**hôtel; với les thì thành **aux**."
+      ],
+      "table": {
+        "headers": ["Chỉ dẫn", "Nghĩa"],
+        "rows": [
+          ["Allez tout droit.", "Đi thẳng."],
+          ["Tournez à droite.", "Rẽ phải."],
+          ["Tournez à gauche.", "Rẽ trái."],
+          ["Prenez la première rue à droite.", "Rẽ vào phố thứ nhất bên phải."],
+          ["Continuez jusqu'au feu.", "Đi tiếp đến đèn giao thông."],
+          ["Au carrefour, tournez à gauche.", "Đến ngã tư thì rẽ trái."],
+          ["Traversez la place.", "Băng qua quảng trường."]
+        ]
+      },
+      "examples": [
+        { "fr": "Excusez-moi, monsieur. Où est le musée, s'il vous plaît ?", "vi": "Xin lỗi ông, làm ơn cho hỏi bảo tàng ở đâu ạ?" },
+        { "fr": "Allez tout droit, puis prenez la deuxième rue à gauche.", "vi": "Đi thẳng, sau đó rẽ vào phố thứ hai bên trái." },
+        { "fr": "Au feu, traversez la rue.", "vi": "Đến đèn giao thông thì băng qua đường." }
+      ],
+      "tip": "Người Việt rất hay nhầm **tout droit** (đi thẳng) với **à droite** (bên phải) vì cùng có chữ « droit ». Mẹo phân biệt bằng tai: « tout droit » /tu dʁwa/ **không** đọc chữ t cuối, còn « à droite » /a dʁwat/ có âm /t/ rõ ở cuối. Nếu chưa chắc, cứ hỏi lại: « À droite ou tout droit ? »."
+    },
+    {
+      "type": "grammar",
+      "title": "Mô tả vị trí: à côté de, en face de, près de…",
+      "body": [
+        "Để nói một nơi nằm ở đâu, dùng **être** + giới từ chỉ vị trí: La pharmacie **est à côté de** la banque (Hiệu thuốc ở cạnh ngân hàng).",
+        "Nhiều giới từ kết thúc bằng **de**: à côté de, en face de, près de, loin de. Khi **de** gặp **le** sẽ gộp thành **du**: à côté **du** musée (không nói « à côté de le musée »); **de** + **les** → **des**: près **des** magasins. Với la, l' thì giữ nguyên: en face **de la** gare, près **de l'**hôtel.",
+        "Chú ý: **du** ở đây là **de + le**, khác với « du » (một ít) trong « du sucre » ở bài quán cà phê.",
+        "Hỏi khoảng cách: **C'est loin ?** – **Non, c'est tout près** (gần lắm) hoặc **C'est à cinq minutes à pied** (đi bộ năm phút)."
+      ],
+      "table": {
+        "headers": ["Giới từ", "Nghĩa", "Ví dụ"],
+        "rows": [
+          ["à côté de", "bên cạnh", "La pharmacie est à côté de la banque."],
+          ["en face de", "đối diện", "Le café est en face du musée."],
+          ["près de", "gần", "J'habite près de la gare."],
+          ["loin de", "xa", "L'université est loin du centre-ville."],
+          ["entre … et …", "ở giữa … và …", "La banque est entre la pharmacie et le café."],
+          ["devant", "phía trước", "Le bus est devant la gare."],
+          ["derrière", "phía sau", "Le parc est derrière le musée."]
+        ]
+      },
+      "examples": [
+        { "fr": "Il y a une banque en face de la gare.", "vi": "Có một ngân hàng ở đối diện nhà ga." },
+        { "fr": "Le musée est loin ? – Non, c'est à dix minutes à pied.", "vi": "Bảo tàng có xa không? – Không, đi bộ mười phút thôi." }
+      ],
+      "tip": "Tiếng Việt nói « cạnh ngân hàng », « đối diện nhà ga » mà không cần từ nối, nên người Việt hay quên **de**: « à côté la banque » ✗ → « à côté **de** la banque » ✓. Mẹo: học cả cụm như một khối — « à-côté-de », « en-face-de », « près-de » — rồi chỉ cần nhớ de + le = du."
+    },
+    {
+      "type": "dialogue",
+      "title": "Tìm hiệu thuốc",
+      "context": "Minh mới chuyển đến Lyon và bị đau đầu. Anh hỏi một người phụ nữ đi đường xem gần đó có hiệu thuốc không.",
+      "lines": [
+        { "speaker": "Minh", "fr": "Excusez-moi, madame. Il y a une pharmacie près d'ici ?", "vi": "Xin lỗi chị. Gần đây có hiệu thuốc nào không ạ?" },
+        { "speaker": "La passante", "fr": "Oui, il y a une pharmacie rue de la République.", "vi": "Có, có một hiệu thuốc ở phố République." },
+        { "speaker": "Minh", "fr": "C'est loin ?", "vi": "Có xa không ạ?" },
+        { "speaker": "La passante", "fr": "Non, c'est à cinq minutes à pied. Allez tout droit jusqu'au feu.", "vi": "Không, đi bộ năm phút thôi. Anh đi thẳng đến đèn giao thông." },
+        { "speaker": "Minh", "fr": "Tout droit jusqu'au feu… et après ?", "vi": "Đi thẳng đến đèn giao thông… rồi sao nữa ạ?" },
+        { "speaker": "La passante", "fr": "Au feu, tournez à gauche. Puis prenez la deuxième rue à droite.", "vi": "Đến đèn thì rẽ trái. Sau đó rẽ vào phố thứ hai bên phải." },
+        { "speaker": "Minh", "fr": "La deuxième rue à droite. D'accord.", "vi": "Phố thứ hai bên phải. Vâng ạ." },
+        { "speaker": "La passante", "fr": "La pharmacie est en face de la banque, à côté d'un petit café.", "vi": "Hiệu thuốc ở đối diện ngân hàng, cạnh một quán cà phê nhỏ." },
+        { "speaker": "Minh", "fr": "Merci beaucoup ! Et la station de métro, c'est près de la pharmacie ?", "vi": "Cảm ơn chị nhiều! Thế còn ga tàu điện ngầm, có gần hiệu thuốc không ạ?" },
+        { "speaker": "La passante", "fr": "Oui, elle est juste derrière la banque.", "vi": "Có, ga ở ngay phía sau ngân hàng." },
+        { "speaker": "Minh", "fr": "Parfait. Merci, madame. Bonne journée !", "vi": "Tuyệt quá. Cảm ơn chị. Chúc chị một ngày tốt lành!" },
+        { "speaker": "La passante", "fr": "Je vous en prie. Bonne journée !", "vi": "Không có gì. Chúc anh một ngày tốt lành!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "« Tournez à gauche » nghĩa là:",
+      "options": ["Rẽ phải.", "Rẽ trái.", "Đi thẳng.", "Băng qua đường."],
+      "answer": 1,
+      "explain": "« à gauche » = bên trái. « à droite » = bên phải, « tout droit » = đi thẳng, « traversez » = băng qua."
+    },
+    {
+      "type": "fill",
+      "sentence": "Allez tout ___ jusqu'au feu.",
+      "answers": ["droit"],
+      "vi": "Đi thẳng đến đèn giao thông.",
+      "hint": "« đi thẳng » = aller tout …",
+      "explain": "« tout droit » = thẳng phía trước (không có -e). Đừng nhầm với « à droite » = bên phải."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn cách nói đúng « đối diện bảo tàng »:",
+      "options": ["en face le musée", "en face de le musée", "en face du musée", "en face des musée"],
+      "answer": 2,
+      "explain": "Cần « de », và de + le gộp thành « du »: en face du musée."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "la gare", "vi": "nhà ga" },
+        { "fr": "la pharmacie", "vi": "hiệu thuốc" },
+        { "fr": "la banque", "vi": "ngân hàng" },
+        { "fr": "le feu", "vi": "đèn giao thông" },
+        { "fr": "loin", "vi": "xa" },
+        { "fr": "à côté de", "vi": "bên cạnh" }
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "___ la première rue à droite.",
+      "answers": ["Prenez"],
+      "vi": "Rẽ vào phố thứ nhất bên phải.",
+      "hint": "Động từ prendre, câu mệnh lệnh với vous",
+      "explain": "vous prenez → bỏ « vous » → « Prenez ! ». Người Pháp nói « prendre une rue » để chỉ việc rẽ vào một con phố."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Bạn muốn hỏi một người lạ thật lịch sự xem gần đây có ngân hàng không:",
+      "options": ["Excusez-moi, il y a une banque près d'ici ?", "Hé ! Où est banque ?", "Pardon, où es la banque ?", "Excuse-moi, tu as une banque ?"],
+      "answer": 0,
+      "explain": "Với người lạ dùng « Excusez-moi » (vous) và câu « Il y a… près d'ici ? ». « où es » sai cách chia (phải là « où est »), « tu » quá thân mật."
+    },
+    {
+      "type": "fill",
+      "sentence": "La banque est à côté ___ musée.",
+      "answers": ["du"],
+      "vi": "Ngân hàng ở cạnh bảo tàng.",
+      "hint": "de + le (musée là giống đực)",
+      "explain": "à côté de + le musée → à côté du musée."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn chỉ dẫn đúng:",
+      "audio": "Allez tout droit et tournez à droite.",
+      "options": ["Rẽ phải rồi đi thẳng.", "Đi thẳng rồi rẽ trái.", "Rẽ trái rồi đi thẳng.", "Đi thẳng rồi rẽ phải."],
+      "answer": 3,
+      "explain": "« Allez tout droit » = đi thẳng; « tournez à droite » = rẽ phải. Nghe kỹ âm /t/ cuối của « droite »."
+    },
+    {
+      "type": "dictation",
+      "fr": "C'est à cinq minutes à pied.",
+      "vi": "Đi bộ năm phút thôi."
+    },
+    {
+      "type": "reorder",
+      "fr": "La pharmacie est à côté du café.",
+      "vi": "Hiệu thuốc ở cạnh quán cà phê."
+    },
+    {
+      "type": "reorder",
+      "fr": "Prenez la deuxième rue à gauche.",
+      "vi": "Rẽ vào phố thứ hai bên trái."
+    },
+    {
+      "type": "speak",
+      "fr": "Excusez-moi, où est la gare, s'il vous plaît ?",
+      "vi": "Xin lỗi, làm ơn cho hỏi nhà ga ở đâu?"
+    }
+  ]
+}

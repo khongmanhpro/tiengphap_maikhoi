@@ -1,0 +1,181 @@
+{
+  "slug": "dai-tu-quan-he",
+  "level": "b1",
+  "unit": "trai-nghiem",
+  "title": "Đại từ quan hệ (qui, que, où, dont)",
+  "titleFr": "Les pronoms relatifs",
+  "summary": "Nối hai câu thành một với qui, que, où, dont để mô tả người, đồ vật, nơi chốn và thời điểm — câu nói của bạn sẽ mượt và giàu thông tin hơn.",
+  "minutes": 18,
+  "objectives": [
+    "Phân biệt qui (thay cho chủ ngữ) và que (thay cho bổ ngữ trực tiếp)",
+    "Dùng où cho nơi chốn và thời gian (le jour où…)",
+    "Dùng dont thay cho cụm có de (parler de, avoir besoin de, se souvenir de…)",
+    "Kể về người, đồ vật, thành phố và kỷ niệm bằng câu có mệnh đề quan hệ"
+  ],
+  "vocab": [
+    { "fr": "se souvenir de", "vi": "nhớ (về), còn nhớ", "ipa": "/sə su.v(ə).niʁ də/", "pos": "v", "example": { "fr": "Je me souviens de mon premier jour en France.", "vi": "Tôi còn nhớ ngày đầu tiên ở Pháp." } },
+    { "fr": "avoir besoin de", "vi": "cần", "ipa": "/a.vwaʁ bə.zwɛ̃ də/", "pos": "expr", "example": { "fr": "C'est le document dont j'ai besoin.", "vi": "Đó là giấy tờ mà tôi cần." } },
+    { "fr": "parler de", "vi": "nói về", "ipa": "/paʁ.le də/", "pos": "v", "example": { "fr": "Voici le livre dont je t'ai parlé.", "vi": "Đây là cuốn sách mà tớ đã kể với cậu." } },
+    { "fr": "être fier de", "vi": "tự hào về", "ipa": "/ɛtʁ fjɛʁ də/", "pos": "expr", "example": { "fr": "C'est un projet dont je suis fier.", "vi": "Đó là một dự án mà tôi tự hào." } },
+    { "fr": "quartier", "vi": "khu phố", "ipa": "/kaʁ.tje/", "gender": "m", "pos": "n", "example": { "fr": "C'est le quartier où j'habite.", "vi": "Đó là khu phố nơi tôi sống." } },
+    { "fr": "endroit", "vi": "nơi, chỗ", "ipa": "/ɑ̃.dʁwa/", "gender": "m", "pos": "n", "example": { "fr": "C'est l'endroit où nous nous sommes rencontrés.", "vi": "Đây là nơi chúng mình đã gặp nhau." } },
+    { "fr": "souvenir", "vi": "kỷ niệm", "ipa": "/su.v(ə).niʁ/", "gender": "m", "pos": "n", "example": { "fr": "C'est un souvenir que je garde précieusement.", "vi": "Đó là một kỷ niệm mà tôi trân trọng giữ gìn." } },
+    { "fr": "ville natale", "vi": "thành phố quê hương, nơi sinh ra", "ipa": "/vil na.tal/", "gender": "f", "pos": "n", "example": { "fr": "Huế est ma ville natale.", "vi": "Huế là quê hương của tôi." } },
+    { "fr": "ami d'enfance", "vi": "bạn thời thơ ấu (une amie d'enfance)", "ipa": "/a.mi dɑ̃.fɑ̃s/", "gender": "m", "pos": "n", "example": { "fr": "Nam est un ami d'enfance que je vois chaque été.", "vi": "Nam là bạn thời thơ ấu mà hè nào tôi cũng gặp." } },
+    { "fr": "rencontrer", "vi": "gặp (lần đầu), làm quen", "ipa": "/ʁɑ̃.kɔ̃.tʁe/", "pos": "v", "example": { "fr": "C'est la fille que j'ai rencontrée au cours de français.", "vi": "Đó là cô gái mà tôi quen ở lớp tiếng Pháp." } },
+    { "fr": "plat", "vi": "món ăn", "ipa": "/pla/", "gender": "m", "pos": "n", "example": { "fr": "Le phở est un plat que tout le monde adore.", "vi": "Phở là món ăn mà ai cũng mê." } },
+    { "fr": "moment", "vi": "lúc, khoảnh khắc", "ipa": "/mɔ.mɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "C'est le moment où j'ai compris.", "vi": "Đó là lúc tôi hiểu ra." } },
+    { "fr": "bâtiment", "vi": "toà nhà", "ipa": "/bɑ.ti.mɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "C'est le bâtiment où se trouve la bibliothèque.", "vi": "Đó là toà nhà có thư viện." } },
+    { "fr": "célèbre", "vi": "nổi tiếng", "ipa": "/se.lɛbʁ/", "pos": "adj", "example": { "fr": "Lyon est une ville célèbre pour sa gastronomie.", "vi": "Lyon là thành phố nổi tiếng về ẩm thực." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Qui hay que?",
+      "body": [
+        "Đại từ quan hệ giúp **nối hai câu** có chung một danh từ, tránh lặp lại. J'ai une amie. **Cette amie** parle cinq langues. → J'ai une amie **qui** parle cinq langues.",
+        "**Qui** thay cho **chủ ngữ** của động từ phía sau, nên ngay sau qui thường là **động từ**: Le professeur **qui enseigne** la phonétique est très sympa.",
+        "**Que** thay cho **bổ ngữ trực tiếp** (tân ngữ), nên sau que là **một chủ ngữ khác** + động từ: Le professeur **que j'adore** enseigne la phonétique. **Que** viết thành **qu'** trước nguyên âm (qu'il, qu'elle, qu'on), còn **qui không bao giờ rút gọn**.",
+        "Lưu ý ở passé composé với avoir: khi **que** đứng trước, quá khứ phân từ **hoà hợp** với danh từ được thay thế: la ville que j'ai **visitée**, les amis que j'ai **rencontrés**."
+      ],
+      "table": {
+        "headers": ["Hai câu", "Câu nối", "Vì sao"],
+        "rows": [
+          ["J'ai un colocataire. Il est très calme.", "J'ai un colocataire qui est très calme.", "il = chủ ngữ → qui"],
+          ["J'ai un colocataire. Je l'aime bien.", "J'ai un colocataire que j'aime bien.", "l' = tân ngữ → que"],
+          ["C'est un cours. Ce cours commence à huit heures.", "C'est un cours qui commence à huit heures.", "ce cours = chủ ngữ → qui"],
+          ["C'est un cours. Tout le monde le trouve difficile.", "C'est un cours que tout le monde trouve difficile.", "le = tân ngữ → que"]
+        ]
+      },
+      "tip": "Mẹo nhanh: nhìn từ **ngay sau** chỗ trống. Nếu là **động từ** → thường là **qui** (qui parle, qui habite). Nếu là **chủ ngữ** (je, tu, il, Marie, mes amis…) → **que** (que je connais, que Marie adore). Tiếng Việt hay dùng « mà » hoặc bỏ hẳn (« người (mà) tôi quen », « người sống cạnh nhà »), nhưng trong tiếng Pháp **không được bỏ** đại từ quan hệ."
+    },
+    {
+      "type": "grammar",
+      "title": "Où và dont",
+      "body": [
+        "**Où** thay cho **nơi chốn**: C'est la ville **où** je suis né. Và cả **thời gian**: le jour **où** je suis arrivé, l'année **où** j'ai eu mon bac. Chú ý: nói « le jour où », không nói « le jour quand » ✗.",
+        "**Dont** thay cho một cụm bắt đầu bằng **de**. Hay gặp nhất với các động từ và cụm từ đi với de: **parler de, avoir besoin de, se souvenir de, rêver de, être fier de, avoir peur de**. Voici le livre. Je t'ai parlé **de ce livre**. → Voici le livre **dont** je t'ai parlé.",
+        "**Dont** còn diễn tả **sở hữu**: J'ai une amie. Le père **de cette amie** est médecin. → J'ai une amie **dont** le père est médecin."
+      ],
+      "table": {
+        "headers": ["Đại từ", "Thay cho", "Ví dụ"],
+        "rows": [
+          ["qui", "chủ ngữ", "L'étudiante qui parle est vietnamienne."],
+          ["que / qu'", "bổ ngữ trực tiếp", "Le film que nous avons vu était drôle."],
+          ["où", "nơi chốn, thời gian", "Le quartier où j'habite est calme."],
+          ["dont", "cụm có de", "C'est le document dont j'ai besoin."]
+        ]
+      },
+      "examples": [
+        { "fr": "Hô Chi Minh-Ville est la ville où j'ai grandi.", "vi": "TP. Hồ Chí Minh là thành phố nơi tôi lớn lên." },
+        { "fr": "Je n'oublierai jamais le jour où j'ai reçu mon visa.", "vi": "Tôi sẽ không bao giờ quên ngày tôi nhận được visa." },
+        { "fr": "C'est une professeure dont tous les étudiants parlent.", "vi": "Đó là một cô giáo mà sinh viên nào cũng nhắc đến." }
+      ],
+      "tip": "Lỗi điển hình: « le livre que j'ai besoin » ✗. Vì nói **avoir besoin de** quelque chose, phải dùng **dont**: le livre **dont** j'ai besoin ✓. Trước khi chọn que hay dont, hãy tự hỏi: động từ này có đi với **de** không?"
+    },
+    {
+      "type": "dialogue",
+      "title": "Xem ảnh kỷ niệm",
+      "context": "Mai cho Thomas, bạn cùng lớp người Pháp, xem ảnh trên điện thoại: quê nhà Đà Lạt và những tháng đầu tiên ở Lyon.",
+      "lines": [
+        { "speaker": "Thomas", "fr": "C'est où, cette photo ? Il y a beaucoup de fleurs !", "vi": "Ảnh này chụp ở đâu thế? Nhiều hoa quá!" },
+        { "speaker": "Mai", "fr": "C'est Đà Lạt, la ville où j'ai grandi. C'est une ville qui est célèbre pour ses fleurs et son climat frais.", "vi": "Đà Lạt đấy, thành phố nơi tớ lớn lên. Đó là thành phố nổi tiếng với hoa và khí hậu mát mẻ." },
+        { "speaker": "Thomas", "fr": "Et la fille qui est à côté de toi, c'est ta sœur ?", "vi": "Còn cô gái đứng cạnh cậu là chị em của cậu à?" },
+        { "speaker": "Mai", "fr": "Non, c'est Hoa, une amie d'enfance que je connais depuis l'école primaire.", "vi": "Không, đó là Hoa, bạn thời thơ ấu mà tớ quen từ hồi tiểu học." },
+        { "speaker": "Thomas", "fr": "Et ce plat, c'est quoi ? Ça a l'air délicieux.", "vi": "Còn món này là gì vậy? Trông ngon quá." },
+        { "speaker": "Mai", "fr": "C'est du bánh căn, un plat que ma mère prépare souvent. Il me manque beaucoup !", "vi": "Bánh căn đấy, món mà mẹ tớ hay làm. Tớ nhớ món này lắm!" },
+        { "speaker": "Thomas", "fr": "Et là, c'est Lyon ? Je reconnais le quartier où tu habites.", "vi": "Còn đây là Lyon hả? Tớ nhận ra khu phố cậu đang ở." },
+        { "speaker": "Mai", "fr": "Oui ! C'est le jour où je suis arrivée en France. J'avais un peu peur, mais j'étais très contente.", "vi": "Đúng rồi! Đó là ngày tớ đến Pháp. Tớ hơi sợ, nhưng rất vui." },
+        { "speaker": "Thomas", "fr": "Tu te souviens de ton premier cours à la fac ?", "vi": "Cậu có nhớ buổi học đầu tiên ở trường không?" },
+        { "speaker": "Mai", "fr": "Bien sûr ! C'est un moment dont je me souviens très bien : je ne comprenais rien !", "vi": "Tất nhiên! Đó là khoảnh khắc mà tớ nhớ rất rõ: tớ chẳng hiểu gì cả!" },
+        { "speaker": "Thomas", "fr": "Et maintenant, tu es l'étudiante qui participe le plus en cours !", "vi": "Thế mà bây giờ cậu là sinh viên phát biểu nhiều nhất lớp!" },
+        { "speaker": "Mai", "fr": "Tu exagères ! Mais c'est grâce à la professeure dont je t'ai parlé : elle est géniale.", "vi": "Cậu nói quá rồi! Nhưng đó là nhờ cô giáo mà tớ đã kể với cậu: cô ấy tuyệt lắm." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "J'ai un colocataire ___ fait très bien la cuisine.",
+      "options": ["que", "qui", "dont", "où"],
+      "answer": 1,
+      "explain": "Ngay sau chỗ trống là động từ (fait) và « colocataire » là chủ ngữ của nó → qui."
+    },
+    {
+      "type": "mcq",
+      "prompt": "C'est le livre ___ j'ai besoin pour mon cours.",
+      "options": ["que", "qui", "où", "dont"],
+      "answer": 3,
+      "explain": "Avoir besoin DE quelque chose → dont."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Je n'oublierai jamais le jour ___ je suis arrivé en France.",
+      "options": ["où", "quand", "que", "dont"],
+      "answer": 0,
+      "explain": "Sau một danh từ chỉ thời gian (le jour, l'année, le moment), dùng où, không dùng quand."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào ĐÚNG?",
+      "options": ["Voici l'amie qu'habite à côté.", "C'est le document que j'ai besoin.", "Le film que nous avons vu était drôle.", "C'est la ville dont je suis né."],
+      "answer": 2,
+      "explain": "« le film » là tân ngữ của « avons vu » → que. Các câu còn lại phải là: qui habite (qui không rút gọn), dont j'ai besoin, où je suis né."
+    },
+    {
+      "type": "fill",
+      "sentence": "Le quartier ___ j'habite est très calme.",
+      "answers": ["où"],
+      "vi": "Khu phố nơi tôi sống rất yên tĩnh.",
+      "hint": "Đại từ chỉ nơi chốn",
+      "explain": "Habiter dans le quartier → nơi chốn → où."
+    },
+    {
+      "type": "fill",
+      "sentence": "C'est une professeure ___ tous les étudiants adorent.",
+      "answers": ["que"],
+      "vi": "Đó là một cô giáo mà sinh viên nào cũng quý.",
+      "hint": "Sau chỗ trống là một chủ ngữ (tous les étudiants)",
+      "explain": "« une professeure » là tân ngữ của « adorent » → que."
+    },
+    {
+      "type": "fill",
+      "sentence": "Voici le livre ___ je t'ai parlé hier.",
+      "answers": ["dont"],
+      "vi": "Đây là cuốn sách mà hôm qua tớ đã kể với cậu.",
+      "hint": "parler DE quelque chose",
+      "explain": "Parler de ce livre → dont."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "qui", "vi": "thay cho chủ ngữ" },
+        { "fr": "que", "vi": "thay cho tân ngữ trực tiếp" },
+        { "fr": "où", "vi": "thay cho nơi chốn, thời gian" },
+        { "fr": "dont", "vi": "thay cho cụm có « de »" },
+        { "fr": "se souvenir de", "vi": "nhớ về" },
+        { "fr": "un ami d'enfance", "vi": "bạn thời thơ ấu" }
+      ]
+    },
+    {
+      "type": "dictation",
+      "fr": "C'est la ville où j'ai grandi.",
+      "vi": "Đó là thành phố nơi tôi lớn lên."
+    },
+    {
+      "type": "reorder",
+      "fr": "J'ai une amie qui parle cinq langues.",
+      "vi": "Tôi có một người bạn nói được năm thứ tiếng."
+    },
+    {
+      "type": "reorder",
+      "fr": "Voici le document dont j'ai besoin.",
+      "vi": "Đây là giấy tờ mà tôi cần."
+    },
+    {
+      "type": "speak",
+      "fr": "Je te présente Hoa, une amie que je connais depuis l'enfance.",
+      "vi": "Giới thiệu với cậu, đây là Hoa, một người bạn tớ quen từ nhỏ."
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "nghe-bai-giang",
+  "level": "b2",
+  "unit": "giang-duong",
+  "title": "Nghe bài giảng & ghi chép",
+  "titleFr": "Suivre un cours magistral et prendre des notes",
+  "summary": "Nhận diện các tín hiệu cấu trúc trong bài giảng (báo dàn ý, chuyển ý, diễn giải lại, nhấn mạnh) và ghi chép nhanh bằng chữ viết tắt, ký hiệu và danh từ hoá.",
+  "minutes": 20,
+  "objectives": [
+    "Nhận ra các cụm từ giảng viên dùng để báo dàn ý, định nghĩa, chuyển ý, nhấn mạnh, diễn giải lại và kết luận",
+    "Ghi chép nhanh bằng chữ viết tắt và ký hiệu thông dụng của sinh viên Pháp",
+    "Rút gọn câu nghe được thành ghi chú bằng từ khoá và danh từ hoá",
+    "Đặt câu hỏi lịch sự để yêu cầu giảng viên nhắc lại hoặc giải thích"
+  ],
+  "vocab": [
+    { "fr": "cours magistral", "vi": "buổi giảng đại cương (CM), giảng cho cả giảng đường", "ipa": "/kuʁ ma.ʒis.tʁal/", "gender": "m", "pos": "n", "example": { "fr": "Le cours magistral de sociologie a lieu dans le grand amphithéâtre.", "vi": "Buổi giảng đại cương môn xã hội học diễn ra ở giảng đường lớn." } },
+    { "fr": "amphithéâtre", "vi": "giảng đường lớn (thường gọi tắt: amphi)", "ipa": "/ɑ̃.fi.te.atʁ/", "gender": "m", "pos": "n", "example": { "fr": "L'amphithéâtre était déjà plein à huit heures.", "vi": "Giảng đường đã kín chỗ từ lúc tám giờ." } },
+    { "fr": "prise de notes", "vi": "việc ghi chép", "ipa": "/pʁiz də nɔt/", "gender": "f", "pos": "n", "example": { "fr": "La prise de notes est une compétence essentielle à l'université.", "vi": "Ghi chép là một kỹ năng thiết yếu ở đại học." } },
+    { "fr": "abréviation", "vi": "chữ viết tắt", "ipa": "/a.bʁe.vja.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Utilisez des abréviations pour écrire plus vite.", "vi": "Hãy dùng chữ viết tắt để viết nhanh hơn." } },
+    { "fr": "notion", "vi": "khái niệm", "ipa": "/no.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Le professeur a défini la notion de mobilité sociale.", "vi": "Giáo sư đã định nghĩa khái niệm dịch chuyển xã hội." } },
+    { "fr": "phénomène", "vi": "hiện tượng", "ipa": "/fe.nɔ.mɛn/", "gender": "m", "pos": "n", "example": { "fr": "La gentrification est un phénomène urbain complexe.", "vi": "Gentrification là một hiện tượng đô thị phức tạp." } },
+    { "fr": "définir", "vi": "định nghĩa", "ipa": "/de.fi.niʁ/", "pos": "v", "example": { "fr": "Commençons par définir les termes du sujet.", "vi": "Hãy bắt đầu bằng việc định nghĩa các thuật ngữ của chủ đề." } },
+    { "fr": "retenir", "vi": "ghi nhớ", "ipa": "/ʁə.tə.niʁ/", "pos": "v", "example": { "fr": "Retenez bien cette idée, elle est essentielle.", "vi": "Hãy ghi nhớ kỹ ý này, nó rất quan trọng." } },
+    { "fr": "autrement dit", "vi": "nói cách khác", "ipa": "/o.tʁə.mɑ̃ di/", "pos": "expr", "example": { "fr": "La population vieillit ; autrement dit, la part des personnes âgées augmente.", "vi": "Dân số đang già đi; nói cách khác, tỷ lệ người cao tuổi đang tăng." } },
+    { "fr": "faire une parenthèse", "vi": "mở ngoặc, nói lan sang một ý phụ", "ipa": "/fɛʁ yn pa.ʁɑ̃.tɛz/", "pos": "expr", "example": { "fr": "Je fais une parenthèse : ce point n'est pas au programme.", "vi": "Tôi mở ngoặc một chút: điểm này không nằm trong chương trình." } },
+    { "fr": "polycopié", "vi": "tài liệu in phát cho sinh viên (gọi tắt: poly)", "ipa": "/pɔ.li.kɔ.pje/", "gender": "m", "pos": "n", "example": { "fr": "Le polycopié du cours est disponible sur l'espace numérique de travail.", "vi": "Tài liệu của môn học có trên cổng học tập trực tuyến." } },
+    { "fr": "synthétiser", "vi": "tổng hợp, tóm lược", "ipa": "/sɛ̃.te.ti.ze/", "pos": "v", "example": { "fr": "Après le cours, synthétisez vos notes en une page.", "vi": "Sau buổi học, hãy tóm lược ghi chép của bạn trong một trang." } },
+    { "fr": "mettre en évidence", "vi": "làm nổi bật, chỉ ra", "ipa": "/mɛtʁ ɑ̃.n‿e.vi.dɑ̃s/", "pos": "expr", "example": { "fr": "Cette étude met en évidence le rôle de l'école dans la mobilité sociale.", "vi": "Nghiên cứu này chỉ ra vai trò của nhà trường trong sự dịch chuyển xã hội." } },
+    { "fr": "partiel", "vi": "bài thi học kỳ (giữa kỳ hoặc cuối kỳ)", "ipa": "/paʁ.sjɛl/", "gender": "m", "pos": "n", "example": { "fr": "Ce chapitre sera au programme du partiel.", "vi": "Chương này sẽ có trong bài thi học kỳ." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Nhận diện cấu trúc bài giảng qua các « mots signaux »",
+      "body": [
+        "Một **cours magistral** ở Pháp thường kéo dài từ một đến hai giờ; giảng viên nói liên tục và hiếm khi viết hết lên bảng. Bí quyết để theo kịp không phải là nghe từng chữ, mà là **nhận ra các tín hiệu (mots signaux)** cho biết bài giảng đang ở đâu.",
+        "Khi nghe **báo dàn ý**, hãy ghi ngay khung I, II, III ra lề vở. Khi nghe **chuyển ý**, bạn biết mình sang phần mới. **Diễn giải lại** (autrement dit, c'est-à-dire) là cơ hội vàng: ý vừa nói được nhắc lại đơn giản hơn. Còn **mở ngoặc** (je fais une parenthèse) thường là thông tin phụ, có thể ghi ít.",
+        "Đặc biệt chú ý các câu **nhấn mạnh**: « J'insiste sur ce point », « Retenez bien que… », « C'est fondamental » — đây thường là nội dung sẽ xuất hiện trong **partiel**."
+      ],
+      "table": {
+        "headers": ["Chức năng", "Mots signaux", "Ghi chép thế nào"],
+        "rows": [
+          ["Báo dàn ý", "Ce cours s'organise en trois parties. / Nous verrons d'abord…, puis…, enfin…", "Ghi khung I – II – III"],
+          ["Định nghĩa", "On entend par… / C'est ce qu'on appelle… / … se définit comme…", "Ghi « déf. : … », gạch chân thuật ngữ"],
+          ["Chuyển ý", "Passons maintenant à… / J'en viens à… / Abordons à présent…", "Xuống dòng, đánh số phần mới"],
+          ["Diễn giải lại", "Autrement dit… / c'est-à-dire… / en d'autres termes…", "Ghi « càd » + ý đơn giản"],
+          ["Nhấn mạnh", "J'insiste sur… / Retenez bien que… / C'est essentiel.", "Đánh dấu « ! » hoặc khoanh tròn"],
+          ["Mở ngoặc, quay lại", "Je fais une parenthèse… / Pour revenir à notre sujet…", "Ghi trong ngoặc ( ) hoặc bỏ qua"],
+          ["Kết luận", "Pour résumer… / En somme… / Retenons que…", "Ghi « concl. : … »"]
+        ]
+      },
+      "examples": [
+        { "fr": "Ce cours s'organise en trois parties : nous verrons d'abord les causes, puis les conséquences, enfin les solutions.", "vi": "Bài giảng này gồm ba phần: trước hết chúng ta xem nguyên nhân, sau đó là hệ quả, cuối cùng là giải pháp." },
+        { "fr": "On entend par « gentrification » l'arrivée de populations aisées dans un quartier populaire.", "vi": "Người ta hiểu « gentrification » là việc các nhóm dân cư khá giả chuyển đến một khu phố bình dân." }
+      ],
+      "tip": "Mẹo thi DELF B2: tài liệu nghe dài (phỏng vấn, hội thảo, bài giảng ngắn) thường được **nghe hai lần**. Lần đầu, hãy **tập trung vào cấu trúc** (các mots signaux) và ý chính; lần hai, bổ sung chi tiết. **Đọc câu hỏi trước khi nghe** để biết cần săn thông tin gì. Người Việt hay cố hiểu trọn từng câu rồi « đứng hình » khi gặp từ lạ — hãy bỏ qua, các câu diễn giải lại phía sau thường sẽ cứu bạn."
+    },
+    {
+      "type": "grammar",
+      "title": "Kỹ thuật ghi chép: viết tắt, ký hiệu, danh từ hoá",
+      "body": [
+        "Giảng viên nói nhanh hơn tốc độ viết của bạn rất nhiều, nên **đừng bao giờ chép nguyên văn**. Hãy giữ lại **từ khoá** (danh từ, động từ chính, ngày tháng, tên riêng) và bỏ mạo từ, từ nối không cần thiết.",
+        "Sinh viên Pháp dùng một hệ thống viết tắt khá thống nhất: **bỏ nguyên âm** (pb = problème, dvpt = développement, gvt = gouvernement), **thay đuôi bằng ký hiệu** (-tion → °: situat° = situation) và rất nhiều **ký hiệu toán học** (→, =, ≠, +, ↑, ↓).",
+        "**Danh từ hoá** giúp ghi ngắn: « Les loyers ont beaucoup augmenté dans le centre » → « forte ↑ loyers ds centre »; « Le gouvernement a décidé de réformer l'université » → « décision gvt : réforme univ. ».",
+        "Sau buổi học, hãy **synthétiser** ghi chép ngay trong ngày: viết lại cho đầy đủ, đối chiếu với polycopié và ghi lại câu hỏi để hỏi trong buổi TD."
+      ],
+      "table": {
+        "headers": ["Viết tắt / ký hiệu", "Nghĩa", "Ví dụ ghi chép"],
+        "rows": [
+          ["→", "dẫn đến, gây ra", "chômage → pauvreté"],
+          ["↑ / ↓", "tăng / giảm", "↑ prix immobilier"],
+          ["= / ≠", "nghĩa là / khác với, trái với", "gentrificat° ≠ rénovation"],
+          ["qqn / qqch", "quelqu'un / quelque chose", "aider qqn à faire qqch"],
+          ["pb, dvpt, gvt", "problème, développement, gouvernement", "pb logement étudiant"],
+          ["ds, pr, ms, bcp, tjs", "dans, pour, mais, beaucoup, toujours", "bcp d'étudiants ds centre"],
+          ["càd, cf., ex.", "c'est-à-dire, xem thêm, ví dụ", "cf. poly p. 12"],
+          ["°", "đuôi -tion", "populat°, situat°"]
+        ]
+      },
+      "examples": [
+        { "fr": "Les étudiants étrangers rencontrent souvent des difficultés pour se loger.", "vi": "Sinh viên nước ngoài thường gặp khó khăn trong việc tìm chỗ ở. → Ghi: « étud. étrangers : svt pb logement »" },
+        { "fr": "La hausse des loyers entraîne le départ des familles modestes.", "vi": "Việc giá thuê tăng dẫn đến sự ra đi của các gia đình thu nhập khiêm tốn. → Ghi: « ↑ loyers → départ familles modestes »" }
+      ],
+      "tip": "Người Việt có một lợi thế: bạn có thể **ghi chép bằng hỗn hợp tiếng Việt và tiếng Pháp** cho nhanh, nhưng **thuật ngữ chuyên ngành phải ghi bằng tiếng Pháp** — đó là những từ bạn sẽ cần khi làm bài thi. Trong những tuần đầu, đừng ngại xin ghi âm (nếu giảng viên cho phép) và mượn vở của bạn Pháp để đối chiếu."
+    },
+    {
+      "type": "dialogue",
+      "title": "Bài giảng xã hội học đô thị: hiện tượng gentrification",
+      "context": "Buổi cours magistral năm nhất ngành xã hội học tại Université Lyon 2. Giảng viên giới thiệu khái niệm gentrification; Linh, sinh viên Việt Nam, đặt câu hỏi.",
+      "lines": [
+        { "speaker": "Le professeur", "fr": "Bonjour à tous. Aujourd'hui, nous abordons un phénomène urbain majeur : la gentrification. Ce cours s'organise en trois parties : d'abord la définition, ensuite les causes, enfin les conséquences.", "vi": "Chào tất cả các em. Hôm nay chúng ta tìm hiểu một hiện tượng đô thị quan trọng: gentrification. Bài giảng gồm ba phần: trước hết là định nghĩa, tiếp theo là nguyên nhân, cuối cùng là hệ quả." },
+        { "speaker": "Le professeur", "fr": "Commençons par la définition. On entend par « gentrification » l'arrivée progressive de populations plus aisées dans un quartier populaire. Autrement dit, le quartier change d'habitants.", "vi": "Hãy bắt đầu với định nghĩa. Người ta hiểu « gentrification » là việc các nhóm dân cư khá giả hơn dần dần chuyển đến một khu phố bình dân. Nói cách khác, khu phố thay đổi cư dân." },
+        { "speaker": "Linh", "fr": "Excusez-moi, monsieur, pourriez-vous répéter le terme, s'il vous plaît ?", "vi": "Thưa thầy, xin lỗi, thầy có thể nhắc lại thuật ngữ đó được không ạ?" },
+        { "speaker": "Le professeur", "fr": "Bien sûr : gentrification. Le mot vient de l'anglais « gentry », qui désigne la petite noblesse. Je fais une parenthèse : ce terme a été proposé par la sociologue britannique Ruth Glass dans les années soixante.", "vi": "Tất nhiên: gentrification. Từ này bắt nguồn từ tiếng Anh « gentry », chỉ tầng lớp tiểu quý tộc. Tôi mở ngoặc một chút: thuật ngữ này do nhà xã hội học người Anh Ruth Glass đề xuất vào những năm sáu mươi." },
+        { "speaker": "Le professeur", "fr": "Passons maintenant aux causes. La première, c'est la hausse des prix dans le centre-ville, qui pousse les classes moyennes vers les anciens quartiers ouvriers.", "vi": "Bây giờ chúng ta chuyển sang nguyên nhân. Nguyên nhân thứ nhất là giá cả ở trung tâm thành phố tăng, đẩy tầng lớp trung lưu về các khu phố công nhân cũ." },
+        { "speaker": "Linh", "fr": "Donc, si je comprends bien, ce sont les loyers élevés du centre qui sont à l'origine du phénomène ?", "vi": "Vậy nếu em hiểu đúng thì chính giá thuê cao ở trung tâm là nguồn gốc của hiện tượng này ạ?" },
+        { "speaker": "Le professeur", "fr": "C'est l'une des causes, mais pas la seule. J'insiste sur ce point : la gentrification est aussi liée aux politiques de rénovation urbaine. Retenez bien cette idée, elle est essentielle pour le partiel.", "vi": "Đó là một trong các nguyên nhân, nhưng không phải duy nhất. Tôi nhấn mạnh điểm này: gentrification còn gắn với các chính sách cải tạo đô thị. Các em hãy ghi nhớ kỹ ý này, nó rất quan trọng cho bài thi." },
+        { "speaker": "Linh", "fr": "Et quelles en sont les conséquences pour les habitants d'origine ?", "vi": "Vậy hệ quả của nó đối với cư dân gốc là gì ạ?" },
+        { "speaker": "Le professeur", "fr": "J'y viens. La principale conséquence, c'est le départ des familles modestes, qui ne peuvent plus payer leur loyer. C'est ce qu'on appelle un phénomène d'éviction.", "vi": "Tôi đang đến phần đó. Hệ quả chính là sự ra đi của các gia đình thu nhập khiêm tốn, những người không còn trả nổi tiền thuê nhà. Đó là cái mà người ta gọi là hiện tượng « éviction » — cư dân cũ bị đẩy ra khỏi khu phố." },
+        { "speaker": "Le professeur", "fr": "Pour résumer : la gentrification transforme un quartier, mais elle peut aussi en exclure les habitants. Vous trouverez la bibliographie dans le polycopié.", "vi": "Tóm lại: gentrification làm thay đổi một khu phố, nhưng nó cũng có thể đẩy cư dân của khu phố đó ra ngoài. Các em sẽ tìm thấy danh mục tài liệu tham khảo trong polycopié." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Nghe câu của giảng viên. Câu này có chức năng gì?",
+      "audio": "Passons maintenant à la deuxième partie.",
+      "options": ["Định nghĩa một khái niệm", "Chuyển sang phần mới", "Mở ngoặc nói về một ý phụ", "Kết luận bài giảng"],
+      "answer": 1,
+      "explain": "« Passons maintenant à… » là tín hiệu chuyển ý: bài giảng sang phần tiếp theo."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Giảng viên nói « Autrement dit, … ». Điều gì sắp xảy ra?",
+      "options": ["Một ý hoàn toàn trái ngược", "Một ví dụ lịch sử", "Phần kết luận của bài giảng", "Ý vừa nói được diễn đạt lại theo cách khác"],
+      "answer": 3,
+      "explain": "« Autrement dit » = nói cách khác: giảng viên diễn giải lại ý vừa nêu, thường đơn giản hơn."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Trong ghi chép, « ↑ loyers → départ familles » có nghĩa là:",
+      "options": ["Giá thuê tăng dẫn đến việc các gia đình rời đi", "Các gia đình rời đi làm giá thuê tăng", "Giá thuê giảm nên các gia đình chuyển đến", "Giá thuê không liên quan đến các gia đình"],
+      "answer": 0,
+      "explain": "↑ = tăng, → = dẫn đến. Vế bên trái mũi tên là nguyên nhân, vế bên phải là hệ quả."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào báo hiệu một nội dung QUAN TRỌNG, có thể có trong bài thi?",
+      "options": ["Je fais une parenthèse.", "Pour revenir à notre sujet…", "Retenez bien cette idée, elle est essentielle.", "Passons maintenant aux causes."],
+      "answer": 2,
+      "explain": "« Retenez bien… », « J'insiste sur… », « C'est essentiel » là tín hiệu nhấn mạnh. Các câu còn lại là mở ngoặc, quay lại chủ đề và chuyển ý."
+    },
+    {
+      "type": "fill",
+      "sentence": "On ___ par « gentrification » l'arrivée de populations aisées dans un quartier populaire.",
+      "answers": ["entend"],
+      "vi": "Người ta hiểu « gentrification » là việc các nhóm dân cư khá giả chuyển đến một khu phố bình dân.",
+      "hint": "entendre, présent, ngôi on",
+      "explain": "« On entend par X… » là cụm cố định để định nghĩa một thuật ngữ."
+    },
+    {
+      "type": "fill",
+      "sentence": "La population vieillit ; ___ dit, la part des personnes âgées augmente.",
+      "answers": ["autrement"],
+      "vi": "Dân số đang già đi; nói cách khác, tỷ lệ người cao tuổi đang tăng.",
+      "hint": "… dit = nói cách khác",
+      "explain": "« Autrement dit » dùng để diễn giải lại ý vừa nói."
+    },
+    {
+      "type": "fill",
+      "sentence": "Pourriez-vous ___ le dernier terme, s'il vous plaît ?",
+      "answers": ["répéter", "redire"],
+      "vi": "Thầy/cô có thể nhắc lại thuật ngữ cuối cùng được không ạ?",
+      "hint": "nhắc lại (động từ nguyên mẫu)",
+      "explain": "Sau « pourriez-vous » là động từ nguyên mẫu: répéter (hoặc redire)."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "→", "vi": "dẫn đến, gây ra" },
+        { "fr": "qqch", "vi": "quelque chose (cái gì đó)" },
+        { "fr": "pb", "vi": "problème (vấn đề)" },
+        { "fr": "càd", "vi": "c'est-à-dire (nghĩa là)" },
+        { "fr": "bcp", "vi": "beaucoup (nhiều)" },
+        { "fr": "≠", "vi": "khác với, trái với" }
+      ]
+    },
+    {
+      "type": "dictation",
+      "fr": "Retenez bien cette notion, elle sera au programme du partiel.",
+      "vi": "Hãy ghi nhớ kỹ khái niệm này, nó sẽ có trong bài thi học kỳ."
+    },
+    {
+      "type": "reorder",
+      "fr": "Commençons par définir les termes du sujet.",
+      "vi": "Hãy bắt đầu bằng việc định nghĩa các thuật ngữ của chủ đề."
+    },
+    {
+      "type": "reorder",
+      "fr": "Ce cours s'organise en trois parties.",
+      "vi": "Bài giảng này gồm ba phần."
+    },
+    {
+      "type": "speak",
+      "fr": "Excusez-moi, pourriez-vous répéter la dernière phrase, s'il vous plaît ?",
+      "vi": "Xin lỗi, thầy/cô có thể nhắc lại câu cuối cùng được không ạ?"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "cong-nghe-xa-hoi",
+  "level": "b2",
+  "unit": "xa-hoi",
+  "title": "Công nghệ & xã hội",
+  "titleFr": "Technologies et société",
+  "summary": "Thảo luận về trí tuệ nhân tạo, mạng xã hội, dữ liệu cá nhân; diễn đạt giả thuyết và điều kiện (si, à condition que, au cas où…) và đưa tin thận trọng bằng conditionnel journalistique.",
+  "minutes": 20,
+  "objectives": [
+    "Nắm từ vựng B2 về công nghệ số, dữ liệu, mạng xã hội và trí tuệ nhân tạo",
+    "Diễn đạt giả thuyết và điều kiện: si + imparfait / plus-que-parfait, à condition que + subjonctif, au cas où + conditionnel",
+    "Đưa tin chưa được kiểm chứng bằng conditionnel journalistique và các cụm selon, d'après, à en croire",
+    "Tranh luận về lợi ích và rủi ro của công nghệ bằng lập luận có sắc thái"
+  ],
+  "vocab": [
+    { "fr": "intelligence artificielle", "vi": "trí tuệ nhân tạo (viết tắt: IA)", "ipa": "/ɛ̃.te.li.ʒɑ̃s aʁ.ti.fi.sjɛl/", "gender": "f", "pos": "n", "example": { "fr": "L'intelligence artificielle transforme déjà de nombreux métiers.", "vi": "Trí tuệ nhân tạo đang làm thay đổi nhiều ngành nghề." } },
+    { "fr": "algorithme", "vi": "thuật toán", "ipa": "/al.ɡɔ.ʁitm/", "gender": "m", "pos": "n", "example": { "fr": "Les algorithmes choisissent les contenus que nous voyons en ligne.", "vi": "Các thuật toán chọn những nội dung chúng ta thấy trên mạng." } },
+    { "fr": "données personnelles", "vi": "dữ liệu cá nhân", "ipa": "/dɔ.ne pɛʁ.sɔ.nɛl/", "gender": "f", "pos": "n", "example": { "fr": "Cette application collecte nos données personnelles sans nous prévenir.", "vi": "Ứng dụng này thu thập dữ liệu cá nhân của chúng ta mà không báo trước." } },
+    { "fr": "vie privée", "vi": "đời tư, quyền riêng tư", "ipa": "/vi pʁi.ve/", "gender": "f", "pos": "n", "example": { "fr": "Les réseaux sociaux posent la question du respect de la vie privée.", "vi": "Mạng xã hội đặt ra vấn đề tôn trọng quyền riêng tư." } },
+    { "fr": "réseaux sociaux", "vi": "mạng xã hội", "ipa": "/ʁe.zo sɔ.sjo/", "gender": "m", "pos": "n", "example": { "fr": "Beaucoup de jeunes s'informent sur les réseaux sociaux.", "vi": "Nhiều người trẻ cập nhật tin tức trên mạng xã hội." } },
+    { "fr": "désinformation", "vi": "thông tin sai lệch (lan truyền có chủ đích)", "ipa": "/de.zɛ̃.fɔʁ.ma.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Il faut apprendre à repérer la désinformation.", "vi": "Cần học cách nhận ra thông tin sai lệch." } },
+    { "fr": "fracture numérique", "vi": "khoảng cách số (bất bình đẳng trong tiếp cận công nghệ)", "ipa": "/fʁak.tyʁ ny.me.ʁik/", "gender": "f", "pos": "n", "example": { "fr": "La fracture numérique touche en particulier les personnes âgées et les zones rurales.", "vi": "Khoảng cách số đặc biệt ảnh hưởng đến người cao tuổi và vùng nông thôn." } },
+    { "fr": "dématérialisation", "vi": "sự số hoá (thủ tục, giấy tờ)", "ipa": "/de.ma.te.ʁja.li.za.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "La dématérialisation des démarches administratives fait gagner du temps.", "vi": "Việc số hoá thủ tục hành chính giúp tiết kiệm thời gian." } },
+    { "fr": "télétravail", "vi": "làm việc từ xa", "ipa": "/te.le.tʁa.vaj/", "gender": "m", "pos": "n", "example": { "fr": "Le télétravail s'est développé dans de nombreuses entreprises.", "vi": "Làm việc từ xa đã phát triển ở nhiều doanh nghiệp." } },
+    { "fr": "dépendance", "vi": "sự phụ thuộc, sự nghiện", "ipa": "/de.pɑ̃.dɑ̃s/", "gender": "f", "pos": "n", "example": { "fr": "Certains spécialistes parlent d'une dépendance aux écrans.", "vi": "Một số chuyên gia nói về chứng nghiện màn hình." } },
+    { "fr": "encadrer", "vi": "đặt khuôn khổ, quản lý (bằng luật lệ)", "ipa": "/ɑ̃.ka.dʁe/", "pos": "v", "example": { "fr": "Il est urgent d'encadrer l'usage de l'intelligence artificielle.", "vi": "Cần khẩn trương đặt khuôn khổ cho việc sử dụng trí tuệ nhân tạo." } },
+    { "fr": "usager", "vi": "người sử dụng (dịch vụ công)", "ipa": "/y.za.ʒe/", "gender": "m", "pos": "n", "example": { "fr": "Les usagers doivent désormais faire leurs démarches en ligne.", "vi": "Từ nay người sử dụng dịch vụ phải làm thủ tục trực tuyến." } },
+    { "fr": "à condition que", "vi": "với điều kiện là (+ subjonctif)", "ipa": "/a kɔ̃.di.sjɔ̃ kə/", "pos": "conj", "example": { "fr": "L'IA peut aider les étudiants, à condition qu'ils l'utilisent avec esprit critique.", "vi": "AI có thể giúp sinh viên, với điều kiện họ dùng nó với tư duy phản biện." } },
+    { "fr": "au cas où", "vi": "phòng khi, trong trường hợp (+ conditionnel)", "ipa": "/o ka u/", "pos": "conj", "example": { "fr": "Sauvegarde ton mémoire sur une clé USB, au cas où ton ordinateur tomberait en panne.", "vi": "Hãy sao lưu luận văn vào USB, phòng khi máy tính của bạn bị hỏng." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Giả thuyết và điều kiện",
+      "body": [
+        "Để bàn về tương lai của công nghệ, bạn cần diễn đạt **giả thuyết**. Ba kiểu câu với **si** quen thuộc từ B1 phải dùng thật chắc: **si + présent → futur** (có thể xảy ra), **si + imparfait → conditionnel présent** (giả định ở hiện tại), **si + plus-que-parfait → conditionnel passé** (giả định trái với quá khứ).",
+        "Ở B2, hãy đa dạng hoá bằng các liên từ khác — và chú ý **thức** theo sau: **à condition que, pourvu que, à moins que, en admettant que + subjonctif**; **au cas où, dans l'hypothèse où + conditionnel**; **à condition de, à moins de + nguyên mẫu** (cùng chủ ngữ); **en cas de + danh từ**.",
+        "**Tuyệt đối không** dùng conditionnel hay futur **ngay sau si** chỉ điều kiện: « Si j'aurais su » là lỗi rất phổ biến — đúng là « **Si j'avais su** ».",
+        "**À moins que** thường đi kèm **ne explétif** trong văn viết: « à moins que la loi **ne** change » — chữ ne này **không mang nghĩa phủ định**."
+      ],
+      "table": {
+        "headers": ["Cấu trúc", "Theo sau", "Ví dụ"],
+        "rows": [
+          ["si (giả định ở hiện tại)", "imparfait → conditionnel présent", "Si les réseaux sociaux étaient mieux régulés, il y aurait moins de désinformation."],
+          ["si (trái với quá khứ)", "plus-que-parfait → conditionnel passé", "Si j'avais sauvegardé mon fichier, je n'aurais pas perdu mon travail."],
+          ["à condition que, pourvu que", "subjonctif", "L'IA est utile, à condition qu'on la contrôle."],
+          ["à moins que", "subjonctif (+ ne explétif)", "Les abus continueront, à moins que la loi ne change."],
+          ["au cas où, dans l'hypothèse où", "conditionnel", "Au cas où le site serait en panne, envoyez votre dossier par courriel."],
+          ["à condition de / en cas de", "nguyên mẫu / danh từ", "En cas de problème, contactez le service informatique."]
+        ]
+      },
+      "examples": [
+        { "fr": "Si Internet n'existait pas, nos études seraient très différentes.", "vi": "Nếu không có Internet, việc học của chúng ta sẽ rất khác." },
+        { "fr": "Je veux bien utiliser cette application, pourvu qu'elle respecte ma vie privée.", "vi": "Tôi sẵn lòng dùng ứng dụng này, miễn là nó tôn trọng quyền riêng tư của tôi." },
+        { "fr": "Si j'avais lu les conditions d'utilisation, je n'aurais pas accepté.", "vi": "Nếu tôi đã đọc điều khoản sử dụng, tôi đã không đồng ý." }
+      ],
+      "tip": "Mẹo DELF B2: đề thi nói và viết rất hay hỏi « **Selon vous, que se passerait-il si… ?** ». Hãy chuẩn bị sẵn vài câu giả thuyết với **si + imparfait → conditionnel**. Với người Việt, lỗi số một là **« si + conditionnel »**, vì tiếng Việt chỉ có một chữ « nếu » cho mọi trường hợp. Hãy nhớ: sau **si** chỉ điều kiện **không bao giờ** có đuôi -rais, -rait."
+    },
+    {
+      "type": "grammar",
+      "title": "Đưa tin thận trọng: conditionnel journalistique và nguồn tin",
+      "body": [
+        "Khi nói về công nghệ, ta gặp rất nhiều **thông tin chưa được kiểm chứng**. Báo chí Pháp dùng **conditionnel journalistique** để báo hiệu điều này: « L'entreprise **aurait collecté** les données de ses utilisateurs sans leur accord » = công ty **được cho là** đã thu thập…, nhưng **chưa được xác nhận**.",
+        "**Conditionnel présent** dùng cho sự việc hiện tại hoặc tương lai (« Le gouvernement **préparerait** une loi »), **conditionnel passé** cho sự việc đã xảy ra (« La cyberattaque **aurait eu lieu** la semaine dernière »).",
+        "Để **dẫn nguồn**, dùng: **selon / d'après + nguồn** (« Selon plusieurs experts, … »), **à en croire + nguồn** (nếu tin vào…, hàm ý hơi hoài nghi), **il semblerait que + subjonctif** (phỏng đoán dè dặt), **il paraît que + indicatif** (văn nói, « nghe nói »).",
+        "Kỹ năng này rất hữu ích trong phần **đọc hiểu** và **nghe hiểu** DELF B2: nhiều câu hỏi kiểm tra xem bạn có phân biệt được **sự thật đã được xác nhận** và **thông tin còn nghi vấn** hay không."
+      ],
+      "table": {
+        "headers": ["Cách nói", "Ý nghĩa", "Ví dụ"],
+        "rows": [
+          ["conditionnel présent", "thông tin hiện tại chưa xác nhận", "Le gouvernement préparerait une loi sur l'IA."],
+          ["conditionnel passé", "sự việc đã qua, chưa xác nhận", "Des pirates auraient volé des données bancaires."],
+          ["selon / d'après", "dẫn nguồn", "Selon le journal, la panne serait due à une cyberattaque."],
+          ["à en croire", "dẫn nguồn, hơi hoài nghi", "À en croire l'entreprise, son application est sans danger."],
+          ["il semblerait que", "phỏng đoán dè dặt", "Il semblerait que le site soit en panne."]
+        ]
+      },
+      "examples": [
+        { "fr": "L'application aurait été téléchargée par de nombreux étudiants.", "vi": "Ứng dụng này được cho là đã được nhiều sinh viên tải về." },
+        { "fr": "D'après plusieurs médias, le réseau social envisagerait de modifier son algorithme.", "vi": "Theo một số cơ quan truyền thông, mạng xã hội này đang cân nhắc thay đổi thuật toán." }
+      ],
+      "tip": "Người Việt dễ hiểu nhầm conditionnel journalistique thành « sẽ » hoặc « nếu… thì ». Khi đọc báo Pháp, gặp đuôi **-rait / -raient** mà **không có « si »** ở gần, hãy nghĩ ngay: « **được cho là, nghe nói là** ». Khi dịch sang tiếng Việt: « Theo một số nguồn tin, … », « … được cho là … »."
+    },
+    {
+      "type": "dialogue",
+      "title": "Có nên cho phép sinh viên dùng trí tuệ nhân tạo?",
+      "context": "Trong buổi TD « Numérique et société » tại Université de Montpellier, Lucas và Linh chuẩn bị một exposé nhóm về việc dùng trí tuệ nhân tạo trong học tập.",
+      "lines": [
+        { "speaker": "Lucas", "fr": "Tu as lu l'article ? Selon le journal, plusieurs universités envisageraient d'interdire l'intelligence artificielle pendant les examens.", "vi": "Cậu đọc bài báo chưa? Theo tờ báo, một số trường đại học được cho là đang cân nhắc cấm trí tuệ nhân tạo trong các kỳ thi." },
+        { "speaker": "Linh", "fr": "Oui, mais à en croire d'autres sources, certaines voudraient au contraire l'intégrer dans leurs cours. Rien n'est encore décidé.", "vi": "Có, nhưng nếu tin vào các nguồn khác thì một số trường lại muốn đưa nó vào bài giảng. Vẫn chưa có gì được quyết định cả." },
+        { "speaker": "Lucas", "fr": "Personnellement, je suis plutôt pour. Si on interdisait l'IA, on préparerait mal les étudiants au monde du travail.", "vi": "Cá nhân mình thì khá ủng hộ. Nếu cấm AI, chúng ta sẽ chuẩn bị không tốt cho sinh viên bước vào thế giới việc làm." },
+        { "speaker": "Linh", "fr": "Je suis d'accord, à condition qu'on apprenne à l'utiliser avec esprit critique. Ces outils se trompent parfois, et ils peuvent même inventer des sources.", "vi": "Mình đồng ý, với điều kiện là chúng ta học cách dùng nó với tư duy phản biện. Những công cụ này đôi khi sai, thậm chí còn có thể bịa ra nguồn tài liệu." },
+        { "speaker": "Lucas", "fr": "C'est vrai. L'année dernière, si j'avais vérifié les références proposées par un chatbot, je n'aurais pas eu une si mauvaise note !", "vi": "Đúng thế. Năm ngoái, nếu mình kiểm tra lại các tài liệu tham khảo mà chatbot đưa ra thì đã không bị điểm tệ như vậy!" },
+        { "speaker": "Linh", "fr": "Tu vois ! Et il y a aussi la question des données personnelles : on ne sait pas toujours ce que deviennent nos textes.", "vi": "Thấy chưa! Và còn vấn đề dữ liệu cá nhân nữa: không phải lúc nào chúng ta cũng biết bài viết của mình sẽ đi đâu." },
+        { "speaker": "Lucas", "fr": "Au cas où l'université imposerait un outil, il faudrait qu'il respecte la vie privée des usagers.", "vi": "Trong trường hợp trường bắt buộc dùng một công cụ nào đó, thì công cụ ấy phải tôn trọng quyền riêng tư của người dùng." },
+        { "speaker": "Linh", "fr": "Et qu'il soit gratuit ! Sinon, cela aggraverait la fracture numérique entre les étudiants.", "vi": "Và phải miễn phí nữa! Nếu không, điều đó sẽ làm khoảng cách số giữa các sinh viên trầm trọng hơn." },
+        { "speaker": "Lucas", "fr": "Bien vu. Donc l'IA n'est ni une menace ni une solution miracle : tout dépend de la manière dont on l'encadre.", "vi": "Chuẩn. Vậy AI không phải là mối đe doạ cũng chẳng phải giải pháp thần kỳ: tất cả phụ thuộc vào cách chúng ta đặt khuôn khổ cho nó." },
+        { "speaker": "Linh", "fr": "Exactement. Pourvu que les règles soient claires, je n'y vois pas d'inconvénient.", "vi": "Chính xác. Miễn là quy định rõ ràng, mình không thấy có gì bất tiện." },
+        { "speaker": "Lucas", "fr": "On a notre conclusion ! Il ne reste plus qu'à trouver des sources fiables.", "vi": "Vậy là có phần kết luận rồi! Giờ chỉ còn phải tìm các nguồn đáng tin cậy." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Si les réseaux sociaux ___ mieux régulés, il y aurait moins de désinformation.",
+      "options": ["seraient", "étaient", "soient", "seront"],
+      "answer": 1,
+      "explain": "Giả định ở hiện tại: si + imparfait (étaient) → conditionnel présent (il y aurait). Không bao giờ dùng conditionnel ngay sau si chỉ điều kiện."
+    },
+    {
+      "type": "fill",
+      "sentence": "L'IA peut être utile, à condition qu'on ___ l'utiliser avec esprit critique.",
+      "answers": ["sache"],
+      "vi": "AI có thể hữu ích, với điều kiện là người ta biết sử dụng nó với tư duy phản biện.",
+      "hint": "savoir, subjonctif, ngôi on",
+      "explain": "« À condition que » + subjonctif. Savoir có subjonctif bất quy tắc: que je sache, qu'on sache."
+    },
+    {
+      "type": "fill",
+      "sentence": "Si j'avais vérifié mes sources, je n'___ pas fait cette erreur.",
+      "answers": ["aurais"],
+      "vi": "Nếu tôi đã kiểm tra nguồn, tôi đã không mắc lỗi này.",
+      "hint": "avoir, conditionnel présent, ngôi je (để tạo conditionnel passé)",
+      "explain": "Si + plus-que-parfait → conditionnel passé: je n'aurais pas fait."
+    },
+    {
+      "type": "fill",
+      "sentence": "Au cas où le site ___ en panne, envoyez votre dossier par courriel.",
+      "answers": ["serait"],
+      "vi": "Phòng khi trang web bị sập, hãy gửi hồ sơ qua email.",
+      "hint": "être, conditionnel présent, ngôi il",
+      "explain": "« Au cas où » luôn đi với conditionnel: au cas où le site serait en panne."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu « Des pirates auraient volé des données bancaires » có nghĩa là:",
+      "options": ["Nếu có tin tặc, chúng sẽ đánh cắp dữ liệu ngân hàng.", "Tin tặc chắc chắn đã đánh cắp dữ liệu ngân hàng.", "Tin tặc sắp đánh cắp dữ liệu ngân hàng.", "Tin tặc được cho là đã đánh cắp dữ liệu ngân hàng (chưa được xác nhận)."],
+      "answer": 3,
+      "explain": "Conditionnel passé không có « si » → conditionnel journalistique: thông tin về một sự việc đã qua nhưng chưa được xác nhận."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "intelligence artificielle", "vi": "trí tuệ nhân tạo" },
+        { "fr": "données personnelles", "vi": "dữ liệu cá nhân" },
+        { "fr": "vie privée", "vi": "quyền riêng tư" },
+        { "fr": "fracture numérique", "vi": "khoảng cách số" },
+        { "fr": "désinformation", "vi": "thông tin sai lệch" },
+        { "fr": "algorithme", "vi": "thuật toán" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào SAI ngữ pháp?",
+      "options": ["Si j'aurais le temps, je lirais cet article.", "Si j'avais le temps, je lirais cet article.", "Si j'ai le temps, je lirai cet article.", "Si j'avais eu le temps, j'aurais lu cet article."],
+      "answer": 0,
+      "explain": "Sau « si » chỉ điều kiện không dùng conditionnel: phải là « Si j'avais le temps, je lirais… »."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn liên từ đúng: « Les abus continueront, ___ la loi ne change. »",
+      "options": ["au cas où", "si", "à moins que", "pourvu que"],
+      "answer": 2,
+      "explain": "« À moins que » (trừ phi) + subjonctif, thường kèm ne explétif: à moins que la loi ne change. « Au cas où » cần conditionnel, « si » không đi với subjonctif, còn « pourvu que » (miễn là) không hợp nghĩa."
+    },
+    {
+      "type": "dictation",
+      "fr": "Selon plusieurs experts, cette application collecterait nos données personnelles.",
+      "vi": "Theo một số chuyên gia, ứng dụng này được cho là thu thập dữ liệu cá nhân của chúng ta."
+    },
+    {
+      "type": "reorder",
+      "fr": "Il faut encadrer l'usage de l'intelligence artificielle.",
+      "vi": "Cần đặt khuôn khổ cho việc sử dụng trí tuệ nhân tạo."
+    },
+    {
+      "type": "reorder",
+      "fr": "Si Internet n'existait pas, tout serait différent.",
+      "vi": "Nếu không có Internet, mọi thứ sẽ khác."
+    },
+    {
+      "type": "speak",
+      "fr": "Si j'avais su, j'aurais mieux protégé mes données personnelles.",
+      "vi": "Nếu biết trước, tôi đã bảo vệ dữ liệu cá nhân của mình tốt hơn."
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "thuyet-trinh",
+  "level": "b2",
+  "unit": "giang-duong",
+  "title": "Thuyết trình",
+  "titleFr": "Faire un exposé",
+  "summary": "Xây dựng và trình bày một exposé mạch lạc — mở đầu, dàn ý, chuyển ý, kết luận, trả lời câu hỏi của hội đồng — và dùng thể bị động, gérondif để diễn đạt khách quan, chuyên nghiệp.",
+  "minutes": 20,
+  "objectives": [
+    "Nắm cấu trúc một exposé ở đại học và trong phần thi nói DELF B2",
+    "Dùng các cụm từ mở đầu, chuyển ý, minh hoạ, kết luận và trả lời câu hỏi của hội đồng",
+    "Dùng thể bị động (voix passive) để đặt trọng tâm vào sự việc, kết quả",
+    "Dùng gérondif (en + participe présent) để diễn đạt cách thức, sự đồng thời, điều kiện"
+  ],
+  "vocab": [
+    { "fr": "exposé", "vi": "bài thuyết trình", "ipa": "/ɛks.po.ze/", "gender": "m", "pos": "n", "example": { "fr": "Chaque étudiant doit présenter un exposé de quinze minutes en TD.", "vi": "Mỗi sinh viên phải trình bày một bài thuyết trình mười lăm phút trong buổi TD." } },
+    { "fr": "diaporama", "vi": "bản trình chiếu (slide)", "ipa": "/dja.pɔ.ʁa.ma/", "gender": "m", "pos": "n", "example": { "fr": "Évitez de lire votre diaporama mot à mot.", "vi": "Tránh đọc nguyên văn bản trình chiếu của bạn." } },
+    { "fr": "support", "vi": "tài liệu hỗ trợ (slide, tờ phát tay…)", "ipa": "/sy.pɔʁ/", "gender": "m", "pos": "n", "example": { "fr": "Le support visuel doit rester simple et lisible.", "vi": "Tài liệu hỗ trợ trực quan nên đơn giản và dễ đọc." } },
+    { "fr": "auditoire", "vi": "người nghe, khán giả", "ipa": "/o.di.twaʁ/", "gender": "m", "pos": "n", "example": { "fr": "Regardez votre auditoire, pas votre écran.", "vi": "Hãy nhìn người nghe, đừng nhìn màn hình." } },
+    { "fr": "jury", "vi": "hội đồng (thi, chấm)", "ipa": "/ʒy.ʁi/", "gender": "m", "pos": "n", "example": { "fr": "Le jury vous posera des questions après la présentation.", "vi": "Hội đồng sẽ đặt câu hỏi cho bạn sau phần trình bày." } },
+    { "fr": "soutenance", "vi": "buổi bảo vệ (luận văn, đồ án)", "ipa": "/sut.nɑ̃s/", "gender": "f", "pos": "n", "example": { "fr": "La soutenance de mon mémoire aura lieu en juin.", "vi": "Buổi bảo vệ luận văn của tôi sẽ diễn ra vào tháng Sáu." } },
+    { "fr": "transition", "vi": "sự chuyển ý, câu chuyển tiếp", "ipa": "/tʁɑ̃.zi.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Une bonne transition relie clairement deux parties.", "vi": "Một câu chuyển tiếp tốt nối hai phần một cách rõ ràng." } },
+    { "fr": "aborder", "vi": "đề cập, bàn đến", "ipa": "/a.bɔʁ.de/", "pos": "v", "example": { "fr": "Dans un premier temps, j'aborderai les causes du problème.", "vi": "Trước tiên, tôi sẽ đề cập đến nguyên nhân của vấn đề." } },
+    { "fr": "se pencher sur", "vi": "nghiên cứu, xem xét kỹ", "ipa": "/sə pɑ̃.ʃe syʁ/", "pos": "v", "example": { "fr": "Nous nous sommes penchés sur le cas des étudiants internationaux.", "vi": "Chúng tôi đã nghiên cứu kỹ trường hợp của sinh viên quốc tế." } },
+    { "fr": "illustrer", "vi": "minh hoạ", "ipa": "/i.lys.tʁe/", "pos": "v", "example": { "fr": "Pour illustrer ce point, prenons un exemple concret.", "vi": "Để minh hoạ điểm này, hãy lấy một ví dụ cụ thể." } },
+    { "fr": "souligner", "vi": "nhấn mạnh", "ipa": "/su.li.ɲe/", "pos": "v", "example": { "fr": "Je tiens à souligner l'importance de ce résultat.", "vi": "Tôi muốn nhấn mạnh tầm quan trọng của kết quả này." } },
+    { "fr": "rebondir sur", "vi": "tiếp nối, nói tiếp (một ý, một câu hỏi)", "ipa": "/ʁə.bɔ̃.diʁ syʁ/", "pos": "v", "example": { "fr": "Je voudrais rebondir sur votre remarque.", "vi": "Tôi muốn nói tiếp về nhận xét của ông/bà." } },
+    { "fr": "en guise de", "vi": "thay cho, coi như là", "ipa": "/ɑ̃ ɡiz də/", "pos": "expr", "example": { "fr": "En guise de conclusion, je reviendrai sur ma problématique.", "vi": "Thay cho lời kết, tôi sẽ quay lại vấn đề đặt ra ban đầu." } },
+    { "fr": "à présent", "vi": "bây giờ, giờ đây", "ipa": "/a pʁe.zɑ̃/", "pos": "adv", "example": { "fr": "Passons à présent à la deuxième partie.", "vi": "Bây giờ chúng ta chuyển sang phần thứ hai." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Cấu trúc một exposé và các cụm từ then chốt",
+      "body": [
+        "Ở đại học Pháp, **exposé** (thuyết trình cá nhân hoặc theo nhóm) là hình thức đánh giá rất phổ biến trong các buổi TD và seminar. Phần thi nói **DELF B2** cũng là một exposé thu nhỏ: bạn nhận một tài liệu ngắn, có **30 phút chuẩn bị**, rồi trình bày quan điểm có lập luận và **tranh luận với giám khảo** — tổng cộng khoảng **20 phút**.",
+        "Cấu trúc chuẩn giống bài nghị luận nhưng ở dạng nói: **mở đầu** (chào, giới thiệu chủ đề, problématique, báo dàn ý), **phát triển** (2–3 phần có chuyển ý rõ ràng), **kết luận** (tóm tắt, trả lời problématique, mở rộng) và **phần hỏi đáp**.",
+        "Khác với văn viết, khi nói bạn cần **« biển chỉ đường » rõ ràng hơn**: báo trước mình sắp nói gì, nói xong thì tóm lại. Người nghe không thể « đọc lại » như người đọc."
+      ],
+      "table": {
+        "headers": ["Giai đoạn", "Cụm từ mẫu"],
+        "rows": [
+          ["Mở đầu", "Je vais vous présenter… / Je me suis penché(e) sur la question suivante : …"],
+          ["Báo dàn ý", "Mon exposé s'articulera autour de deux axes. J'aborderai d'abord…, puis…"],
+          ["Chuyển ý", "Après avoir vu…, passons à présent à… / J'en viens maintenant à…"],
+          ["Minh hoạ", "Pour illustrer ce point, prenons l'exemple de… / Comme le montre ce graphique, …"],
+          ["Kết luận", "En guise de conclusion, … / Pour conclure, je dirais que…"],
+          ["Mời đặt câu hỏi", "Je vous remercie de votre attention. Je suis prêt(e) à répondre à vos questions."],
+          ["Trả lời câu hỏi", "C'est une excellente question. / Si j'ai bien compris votre question, … / Je n'ai pas d'information précise sur ce point, mais…"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je me suis penchée sur la question suivante : la mobilité internationale favorise-t-elle l'insertion professionnelle ?", "vi": "Tôi đã tìm hiểu câu hỏi sau: việc du học quốc tế có giúp ích cho việc tìm việc làm không?" },
+        { "fr": "Après avoir présenté les avantages, j'en viens maintenant aux limites.", "vi": "Sau khi đã trình bày các ưu điểm, bây giờ tôi chuyển sang những giới hạn." }
+      ],
+      "tip": "Người Việt thường **học thuộc lòng** rồi đọc như máy, hoặc **nhìn chằm chằm vào slide**. Giám khảo DELF đánh giá cao sự **tự nhiên**: chỉ ghi **từ khoá** ra giấy nháp, nhìn người nghe, nói chậm và rõ. Khi chưa hiểu câu hỏi, đừng im lặng — hãy nói « **Pourriez-vous reformuler votre question ?** ». Và đừng quên **problématique** ngay phần mở đầu: thiếu nó, bài nói chỉ còn là một bản tóm tắt tài liệu."
+    },
+    {
+      "type": "grammar",
+      "title": "Thể bị động và gérondif trong thuyết trình",
+      "body": [
+        "**Thể bị động (voix passive)** = **être** (chia ở thì của câu chủ động) + **participe passé hoà hợp với chủ ngữ**. Tác nhân được giới thiệu bằng **par**, hoặc **de** với động từ chỉ trạng thái, cảm xúc (être apprécié de, être entouré de). Bị động giúp **đặt trọng tâm vào sự việc hoặc kết quả** — rất hợp khi trình bày phương pháp và dữ liệu: « Des entretiens **ont été réalisés** auprès d'anciens étudiants. »",
+        "Có thể thay bị động bằng **on** (« On a réalisé des entretiens ») hoặc **động từ đại từ mang nghĩa bị động** (« Ce phénomène **s'observe** surtout dans les grandes villes »).",
+        "**Gérondif** = **en + participe présent** (lấy gốc của ngôi nous ở présent + **-ant**: nous comparons → **en comparant**). Ba dạng bất quy tắc: **être → en étant**, **avoir → en ayant**, **savoir → en sachant**. Gérondif diễn tả **cách thức** (« **En comparant** ces données, on constate… »), **sự đồng thời** (« Elle prend des notes **en écoutant** ») hoặc **điều kiện** (« **En travaillant** régulièrement, vous réussirez »).",
+        "Quy tắc vàng: chủ ngữ của gérondif **phải trùng** với chủ ngữ của động từ chính. Thêm **tout** trước gérondif để nhấn mạnh sự đồng thời hoặc đối lập: « Il a reconnu ses erreurs **tout en défendant** son point de vue. »"
+      ],
+      "table": {
+        "headers": ["Câu gốc", "Câu biến đổi"],
+        "rows": [
+          ["Une sociologue a proposé ce terme.", "Ce terme a été proposé par une sociologue."],
+          ["L'université organise des ateliers.", "Des ateliers sont organisés par l'université."],
+          ["On publiera les résultats en mai.", "Les résultats seront publiés en mai."],
+          ["Les étudiants apprécient beaucoup ce professeur.", "Ce professeur est très apprécié des étudiants."],
+          ["Si on compare ces données, on constate une évolution.", "En comparant ces données, on constate une évolution."],
+          ["Elle prend des notes pendant qu'elle écoute.", "Elle prend des notes en écoutant."]
+        ]
+      },
+      "examples": [
+        { "fr": "Cette enquête a été réalisée auprès d'étudiants de plusieurs universités.", "vi": "Cuộc khảo sát này được thực hiện với sinh viên của nhiều trường đại học." },
+        { "fr": "En analysant ces témoignages, nous avons mis en évidence trois difficultés.", "vi": "Bằng cách phân tích những lời kể này, chúng tôi đã chỉ ra ba khó khăn." }
+      ],
+      "tip": "Người Việt hay nghĩ bị động mang nghĩa tiêu cực (« **bị** phạt ») nên ngại dùng. Trong tiếng Pháp, bị động **trung tính**, thậm chí rất trang trọng — hãy dùng khi trình bày phương pháp và kết quả. Hai lỗi thường gặp: **quên hoà hợp** participe passé (« Les résultats ont été **publiés** », « L'enquête a été **menée** ») và dùng gérondif khi **chủ ngữ khác nhau**: « En entrant dans l'amphi, le professeur m'a souri » nghĩa là **giáo sư** bước vào, không phải bạn."
+    },
+    {
+      "type": "dialogue",
+      "title": "Exposé trong seminar thạc sĩ và câu hỏi của hội đồng",
+      "context": "Minh trình bày exposé trong buổi seminar thạc sĩ khoa học giáo dục tại Université de Strasbourg, rồi trả lời câu hỏi của cô Duval, thành viên hội đồng.",
+      "lines": [
+        { "speaker": "Minh", "fr": "Bonjour à tous. Je vais vous présenter mon travail sur la mobilité étudiante. Je me suis penché sur la question suivante : la mobilité internationale favorise-t-elle l'insertion professionnelle des étudiants ?", "vi": "Xin chào mọi người. Tôi xin trình bày công trình của mình về sự dịch chuyển của sinh viên. Tôi đã tìm hiểu câu hỏi sau: du học quốc tế có giúp sinh viên dễ tìm việc làm hơn không?" },
+        { "speaker": "Minh", "fr": "Mon exposé s'articulera autour de deux axes. J'aborderai d'abord les bénéfices de la mobilité, puis j'en examinerai les limites.", "vi": "Bài thuyết trình của tôi xoay quanh hai trục. Trước tiên tôi sẽ đề cập đến những lợi ích của việc du học, sau đó sẽ xem xét những giới hạn của nó." },
+        { "speaker": "Minh", "fr": "Pour commencer, des entretiens ont été réalisés auprès d'anciens étudiants Erasmus. En comparant leurs parcours, on constate qu'ils ont développé une grande capacité d'adaptation.", "vi": "Để bắt đầu, các cuộc phỏng vấn đã được thực hiện với những cựu sinh viên Erasmus. Khi so sánh con đường của họ, ta thấy họ đã phát triển khả năng thích nghi rất tốt." },
+        { "speaker": "Minh", "fr": "J'en viens maintenant aux limites. Certes, cette expérience est valorisée par les recruteurs, mais elle n'est pas accessible à tous, notamment pour des raisons financières. En guise de conclusion, je dirais que la mobilité est un atout, à condition d'être mieux accompagnée. Je vous remercie de votre attention.", "vi": "Bây giờ tôi chuyển sang những giới hạn. Đúng là trải nghiệm này được nhà tuyển dụng đánh giá cao, nhưng không phải ai cũng tiếp cận được, nhất là vì lý do tài chính. Thay cho lời kết, tôi cho rằng du học là một lợi thế, với điều kiện được hỗ trợ tốt hơn. Xin cảm ơn mọi người đã lắng nghe." },
+        { "speaker": "Mme Duval", "fr": "Merci, Minh, c'était clair et bien structuré. Première question : comment les personnes interrogées ont-elles été choisies ?", "vi": "Cảm ơn Minh, bài trình bày rõ ràng và có cấu trúc tốt. Câu hỏi đầu tiên: những người được phỏng vấn đã được chọn như thế nào?" },
+        { "speaker": "Minh", "fr": "C'est une excellente question. Les participants ont été contactés par l'intermédiaire du service des relations internationales. J'ai essayé de diversifier les profils en interrogeant des étudiants de plusieurs disciplines.", "vi": "Đó là một câu hỏi rất hay. Những người tham gia đã được liên hệ thông qua phòng quan hệ quốc tế. Tôi đã cố gắng đa dạng hoá đối tượng bằng cách phỏng vấn sinh viên của nhiều ngành khác nhau." },
+        { "speaker": "Mme Duval", "fr": "Très bien. Mais votre échantillon n'est-il pas trop limité pour généraliser ?", "vi": "Rất tốt. Nhưng mẫu nghiên cứu của em chẳng phải quá nhỏ để khái quát hoá sao?" },
+        { "speaker": "Minh", "fr": "Vous avez raison, c'est une limite de mon travail. Je n'ai pas cherché à généraliser, mais à mettre en évidence des tendances. Une enquête plus large serait nécessaire.", "vi": "Cô nói đúng, đó là một giới hạn trong công trình của tôi. Tôi không tìm cách khái quát hoá, mà chỉ muốn làm nổi bật một số xu hướng. Cần có một cuộc khảo sát rộng hơn." },
+        { "speaker": "Mme Duval", "fr": "Je voudrais rebondir sur votre conclusion : qu'entendez-vous par « mieux accompagnée » ?", "vi": "Tôi muốn nói tiếp về phần kết luận của em: em muốn nói gì khi dùng cụm « được hỗ trợ tốt hơn »?" },
+        { "speaker": "Minh", "fr": "Si j'ai bien compris votre question, vous voulez savoir quelles mesures je propose. Je pense par exemple à des bourses plus nombreuses et à une meilleure préparation linguistique avant le départ.", "vi": "Nếu tôi hiểu đúng câu hỏi của cô, cô muốn biết tôi đề xuất những biện pháp nào. Tôi nghĩ chẳng hạn đến việc tăng số học bổng và chuẩn bị ngoại ngữ tốt hơn trước khi đi." },
+        { "speaker": "Mme Duval", "fr": "Merci, c'est convaincant. Vous avez su reconnaître les limites de votre travail tout en défendant votre point de vue.", "vi": "Cảm ơn em, câu trả lời thuyết phục. Em đã biết thừa nhận giới hạn trong công trình của mình mà vẫn bảo vệ được quan điểm." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Câu nào phù hợp để BÁO DÀN Ý trong phần mở đầu exposé?",
+      "options": ["Je vous remercie de votre attention.", "En guise de conclusion, je dirais que…", "Mon exposé s'articulera autour de deux axes.", "C'est une excellente question."],
+      "answer": 2,
+      "explain": "« Mon exposé s'articulera autour de… » báo trước các phần của bài. Các câu còn lại dùng để cảm ơn, kết luận và trả lời câu hỏi."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn dạng bị động đúng của: « L'université a organisé une conférence. »",
+      "options": ["Une conférence a organisé l'université.", "Une conférence a été organisée par l'université.", "Une conférence a été organisé par l'université.", "Une conférence est organisant par l'université."],
+      "answer": 1,
+      "explain": "Passé composé bị động: a été + participe passé hoà hợp với chủ ngữ « une conférence » (giống cái) → organisée."
+    },
+    {
+      "type": "fill",
+      "sentence": "Les résultats de l'enquête seront ___ en juin.",
+      "answers": ["publiés"],
+      "vi": "Kết quả cuộc khảo sát sẽ được công bố vào tháng Sáu.",
+      "hint": "publier, participe passé, hoà hợp với « les résultats »",
+      "explain": "Bị động ở futur: seront + participe passé hoà hợp với « les résultats » (giống đực, số nhiều) → publiés."
+    },
+    {
+      "type": "fill",
+      "sentence": "En ___ un plan clair, vous rassurerez votre auditoire.",
+      "answers": ["ayant"],
+      "vi": "Khi có một dàn ý rõ ràng, bạn sẽ khiến người nghe yên tâm.",
+      "hint": "avoir, gérondif (bất quy tắc)",
+      "explain": "Avoir có participe présent bất quy tắc: ayant → en ayant."
+    },
+    {
+      "type": "fill",
+      "sentence": "Pour ___ ce point, prenons l'exemple des étudiants Erasmus.",
+      "answers": ["illustrer"],
+      "vi": "Để minh hoạ điểm này, hãy lấy ví dụ về sinh viên Erasmus.",
+      "hint": "minh hoạ (động từ nguyên mẫu)",
+      "explain": "« Pour illustrer ce point, … » là cụm quen thuộc để dẫn vào ví dụ trong exposé."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "exposé", "vi": "bài thuyết trình" },
+        { "fr": "diaporama", "vi": "bản trình chiếu" },
+        { "fr": "auditoire", "vi": "người nghe" },
+        { "fr": "soutenance", "vi": "buổi bảo vệ" },
+        { "fr": "jury", "vi": "hội đồng" },
+        { "fr": "transition", "vi": "sự chuyển ý" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Bạn muốn nói: « Khi TÔI bước vào giảng đường, giáo sư đã mỉm cười với tôi. » Câu nào đúng?",
+      "options": ["En entrant dans l'amphi, le professeur m'a souri.", "Le professeur m'a souri en entrant dans l'amphi.", "En entrant dans l'amphi, le professeur a souri à moi.", "Quand je suis entré dans l'amphi, le professeur m'a souri."],
+      "answer": 3,
+      "explain": "Gérondif luôn có cùng chủ ngữ với động từ chính. Trong ba câu đầu, người bước vào là giáo sư. Khi hai chủ ngữ khác nhau, phải dùng mệnh đề « quand je suis entré »."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Hội đồng hỏi một câu bạn chưa hiểu rõ. Phản ứng phù hợp nhất là:",
+      "options": ["Pourriez-vous reformuler votre question, s'il vous plaît ?", "Je ne sais pas.", "Im lặng chờ câu hỏi tiếp theo", "Ce n'est pas une bonne question."],
+      "answer": 0,
+      "explain": "Xin hội đồng diễn đạt lại câu hỏi là phản ứng lịch sự và chủ động, tốt hơn nhiều so với im lặng hay trả lời cho có."
+    },
+    {
+      "type": "dictation",
+      "fr": "En guise de conclusion, je reviendrai sur ma problématique.",
+      "vi": "Thay cho lời kết, tôi sẽ quay lại vấn đề đặt ra ban đầu."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je vous remercie de votre attention.",
+      "vi": "Xin cảm ơn mọi người đã lắng nghe."
+    },
+    {
+      "type": "reorder",
+      "fr": "Passons à présent à la deuxième partie.",
+      "vi": "Bây giờ chúng ta chuyển sang phần thứ hai."
+    },
+    {
+      "type": "speak",
+      "fr": "Mon exposé s'articulera autour de deux axes.",
+      "vi": "Bài thuyết trình của tôi sẽ xoay quanh hai trục."
+    }
+  ]
+}

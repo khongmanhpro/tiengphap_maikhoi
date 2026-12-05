@@ -1,0 +1,182 @@
+{
+  "slug": "neu-thi",
+  "level": "b1",
+  "unit": "trai-nghiem",
+  "title": "Câu điều kiện (si + imparfait, conditionnel)",
+  "titleFr": "Faire des hypothèses avec si",
+  "summary": "Nói về điều có thể xảy ra và điều chỉ là tưởng tượng: si + présent khi có khả năng thật, si + imparfait + conditionnel présent khi mơ ước, giả định hay khuyên nhủ.",
+  "minutes": 18,
+  "objectives": [
+    "Chia conditionnel présent: gốc futur + đuôi imparfait, kể cả các gốc bất quy tắc",
+    "Phân biệt si + présent (có thể xảy ra) và si + imparfait (tưởng tượng, khó xảy ra)",
+    "Không bao giờ đặt futur hay conditionnel ngay sau si",
+    "Nói về mơ ước và khuyên nhủ với « Si j'étais toi… », « À ta place… »"
+  ],
+  "vocab": [
+    { "fr": "si", "vi": "nếu", "ipa": "/si/", "pos": "conj", "example": { "fr": "Si j'ai le temps, je t'appelle.", "vi": "Nếu có thời gian, tớ sẽ gọi cho cậu." } },
+    { "fr": "hypothèse", "vi": "giả thuyết, giả định", "ipa": "/i.pɔ.tɛz/", "gender": "f", "pos": "n", "example": { "fr": "Ce n'est qu'une hypothèse.", "vi": "Đó chỉ là một giả định thôi." } },
+    { "fr": "rêver de", "vi": "mơ ước (làm gì)", "ipa": "/ʁɛ.ve də/", "pos": "v", "example": { "fr": "Je rêve de travailler à Paris.", "vi": "Tôi mơ được làm việc ở Paris." } },
+    { "fr": "à ta place", "vi": "nếu tôi là bạn, ở vào vị trí của bạn", "ipa": "/a ta plas/", "pos": "expr", "example": { "fr": "À ta place, je demanderais une bourse.", "vi": "Nếu là bạn, tôi sẽ xin học bổng." } },
+    { "fr": "si seulement", "vi": "giá mà", "ipa": "/si sœl.mɑ̃/", "pos": "expr", "example": { "fr": "Si seulement j'avais plus de temps !", "vi": "Giá mà tôi có nhiều thời gian hơn!" } },
+    { "fr": "gagner au loto", "vi": "trúng xổ số", "ipa": "/ɡa.ɲe o lo.to/", "pos": "expr", "example": { "fr": "Si je gagnais au loto, j'aiderais ma famille.", "vi": "Nếu trúng xổ số, tôi sẽ giúp gia đình." } },
+    { "fr": "faire le tour du monde", "vi": "đi vòng quanh thế giới", "ipa": "/fɛʁ lə tuʁ dy mɔ̃d/", "pos": "expr", "example": { "fr": "Elle rêve de faire le tour du monde.", "vi": "Cô ấy mơ được đi vòng quanh thế giới." } },
+    { "fr": "bourse", "vi": "học bổng", "ipa": "/buʁs/", "gender": "f", "pos": "n", "example": { "fr": "Si j'obtiens une bourse, je partirai en septembre.", "vi": "Nếu được học bổng, tôi sẽ đi vào tháng chín." } },
+    { "fr": "conseil", "vi": "lời khuyên", "ipa": "/kɔ̃.sɛj/", "gender": "m", "pos": "n", "example": { "fr": "Tu peux me donner un conseil ?", "vi": "Bạn cho tôi một lời khuyên được không?" } },
+    { "fr": "imaginer", "vi": "tưởng tượng", "ipa": "/i.ma.ʒi.ne/", "pos": "v", "example": { "fr": "J'imagine souvent ma vie en France.", "vi": "Tôi hay tưởng tượng cuộc sống của mình ở Pháp." } },
+    { "fr": "au cas où", "vi": "phòng khi (+ conditionnel)", "ipa": "/o ka u/", "pos": "expr", "example": { "fr": "Prends un parapluie au cas où il pleuvrait.", "vi": "Mang ô theo phòng khi trời mưa." } },
+    { "fr": "sinon", "vi": "nếu không thì", "ipa": "/si.nɔ̃/", "pos": "adv", "example": { "fr": "Dépêche-toi, sinon tu vas rater le train.", "vi": "Nhanh lên, không thì cậu sẽ lỡ tàu." } },
+    { "fr": "avoir de la chance", "vi": "may mắn", "ipa": "/a.vwaʁ də la ʃɑ̃s/", "pos": "expr", "example": { "fr": "Tu as de la chance d'étudier à Nice !", "vi": "Bạn may mắn thật khi được học ở Nice!" } },
+    { "fr": "dommage", "vi": "tiếc quá (c'est dommage)", "ipa": "/dɔ.maʒ/", "pos": "expr", "example": { "fr": "Dommage, je n'ai pas le temps ce soir.", "vi": "Tiếc quá, tối nay tôi không có thời gian." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Conditionnel présent: cách chia",
+      "body": [
+        "**Conditionnel présent** dùng để nói về điều **tưởng tượng, mong muốn, giả định**, và để nói **lịch sự** (bạn đã gặp: je voudrais, pourriez-vous…).",
+        "**Cách chia**: lấy **gốc của futur simple** (thường là động từ nguyên mẫu; động từ đuôi -re thì bỏ -e) rồi thêm **đuôi của imparfait**: -ais, -ais, -ait, -ions, -iez, -aient. Ví dụ: parler → je parler**ais**; finir → nous finir**ions**; prendre → ils prendr**aient**.",
+        "Các động từ bất quy tắc có **gốc riêng** (giống hệt futur simple): être → **ser-**, avoir → **aur-**, aller → **ir-**, faire → **fer-**, pouvoir → **pourr-**, vouloir → **voudr-**, devoir → **devr-**, savoir → **saur-**, venir → **viendr-**, voir → **verr-**, falloir → il **faudr**ait."
+      ],
+      "table": {
+        "headers": ["Ngôi", "parler", "être", "aller", "pouvoir"],
+        "rows": [
+          ["je (j')", "parlerais", "serais", "irais", "pourrais"],
+          ["tu", "parlerais", "serais", "irais", "pourrais"],
+          ["il / elle / on", "parlerait", "serait", "irait", "pourrait"],
+          ["nous", "parlerions", "serions", "irions", "pourrions"],
+          ["vous", "parleriez", "seriez", "iriez", "pourriez"],
+          ["ils / elles", "parleraient", "seraient", "iraient", "pourraient"]
+        ]
+      },
+      "examples": [
+        { "fr": "J'aimerais étudier à Bordeaux.", "vi": "Tôi muốn được học ở Bordeaux." },
+        { "fr": "Nous pourrions réviser ensemble ce soir.", "vi": "Tối nay chúng mình có thể ôn bài cùng nhau." },
+        { "fr": "À ta place, je ferais une demande de bourse.", "vi": "Nếu là bạn, tôi sẽ nộp đơn xin học bổng." }
+      ],
+      "tip": "Đừng nhầm **je parlerai** (futur: tôi sẽ nói) với **je parlerais** (conditionnel: tôi sẽ nói, nếu…). Khi nói nhanh hai dạng nghe rất giống nhau, nhưng khi viết phải chú ý chữ **-s**. Mẹo nhớ: conditionnel = **-r-** của futur + **-ai-** của imparfait."
+    },
+    {
+      "type": "grammar",
+      "title": "Si + présent hay si + imparfait?",
+      "body": [
+        "**Giả định có thể xảy ra**: **si + présent → présent / futur / mệnh lệnh**. Si j'obtiens mon visa, je partirai en septembre. Si tu es libre, viens avec nous !",
+        "**Giả định không có thật ở hiện tại** hoặc khó xảy ra (mơ ước, tưởng tượng): **si + imparfait → conditionnel présent**. Si j'avais plus d'argent, je louerais un studio. (Thực tế: tôi không có nhiều tiền.)",
+        "**Quy tắc vàng**: khi si nghĩa là « nếu », **không bao giờ có futur hay conditionnel ngay sau si**. « Si j'aurais » ✗ là lỗi mà người Pháp cũng bị chê. Đúng: **si j'avais**.",
+        "Hai vế có thể đổi chỗ: Je louerais un studio si j'avais plus d'argent. **Si + il / ils** viết tắt thành **s'il / s'ils**, nhưng **si elle** giữ nguyên."
+      ],
+      "table": {
+        "headers": ["Loại giả định", "Vế có si", "Vế chính", "Ví dụ"],
+        "rows": [
+          ["Có thể xảy ra", "si + présent", "futur / présent / impératif", "S'il pleut demain, je resterai chez moi."],
+          ["Tưởng tượng, khó xảy ra", "si + imparfait", "conditionnel présent", "Si j'étais riche, je ferais le tour du monde."],
+          ["Khuyên nhủ", "si j'étais toi / vous", "conditionnel présent", "Si j'étais toi, j'irais voir le médecin."]
+        ]
+      },
+      "tip": "Tiếng Việt chỉ có một cặp « nếu… thì… » cho mọi trường hợp, còn tiếng Pháp phân biệt rõ. Hãy tự hỏi: **chuyện này có thật sự có thể xảy ra không?** Có → si + présent. Chỉ là mơ, là tưởng tượng → si + imparfait + conditionnel. Và nhớ: tiếng Pháp **không thêm chữ « thì »** (không nói « alors ») ở đầu vế sau."
+    },
+    {
+      "type": "dialogue",
+      "title": "Nếu bạn có thể…",
+      "context": "Tối thứ sáu, Linh và Lucas ngồi ở quán cà phê gần trường và chơi trò « Si tu pouvais… ».",
+      "lines": [
+        { "speaker": "Lucas", "fr": "Linh, si tu pouvais habiter n'importe où en France, tu choisirais quelle ville ?", "vi": "Linh, nếu được sống ở bất cứ đâu tại Pháp, cậu sẽ chọn thành phố nào?" },
+        { "speaker": "Linh", "fr": "Hmm… Je choisirais Marseille. Si j'habitais là-bas, j'irais à la plage tous les week-ends !", "vi": "Ừm… Tớ sẽ chọn Marseille. Nếu sống ở đó, cuối tuần nào tớ cũng đi biển!" },
+        { "speaker": "Lucas", "fr": "Bonne idée ! Moi, si j'étais riche, j'achèterais une maison à la montagne.", "vi": "Ý hay đấy! Còn tớ, nếu giàu, tớ sẽ mua một căn nhà trên núi." },
+        { "speaker": "Linh", "fr": "Et si tu gagnais au loto, tu continuerais tes études ?", "vi": "Thế nếu trúng xổ số, cậu có học tiếp không?" },
+        { "speaker": "Lucas", "fr": "Oui, quand même ! Mais d'abord, je ferais le tour du monde. Et toi ?", "vi": "Có chứ! Nhưng trước tiên tớ sẽ đi vòng quanh thế giới. Còn cậu?" },
+        { "speaker": "Linh", "fr": "Moi, je paierais les études de mon petit frère. Il rêve de venir en France, lui aussi.", "vi": "Tớ thì sẽ trả tiền học cho em trai. Nó cũng mơ được sang Pháp." },
+        { "speaker": "Lucas", "fr": "C'est gentil. Mais en réalité, s'il obtient une bourse, il pourra venir, non ?", "vi": "Cậu tốt thật. Nhưng thực tế, nếu em cậu được học bổng thì sẽ sang được, đúng không?" },
+        { "speaker": "Linh", "fr": "Oui, s'il a de bonnes notes cette année, il fera une demande. Mais c'est très sélectif.", "vi": "Ừ, nếu năm nay nó học tốt thì nó sẽ nộp đơn. Nhưng chọn lọc gắt lắm." },
+        { "speaker": "Lucas", "fr": "À sa place, je préparerais le dossier dès maintenant.", "vi": "Nếu là em cậu, tớ sẽ chuẩn bị hồ sơ ngay từ bây giờ." },
+        { "speaker": "Linh", "fr": "Tu as raison. Si j'étais lui, je commencerais aussi à apprendre le français tout de suite !", "vi": "Cậu nói đúng. Nếu tớ là nó, tớ cũng sẽ bắt đầu học tiếng Pháp ngay!" },
+        { "speaker": "Lucas", "fr": "Alors dis-lui : s'il a besoin d'aide pour son dossier, je suis là !", "vi": "Vậy cậu nói với em ấy nhé: nếu cần giúp làm hồ sơ thì có tớ đây!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Si j'___ plus de temps, je ferais du sport.",
+      "options": ["aurais", "avais", "ai", "aurai"],
+      "answer": 1,
+      "explain": "Vế sau ở conditionnel (ferais) → vế có si ở imparfait: si j'avais. Không bao giờ dùng conditionnel (aurais) sau si."
+    },
+    {
+      "type": "mcq",
+      "prompt": "S'il fait beau demain, nous ___ un pique-nique.",
+      "options": ["ferions", "faisions", "ferons", "fassions"],
+      "answer": 2,
+      "explain": "Si + présent (fait) → giả định có thể xảy ra → futur simple: nous ferons."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào ĐÚNG?",
+      "options": ["Si j'aurais de l'argent, je voyagerais.", "Si j'avais de l'argent, je voyagerai.", "Si j'ai de l'argent, je voyagerais.", "Si j'avais de l'argent, je voyagerais."],
+      "answer": 3,
+      "explain": "Si + imparfait (avais) đi với conditionnel présent (voyagerais). Các câu còn lại trộn sai thì."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "À ta place, je demanderais une bourse.",
+      "options": ["Nếu là bạn, tôi sẽ xin học bổng.", "Bạn đã nhận học bổng thay tôi.", "Ngày mai tôi sẽ đi xin học bổng.", "Tôi không muốn xin học bổng."],
+      "answer": 0,
+      "explain": "« À ta place » = nếu tôi là bạn; « je demanderais » là conditionnel của demander."
+    },
+    {
+      "type": "fill",
+      "sentence": "Si j'étais toi, j'___ voir le médecin.",
+      "answers": ["irais"],
+      "vi": "Nếu tôi là bạn, tôi sẽ đi khám bác sĩ.",
+      "hint": "aller, conditionnel présent, ngôi je",
+      "explain": "Aller có gốc bất quy tắc ir- → j'irais."
+    },
+    {
+      "type": "fill",
+      "sentence": "Si nous ___ riches, nous achèterions une maison.",
+      "answers": ["étions"],
+      "vi": "Nếu chúng tôi giàu, chúng tôi sẽ mua một căn nhà.",
+      "hint": "être, imparfait, ngôi nous",
+      "explain": "Vế sau ở conditionnel → vế có si ở imparfait: nous étions."
+    },
+    {
+      "type": "fill",
+      "sentence": "Si tu as le temps ce soir, ___-moi !",
+      "answers": ["appelle", "rappelle"],
+      "vi": "Nếu tối nay bạn rảnh thì gọi cho tôi nhé!",
+      "hint": "appeler, mệnh lệnh, ngôi tu",
+      "explain": "Si + présent có thể đi với câu mệnh lệnh. Appeler ở mệnh lệnh ngôi tu: appelle (không có -s)."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "à ta place", "vi": "nếu tôi là bạn" },
+        { "fr": "si seulement", "vi": "giá mà" },
+        { "fr": "au cas où", "vi": "phòng khi" },
+        { "fr": "rêver de", "vi": "mơ ước" },
+        { "fr": "une hypothèse", "vi": "một giả định" },
+        { "fr": "faire le tour du monde", "vi": "đi vòng quanh thế giới" }
+      ]
+    },
+    {
+      "type": "dictation",
+      "fr": "Si j'avais plus d'argent, je louerais un studio.",
+      "vi": "Nếu có nhiều tiền hơn, tôi sẽ thuê một căn studio."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je ferais le tour du monde.",
+      "vi": "Tôi sẽ đi vòng quanh thế giới."
+    },
+    {
+      "type": "reorder",
+      "fr": "Tu pourrais m'aider avec mon dossier ?",
+      "vi": "Bạn có thể giúp tôi làm hồ sơ không?"
+    },
+    {
+      "type": "speak",
+      "fr": "Si je pouvais choisir, j'habiterais à Marseille.",
+      "vi": "Nếu được chọn, tôi sẽ sống ở Marseille."
+    }
+  ]
+}

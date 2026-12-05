@@ -1,0 +1,187 @@
+{
+  "slug": "so-thich-thoi-gian-ranh",
+  "level": "a2",
+  "unit": "ngay-cua-toi",
+  "title": "Sở thích & thời gian rảnh",
+  "titleFr": "Les loisirs et le temps libre",
+  "summary": "Nói về những việc bạn thích làm lúc rảnh như thể thao, âm nhạc, đọc sách… với aimer, adorer, préférer, détester và cách dùng faire de, jouer à, jouer de.",
+  "minutes": 15,
+  "objectives": [
+    "Diễn tả sở thích với aimer, adorer, préférer, détester + danh từ hoặc động từ nguyên mẫu",
+    "Dùng đúng mạo từ xác định (le, la, les) sau các động từ chỉ sở thích",
+    "Phân biệt faire du / de la (hoạt động), jouer au / à la (thể thao, trò chơi) và jouer du / de la (nhạc cụ)",
+    "Hỏi và trả lời về thời gian rảnh của bạn bè"
+  ],
+  "vocab": [
+    { "fr": "loisirs", "vi": "hoạt động giải trí, sở thích", "ipa": "/lwa.ziʁ/", "gender": "m", "pos": "n", "example": { "fr": "Quels sont tes loisirs ?", "vi": "Bạn có những sở thích gì?" } },
+    { "fr": "temps libre", "vi": "thời gian rảnh", "ipa": "/tɑ̃ libʁ/", "gender": "m", "pos": "n", "example": { "fr": "Qu'est-ce que tu fais pendant ton temps libre ?", "vi": "Lúc rảnh bạn làm gì?" } },
+    { "fr": "adorer", "vi": "rất thích, mê", "ipa": "/a.dɔ.ʁe/", "pos": "v", "example": { "fr": "J'adore chanter au karaoké avec mes amis.", "vi": "Tôi mê hát karaoke với bạn bè." } },
+    { "fr": "préférer", "vi": "thích hơn", "ipa": "/pʁe.fe.ʁe/", "pos": "v", "example": { "fr": "Je préfère le thé au café.", "vi": "Tôi thích trà hơn cà phê." } },
+    { "fr": "détester", "vi": "ghét", "ipa": "/de.tɛs.te/", "pos": "v", "example": { "fr": "Elle déteste faire le ménage.", "vi": "Cô ấy ghét dọn nhà." } },
+    { "fr": "faire du sport", "vi": "chơi thể thao, tập thể thao", "ipa": "/fɛʁ dy spɔʁ/", "pos": "expr", "example": { "fr": "Je fais du sport deux fois par semaine.", "vi": "Tôi tập thể thao hai lần mỗi tuần." } },
+    { "fr": "jouer au football", "vi": "chơi bóng đá", "ipa": "/ʒwe o fut.bol/", "pos": "expr", "example": { "fr": "Le dimanche, mon frère joue au football avec ses collègues.", "vi": "Chủ nhật nào anh tôi cũng đá bóng với đồng nghiệp." } },
+    { "fr": "jouer de la guitare", "vi": "chơi đàn ghi-ta", "ipa": "/ʒwe də la ɡi.taʁ/", "pos": "expr", "example": { "fr": "Lucas joue de la guitare dans un groupe.", "vi": "Lucas chơi ghi-ta trong một ban nhạc." } },
+    { "fr": "natation", "vi": "môn bơi lội", "ipa": "/na.ta.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Je fais de la natation à la piscine municipale.", "vi": "Tôi đi bơi ở bể bơi của thành phố." } },
+    { "fr": "randonnée", "vi": "đi bộ đường dài, leo núi đường mòn", "ipa": "/ʁɑ̃.dɔ.ne/", "gender": "f", "pos": "n", "example": { "fr": "Nous faisons souvent de la randonnée dans les Alpes.", "vi": "Chúng tôi hay đi bộ đường dài ở dãy Alpes." } },
+    { "fr": "lecture", "vi": "việc đọc sách", "ipa": "/lɛk.tyʁ/", "gender": "f", "pos": "n", "example": { "fr": "La lecture, c'est ma passion.", "vi": "Đọc sách là niềm đam mê của tôi." } },
+    { "fr": "jeu vidéo", "vi": "trò chơi điện tử", "ipa": "/ʒø vi.de.o/", "gender": "m", "pos": "n", "example": { "fr": "Il joue aux jeux vidéo tous les soirs.", "vi": "Tối nào cậu ấy cũng chơi điện tử." } },
+    { "fr": "cuisiner", "vi": "nấu ăn", "ipa": "/kɥi.zi.ne/", "pos": "v", "example": { "fr": "J'aime cuisiner des plats vietnamiens pour mes colocataires.", "vi": "Tôi thích nấu món Việt cho các bạn cùng nhà." } },
+    { "fr": "une fois par semaine", "vi": "một lần mỗi tuần", "ipa": "/yn fwa paʁ sə.mɛn/", "pos": "expr", "example": { "fr": "Je vais à la piscine une fois par semaine.", "vi": "Tôi đi bơi mỗi tuần một lần." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Nói thích hay không thích: aimer, adorer, préférer, détester",
+      "body": [
+        "Để nói về sở thích, dùng các động từ theo mức độ: **adorer** (rất thích, mê) > **aimer** / **aimer bien** (thích) > **ne pas aimer** (không thích) > **détester** (ghét).",
+        "Sau các động từ này có thể là **động từ nguyên mẫu**: **J'aime lire.** / **Je déteste courir.** Hoặc là **danh từ đi với mạo từ xác định le, la, l', les**: **J'aime la musique.** / **J'adore les films coréens.**",
+        "**Préférer** đổi é → **è** ở các ngôi je, tu, il/elle, ils/elles: je préfère, tu préfères, ils préfèrent (nhưng nous préférons, vous préférez). Để so sánh hai thứ, dùng **préférer A à B**: **Je préfère le cinéma au théâtre.**",
+        "Phủ định: **Je n'aime pas le sport.** Lưu ý: sau aimer, adorer, détester ở câu phủ định, ta **vẫn giữ le, la, les** (không đổi thành de)."
+      ],
+      "table": {
+        "headers": ["Mức độ", "Động từ", "Ví dụ"],
+        "rows": [
+          ["rất thích", "adorer", "J'adore danser."],
+          ["thích", "aimer / aimer bien", "J'aime bien la cuisine italienne."],
+          ["thích hơn", "préférer", "Je préfère rester à la maison."],
+          ["không thích", "ne pas aimer", "Je n'aime pas les films d'horreur."],
+          ["ghét", "détester", "Je déteste attendre le bus."]
+        ]
+      },
+      "examples": [
+        { "fr": "Linh adore chanter, mais elle n'aime pas danser.", "vi": "Linh rất thích hát, nhưng cô ấy không thích nhảy." },
+        { "fr": "Tu préfères le thé ou le café ?", "vi": "Bạn thích trà hay cà phê hơn?" },
+        { "fr": "Nous aimons beaucoup les week-ends à la campagne.", "vi": "Chúng tôi rất thích những dịp cuối tuần ở vùng quê." }
+      ],
+      "tip": "Tiếng Việt nói « tôi thích âm nhạc », « tôi thích phim Hàn » mà không cần mạo từ, nên người Việt hay nói thiếu: « J'aime musique » ✗. Sau aimer, adorer, préférer, détester, danh từ **luôn có le/la/les** vì ta nói về sở thích nói chung: **J'aime la musique** ✓. Còn với người, « J'aime Linh » nghĩa là « tôi yêu Linh »; muốn nói « quý, mến » ai đó, hãy dùng **J'aime bien Linh**."
+    },
+    {
+      "type": "grammar",
+      "title": "Faire du sport, jouer au tennis, jouer du piano",
+      "body": [
+        "**Faire de + hoạt động, môn thể thao**: faire **du** vélo, faire **de la** natation, faire **de l'**escalade, faire **des** randonnées. Nhớ: de + le = **du**, de + les = **des**.",
+        "**Jouer à + môn thể thao có luật chơi, trò chơi** (thường chơi với bóng hoặc với người khác): jouer **au** football, jouer **au** badminton, jouer **à la** pétanque, jouer **aux** cartes, jouer **aux** jeux vidéo. Nhớ: à + le = **au**, à + les = **aux**.",
+        "**Jouer de + nhạc cụ**: jouer **du** piano, jouer **de la** guitare, jouer **du** violon.",
+        "Phủ định với faire: **du, de la, de l', des → de / d'**: **Je ne fais pas de sport.** / **Il ne fait pas d'escalade.** Nhưng với jouer à, mạo từ rút gọn **giữ nguyên**: **Je ne joue pas au tennis.**"
+      ],
+      "table": {
+        "headers": ["Cấu trúc", "Giống đực (le)", "Giống cái (la)", "Số nhiều (les)"],
+        "rows": [
+          ["faire de", "faire du yoga", "faire de la danse", "faire des randonnées"],
+          ["jouer à", "jouer au tennis", "jouer à la pétanque", "jouer aux cartes"],
+          ["jouer de", "jouer du piano", "jouer de la guitare", "jouer des percussions"]
+        ]
+      },
+      "examples": [
+        { "fr": "Le samedi matin, je fais du yoga avec ma colocataire.", "vi": "Sáng thứ bảy nào tôi cũng tập yoga với bạn cùng nhà." },
+        { "fr": "Minh joue au badminton deux fois par semaine.", "vi": "Minh chơi cầu lông hai lần mỗi tuần." },
+        { "fr": "Je ne fais pas de sport, mais je joue du piano.", "vi": "Tôi không chơi thể thao, nhưng tôi chơi piano." }
+      ],
+      "tip": "Mẹo nhớ: **jouer À** = chơi **với** bóng, bài, đối thủ (thể thao, trò chơi); **jouer DE** = chơi **bằng tay** trên một nhạc cụ. Tiếng Việt dùng « chơi » cho mọi thứ (chơi đàn, chơi bóng, chơi thể thao), nhưng « chơi thể thao » trong tiếng Pháp là **faire du sport**, không nói « jouer du sport » ✗."
+    },
+    {
+      "type": "dialogue",
+      "title": "Ngày hội câu lạc bộ",
+      "context": "Linh, sinh viên năm nhất ở Toulouse, gặp Lucas ở ngày hội các câu lạc bộ (forum des associations) của trường. Hai người nói về sở thích của mình.",
+      "lines": [
+        { "speaker": "Lucas", "fr": "Salut ! Tu cherches un club ? Qu'est-ce que tu aimes faire pendant ton temps libre ?", "vi": "Chào bạn! Bạn đang tìm câu lạc bộ à? Lúc rảnh bạn thích làm gì?" },
+        { "speaker": "Linh", "fr": "Salut ! J'adore la musique et je joue un peu de la guitare.", "vi": "Chào bạn! Mình mê âm nhạc và mình biết chơi chút ghi-ta." },
+        { "speaker": "Lucas", "fr": "Super ! Moi aussi, je joue de la guitare. Il y a un club de musique ici, le mardi soir.", "vi": "Tuyệt! Mình cũng chơi ghi-ta. Ở đây có câu lạc bộ âm nhạc, sinh hoạt tối thứ ba." },
+        { "speaker": "Linh", "fr": "Génial ! Et toi, tu fais du sport ?", "vi": "Hay quá! Còn bạn, bạn có chơi thể thao không?" },
+        { "speaker": "Lucas", "fr": "Oui, je fais de la natation deux fois par semaine et je joue au foot le dimanche.", "vi": "Có, mình bơi hai lần mỗi tuần và chủ nhật thì đá bóng." },
+        { "speaker": "Linh", "fr": "Moi, je n'aime pas beaucoup le foot. Je préfère le badminton.", "vi": "Mình thì không thích bóng đá lắm. Mình thích cầu lông hơn." },
+        { "speaker": "Lucas", "fr": "Le badminton ? On joue au badminton le jeudi au gymnase. Tu veux venir ?", "vi": "Cầu lông à? Thứ năm nào bọn mình cũng chơi cầu lông ở nhà thi đấu. Bạn muốn đến không?" },
+        { "speaker": "Linh", "fr": "Avec plaisir ! Au Vietnam, tout le monde joue au badminton dans les parcs.", "vi": "Rất sẵn lòng! Ở Việt Nam, ai cũng chơi cầu lông ở công viên." },
+        { "speaker": "Lucas", "fr": "Et tu aimes lire ? Il y a aussi un club de lecture.", "vi": "Thế bạn có thích đọc sách không? Ở đây cũng có câu lạc bộ đọc sách." },
+        { "speaker": "Linh", "fr": "Pas vraiment. Je préfère regarder des séries.", "vi": "Không hẳn. Mình thích xem phim bộ hơn." },
+        { "speaker": "Lucas", "fr": "Alors, rendez-vous mardi soir au club de musique !", "vi": "Vậy hẹn gặp bạn tối thứ ba ở câu lạc bộ âm nhạc nhé!" },
+        { "speaker": "Linh", "fr": "D'accord, à mardi !", "vi": "Được, hẹn thứ ba nhé!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu đúng cho « Tôi thích âm nhạc »:",
+      "options": ["J'aime musique.", "J'aime de la musique.", "J'aime la musique.", "J'aime une musique."],
+      "answer": 2,
+      "explain": "Sau aimer, danh từ chỉ sở thích nói chung luôn đi với mạo từ xác định: J'aime la musique."
+    },
+    {
+      "type": "fill",
+      "sentence": "Le mercredi, Paul joue ___ tennis.",
+      "answers": ["au"],
+      "vi": "Thứ tư nào Paul cũng chơi quần vợt.",
+      "hint": "jouer à + le tennis",
+      "explain": "Môn thể thao dùng jouer à; à + le = au: jouer au tennis."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "faire du vélo", "vi": "đạp xe" },
+        { "fr": "faire de la natation", "vi": "bơi lội" },
+        { "fr": "jouer aux cartes", "vi": "chơi bài" },
+        { "fr": "jouer du piano", "vi": "chơi đàn piano" },
+        { "fr": "faire de la randonnée", "vi": "đi bộ đường dài" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Je préfère le cinéma au théâtre.",
+      "options": ["Tôi thích kịch hơn phim.", "Tôi thích xem phim hơn xem kịch.", "Tôi ghét cả phim lẫn kịch.", "Tôi thích đi xem phim ở nhà hát."],
+      "answer": 1,
+      "explain": "« Préférer A à B » = thích A hơn B. Ở đây A là le cinéma (xem phim), B là le théâtre (kịch)."
+    },
+    {
+      "type": "fill",
+      "sentence": "Ma sœur joue ___ guitare dans un groupe.",
+      "answers": ["de la"],
+      "vi": "Chị tôi chơi ghi-ta trong một ban nhạc.",
+      "hint": "Nhạc cụ; « guitare » là danh từ giống cái",
+      "explain": "Nhạc cụ dùng jouer de; de + la guitare = de la guitare."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je fais du sport le samedi.",
+      "vi": "Tôi chơi thể thao vào các ngày thứ bảy."
+    },
+    {
+      "type": "dictation",
+      "fr": "Elle adore lire et chanter.",
+      "vi": "Cô ấy rất thích đọc sách và ca hát."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu phủ định đúng của « Je fais du sport »:",
+      "options": ["Je ne fais pas de sport.", "Je ne fais pas du sport.", "Je ne fais du sport pas.", "Je fais ne pas de sport."],
+      "answer": 0,
+      "explain": "Trong câu phủ định, du / de la / des sau faire đổi thành « de »: Je ne fais pas de sport."
+    },
+    {
+      "type": "fill",
+      "sentence": "Nous ___ le thé au café.",
+      "answers": ["préférons"],
+      "vi": "Chúng tôi thích trà hơn cà phê.",
+      "hint": "préférer, ngôi nous",
+      "explain": "Ở ngôi nous, préférer giữ nguyên é: nous préférons."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào SAI?",
+      "options": ["Il joue aux jeux vidéo.", "Elle fait de la danse.", "Tu joues du violon ?", "Nous jouons du football."],
+      "answer": 3,
+      "explain": "Bóng đá là môn thể thao nên dùng jouer à: Nous jouons au football. « Jouer de » chỉ dùng với nhạc cụ."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je n'aime pas les films d'horreur.",
+      "vi": "Tôi không thích phim kinh dị."
+    },
+    {
+      "type": "speak",
+      "fr": "Pendant mon temps libre, j'aime faire de la randonnée.",
+      "vi": "Lúc rảnh, tôi thích đi bộ đường dài."
+    }
+  ]
+}

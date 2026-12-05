@@ -1,0 +1,193 @@
+{
+  "slug": "kham-benh",
+  "level": "a2",
+  "unit": "dich-vu",
+  "title": "Đi khám bệnh",
+  "titleFr": "Chez le médecin",
+  "summary": "Mô tả triệu chứng với bác sĩ và hiểu lời dặn của họ: avoir mal à, depuis + thì hiện tại, il faut / vous devez + nguyên mẫu.",
+  "minutes": 16,
+  "objectives": [
+    "Gọi tên các bộ phận cơ thể thông dụng và nói chỗ đau với avoir mal à",
+    "Mô tả triệu chứng: avoir de la fièvre, tousser, avoir un rhume…",
+    "Nói bệnh kéo dài bao lâu với depuis + thì hiện tại",
+    "Hiểu lời khuyên của bác sĩ với il faut và devoir + nguyên mẫu"
+  ],
+  "vocab": [
+    { "fr": "médecin", "vi": "bác sĩ", "ipa": "/med.sɛ̃/", "gender": "m", "pos": "n", "example": { "fr": "Je dois prendre rendez-vous chez le médecin.", "vi": "Tôi phải đặt lịch khám bác sĩ." } },
+    { "fr": "rendez-vous", "vi": "cuộc hẹn, lịch khám", "ipa": "/ʁɑ̃.de.vu/", "gender": "m", "pos": "n", "example": { "fr": "J'ai rendez-vous chez le dentiste à quinze heures.", "vi": "Tôi có hẹn với nha sĩ lúc mười lăm giờ." } },
+    { "fr": "tête", "vi": "đầu", "ipa": "/tɛt/", "gender": "f", "pos": "n", "example": { "fr": "J'ai mal à la tête depuis ce matin.", "vi": "Tôi đau đầu từ sáng đến giờ." } },
+    { "fr": "gorge", "vi": "họng", "ipa": "/ɡɔʁʒ/", "gender": "f", "pos": "n", "example": { "fr": "Elle a mal à la gorge et elle tousse.", "vi": "Cô ấy đau họng và bị ho." } },
+    { "fr": "ventre", "vi": "bụng", "ipa": "/vɑ̃tʁ/", "gender": "m", "pos": "n", "example": { "fr": "Il a mal au ventre après le repas.", "vi": "Anh ấy đau bụng sau bữa ăn." } },
+    { "fr": "dos", "vi": "lưng", "ipa": "/do/", "gender": "m", "pos": "n", "example": { "fr": "Je travaille sur l'ordinateur toute la journée, alors j'ai mal au dos.", "vi": "Cả ngày tôi làm việc với máy tính nên bị đau lưng." } },
+    { "fr": "avoir mal à", "vi": "bị đau ở…", "ipa": "/a.vwaʁ mal a/", "pos": "expr", "example": { "fr": "Où est-ce que vous avez mal ?", "vi": "Anh/chị đau ở đâu?" } },
+    { "fr": "fièvre", "vi": "sốt, cơn sốt", "ipa": "/fjɛvʁ/", "gender": "f", "pos": "n", "example": { "fr": "Mon fils a de la fièvre : trente-neuf degrés.", "vi": "Con trai tôi bị sốt: ba mươi chín độ." } },
+    { "fr": "tousser", "vi": "ho", "ipa": "/tu.se/", "pos": "v", "example": { "fr": "Je tousse surtout la nuit.", "vi": "Tôi ho chủ yếu vào ban đêm." } },
+    { "fr": "rhume", "vi": "cảm lạnh", "ipa": "/ʁym/", "gender": "m", "pos": "n", "example": { "fr": "Ce n'est pas grave, c'est juste un rhume.", "vi": "Không nghiêm trọng đâu, chỉ là cảm lạnh thôi." } },
+    { "fr": "ordonnance", "vi": "đơn thuốc", "ipa": "/ɔʁ.dɔ.nɑ̃s/", "gender": "f", "pos": "n", "example": { "fr": "Le médecin m'a donné une ordonnance pour la pharmacie.", "vi": "Bác sĩ đã kê cho tôi một đơn thuốc để ra hiệu thuốc mua." } },
+    { "fr": "médicament", "vi": "thuốc", "ipa": "/me.di.ka.mɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Prenez ce médicament trois fois par jour.", "vi": "Hãy uống thuốc này ba lần mỗi ngày." } },
+    { "fr": "pharmacie", "vi": "hiệu thuốc", "ipa": "/faʁ.ma.si/", "gender": "f", "pos": "n", "example": { "fr": "La pharmacie est ouverte jusqu'à vingt heures.", "vi": "Hiệu thuốc mở cửa đến hai mươi giờ." } },
+    { "fr": "depuis", "vi": "từ (khi)…, đã… (đến nay)", "ipa": "/də.pɥi/", "pos": "prep", "example": { "fr": "Je suis malade depuis trois jours.", "vi": "Tôi bị ốm ba ngày nay rồi." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Avoir mal à + bộ phận cơ thể",
+      "body": [
+        "Để nói đau ở đâu, dùng **avoir mal à** + bộ phận cơ thể với **mạo từ xác định**. Nhớ cách rút gọn: à + le = **au**, à + la = **à la**, à + l' = **à l'**, à + les = **aux**.",
+        "**J'ai mal à la tête.** (đau đầu) / **Il a mal au ventre.** (đau bụng) / **Elle a mal à l'oreille.** (đau tai) / **J'ai mal aux dents.** (đau răng)",
+        "Bác sĩ thường hỏi: **Qu'est-ce qui ne va pas ?** (Anh/chị bị làm sao?) và **Où est-ce que vous avez mal ?** (Anh/chị đau ở đâu?)",
+        "Các triệu chứng khác: **avoir de la fièvre** (bị sốt), **avoir un rhume** (bị cảm lạnh), **avoir la grippe** (bị cúm), **tousser** (ho), **être fatigué(e)** (mệt), **avoir le nez qui coule** (sổ mũi)."
+      ],
+      "table": {
+        "headers": ["Bộ phận", "Giống", "Bị đau ở…"],
+        "rows": [
+          ["la tête (đầu)", "f", "J'ai mal à la tête."],
+          ["la gorge (họng)", "f", "J'ai mal à la gorge."],
+          ["le ventre (bụng)", "m", "J'ai mal au ventre."],
+          ["le dos (lưng)", "m", "J'ai mal au dos."],
+          ["l'oreille (tai)", "f", "J'ai mal à l'oreille."],
+          ["les dents (răng)", "f, số nhiều", "J'ai mal aux dents."],
+          ["les yeux (mắt)", "m, số nhiều", "J'ai mal aux yeux."]
+        ]
+      },
+      "examples": [
+        { "fr": "Après le match de foot, j'ai mal aux jambes.", "vi": "Sau trận bóng, tôi bị đau chân." },
+        { "fr": "Ma fille a de la fièvre et elle tousse beaucoup.", "vi": "Con gái tôi bị sốt và ho nhiều." },
+        { "fr": "Vous avez mal où, exactement ?", "vi": "Chính xác thì anh/chị đau ở chỗ nào?" }
+      ],
+      "tip": "Tiếng Việt nói « tôi đau đầu », « tôi đau bụng », nên người Việt hay dịch thẳng thành « je suis mal à la tête » ✗ hoặc « j'ai mal tête » ✗. Hãy nhớ khuôn cố định: **avoir + mal + à + mạo từ + bộ phận** → **J'ai mal à la tête** ✓. Ngoài ra, **les yeux** (hai mắt) là số nhiều bất quy tắc của **l'œil**, đọc nối thành /le.zjø/."
+    },
+    {
+      "type": "grammar",
+      "title": "Depuis + hiện tại; lời khuyên của bác sĩ",
+      "body": [
+        "**Depuis** + khoảng thời gian hoặc mốc thời gian = **từ… đến giờ**, **đã… rồi**. Vì tình trạng **vẫn đang tiếp diễn**, tiếng Pháp dùng **thì hiện tại**: **J'ai de la fièvre depuis hier.** (Tôi sốt từ hôm qua, và bây giờ vẫn sốt.)",
+        "Câu hỏi: **Depuis quand** (từ khi nào) / **Depuis combien de temps** (bao lâu rồi) **est-ce que vous toussez ?**",
+        "Bác sĩ khuyên bằng **il faut + nguyên mẫu** (cần phải) hoặc **vous devez + nguyên mẫu** (anh/chị phải): **Il faut boire beaucoup d'eau.** / **Vous devez rester au lit.** Phủ định: **Il ne faut pas fumer.** / **Vous ne devez pas sortir.**",
+        "Động từ **devoir** (phải) là động từ bất quy tắc, xem bảng bên dưới."
+      ],
+      "table": {
+        "headers": ["Chủ ngữ", "devoir", "Ví dụ"],
+        "rows": [
+          ["je", "dois", "Je dois prendre ce médicament."],
+          ["tu", "dois", "Tu dois te reposer."],
+          ["il / elle / on", "doit", "Elle doit aller à la pharmacie."],
+          ["nous", "devons", "Nous devons appeler le médecin."],
+          ["vous", "devez", "Vous devez boire beaucoup d'eau."],
+          ["ils / elles", "doivent", "Ils doivent rester à la maison."]
+        ]
+      },
+      "examples": [
+        { "fr": "Depuis combien de temps avez-vous mal au dos ? — Depuis une semaine.", "vi": "Anh/chị đau lưng bao lâu rồi? — Một tuần rồi." },
+        { "fr": "Il ne faut pas aller en cours avec de la fièvre.", "vi": "Không nên đi học khi đang sốt." },
+        { "fr": "Vous devez prendre un comprimé matin et soir.", "vi": "Anh/chị phải uống một viên vào buổi sáng và buổi tối." }
+      ],
+      "tip": "Người Việt hay dùng passé composé với depuis vì tiếng Việt nói « tôi **đã** sốt ba ngày rồi ». Nhưng nếu bây giờ bạn vẫn còn ốm, phải dùng thì hiện tại: **Je suis malade depuis trois jours** ✓ (không nói « j'ai été malade depuis trois jours » ✗). Ở Pháp, bạn thường phải **prendre rendez-vous** (đặt lịch) trước khi đi khám và nhớ mang theo **carte Vitale** (thẻ bảo hiểm y tế)."
+    },
+    {
+      "type": "dialogue",
+      "title": "Ở phòng khám",
+      "context": "Thảo, du học sinh ở Bordeaux, bị ốm mấy hôm nay. Cô đến khám ở phòng khám của một bác sĩ đa khoa gần ký túc xá.",
+      "lines": [
+        { "speaker": "Le médecin", "fr": "Bonjour, madame. Asseyez-vous. Qu'est-ce qui ne va pas ?", "vi": "Chào chị. Mời chị ngồi. Chị bị làm sao?" },
+        { "speaker": "Thảo", "fr": "Bonjour, docteur. Je suis malade depuis trois jours. J'ai mal à la tête et à la gorge.", "vi": "Chào bác sĩ. Tôi bị ốm ba ngày nay rồi. Tôi đau đầu và đau họng." },
+        { "speaker": "Le médecin", "fr": "Vous avez de la fièvre ?", "vi": "Chị có bị sốt không?" },
+        { "speaker": "Thảo", "fr": "Oui, hier soir, j'avais trente-huit de fièvre. Et je tousse beaucoup la nuit.", "vi": "Có ạ, tối qua tôi sốt ba mươi tám độ. Và đêm tôi ho nhiều lắm." },
+        { "speaker": "Le médecin", "fr": "D'accord. Ouvrez la bouche, s'il vous plaît… Oui, votre gorge est très rouge.", "vi": "Được rồi. Chị há miệng ra nào… Đúng rồi, họng chị đỏ lắm." },
+        { "speaker": "Thảo", "fr": "C'est grave, docteur ?", "vi": "Có nghiêm trọng không bác sĩ?" },
+        { "speaker": "Le médecin", "fr": "Non, rassurez-vous. C'est un gros rhume.", "vi": "Không, chị yên tâm. Chị bị cảm lạnh nặng thôi." },
+        { "speaker": "Thảo", "fr": "Qu'est-ce que je dois faire ?", "vi": "Tôi phải làm gì ạ?" },
+        { "speaker": "Le médecin", "fr": "Vous devez rester à la maison deux jours, et il faut boire beaucoup d'eau chaude.", "vi": "Chị phải ở nhà nghỉ hai ngày, và cần uống thật nhiều nước ấm." },
+        { "speaker": "Thảo", "fr": "Est-ce que je dois prendre des médicaments ?", "vi": "Tôi có phải uống thuốc không ạ?" },
+        { "speaker": "Le médecin", "fr": "Oui. Voici une ordonnance. Prenez du paracétamol trois fois par jour, pas plus.", "vi": "Có. Đây là đơn thuốc. Chị uống paracetamol ba lần mỗi ngày, không hơn." },
+        { "speaker": "Thảo", "fr": "Merci, docteur. Je passe à la pharmacie tout de suite.", "vi": "Cảm ơn bác sĩ. Tôi ra hiệu thuốc ngay đây." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu đúng cho « Tôi đau bụng »:",
+      "options": ["Je suis mal au ventre.", "J'ai mal ventre.", "J'ai mal au ventre.", "J'ai mal à le ventre."],
+      "answer": 2,
+      "explain": "Khuôn cố định: avoir mal à + mạo từ + bộ phận. « Ventre » là giống đực nên à + le = au: J'ai mal au ventre."
+    },
+    {
+      "type": "fill",
+      "sentence": "Elle a mal ___ gorge.",
+      "answers": ["à la"],
+      "vi": "Cô ấy đau họng.",
+      "hint": "« gorge » là danh từ giống cái",
+      "explain": "à + la gorge → à la gorge (không rút gọn với la)."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "la tête", "vi": "đầu" },
+        { "fr": "le dos", "vi": "lưng" },
+        { "fr": "la gorge", "vi": "họng" },
+        { "fr": "le ventre", "vi": "bụng" },
+        { "fr": "les dents", "vi": "răng" },
+        { "fr": "l'oreille", "vi": "tai" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Je tousse depuis une semaine.",
+      "options": ["Tôi ho một tuần nay rồi (và vẫn còn ho).", "Tuần trước tôi bị ho một lần.", "Tôi sẽ ho trong một tuần.", "Tôi bị sốt từ tuần trước."],
+      "answer": 0,
+      "explain": "Depuis + thì hiện tại: hành động bắt đầu trong quá khứ và vẫn còn tiếp diễn. « Tousser » = ho."
+    },
+    {
+      "type": "fill",
+      "sentence": "J'ai mal ___ dents depuis hier.",
+      "answers": ["aux"],
+      "vi": "Tôi đau răng từ hôm qua.",
+      "hint": "à + les",
+      "explain": "« Les dents » là số nhiều: à + les = aux."
+    },
+    {
+      "type": "reorder",
+      "fr": "J'ai de la fièvre depuis hier.",
+      "vi": "Tôi bị sốt từ hôm qua."
+    },
+    {
+      "type": "dictation",
+      "fr": "Vous devez boire beaucoup d'eau.",
+      "vi": "Anh/chị phải uống nhiều nước."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu đúng cho « Tôi bị ốm ba ngày nay rồi » (bây giờ vẫn đang ốm):",
+      "options": ["J'étais malade depuis trois jours.", "J'ai été malade depuis trois jours.", "Je vais être malade trois jours.", "Je suis malade depuis trois jours."],
+      "answer": 3,
+      "explain": "Tình trạng vẫn đang tiếp diễn nên dùng depuis + thì hiện tại: Je suis malade depuis trois jours."
+    },
+    {
+      "type": "fill",
+      "sentence": "Nous ___ appeler le médecin tout de suite.",
+      "answers": ["devons"],
+      "vi": "Chúng ta phải gọi bác sĩ ngay.",
+      "hint": "devoir, ngôi nous",
+      "explain": "Devoir ở ngôi nous: nous devons."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Bác sĩ nói « Il ne faut pas sortir. » Nghĩa là:",
+      "options": ["Anh/chị cần ra ngoài nhiều hơn.", "Anh/chị không được ra ngoài.", "Anh/chị có thể ra ngoài một chút.", "Anh/chị đã không ra ngoài."],
+      "answer": 1,
+      "explain": "« Il ne faut pas + nguyên mẫu » = không được, không nên làm gì."
+    },
+    {
+      "type": "reorder",
+      "fr": "Le médecin m'a donné une ordonnance.",
+      "vi": "Bác sĩ đã kê cho tôi một đơn thuốc."
+    },
+    {
+      "type": "speak",
+      "fr": "Bonjour, docteur. J'ai mal à la tête et à la gorge.",
+      "vi": "Chào bác sĩ. Tôi đau đầu và đau họng."
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "slug": "nhuong-bo-doi-lap",
+  "level": "b2",
+  "unit": "lap-luan",
+  "title": "Nhượng bộ & đối lập",
+  "titleFr": "La concession et l'opposition",
+  "summary": "Diễn đạt nhượng bộ và đối lập một cách tinh tế với bien que, malgré, même si, avoir beau, alors que…, và dùng mô hình « Certes…, mais… » để sắc thái hoá lập luận trong DELF B2.",
+  "minutes": 20,
+  "objectives": [
+    "Phân biệt nhượng bộ (concession) và đối lập (opposition)",
+    "Chọn đúng cấu trúc theo sau: bien que + subjonctif, même si + indicatif, malgré + danh từ, avoir beau + nguyên mẫu",
+    "Diễn đạt đối lập với alors que, tandis que, contrairement à, au lieu de",
+    "Sắc thái hoá quan điểm bằng mô hình nhượng bộ – phản bác (Certes…, mais… / Il n'empêche que…)"
+  ],
+  "vocab": [
+    { "fr": "bien que", "vi": "mặc dù (+ subjonctif)", "ipa": "/bjɛ̃ kə/", "pos": "conj", "example": { "fr": "Bien que le logement soit petit, il est très lumineux.", "vi": "Mặc dù chỗ ở nhỏ, nó rất nhiều ánh sáng." } },
+    { "fr": "quoique", "vi": "mặc dù (+ subjonctif, sắc thái văn viết)", "ipa": "/kwa.kə/", "pos": "conj", "example": { "fr": "Quoiqu'elle ait obtenu son visa tard, elle a pu faire sa rentrée à temps.", "vi": "Mặc dù nhận visa muộn, cô ấy vẫn kịp nhập học đúng hạn." } },
+    { "fr": "malgré", "vi": "bất chấp, mặc dù (+ danh từ)", "ipa": "/mal.ɡʁe/", "pos": "prep", "example": { "fr": "Malgré la grève des transports, le partiel a eu lieu.", "vi": "Bất chấp cuộc đình công giao thông, bài thi giữa kỳ vẫn diễn ra." } },
+    { "fr": "en dépit de", "vi": "bất chấp (+ danh từ, trang trọng)", "ipa": "/ɑ̃ de.pi də/", "pos": "prep", "example": { "fr": "En dépit de ses efforts, il n'a pas obtenu la moyenne.", "vi": "Bất chấp mọi nỗ lực, anh ấy vẫn không đạt điểm trung bình." } },
+    { "fr": "même si", "vi": "cho dù, ngay cả khi (+ indicatif)", "ipa": "/mɛm si/", "pos": "conj", "example": { "fr": "Même si le français est difficile, je ne vais pas abandonner.", "vi": "Cho dù tiếng Pháp khó, tôi sẽ không bỏ cuộc." } },
+    { "fr": "avoir beau", "vi": "dù có … đến mấy (cũng không) (+ nguyên mẫu)", "ipa": "/a.vwaʁ bo/", "pos": "expr", "example": { "fr": "J'ai beau relire mes notes, je ne comprends pas ce chapitre.", "vi": "Dù có đọc lại ghi chép bao nhiêu lần, tôi vẫn không hiểu chương này." } },
+    { "fr": "alors que", "vi": "trong khi (đặt hai sự việc trái ngược cạnh nhau)", "ipa": "/a.lɔʁ kə/", "pos": "conj", "example": { "fr": "Mon frère adore Paris, alors que moi, je préfère Lyon.", "vi": "Anh tôi mê Paris, trong khi tôi lại thích Lyon hơn." } },
+    { "fr": "tandis que", "vi": "trong khi đó (sắc thái văn viết)", "ipa": "/tɑ̃.di kə/", "pos": "conj", "example": { "fr": "Les cours magistraux ont lieu le matin, tandis que les TD se déroulent l'après-midi.", "vi": "Các buổi giảng đại cương diễn ra buổi sáng, trong khi các buổi TD diễn ra buổi chiều." } },
+    { "fr": "contrairement à", "vi": "trái với, khác với", "ipa": "/kɔ̃.tʁɛʁ.mɑ̃ a/", "pos": "prep", "example": { "fr": "Contrairement à ce que je pensais, l'administration m'a répondu rapidement.", "vi": "Trái với những gì tôi nghĩ, phòng hành chính đã trả lời tôi rất nhanh." } },
+    { "fr": "pour autant", "vi": "dù vậy cũng không vì thế mà… (thường đi với phủ định)", "ipa": "/puʁ o.tɑ̃/", "pos": "adv", "example": { "fr": "Il a raté son premier partiel ; il ne s'est pas découragé pour autant.", "vi": "Anh ấy trượt bài thi giữa kỳ đầu tiên; dù vậy, anh ấy không vì thế mà nản lòng." } },
+    { "fr": "il n'empêche que", "vi": "dẫu vậy, dù sao thì vẫn (+ indicatif)", "ipa": "/il nɑ̃.pɛʃ kə/", "pos": "expr", "example": { "fr": "Le loyer est élevé ; il n'empêche que l'appartement est bien situé.", "vi": "Giá thuê cao; dẫu vậy, căn hộ vẫn ở vị trí tốt." } },
+    { "fr": "quel que soit", "vi": "bất kể … là gì (quel hoà hợp với danh từ)", "ipa": "/kɛl kə swa/", "pos": "expr", "example": { "fr": "Quelle que soit ta décision, je te soutiendrai.", "vi": "Bất kể quyết định của bạn là gì, tôi sẽ ủng hộ bạn." } },
+    { "fr": "concession", "vi": "sự nhượng bộ (thừa nhận một ý trái chiều)", "ipa": "/kɔ̃.se.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Une concession bien placée rend l'argumentation plus convaincante.", "vi": "Một sự nhượng bộ đặt đúng chỗ khiến lập luận thuyết phục hơn." } },
+    { "fr": "nuancer", "vi": "sắc thái hoá, làm mềm (một nhận định)", "ipa": "/nɥɑ̃.se/", "pos": "v", "example": { "fr": "Dans votre conclusion, essayez de nuancer votre position.", "vi": "Trong phần kết luận, hãy cố gắng sắc thái hoá quan điểm của mình." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Nhượng bộ: bien que, malgré, même si, avoir beau…",
+      "body": [
+        "**Nhượng bộ (concession)** là thừa nhận một sự việc nhưng khẳng định nó **không ngăn cản** sự việc kia: « Mặc dù mệt, cô ấy vẫn đi học. » Ở bài Từ nối lập luận, bạn đã gặp bien que, néanmoins, pourtant; bài này giúp bạn nắm **cả hệ thống** để diễn đạt đa dạng hơn.",
+        "Điều quan trọng nhất là **cấu trúc theo sau**: **bien que / quoique + subjonctif**; **même si + indicatif** (không bao giờ subjonctif, không bao giờ conditionnel ngay sau si); **malgré / en dépit de + danh từ**; **avoir beau + động từ nguyên mẫu** (chỉ chia avoir).",
+        "Khi hành động trong mệnh đề nhượng bộ **đã xảy ra trước**, dùng **subjonctif passé**: « Bien qu'il **ait** beaucoup **révisé**, il a échoué. » Nếu hai mệnh đề cùng chủ ngữ, có thể rút gọn bằng cách bỏ chủ ngữ và être: « Bien que **fatigué**, il continue. »",
+        "**Quel que soit** + danh từ: **quel** hoà hợp với danh từ (quel / quelle / quels / quelles), **soit** chia theo số (soit / soient): « **Quels que soient** les obstacles… ». Đừng nhầm với **quoi que** (dù… gì đi nữa) + subjonctif: « Quoi que tu fasses, … »."
+      ],
+      "table": {
+        "headers": ["Cấu trúc", "Theo sau", "Ví dụ"],
+        "rows": [
+          ["bien que, quoique", "subjonctif", "Bien qu'elle soit fatiguée, elle va en cours."],
+          ["même si", "indicatif", "Même si elle est fatiguée, elle va en cours."],
+          ["malgré, en dépit de", "danh từ", "Malgré la fatigue, elle va en cours."],
+          ["avoir beau", "động từ nguyên mẫu", "Elle a beau être fatiguée, elle va en cours."],
+          ["quel que soit", "danh từ (hoà hợp)", "Quelle que soit la météo, elle va en cours."],
+          ["certes… mais, il n'empêche que", "mệnh đề indicatif", "Certes, elle est fatiguée, mais elle va en cours."]
+        ]
+      },
+      "examples": [
+        { "fr": "Bien qu'il ait obtenu une bourse, Minh travaille le week-end.", "vi": "Mặc dù đã nhận được học bổng, Minh vẫn làm thêm vào cuối tuần." },
+        { "fr": "Même si tu n'as pas tous les documents, dépose ton dossier.", "vi": "Cho dù bạn chưa có đủ giấy tờ, cứ nộp hồ sơ đi." },
+        { "fr": "J'ai eu beau téléphoner à la CAF, personne n'a répondu.", "vi": "Tôi gọi cho CAF bao nhiêu lần cũng không ai trả lời." }
+      ],
+      "tip": "Người Việt quen nói « **Mặc dù** …, **nhưng** … », nên hay viết « Bien qu'il pleuve, **mais** je sors » — **sai**. Trong tiếng Pháp, bien que / même si / malgré đã đủ nghĩa nhượng bộ, **không thêm mais**. Nếu muốn giữ chữ « nhưng », hãy chuyển sang mô hình « **Certes**, il pleut, **mais** je sors. » Ngoài ra, trong văn viết trang trọng, tránh « malgré que » — hãy dùng **bien que**."
+    },
+    {
+      "type": "grammar",
+      "title": "Đối lập và mô hình « nhượng bộ – phản bác »",
+      "body": [
+        "**Đối lập (opposition)** khác nhượng bộ: ta **so sánh hai sự việc trái ngược** mà không có quan hệ « bất chấp ». « Linh thích thành phố, **alors que** Thomas thích nông thôn. » — việc Thomas thích nông thôn không « bất chấp » điều gì cả.",
+        "**Alors que / tandis que + indicatif** đặt hai mệnh đề cạnh nhau (tandis que mang sắc thái văn viết hơn). **Contrairement à / à la différence de + danh từ hoặc đại từ**; **au lieu de + nguyên mẫu** (thay vì). Trong văn nói, người Pháp hay dùng **par contre**; trong bài viết DELF, nên ưu tiên **en revanche**.",
+        "Ở trình độ B2, giám khảo đánh giá cao khả năng **nuancer**: thừa nhận lý lẽ của phía bên kia trước khi phản bác. Mô hình kinh điển: **Certes / Il est vrai que / On pourrait objecter que** + lý lẽ đối phương → **mais / cependant / il n'empêche que** + lý lẽ của mình → **En effet** + giải thích."
+      ],
+      "table": {
+        "headers": ["Bước", "Câu mẫu", "Nghĩa"],
+        "rows": [
+          ["1. Thừa nhận lý lẽ đối phương", "Il est vrai que les études à l'étranger coûtent cher.", "Đúng là du học tốn kém."],
+          ["2. Phản bác", "Il n'empêche qu'elles représentent un investissement pour l'avenir.", "Dẫu vậy, đó là một khoản đầu tư cho tương lai."],
+          ["3. Củng cố", "En effet, elles favorisent l'autonomie et l'ouverture d'esprit.", "Thật vậy, du học thúc đẩy tính tự lập và sự cởi mở."],
+          ["Biến thể ngắn", "Certes, c'est cher, mais cela en vaut la peine.", "Đúng là đắt, nhưng rất đáng."]
+        ]
+      },
+      "examples": [
+        { "fr": "Contrairement à mes camarades français, je n'ai pas de famille en France.", "vi": "Khác với các bạn cùng lớp người Pháp, tôi không có gia đình ở Pháp." },
+        { "fr": "Au lieu de traduire mot à mot, essaie de reformuler.", "vi": "Thay vì dịch từng chữ, hãy thử diễn đạt lại." },
+        { "fr": "Les étudiants de master ont des séminaires, tandis que ceux de licence suivent surtout des cours magistraux.", "vi": "Sinh viên thạc sĩ học theo seminar, trong khi sinh viên cử nhân chủ yếu học các buổi giảng đại cương." }
+      ],
+      "tip": "Mẹo thi DELF B2: trong phần **tranh luận với giám khảo** của bài nói, khi bị phản bác, đừng vội nói « Non, ce n'est pas vrai ». Hãy dùng « **Je comprends votre point de vue ; cela dit, …** » hoặc « **Certes**, …, **mais** … ». Một lần nhượng bộ đặt đúng chỗ cho thấy bạn **biết lắng nghe và lập luận có sắc thái** — đúng tiêu chí của B2. Lưu ý: **pour autant** thường đứng **cuối câu phủ định**: « Ce n'est pas pour autant une mauvaise idée. »"
+    },
+    {
+      "type": "dialogue",
+      "title": "Luyện nói: có nên nghỉ một năm trước khi học thạc sĩ?",
+      "context": "Ở thư viện trường Lyon 2, Linh và Thomas luyện phần tranh luận của bài thi nói DELF B2. Thomas đóng vai giám khảo. Chủ đề: « Faut-il faire une année de césure avant le master ? »",
+      "lines": [
+        { "speaker": "Thomas", "fr": "Bon, je joue l'examinateur. Linh, selon toi, faut-il faire une année de césure avant le master ?", "vi": "Được rồi, mình đóng vai giám khảo nhé. Linh, theo cậu, có nên nghỉ một năm trước khi học thạc sĩ không?" },
+        { "speaker": "Linh", "fr": "À mon avis, oui. Bien qu'elle retarde l'entrée dans la vie active, une année de césure permet de mieux connaître ses envies.", "vi": "Theo mình là có. Mặc dù nó làm chậm việc bước vào đời sống công việc, một năm nghỉ giúp hiểu rõ hơn mong muốn của bản thân." },
+        { "speaker": "Thomas", "fr": "Pourtant, beaucoup d'étudiants perdent le rythme des études pendant cette année-là.", "vi": "Thế nhưng nhiều sinh viên mất nhịp học tập trong năm đó." },
+        { "speaker": "Linh", "fr": "Certes, ce risque existe, mais tout dépend de la manière dont on organise son année. Au lieu de rester inactif, on peut faire un stage ou du bénévolat.", "vi": "Đúng là có nguy cơ đó, nhưng tất cả phụ thuộc vào cách sắp xếp năm ấy. Thay vì ngồi không, có thể đi thực tập hoặc làm tình nguyện." },
+        { "speaker": "Thomas", "fr": "D'accord, mais un stage, ça ne s'improvise pas. Même si on est motivé, il est difficile d'en trouver un sans diplôme.", "vi": "Đồng ý, nhưng thực tập đâu phải muốn là có. Cho dù có động lực, rất khó tìm được chỗ thực tập khi chưa có bằng." },
+        { "speaker": "Linh", "fr": "C'est vrai. Moi-même, j'ai eu beau envoyer des dizaines de candidatures, je n'ai reçu que deux réponses. Il n'empêche que cette expérience m'a beaucoup appris.", "vi": "Đúng vậy. Chính mình đã gửi hàng chục hồ sơ mà chỉ nhận được hai phản hồi. Dẫu vậy, trải nghiệm đó đã dạy mình rất nhiều." },
+        { "speaker": "Thomas", "fr": "Et l'aspect financier ? Une année sans bourse, ça coûte cher, surtout pour une étudiante étrangère.", "vi": "Còn khía cạnh tài chính thì sao? Một năm không có học bổng thì tốn kém lắm, nhất là với một sinh viên nước ngoài." },
+        { "speaker": "Linh", "fr": "Je ne le nie pas. Malgré ces difficultés, je pense que c'est un investissement, à condition d'avoir un vrai projet.", "vi": "Mình không phủ nhận điều đó. Bất chấp những khó khăn ấy, mình nghĩ đó là một khoản đầu tư, với điều kiện là có một dự định thực sự." },
+        { "speaker": "Thomas", "fr": "Tu ne m'as pas totalement convaincu. Je ne suis pas contre pour autant.", "vi": "Cậu chưa thuyết phục được mình hoàn toàn. Dù vậy, mình cũng không vì thế mà phản đối." },
+        { "speaker": "Linh", "fr": "Tu vois, toi aussi, tu nuances ta position !", "vi": "Thấy chưa, cậu cũng đang sắc thái hoá quan điểm của mình đấy!" },
+        { "speaker": "Thomas", "fr": "Bien joué. Quelle que soit la question de l'examinateur, réponds de cette façon : d'abord une concession, puis ton argument.", "vi": "Giỏi lắm. Bất kể giám khảo hỏi gì, cứ trả lời theo cách này: trước tiên là nhượng bộ, sau đó mới đến lý lẽ của cậu." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "___ la grève des transports, les cours ont été maintenus.",
+      "options": ["Bien que", "Même si", "Malgré", "Alors que"],
+      "answer": 2,
+      "explain": "Sau chỗ trống là một danh từ (la grève) → « malgré ». Bien que, même si, alors que phải đi với một mệnh đề có động từ chia."
+    },
+    {
+      "type": "fill",
+      "sentence": "Bien qu'il ___ beaucoup révisé, il n'a pas eu la moyenne.",
+      "answers": ["ait"],
+      "vi": "Mặc dù đã ôn rất nhiều, anh ấy vẫn không đạt điểm trung bình.",
+      "hint": "avoir, subjonctif, ngôi il (để tạo subjonctif passé)",
+      "explain": "« Bien que » + subjonctif. Việc ôn tập xảy ra trước nên dùng subjonctif passé: qu'il ait révisé."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào ĐÚNG ngữ pháp?",
+      "options": ["Même si elle soit malade, elle viendra.", "Bien qu'elle est malade, elle viendra.", "Bien qu'elle soit malade, mais elle viendra.", "Même si elle est malade, elle viendra."],
+      "answer": 3,
+      "explain": "« Même si » + indicatif (elle est). « Bien que » cần subjonctif (elle soit) và không thêm « mais » ở vế sau."
+    },
+    {
+      "type": "fill",
+      "sentence": "J'ai ___ chercher, je ne trouve pas de logement.",
+      "answers": ["beau"],
+      "vi": "Tôi tìm mãi mà vẫn không tìm được chỗ ở.",
+      "hint": "avoir … + nguyên mẫu = dù có … đến mấy",
+      "explain": "« Avoir beau + infinitif » diễn tả một nỗ lực không mang lại kết quả: j'ai beau chercher."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "bien que", "vi": "mặc dù (+ subjonctif)" },
+        { "fr": "même si", "vi": "cho dù (+ indicatif)" },
+        { "fr": "malgré", "vi": "bất chấp (+ danh từ)" },
+        { "fr": "alors que", "vi": "trong khi (đối lập)" },
+        { "fr": "au lieu de", "vi": "thay vì" },
+        { "fr": "contrairement à", "vi": "trái với" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào diễn tả ĐỐI LẬP (so sánh hai sự việc) chứ không phải nhượng bộ?",
+      "options": ["Bien qu'il pleuve, nous sortons.", "Lucas adore la montagne, tandis que Claire préfère la mer.", "Malgré la pluie, nous sortons.", "Il a beau pleuvoir, nous sortons."],
+      "answer": 1,
+      "explain": "« Tandis que » đặt hai sở thích trái ngược cạnh nhau. Ba câu còn lại là nhượng bộ: trời mưa nhưng không ngăn được việc ra ngoài."
+    },
+    {
+      "type": "fill",
+      "sentence": "___ que soient les difficultés, ne renonce pas à ton projet.",
+      "answers": ["Quelles", "quelles"],
+      "vi": "Dù khó khăn có thế nào, đừng từ bỏ dự định của bạn.",
+      "hint": "quel hoà hợp với « les difficultés » (giống cái, số nhiều)",
+      "explain": "« Quel que soit » hoà hợp với danh từ đứng sau: les difficultés (f, pl) → quelles que soient."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn cách nối hay nhất cho đoạn nghị luận: « ___ les études à l'étranger coûtent cher, ___ elles représentent un investissement pour l'avenir. »",
+      "options": ["Certes, … mais", "Bien que, … mais", "Malgré, … donc", "Même si, … car"],
+      "answer": 0,
+      "explain": "Mô hình nhượng bộ – phản bác « Certes …, mais … ». « Bien que » cần subjonctif và không đi với « mais »; « malgré » cần danh từ; « car » sai logic."
+    },
+    {
+      "type": "dictation",
+      "fr": "Bien que le logement soit petit, il est très bien situé.",
+      "vi": "Mặc dù chỗ ở nhỏ, nó ở vị trí rất tốt."
+    },
+    {
+      "type": "reorder",
+      "fr": "Malgré la grève, le partiel a eu lieu.",
+      "vi": "Bất chấp cuộc đình công, bài thi giữa kỳ vẫn diễn ra."
+    },
+    {
+      "type": "reorder",
+      "fr": "Contrairement à ce que je pensais, l'examen était facile.",
+      "vi": "Trái với những gì tôi nghĩ, bài thi rất dễ."
+    },
+    {
+      "type": "speak",
+      "fr": "Certes, c'est difficile, mais il n'empêche que c'est passionnant.",
+      "vi": "Đúng là khó, nhưng dẫu vậy nó vẫn rất thú vị."
+    }
+  ]
+}

@@ -1,8 +1,8 @@
-# Bonjour Bạn — Học tiếng Pháp từ con số 0 đến B2
+# Mạnh Khôi — Học tiếng Pháp từ con số 0 đến B2
 
 Website học tiếng Pháp **miễn phí** cho người Việt muốn du học Pháp: lộ trình A1 → B2, bài học có audio, 6 dạng bài tập, flashcard FSRS, luyện phát âm có chấm điểm, đề luyện TCF/DELF và cẩm nang du học.
 
-> "Bonjour Bạn" là tên tạm — đổi trong `src/lib/site.ts` và `src/components/layout/Logo.tsx`.
+> Tên website đặt trong `src/lib/site.ts` (metadata, SEO) và `src/components/layout/Logo.tsx` (logo).
 
 ## Chạy thử
 

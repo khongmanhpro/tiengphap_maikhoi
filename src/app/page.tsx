@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Compass, Headphones, Layers, Mic, ClipboardCheck, Plane } from "lucide-react";
 import { MetroLine } from "@/components/home/MetroLine";
@@ -49,22 +50,35 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Bố cục sticker */}
-          <div className="relative mx-auto h-[360px] w-full max-w-[420px]" aria-hidden>
-            <div className="sticker absolute left-2 top-4 w-[78%] -rotate-3 bg-card p-5 animate-rise" style={{ animationDelay: "200ms" }}>
+          {/* Bố cục sticker + dải ảnh kiểu photobooth */}
+          <div className="relative mx-auto h-[380px] w-full max-w-[440px] sm:h-[400px]">
+            <figure className="absolute right-1 top-0 w-[46%] max-w-[184px] rotate-3 rounded-lg border-[2.5px] border-ink bg-white p-2 pb-1 shadow-[5px_5px_0_0_var(--ink)] animate-rise">
+              <span className="absolute -top-3 left-1/2 h-6 w-16 -translate-x-1/2 -rotate-2 rounded-sm bg-beurre/80" aria-hidden />
+              <Image
+                src="/images/manh-khoi.jpg"
+                alt="Ảnh nhóm Mạnh Khôi"
+                width={360}
+                height={638}
+                priority
+                sizes="184px"
+                className="h-auto w-full rounded-[4px]"
+              />
+              <figcaption className="font-hand py-1 text-center text-lg leading-tight text-ink">On apprend ensemble&nbsp;!</figcaption>
+            </figure>
+            <div className="sticker absolute left-0 top-6 z-10 w-[54%] -rotate-3 bg-card p-4 sm:p-5 animate-rise" style={{ animationDelay: "200ms" }} aria-hidden>
               <div className="text-xs font-bold uppercase tracking-wider text-ink-soft">Bài 3 · A1</div>
-              <div className="font-display mt-1 text-2xl font-extrabold">Je m&apos;appelle Linh.</div>
+              <div className="font-display mt-1 text-xl font-extrabold leading-tight sm:text-2xl">Je m&apos;appelle Linh.</div>
               <div className="mt-1 text-ink-soft">Tôi tên là Linh.</div>
-              <div className="mt-4 flex gap-2">
+              <div className="mt-3 flex flex-wrap gap-2">
                 <span className="chip bg-bleu-soft">/ʒə ma.pɛl/</span>
                 <span className="chip bg-menthe-soft">+10 XP</span>
               </div>
             </div>
-            <div className="sticker absolute right-0 top-[44%] w-[62%] rotate-3 bg-beurre p-4 animate-rise" style={{ animationDelay: "320ms" }}>
-              <div className="font-hand text-xl leading-snug">« Petit à petit, l&apos;oiseau fait son nid. »</div>
+            <div className="sticker absolute bottom-20 left-3 z-10 hidden w-[52%] rotate-2 bg-beurre p-4 animate-rise sm:block" style={{ animationDelay: "320ms" }} aria-hidden>
+              <div className="font-hand text-lg leading-snug sm:text-xl">« Petit à petit, l&apos;oiseau fait son nid. »</div>
               <div className="mt-1 text-sm">Kiến tha lâu đầy tổ 🐦</div>
             </div>
-            <div className="sticker absolute bottom-2 left-6 flex items-center gap-3 bg-rouge px-4 py-3 text-white animate-rise" style={{ animationDelay: "440ms" }}>
+            <div className="sticker absolute bottom-1 right-4 z-10 flex items-center gap-3 bg-rouge px-4 py-3 text-white animate-rise" style={{ animationDelay: "440ms" }} aria-hidden>
               <span className="text-2xl animate-wiggle">🔥</span>
               <div>
                 <div className="font-display text-xl font-extrabold leading-none">7 ngày</div>

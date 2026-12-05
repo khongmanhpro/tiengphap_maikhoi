@@ -1,0 +1,192 @@
+{
+  "slug": "tuong-lai-gan",
+  "level": "a2",
+  "unit": "ke-hoach",
+  "title": "Tương lai gần",
+  "titleFr": "Parler de ses projets",
+  "summary": "Nói về kế hoạch và dự định sắp tới với aller + động từ nguyên mẫu: tối nay, cuối tuần này, năm sau bạn sẽ làm gì?",
+  "minutes": 15,
+  "objectives": [
+    "Tạo thì futur proche: aller (chia ở hiện tại) + động từ nguyên mẫu",
+    "Đặt câu phủ định và dùng futur proche với động từ phản thân, đại từ",
+    "Dùng các mốc thời gian tương lai: ce soir, demain, la semaine prochaine, dans deux jours…",
+    "Kể về kế hoạch nghỉ hè và dự định học tập"
+  ],
+  "vocab": [
+    { "fr": "ce soir", "vi": "tối nay", "ipa": "/sə swaʁ/", "pos": "expr", "example": { "fr": "Ce soir, je vais regarder un film avec Lan.", "vi": "Tối nay tôi sẽ xem phim với Lan." } },
+    { "fr": "demain", "vi": "ngày mai", "ipa": "/də.mɛ̃/", "pos": "adv", "example": { "fr": "Demain, nous allons visiter le château.", "vi": "Ngày mai chúng tôi sẽ đi thăm lâu đài." } },
+    { "fr": "après-demain", "vi": "ngày kia", "ipa": "/a.pʁɛ.də.mɛ̃/", "pos": "adv", "example": { "fr": "Elle va passer son examen après-demain.", "vi": "Ngày kia cô ấy sẽ đi thi." } },
+    { "fr": "la semaine prochaine", "vi": "tuần sau", "ipa": "/la sə.mɛn pʁɔ.ʃɛn/", "pos": "expr", "example": { "fr": "La semaine prochaine, je vais commencer un stage.", "vi": "Tuần sau tôi sẽ bắt đầu thực tập." } },
+    { "fr": "l'année prochaine", "vi": "năm sau", "ipa": "/la.ne pʁɔ.ʃɛn/", "pos": "expr", "example": { "fr": "L'année prochaine, mon frère va venir étudier en France.", "vi": "Năm sau anh trai tôi sẽ sang Pháp du học." } },
+    { "fr": "dans deux jours", "vi": "hai ngày nữa", "ipa": "/dɑ̃ dø ʒuʁ/", "pos": "expr", "example": { "fr": "Dans deux jours, je vais rentrer au Vietnam.", "vi": "Hai ngày nữa tôi sẽ về Việt Nam." } },
+    { "fr": "bientôt", "vi": "sắp, chẳng bao lâu nữa", "ipa": "/bjɛ̃.to/", "pos": "adv", "example": { "fr": "Les vacances vont bientôt commencer.", "vi": "Kỳ nghỉ sắp bắt đầu rồi." } },
+    { "fr": "projet", "vi": "dự định, kế hoạch", "ipa": "/pʁɔ.ʒɛ/", "gender": "m", "pos": "n", "example": { "fr": "Quels sont tes projets pour l'été ?", "vi": "Mùa hè này bạn có dự định gì?" } },
+    { "fr": "vacances", "vi": "kỳ nghỉ (luôn ở số nhiều)", "ipa": "/va.kɑ̃s/", "gender": "f", "pos": "n", "example": { "fr": "Pendant les vacances, je vais travailler dans un restaurant.", "vi": "Trong kỳ nghỉ, tôi sẽ làm thêm ở một nhà hàng." } },
+    { "fr": "voyager", "vi": "đi du lịch, đi xa", "ipa": "/vwa.ja.ʒe/", "pos": "v", "example": { "fr": "Nous allons voyager en Bretagne en juillet.", "vi": "Tháng Bảy chúng tôi sẽ đi du lịch Bretagne." } },
+    { "fr": "passer un examen", "vi": "đi thi, dự thi", "ipa": "/pa.se œ̃.nɛɡ.za.mɛ̃/", "pos": "expr", "example": { "fr": "Je vais passer le DELF B1 en juin.", "vi": "Tháng Sáu tôi sẽ thi DELF B1." } },
+    { "fr": "réussir", "vi": "thành công, thi đỗ", "ipa": "/ʁe.y.siʁ/", "pos": "v", "example": { "fr": "Tu vas réussir ton examen, c'est sûr !", "vi": "Chắc chắn bạn sẽ thi đỗ!" } },
+    { "fr": "déménager", "vi": "chuyển nhà", "ipa": "/de.me.na.ʒe/", "pos": "v", "example": { "fr": "Nous allons déménager à Lyon en septembre.", "vi": "Tháng Chín chúng tôi sẽ chuyển đến Lyon." } },
+    { "fr": "fêter", "vi": "ăn mừng, tổ chức (lễ, sinh nhật)", "ipa": "/fe.te/", "pos": "v", "example": { "fr": "On va fêter le Têt chez Minh.", "vi": "Chúng mình sẽ ăn Tết ở nhà Minh." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Futur proche: aller + nguyên mẫu",
+      "body": [
+        "**Futur proche** (tương lai gần) dùng để nói về **kế hoạch, dự định** hoặc việc **sắp xảy ra**. Cấu trúc rất đơn giản: **aller (chia ở hiện tại) + động từ nguyên mẫu**.",
+        "**Je vais partir.** (Tôi sẽ đi / Tôi sắp đi.) / **Nous allons manger au restaurant ce soir.** (Tối nay chúng tôi sẽ ăn ở nhà hàng.)",
+        "Đây là cách nói tương lai **thông dụng nhất** trong giao tiếp hằng ngày, và bạn chỉ cần nhớ cách chia **aller** mà bạn đã biết.",
+        "Futur proche cũng diễn tả việc **sắp xảy ra ngay**: **Attention, le train va partir !** (Cẩn thận, tàu sắp chạy!)"
+      ],
+      "table": {
+        "headers": ["Chủ ngữ", "aller", "+ nguyên mẫu"],
+        "rows": [
+          ["je", "vais", "Je vais voyager."],
+          ["tu", "vas", "Tu vas étudier ?"],
+          ["il / elle / on", "va", "On va manger ensemble."],
+          ["nous", "allons", "Nous allons déménager."],
+          ["vous", "allez", "Vous allez réussir !"],
+          ["ils / elles", "vont", "Ils vont fêter le Têt."]
+        ]
+      },
+      "examples": [
+        { "fr": "Demain, je vais acheter mon billet de train.", "vi": "Ngày mai tôi sẽ mua vé tàu." },
+        { "fr": "Il est huit heures : le magasin va fermer.", "vi": "Tám giờ rồi: cửa hàng sắp đóng cửa." },
+        { "fr": "Qu'est-ce que tu vas faire pendant les vacances ?", "vi": "Trong kỳ nghỉ bạn sẽ làm gì?" }
+      ],
+      "tip": "Tiếng Việt chỉ thêm « sẽ » hoặc « sắp » trước động từ. Tiếng Pháp cũng gần như vậy: **aller** đóng vai « sẽ », còn động từ chính **giữ nguyên mẫu**. Lỗi hay gặp là chia luôn động từ thứ hai: « je vais mange » ✗ → **je vais manger** ✓. Lưu ý: « je vais au cinéma » (aller + nơi chốn) là « tôi đi xem phim », còn « je vais aller au cinéma » mới là « tôi sẽ đi xem phim »."
+    },
+    {
+      "type": "grammar",
+      "title": "Phủ định, động từ phản thân và mốc thời gian tương lai",
+      "body": [
+        "Phủ định: **ne… pas kẹp lấy aller**, động từ nguyên mẫu đứng sau: **Je ne vais pas sortir ce soir.** (Tối nay tôi sẽ không ra ngoài.)",
+        "Với động từ phản thân, đại từ phản thân đứng **ngay trước động từ nguyên mẫu** và đổi theo chủ ngữ: **Demain, je vais me lever tôt.** / **Tu vas te coucher ?** / **Nous allons nous promener.**",
+        "Đại từ bổ ngữ (le, la, les, lui…) cũng đứng trước nguyên mẫu: **Ce film ? Je vais le regarder ce soir.**",
+        "Mốc thời gian thường gặp: **ce soir, demain, après-demain, ce week-end, la semaine prochaine, le mois prochain, l'année prochaine, bientôt**, và **dans + khoảng thời gian** (dans trois jours = ba ngày nữa)."
+      ],
+      "table": {
+        "headers": ["Mốc thời gian", "Nghĩa", "Ví dụ"],
+        "rows": [
+          ["ce soir", "tối nay", "Ce soir, je vais faire la cuisine."],
+          ["demain matin", "sáng mai", "Demain matin, nous allons partir tôt."],
+          ["ce week-end", "cuối tuần này", "Ce week-end, ils vont se reposer."],
+          ["la semaine prochaine", "tuần sau", "La semaine prochaine, elle va passer un examen."],
+          ["dans deux jours", "hai ngày nữa", "Dans deux jours, je vais rentrer au Vietnam."],
+          ["l'année prochaine", "năm sau", "L'année prochaine, tu vas habiter à Paris ?"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je ne vais pas prendre le bus, je vais marcher.", "vi": "Tôi sẽ không đi xe buýt, tôi sẽ đi bộ." },
+        { "fr": "Ce soir, nous allons nous coucher tôt.", "vi": "Tối nay chúng tôi sẽ đi ngủ sớm." },
+        { "fr": "Dans un mois, mes parents vont venir me voir.", "vi": "Một tháng nữa bố mẹ tôi sẽ sang thăm tôi." }
+      ],
+      "tip": "Đừng nhầm **dans** với **il y a**: **dans deux jours** = hai ngày **nữa** (tương lai), còn **il y a deux jours** = cách đây hai ngày (quá khứ, đã gặp ở bài passé composé). Với động từ phản thân, nhớ đổi đại từ theo chủ ngữ: « nous allons se reposer » ✗ → **nous allons nous reposer** ✓."
+    },
+    {
+      "type": "dialogue",
+      "title": "Kế hoạch nghỉ hè",
+      "context": "Cuối năm học ở Grenoble. Nam và Camille ngồi ở quán cà phê, nói chuyện về kế hoạch cho kỳ nghỉ hè.",
+      "lines": [
+        { "speaker": "Camille", "fr": "Alors Nam, qu'est-ce que tu vas faire cet été ? Tu vas rentrer au Vietnam ?", "vi": "Thế Nam, hè này cậu sẽ làm gì? Cậu có về Việt Nam không?" },
+        { "speaker": "Nam", "fr": "Pas tout de suite. D'abord, je vais travailler deux mois dans un restaurant à Grenoble.", "vi": "Chưa về ngay đâu. Trước tiên, tớ sẽ làm ở một nhà hàng ở Grenoble hai tháng." },
+        { "speaker": "Camille", "fr": "Ah bon ? Et après ?", "vi": "Thế à? Rồi sau đó?" },
+        { "speaker": "Nam", "fr": "En août, je vais rentrer à Hanoï pour voir ma famille. Ma sœur va se marier !", "vi": "Tháng Tám tớ sẽ về Hà Nội thăm gia đình. Chị gái tớ sắp cưới!" },
+        { "speaker": "Camille", "fr": "Félicitations ! Tu vas rester combien de temps ?", "vi": "Chúc mừng nhé! Cậu sẽ ở đó bao lâu?" },
+        { "speaker": "Nam", "fr": "Trois semaines. Et toi, tu as des projets ?", "vi": "Ba tuần. Còn cậu, cậu có dự định gì không?" },
+        { "speaker": "Camille", "fr": "Oui ! Avec mon copain, nous allons faire de la randonnée en Corse.", "vi": "Có chứ! Tớ với bạn trai sẽ đi bộ đường dài ở đảo Corse." },
+        { "speaker": "Nam", "fr": "Super ! Vous allez dormir sous la tente ?", "vi": "Tuyệt quá! Hai người sẽ ngủ lều à?" },
+        { "speaker": "Camille", "fr": "Oui, nous n'allons pas réserver d'hôtel, c'est trop cher.", "vi": "Ừ, bọn tớ sẽ không đặt khách sạn đâu, đắt quá." },
+        { "speaker": "Nam", "fr": "Et en septembre, tu vas commencer ton master ?", "vi": "Thế tháng Chín cậu sẽ bắt đầu học thạc sĩ à?" },
+        { "speaker": "Camille", "fr": "Oui, je vais déménager à Lyon. On va se voir moins souvent…", "vi": "Ừ, tớ sẽ chuyển đến Lyon. Chúng mình sẽ ít gặp nhau hơn…" },
+        { "speaker": "Nam", "fr": "Ne t'inquiète pas, Lyon n'est pas loin. Je vais venir te voir !", "vi": "Đừng lo, Lyon có xa đâu. Tớ sẽ đến thăm cậu!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu đúng cho « Tôi sẽ đi du lịch »:",
+      "options": ["Je vais voyager.", "Je vais voyage.", "Je va voyager.", "Je vais voyagé."],
+      "answer": 0,
+      "explain": "Futur proche = aller chia theo chủ ngữ (je vais) + động từ nguyên mẫu (voyager)."
+    },
+    {
+      "type": "fill",
+      "sentence": "Ce soir, nous ___ regarder un film.",
+      "answers": ["allons"],
+      "vi": "Tối nay chúng tôi sẽ xem phim.",
+      "hint": "aller, ngôi nous",
+      "explain": "Aller ở ngôi nous: nous allons + nguyên mẫu."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "ce soir", "vi": "tối nay" },
+        { "fr": "demain", "vi": "ngày mai" },
+        { "fr": "après-demain", "vi": "ngày kia" },
+        { "fr": "la semaine prochaine", "vi": "tuần sau" },
+        { "fr": "dans deux jours", "vi": "hai ngày nữa" },
+        { "fr": "bientôt", "vi": "sắp, chẳng bao lâu nữa" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Ils vont déménager l'année prochaine.",
+      "options": ["Năm ngoái họ đã chuyển nhà.", "Họ đang chuyển nhà.", "Năm sau họ sẽ chuyển nhà.", "Họ không muốn chuyển nhà."],
+      "answer": 2,
+      "explain": "« Ils vont déménager » là futur proche (sẽ chuyển nhà); « l'année prochaine » = năm sau."
+    },
+    {
+      "type": "fill",
+      "sentence": "Demain, je vais ___ lever à six heures.",
+      "answers": ["me"],
+      "vi": "Ngày mai tôi sẽ dậy lúc sáu giờ.",
+      "hint": "Đại từ phản thân đi với « je »",
+      "explain": "Đại từ phản thân đứng trước nguyên mẫu và đổi theo chủ ngữ: je vais me lever."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je ne vais pas sortir ce soir.",
+      "vi": "Tối nay tôi sẽ không ra ngoài."
+    },
+    {
+      "type": "dictation",
+      "fr": "Nous allons partir en vacances demain.",
+      "vi": "Ngày mai chúng tôi sẽ đi nghỉ."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu phủ định đúng của « Elle va venir » là:",
+      "options": ["Elle ne pas va venir.", "Elle ne va venir pas.", "Elle va venir ne pas.", "Elle ne va pas venir."],
+      "answer": 3,
+      "explain": "Ne… pas kẹp lấy động từ aller đã chia; nguyên mẫu đứng sau: Elle ne va pas venir."
+    },
+    {
+      "type": "fill",
+      "sentence": "Dans deux jours, ils ___ fêter le Têt.",
+      "answers": ["vont"],
+      "vi": "Hai ngày nữa họ sẽ ăn Tết.",
+      "hint": "aller, ngôi ils",
+      "explain": "Aller ở ngôi ils/elles: ils vont + nguyên mẫu."
+    },
+    {
+      "type": "mcq",
+      "prompt": "« Je vais passer le DELF en juin. » nghĩa là:",
+      "options": ["Tôi đã thi đỗ DELF vào tháng Sáu.", "Tháng Sáu tôi sẽ thi DELF.", "Tôi sẽ bỏ qua kỳ thi DELF tháng Sáu.", "Tôi đang học DELF từ tháng Sáu."],
+      "answer": 1,
+      "explain": "« Passer un examen » = đi thi (chưa biết kết quả), không phải « thi đỗ ». Thi đỗ là « réussir un examen »."
+    },
+    {
+      "type": "reorder",
+      "fr": "Nous allons nous promener au parc.",
+      "vi": "Chúng tôi sẽ đi dạo ở công viên."
+    },
+    {
+      "type": "speak",
+      "fr": "L'année prochaine, je vais étudier en France.",
+      "vi": "Năm sau tôi sẽ sang Pháp du học."
+    }
+  ]
+}

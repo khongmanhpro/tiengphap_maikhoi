@@ -1,0 +1,200 @@
+{
+  "slug": "quoc-tich-nghe-nghiep",
+  "level": "a1",
+  "unit": "lam-quen",
+  "title": "Quốc tịch & nghề nghiệp",
+  "titleFr": "Nationalités et professions",
+  "summary": "Nói mình đến từ nước nào với en / au / aux, mở rộng vốn tính từ quốc tịch, gọi tên nghề nghiệp ở cả giống đực lẫn giống cái và hỏi « Bạn làm nghề gì? ».",
+  "minutes": 14,
+  "objectives": [
+    "Dùng đúng giới từ trước tên nước: en France, au Vietnam, aux États-Unis",
+    "Nói quốc tịch của mười nước thường gặp ở cả giống đực và giống cái",
+    "Hỏi và trả lời về nghề nghiệp, đổi tên nghề sang giống cái",
+    "Chia động từ đuôi -er (travailler, parler) ở ngôi số ít và vous"
+  ],
+  "vocab": [
+    { "fr": "le pays", "vi": "đất nước, quốc gia", "ipa": "/pe.i/", "gender": "m", "pos": "n", "example": { "fr": "Le Vietnam est un pays d'Asie.", "vi": "Việt Nam là một nước châu Á." } },
+    { "fr": "le Japon", "vi": "Nhật Bản", "ipa": "/ʒa.pɔ̃/", "gender": "m", "pos": "n", "example": { "fr": "Mon amie habite au Japon.", "vi": "Bạn (nữ) tôi sống ở Nhật." } },
+    { "fr": "les États-Unis", "vi": "nước Mỹ (số nhiều)", "ipa": "/e.ta.zy.ni/", "gender": "m", "pos": "n", "example": { "fr": "Il travaille aux États-Unis.", "vi": "Anh ấy làm việc ở Mỹ." } },
+    { "fr": "allemand, allemande", "vi": "(người) Đức (nam / nữ); tiếng Đức", "ipa": "/al.mɑ̃/ – /al.mɑ̃d/", "pos": "adj", "example": { "fr": "Ma mère est allemande.", "vi": "Mẹ tôi là người Đức." } },
+    { "fr": "parler", "vi": "nói (một ngôn ngữ)", "ipa": "/paʁ.le/", "pos": "v", "example": { "fr": "Vous parlez français ?", "vi": "Anh/chị nói tiếng Pháp không?" } },
+    { "fr": "le métier", "vi": "nghề, nghề nghiệp", "ipa": "/me.tje/", "gender": "m", "pos": "n", "example": { "fr": "Quel est votre métier ?", "vi": "Nghề của anh/chị là gì?" } },
+    { "fr": "travailler", "vi": "làm việc", "ipa": "/tʁa.va.je/", "pos": "v", "example": { "fr": "Je travaille à Lyon.", "vi": "Tôi làm việc ở Lyon." } },
+    { "fr": "le médecin", "vi": "bác sĩ (dùng cho cả nam và nữ)", "ipa": "/med.sɛ̃/", "gender": "m", "pos": "n", "example": { "fr": "Elle est médecin.", "vi": "Cô ấy là bác sĩ." } },
+    { "fr": "le professeur", "vi": "giáo viên, giảng viên — nữ: la professeure", "ipa": "/pʁɔ.fɛ.sœʁ/", "gender": "m", "pos": "n", "example": { "fr": "Il est professeur de français.", "vi": "Anh ấy là giáo viên tiếng Pháp." } },
+    { "fr": "l'ingénieur", "vi": "kỹ sư — nữ: l'ingénieure", "ipa": "/ɛ̃.ʒe.njœʁ/", "gender": "m", "pos": "n", "example": { "fr": "Je suis ingénieur.", "vi": "Tôi là kỹ sư." } },
+    { "fr": "l'infirmier", "vi": "điều dưỡng, y tá (nam) — nữ: l'infirmière", "ipa": "/ɛ̃.fiʁ.mje/", "gender": "m", "pos": "n", "example": { "fr": "Elle est infirmière à l'hôpital.", "vi": "Cô ấy là y tá ở bệnh viện." } },
+    { "fr": "le vendeur", "vi": "người bán hàng (nam) — nữ: la vendeuse", "ipa": "/vɑ̃.dœʁ/", "gender": "m", "pos": "n", "example": { "fr": "La vendeuse est très sympa.", "vi": "Cô bán hàng rất dễ mến." } },
+    { "fr": "l'entreprise", "vi": "công ty, doanh nghiệp", "ipa": "/ɑ̃.tʁə.pʁiz/", "gender": "f", "pos": "n", "example": { "fr": "Je travaille dans une entreprise française.", "vi": "Tôi làm việc trong một công ty Pháp." } },
+    { "fr": "l'hôpital", "vi": "bệnh viện", "ipa": "/o.pi.tal/", "gender": "m", "pos": "n", "example": { "fr": "Il travaille à l'hôpital.", "vi": "Anh ấy làm việc ở bệnh viện." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Đất nước, giới từ en / au / aux và quốc tịch",
+      "body": [
+        "Ở bài « Giới thiệu bản thân » bạn đã nói « J'habite **à** Paris », « **en** France », « **au** Vietnam ». Bí quyết chọn giới từ nằm ở **giống của tên nước**: tên nước cũng có giống như mọi danh từ khác.",
+        "Quy tắc dễ nhớ: tên nước **tận cùng bằng -e** thường là **giống cái** (la France, la Chine, la Corée, l'Allemagne, l'Italie); các nước khác là **giống đực** (le Vietnam, le Japon, le Canada). Một vài nước ở **số nhiều**: les États-Unis.",
+        "Khi nói « ở / đến một nước »: **en** + nước giống cái hoặc bắt đầu bằng nguyên âm (en France, en Italie); **au** + nước giống đực (au Vietnam, au Japon); **aux** + nước số nhiều (aux États-Unis). Với thành phố luôn dùng **à** (à Tokyo, à Berlin).",
+        "Tính từ quốc tịch đổi theo giống như bạn đã học: thêm **-e** (allemand → allemande, espagnol → espagnole), **-ien → -ienne** (italien → italienne). Nếu đã tận cùng bằng **-e** thì giữ nguyên: belge, suisse. Khi quốc tịch dùng làm danh từ chỉ người thì **viết hoa**: un Français, une Vietnamienne."
+      ],
+      "table": {
+        "headers": ["Đất nước", "Ở nước đó", "Quốc tịch (nam / nữ)"],
+        "rows": [
+          ["le Vietnam", "au Vietnam", "vietnamien / vietnamienne"],
+          ["la France", "en France", "français / française"],
+          ["la Chine", "en Chine", "chinois / chinoise"],
+          ["le Japon", "au Japon", "japonais / japonaise"],
+          ["la Corée", "en Corée", "coréen / coréenne"],
+          ["l'Allemagne (f)", "en Allemagne", "allemand / allemande"],
+          ["l'Italie (f)", "en Italie", "italien / italienne"],
+          ["l'Espagne (f)", "en Espagne", "espagnol / espagnole"],
+          ["le Canada", "au Canada", "canadien / canadienne"],
+          ["la Suisse", "en Suisse", "suisse / suisse"],
+          ["les États-Unis", "aux États-Unis", "américain / américaine"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je suis vietnamien, mais j'habite au Canada.", "vi": "Tôi là người Việt, nhưng tôi sống ở Canada." },
+        { "fr": "Elle est italienne, elle habite en Espagne.", "vi": "Cô ấy là người Ý, cô ấy sống ở Tây Ban Nha." },
+        { "fr": "Mon frère travaille aux États-Unis.", "vi": "Anh trai tôi làm việc ở Mỹ." }
+      ],
+      "tip": "Lỗi rất hay gặp của người Việt là nói « en Vietnam » hoặc « à Vietnam ». Việt Nam là **le** Vietnam (giống đực) nên phải nói **au Vietnam**. Còn « aux États-Unis » phải nối âm: /o.ze.ta.zy.ni/ — áp dụng ngay bài nối âm đã học!"
+    },
+    {
+      "type": "grammar",
+      "title": "Nghề nghiệp: giống đực, giống cái và cách hỏi",
+      "body": [
+        "Hỏi nghề: **Qu'est-ce que vous faites dans la vie ?** (Anh/chị làm nghề gì? — lịch sự), **Tu fais quoi dans la vie ?** (thân mật) hoặc **Quel est votre métier ?**. Trả lời: **Je suis** + nghề, hoặc **Je travaille** + nơi làm việc: à l'hôpital, dans une entreprise, dans un restaurant.",
+        "Giống như « étudiant / étudiante », tên nghề cũng có giống cái: **-eur → -euse** (vendeur → vendeuse, serveur → serveuse); **-ier → -ière** (infirmier → infirmière, cuisinier → cuisinière); **-teur → -trice** (acteur → actrice, directeur → directrice); **-ien → -ienne** (pharmacien → pharmacienne). Nghề tận cùng bằng **-e** giữ nguyên: journaliste, secrétaire. **médecin** dùng chung cho cả nam lẫn nữ; ngày nay người ta viết **professeure, ingénieure** cho nữ.",
+        "Sau **être**, nghề nghiệp **không có mạo từ**: Il est médecin, Elle est infirmière. Nhưng sau **c'est** thì phải có mạo từ: C'est **un** médecin.",
+        "**travailler** và **parler** là động từ đuôi **-er** — nhóm lớn nhất và đều đặn nhất (habiter cũng thuộc nhóm này). Bỏ -er rồi thêm đuôi: je travaill**e**, tu travaill**es**, il/elle travaill**e**, vous travaill**ez**. Ba đuôi -e, -es, -e đều **câm**, nên je travaille, tu travailles, il travaille đọc giống hệt nhau."
+      ],
+      "table": {
+        "headers": ["Giống đực", "Giống cái", "Nghĩa"],
+        "rows": [
+          ["vendeur", "vendeuse", "người bán hàng"],
+          ["serveur", "serveuse", "người phục vụ"],
+          ["infirmier", "infirmière", "y tá, điều dưỡng"],
+          ["cuisinier", "cuisinière", "đầu bếp"],
+          ["acteur", "actrice", "diễn viên"],
+          ["pharmacien", "pharmacienne", "dược sĩ"],
+          ["professeur", "professeure", "giáo viên"],
+          ["ingénieur", "ingénieure", "kỹ sư"],
+          ["médecin", "médecin", "bác sĩ"],
+          ["journaliste", "journaliste", "nhà báo"]
+        ]
+      },
+      "examples": [
+        { "fr": "Qu'est-ce que vous faites dans la vie ? – Je suis ingénieur.", "vi": "Anh làm nghề gì? – Tôi là kỹ sư." },
+        { "fr": "Ma sœur est pharmacienne, elle travaille à Hanoï.", "vi": "Chị gái tôi là dược sĩ, chị ấy làm việc ở Hà Nội." },
+        { "fr": "Tu parles anglais ? – Oui, je parle anglais et vietnamien.", "vi": "Bạn nói tiếng Anh không? – Có, mình nói tiếng Anh và tiếng Việt." }
+      ],
+      "tip": "Người Việt học tiếng Anh trước thường dịch « I am a student » thành « Je suis un étudiant ». Trong tiếng Pháp hãy **bỏ mạo từ**: « Je suis étudiant », « Elle est médecin ». Cũng đừng nhầm **médecin** (bác sĩ) với **médecine** (ngành y): « Je suis étudiante en médecine » = tôi là sinh viên y."
+    },
+    {
+      "type": "dialogue",
+      "title": "Làm quen ở buổi giao lưu ngôn ngữ",
+      "context": "Minh, kỹ sư người Việt ở Toulouse, đi dự một buổi giao lưu ngôn ngữ (échange linguistique) ở quán cà phê và làm quen với Sophie.",
+      "lines": [
+        { "speaker": "Sophie", "fr": "Bonsoir ! Je m'appelle Sophie. Et vous ?", "vi": "Chào anh! Tôi tên là Sophie. Còn anh?" },
+        { "speaker": "Minh", "fr": "Bonsoir, Sophie. Moi, c'est Minh. Enchanté !", "vi": "Chào Sophie. Tôi là Minh. Rất vui được gặp chị!" },
+        { "speaker": "Sophie", "fr": "Enchantée ! Vous êtes chinois ?", "vi": "Rất vui được gặp anh! Anh là người Trung Quốc à?" },
+        { "speaker": "Minh", "fr": "Non, je suis vietnamien. J'habite à Toulouse, mais ma famille habite au Vietnam.", "vi": "Không, tôi là người Việt Nam. Tôi sống ở Toulouse, nhưng gia đình tôi sống ở Việt Nam." },
+        { "speaker": "Sophie", "fr": "Et qu'est-ce que vous faites dans la vie ?", "vi": "Thế anh làm nghề gì?" },
+        { "speaker": "Minh", "fr": "Je suis ingénieur. Je travaille dans une entreprise française. Et vous ?", "vi": "Tôi là kỹ sư. Tôi làm việc trong một công ty Pháp. Còn chị?" },
+        { "speaker": "Sophie", "fr": "Moi, je suis infirmière. Je travaille à l'hôpital. Mais je suis suisse, de Genève !", "vi": "Tôi là y tá. Tôi làm ở bệnh viện. Nhưng tôi là người Thuỵ Sĩ, ở Genève!" },
+        { "speaker": "Minh", "fr": "Ah, vous êtes suisse ! Vous parlez allemand ?", "vi": "À, chị là người Thuỵ Sĩ! Chị có nói tiếng Đức không?" },
+        { "speaker": "Sophie", "fr": "Oui, un peu. Ma mère est allemande.", "vi": "Có, một chút. Mẹ tôi là người Đức." },
+        { "speaker": "Minh", "fr": "Super ! Moi, je parle vietnamien, anglais et un peu français.", "vi": "Hay quá! Tôi thì nói tiếng Việt, tiếng Anh và một chút tiếng Pháp." },
+        { "speaker": "Sophie", "fr": "Un peu ? Vous parlez très bien français !", "vi": "Một chút thôi ư? Anh nói tiếng Pháp rất giỏi mà!" },
+        { "speaker": "Minh", "fr": "Merci, vous êtes gentille !", "vi": "Cảm ơn chị, chị khen quá lời rồi!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu đúng để nói « Tôi sống ở Nhật Bản »:",
+      "options": ["J'habite en Japon.", "J'habite au Japon.", "J'habite à Japon.", "J'habite aux Japon."],
+      "answer": 1,
+      "explain": "le Japon là giống đực → « au Japon ». « en » dùng cho nước giống cái (en France), « aux » cho nước số nhiều (aux États-Unis)."
+    },
+    {
+      "type": "fill",
+      "sentence": "Ma famille habite ___ Vietnam.",
+      "answers": ["au"],
+      "vi": "Gia đình tôi sống ở Việt Nam.",
+      "hint": "le Vietnam là giống đực",
+      "explain": "Trước tên nước giống đực dùng « au »: au Vietnam, au Japon, au Canada."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Giống cái của « vendeur » (người bán hàng) là:",
+      "options": ["vendrice", "vendeure", "vendeuse"],
+      "answer": 2,
+      "explain": "Đuôi -eur thường đổi thành -euse: vendeur → vendeuse, serveur → serveuse."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "le médecin", "vi": "bác sĩ" },
+        { "fr": "l'infirmière", "vi": "y tá (nữ)" },
+        { "fr": "l'ingénieur", "vi": "kỹ sư" },
+        { "fr": "la vendeuse", "vi": "cô bán hàng" },
+        { "fr": "le professeur", "vi": "giáo viên" }
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Elle travaille à l'hôpital, elle est ___.",
+      "answers": ["infirmière"],
+      "vi": "Cô ấy làm việc ở bệnh viện, cô ấy là y tá.",
+      "hint": "« y tá », giống cái của infirmier",
+      "explain": "-ier → -ière: infirmier → infirmière. Sau « elle est » không dùng mạo từ."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu đúng: « Anh ấy là bác sĩ. »",
+      "options": ["Il est médecin.", "Il est un médecin.", "Il est médecine.", "Il a médecin."],
+      "answer": 0,
+      "explain": "Sau « être », nghề nghiệp không có mạo từ: « Il est médecin ». « médecine » là ngành y, không phải bác sĩ."
+    },
+    {
+      "type": "fill",
+      "sentence": "Vous ___ dans une entreprise ?",
+      "answers": ["travaillez"],
+      "vi": "Anh/chị làm việc trong một công ty à?",
+      "hint": "Động từ travailler, ngôi vous",
+      "explain": "Động từ -er với vous có đuôi -ez: vous travaillez, vous parlez, vous habitez."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn ý đúng:",
+      "audio": "Elle est espagnole, elle habite en Italie.",
+      "options": ["Cô ấy là người Ý, sống ở Tây Ban Nha.", "Cô ấy là người Tây Ban Nha, sống ở Tây Ban Nha.", "Cô ấy là người Đức, sống ở Ý.", "Cô ấy là người Tây Ban Nha, sống ở Ý."],
+      "answer": 3,
+      "explain": "« espagnole » = người Tây Ban Nha (nữ), « en Italie » = ở Ý."
+    },
+    {
+      "type": "dictation",
+      "fr": "Il travaille aux États-Unis.",
+      "vi": "Anh ấy làm việc ở Mỹ."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je travaille dans une entreprise.",
+      "vi": "Tôi làm việc trong một công ty."
+    },
+    {
+      "type": "reorder",
+      "fr": "Qu'est-ce que vous faites dans la vie ?",
+      "vi": "Anh/chị làm nghề gì?"
+    },
+    {
+      "type": "speak",
+      "fr": "J'habite en France, je suis médecin.",
+      "vi": "Tôi sống ở Pháp, tôi là bác sĩ."
+    }
+  ]
+}

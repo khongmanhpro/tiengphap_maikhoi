@@ -1,0 +1,183 @@
+{
+  "slug": "phong-van-campus-france",
+  "level": "b1",
+  "unit": "hoc-tap",
+  "title": "Phỏng vấn Campus France",
+  "titleFr": "L'entretien Campus France",
+  "summary": "Chuẩn bị buổi phỏng vấn Campus France bằng tiếng Pháp: các câu hỏi điển hình (vì sao chọn Pháp, chọn ngành, kế hoạch tài chính, dự định sau khi học) và cách trả lời mạch lạc với futur simple và các từ nối chỉ nguyên nhân.",
+  "minutes": 18,
+  "objectives": [
+    "Hiểu và trả lời các câu hỏi điển hình của buổi phỏng vấn Campus France",
+    "Nói về dự định với futur simple và je compte, j'ai l'intention de, j'aimerais",
+    "Giải thích lựa chọn của mình với parce que, car, comme, grâce à, c'est pourquoi",
+    "Trình bày dự án học tập và kế hoạch tài chính mạch lạc, nhất quán với hồ sơ"
+  ],
+  "vocab": [
+    { "fr": "entretien", "vi": "buổi phỏng vấn", "ipa": "/ɑ̃.tʁə.tjɛ̃/", "gender": "m", "pos": "n", "example": { "fr": "Mon entretien Campus France a lieu la semaine prochaine.", "vi": "Buổi phỏng vấn Campus France của tôi diễn ra vào tuần sau." } },
+    { "fr": "projet d'études", "vi": "dự án học tập", "ipa": "/pʁɔ.ʒɛ de.tyd/", "gender": "m", "pos": "n", "example": { "fr": "Pouvez-vous me présenter votre projet d'études ?", "vi": "Bạn có thể trình bày dự án học tập của mình không?" } },
+    { "fr": "projet professionnel", "vi": "kế hoạch nghề nghiệp", "ipa": "/pʁɔ.ʒɛ pʁɔ.fɛ.sjɔ.nɛl/", "gender": "m", "pos": "n", "example": { "fr": "Mon projet professionnel est de travailler dans les énergies renouvelables.", "vi": "Kế hoạch nghề nghiệp của tôi là làm việc trong ngành năng lượng tái tạo." } },
+    { "fr": "parcours", "vi": "quá trình (học tập, làm việc)", "ipa": "/paʁ.kuʁ/", "gender": "m", "pos": "n", "example": { "fr": "Parlez-moi de votre parcours.", "vi": "Hãy kể về quá trình học tập của bạn." } },
+    { "fr": "lettre de motivation", "vi": "thư động lực", "ipa": "/lɛtʁ də mɔ.ti.va.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "J'ai écrit une lettre de motivation pour chaque formation.", "vi": "Tôi đã viết một thư động lực riêng cho mỗi chương trình." } },
+    { "fr": "formation", "vi": "chương trình đào tạo", "ipa": "/fɔʁ.ma.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Cette formation correspond à mon projet.", "vi": "Chương trình này phù hợp với dự định của tôi." } },
+    { "fr": "diplôme", "vi": "bằng cấp", "ipa": "/di.plom/", "gender": "m", "pos": "n", "example": { "fr": "J'ai obtenu mon diplôme l'année dernière.", "vi": "Tôi tốt nghiệp vào năm ngoái." } },
+    { "fr": "financer", "vi": "chi trả, tài trợ (cho việc gì)", "ipa": "/fi.nɑ̃.se/", "pos": "v", "example": { "fr": "Comment allez-vous financer vos études ?", "vi": "Bạn sẽ chi trả cho việc học như thế nào?" } },
+    { "fr": "prise en charge", "vi": "sự bảo lãnh chi trả (attestation de prise en charge = giấy cam kết bảo lãnh tài chính)", "ipa": "/pʁi.z‿ɑ̃ ʃaʁʒ/", "gender": "f", "pos": "n", "example": { "fr": "Mes parents ont signé une attestation de prise en charge.", "vi": "Bố mẹ tôi đã ký giấy cam kết bảo lãnh tài chính." } },
+    { "fr": "ressources", "vi": "nguồn tài chính (thường dùng số nhiều)", "ipa": "/ʁə.suʁs/", "gender": "f", "pos": "n", "example": { "fr": "Il faut justifier de ressources suffisantes.", "vi": "Cần chứng minh có đủ nguồn tài chính." } },
+    { "fr": "débouché", "vi": "cơ hội việc làm, đầu ra của ngành", "ipa": "/de.bu.ʃe/", "gender": "m", "pos": "n", "example": { "fr": "Ce master offre de nombreux débouchés.", "vi": "Chương trình thạc sĩ này có nhiều cơ hội việc làm." } },
+    { "fr": "compétence", "vi": "kỹ năng, năng lực", "ipa": "/kɔ̃.pe.tɑ̃s/", "gender": "f", "pos": "n", "example": { "fr": "Je veux développer mes compétences en gestion de projet.", "vi": "Tôi muốn phát triển kỹ năng quản lý dự án." } },
+    { "fr": "rentrer", "vi": "trở về (nhà, về nước)", "ipa": "/ʁɑ̃.tʁe/", "pos": "v", "example": { "fr": "Après mes études, je compte rentrer au Vietnam.", "vi": "Sau khi học xong, tôi dự định về Việt Nam." } },
+    { "fr": "motivé", "vi": "có động lực, quyết tâm", "ipa": "/mɔ.ti.ve/", "pos": "adj", "example": { "fr": "Je suis très motivée par ce programme.", "vi": "Tôi rất hứng thú và quyết tâm với chương trình này." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Nói về dự định: futur simple và các cụm chỉ ý định",
+      "body": [
+        "Khi được hỏi « **Que ferez-vous après vos études ?** », hãy trả lời bằng **futur simple** — thì tương lai thể hiện một kế hoạch chắc chắn, nghiêm túc hơn futur proche (je vais + nguyên mẫu).",
+        "**Cách chia**: động từ nguyên mẫu (động từ đuôi -re thì bỏ -e) + đuôi **-ai, -as, -a, -ons, -ez, -ont**: travailler → je travailler**ai**; choisir → nous choisir**ons**; apprendre → j'apprendr**ai**. Gốc bất quy tắc giống conditionnel: être → **ser-**, avoir → **aur-**, faire → **fer-**, aller → **ir-**, pouvoir → **pourr-**, devoir → **devr-**, revenir → **reviendr-**.",
+        "Để nói ý định một cách mềm mại hơn: **je compte** + nguyên mẫu (tôi dự tính), **j'ai l'intention de** + nguyên mẫu (tôi có ý định), **j'aimerais** + nguyên mẫu (tôi mong muốn), **mon objectif est de** + nguyên mẫu (mục tiêu của tôi là)."
+      ],
+      "table": {
+        "headers": ["Ngôi", "travailler", "être", "faire", "revenir"],
+        "rows": [
+          ["je (j')", "travaillerai", "serai", "ferai", "reviendrai"],
+          ["tu", "travailleras", "seras", "feras", "reviendras"],
+          ["il / elle", "travaillera", "sera", "fera", "reviendra"],
+          ["nous", "travaillerons", "serons", "ferons", "reviendrons"],
+          ["vous", "travaillerez", "serez", "ferez", "reviendrez"],
+          ["ils / elles", "travailleront", "seront", "feront", "reviendront"]
+        ]
+      },
+      "examples": [
+        { "fr": "Après mon master, je ferai un stage dans une entreprise française.", "vi": "Sau khi học xong thạc sĩ, tôi sẽ thực tập ở một công ty Pháp." },
+        { "fr": "J'ai l'intention de rentrer au Vietnam pour travailler dans l'industrie pharmaceutique.", "vi": "Tôi có ý định về Việt Nam để làm việc trong ngành dược." },
+        { "fr": "Mon objectif est de devenir ingénieur en énergies renouvelables.", "vi": "Mục tiêu của tôi là trở thành kỹ sư năng lượng tái tạo." }
+      ],
+      "tip": "Người phỏng vấn muốn thấy **một kế hoạch rõ ràng và logic**: ngành bạn đã học → chương trình ở Pháp → công việc sau này. Thay vì nói chung chung « Je veux avoir un bon travail », hãy cụ thể: **« Je travaillerai comme analyste financière dans une banque internationale au Vietnam. »**"
+    },
+    {
+      "type": "grammar",
+      "title": "Giải thích lựa chọn: parce que, car, comme, grâce à, c'est pourquoi",
+      "body": [
+        "Phần lớn câu hỏi phỏng vấn bắt đầu bằng « **Pourquoi… ?** » (Pourquoi la France ? Pourquoi ce master ? Pourquoi cette ville ?). Bạn cần các từ nối chỉ **nguyên nhân** và **hệ quả** để trả lời mạch lạc.",
+        "**Nguyên nhân**: **parce que** + mệnh đề (thông dụng nhất); **car** + mệnh đề (trang trọng hơn, không đứng đầu câu); **comme** + mệnh đề (luôn đứng **đầu câu**); **grâce à** + danh từ (nhờ có — nguyên nhân tích cực); **à cause de** + danh từ (tại vì — nguyên nhân tiêu cực).",
+        "**Hệ quả**: **c'est pourquoi**, **c'est pour cela que**, **donc** (vì thế, cho nên): J'ai fait un stage dans une entreprise française, **c'est pourquoi** je veux approfondir mes connaissances en France."
+      ],
+      "table": {
+        "headers": ["Từ nối", "Theo sau là", "Ví dụ"],
+        "rows": [
+          ["parce que", "mệnh đề", "J'ai choisi la France parce que ses écoles d'ingénieurs sont reconnues."],
+          ["car", "mệnh đề (giữa câu)", "Ce master m'intéresse, car il propose un stage en entreprise."],
+          ["comme", "mệnh đề (đầu câu)", "Comme j'étudie le français depuis trois ans, je peux suivre des cours en français."],
+          ["grâce à", "danh từ", "Grâce à mon stage, j'ai découvert le marketing digital."],
+          ["c'est pourquoi", "mệnh đề (hệ quả)", "J'aime la recherche, c'est pourquoi je vise un doctorat."]
+        ]
+      },
+      "tip": "Câu « **Pourquoi la France ?** » gần như chắc chắn sẽ được hỏi. Tránh câu trả lời sáo rỗng như « Parce que la France est un beau pays » hay chỉ nhắc đến chi phí. Hãy nêu **lý do gắn với ngành học** (chất lượng chương trình, phòng thí nghiệm, doanh nghiệp trong ngành) rồi mới đến lý do cá nhân. Đừng học thuộc lòng: người phỏng vấn đánh giá sự **tự nhiên và nhất quán** giữa lời bạn nói, thư động lực và hồ sơ. Hình thức và nội dung phỏng vấn có thể thay đổi theo năm — hãy xem hướng dẫn mới nhất của Campus France Việt Nam."
+    },
+    {
+      "type": "dialogue",
+      "title": "Buổi phỏng vấn tại Campus France",
+      "context": "Minh tốt nghiệp kỹ sư điện ở Đà Nẵng và đăng ký một chương trình thạc sĩ về năng lượng tái tạo ở Pháp. Hôm nay cậu phỏng vấn với một nhân viên tư vấn của Campus France. (Đoạn hội thoại mang tính minh hoạ; câu hỏi thực tế có thể khác.)",
+      "lines": [
+        { "speaker": "La conseillère", "fr": "Bonjour, asseyez-vous. Pour commencer, pouvez-vous vous présenter et me parler de votre parcours ?", "vi": "Chào bạn, mời ngồi. Trước tiên, bạn có thể tự giới thiệu và kể về quá trình học tập của mình không?" },
+        { "speaker": "Minh", "fr": "Bonjour, madame. Je m'appelle Minh, j'ai vingt-trois ans. J'ai obtenu mon diplôme d'ingénieur en génie électrique à Đà Nẵng il y a un an, et depuis, je travaille dans une entreprise d'énergie solaire.", "vi": "Chào chị. Em tên là Minh, hai mươi ba tuổi. Em tốt nghiệp kỹ sư điện ở Đà Nẵng cách đây một năm, và từ đó đến nay em làm việc ở một công ty năng lượng mặt trời." },
+        { "speaker": "La conseillère", "fr": "Pourquoi avez-vous choisi de faire vos études en France ?", "vi": "Vì sao bạn chọn sang Pháp du học?" },
+        { "speaker": "Minh", "fr": "Parce que la France investit beaucoup dans la transition énergétique, et ses formations dans ce domaine sont reconnues. De plus, j'apprends le français depuis deux ans, donc je peux suivre des cours en français.", "vi": "Vì Pháp đầu tư nhiều vào chuyển đổi năng lượng, và các chương trình đào tạo của Pháp trong lĩnh vực này được đánh giá cao. Hơn nữa, em học tiếng Pháp được hai năm, nên em có thể theo học bằng tiếng Pháp." },
+        { "speaker": "La conseillère", "fr": "Et pourquoi ce master en particulier ?", "vi": "Thế vì sao lại chọn chương trình thạc sĩ này?" },
+        { "speaker": "Minh", "fr": "Comme ce master propose un stage en entreprise, il correspond parfaitement à mon projet professionnel. Grâce à ce stage, je pourrai acquérir une expérience pratique en Europe.", "vi": "Vì chương trình thạc sĩ này có kỳ thực tập ở doanh nghiệp nên nó rất phù hợp với kế hoạch nghề nghiệp của em. Nhờ kỳ thực tập đó, em sẽ có được kinh nghiệm thực tế ở châu Âu." },
+        { "speaker": "La conseillère", "fr": "Comment allez-vous financer vos études et votre séjour ?", "vi": "Bạn sẽ chi trả việc học và cuộc sống bên đó như thế nào?" },
+        { "speaker": "Minh", "fr": "Mes parents me soutiennent financièrement : ils ont signé une attestation de prise en charge. J'ai aussi des économies grâce à mon travail actuel.", "vi": "Bố mẹ em hỗ trợ tài chính: bố mẹ đã ký giấy cam kết bảo lãnh tài chính. Em cũng có tiền tiết kiệm từ công việc hiện tại." },
+        { "speaker": "La conseillère", "fr": "Très bien. Et après votre master, que ferez-vous ?", "vi": "Tốt. Thế sau khi học xong thạc sĩ, bạn sẽ làm gì?" },
+        { "speaker": "Minh", "fr": "Je compte rentrer au Vietnam. Je travaillerai dans le secteur des énergies renouvelables, qui se développe beaucoup là-bas, et j'aimerais un jour diriger des projets solaires.", "vi": "Em dự định về Việt Nam. Em sẽ làm việc trong lĩnh vực năng lượng tái tạo, một ngành đang phát triển mạnh ở đó, và em mong một ngày nào đó sẽ được điều hành các dự án điện mặt trời." },
+        { "speaker": "La conseillère", "fr": "Votre projet est clair et cohérent. Merci, monsieur, et bonne chance pour la suite !", "vi": "Kế hoạch của bạn rõ ràng và nhất quán. Cảm ơn bạn, chúc bạn may mắn ở các bước tiếp theo!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Câu hỏi « Comment allez-vous financer vos études ? » hỏi về:",
+      "options": ["dự định sau khi học", "kế hoạch tài chính", "lý do chọn Pháp", "quá trình học tập"],
+      "answer": 1,
+      "explain": "« Financer » = chi trả, tài trợ → câu hỏi về kế hoạch tài chính."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Après mon master, je ___ au Vietnam.",
+      "options": ["rentrerait", "rentrais", "rentrons", "rentrerai"],
+      "answer": 3,
+      "explain": "Nói về dự định trong tương lai → futur simple, ngôi je: je rentrerai."
+    },
+    {
+      "type": "mcq",
+      "prompt": "J'ai choisi ce master ___ il propose un stage en entreprise.",
+      "options": ["parce qu'", "grâce à", "à cause d'", "comme"],
+      "answer": 0,
+      "explain": "Sau chỗ trống là một mệnh đề (il propose…) ở giữa câu → parce que. Grâce à / à cause de đi với danh từ; comme phải đứng đầu câu."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe câu hỏi của người phỏng vấn. Họ hỏi gì?",
+      "audio": "Que ferez-vous après vos études ?",
+      "options": ["Bạn đã học gì trước đây?", "Bạn sẽ ở đâu khi sang Pháp?", "Bạn sẽ làm gì sau khi học xong?", "Vì sao bạn chọn ngành này?"],
+      "answer": 2,
+      "explain": "« Que ferez-vous » = bạn sẽ làm gì (futur simple của faire); « après vos études » = sau khi học xong."
+    },
+    {
+      "type": "fill",
+      "sentence": "___ à mon stage, j'ai découvert le marketing digital.",
+      "answers": ["Grâce", "grâce"],
+      "vi": "Nhờ kỳ thực tập, tôi đã khám phá ra ngành marketing số.",
+      "hint": "« nhờ có » + danh từ",
+      "explain": "Grâce à + danh từ diễn tả một nguyên nhân tích cực."
+    },
+    {
+      "type": "fill",
+      "sentence": "Après mes études, je ___ dans une entreprise internationale.",
+      "answers": ["travaillerai"],
+      "vi": "Sau khi học xong, tôi sẽ làm việc ở một công ty quốc tế.",
+      "hint": "travailler, futur simple, ngôi je",
+      "explain": "Futur simple: nguyên mẫu travailler + -ai → je travaillerai."
+    },
+    {
+      "type": "fill",
+      "sentence": "J'ai l'intention ___ faire un stage en France.",
+      "answers": ["de"],
+      "vi": "Tôi có ý định thực tập ở Pháp.",
+      "hint": "Giới từ đi sau « avoir l'intention »",
+      "explain": "Avoir l'intention de + động từ nguyên mẫu."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "Parlez-moi de votre parcours.", "vi": "Hãy kể về quá trình học tập của bạn." },
+        { "fr": "Pourquoi la France ?", "vi": "Vì sao bạn chọn Pháp?" },
+        { "fr": "Comment allez-vous financer vos études ?", "vi": "Bạn sẽ chi trả việc học thế nào?" },
+        { "fr": "Que ferez-vous après vos études ?", "vi": "Bạn sẽ làm gì sau khi học xong?" },
+        { "fr": "une attestation de prise en charge", "vi": "giấy cam kết bảo lãnh tài chính" },
+        { "fr": "les débouchés", "vi": "cơ hội việc làm của ngành" }
+      ]
+    },
+    {
+      "type": "dictation",
+      "fr": "Je compte rentrer au Vietnam après mes études.",
+      "vi": "Tôi dự định về Việt Nam sau khi học xong."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je compte devenir ingénieur en énergie solaire.",
+      "vi": "Tôi dự định trở thành kỹ sư năng lượng mặt trời."
+    },
+    {
+      "type": "reorder",
+      "fr": "Mes parents ont signé une attestation de prise en charge.",
+      "vi": "Bố mẹ tôi đã ký giấy cam kết bảo lãnh tài chính."
+    },
+    {
+      "type": "speak",
+      "fr": "J'ai choisi la France parce que ses formations en ingénierie sont reconnues.",
+      "vi": "Tôi chọn Pháp vì các chương trình đào tạo kỹ sư của Pháp được công nhận rộng rãi."
+    }
+  ]
+}

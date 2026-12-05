@@ -1,0 +1,192 @@
+{
+  "slug": "mieu-ta-nguoi",
+  "level": "a1",
+  "unit": "gia-dinh-ban-be",
+  "title": "Miêu tả ngoại hình & tính cách",
+  "titleFr": "Décrire une personne",
+  "summary": "Tả dáng người, mái tóc, đôi mắt và tính cách bằng tính từ; nắm quy tắc hoà hợp giống, số và vị trí của tính từ trong câu.",
+  "minutes": 14,
+  "objectives": [
+    "Đổi tính từ theo giống và số: grand / grande / grands, sérieux / sérieuse",
+    "Đặt tính từ đúng chỗ: un garçon timide nhưng un petit garçon",
+    "Tả tóc và mắt với avoir: Elle a les cheveux longs, Il a les yeux bleus",
+    "Hỏi « Người đó trông thế nào? » và tả tính cách của một người"
+  ],
+  "vocab": [
+    { "fr": "grand, grande", "vi": "cao, to (nam / nữ)", "ipa": "/ɡʁɑ̃/ – /ɡʁɑ̃d/", "pos": "adj", "example": { "fr": "Mon frère est grand.", "vi": "Anh trai tôi cao." } },
+    { "fr": "petit, petite", "vi": "thấp, nhỏ (nam / nữ)", "ipa": "/pə.ti/ – /pə.tit/", "pos": "adj", "example": { "fr": "Ma grand-mère est petite.", "vi": "Bà tôi thấp người." } },
+    { "fr": "mince", "vi": "thon thả, mảnh khảnh (nam và nữ như nhau)", "ipa": "/mɛ̃s/", "pos": "adj", "example": { "fr": "Elle est grande et mince.", "vi": "Cô ấy cao và thon thả." } },
+    { "fr": "jeune", "vi": "trẻ", "ipa": "/ʒœn/", "pos": "adj", "example": { "fr": "Mon professeur est très jeune.", "vi": "Thầy giáo của tôi rất trẻ." } },
+    { "fr": "beau, belle", "vi": "đẹp, đẹp trai (nam / nữ)", "ipa": "/bo/ – /bɛl/", "pos": "adj", "example": { "fr": "Ta sœur est belle.", "vi": "Chị gái cậu đẹp thật." } },
+    { "fr": "les cheveux", "vi": "tóc (luôn ở số nhiều)", "ipa": "/ʃə.vø/", "gender": "m", "pos": "n", "example": { "fr": "Elle a les cheveux noirs.", "vi": "Cô ấy có mái tóc đen." } },
+    { "fr": "les yeux", "vi": "đôi mắt (les‿yeux đọc /le.zjø/)", "ipa": "/jø/", "gender": "m", "pos": "n", "example": { "fr": "Il a les yeux bleus.", "vi": "Anh ấy có đôi mắt xanh." } },
+    { "fr": "long, longue", "vi": "dài (nam / nữ)", "ipa": "/lɔ̃/ – /lɔ̃ɡ/", "pos": "adj", "example": { "fr": "Lan a les cheveux longs.", "vi": "Lan có mái tóc dài." } },
+    { "fr": "brun, brune", "vi": "(tóc) nâu sẫm; người tóc nâu sẫm", "ipa": "/bʁœ̃/ – /bʁyn/", "pos": "adj", "example": { "fr": "Paul est brun.", "vi": "Paul có tóc nâu sẫm." } },
+    { "fr": "gentil, gentille", "vi": "tốt bụng, dễ thương (nam / nữ)", "ipa": "/ʒɑ̃.ti/ – /ʒɑ̃.tij/", "pos": "adj", "example": { "fr": "Ma tante est très gentille.", "vi": "Dì tôi rất tốt bụng." } },
+    { "fr": "sympa", "vi": "dễ mến, thân thiện (nam và nữ như nhau)", "ipa": "/sɛ̃.pa/", "pos": "adj", "example": { "fr": "Tes amis sont sympas.", "vi": "Các bạn của cậu dễ mến ghê." } },
+    { "fr": "timide", "vi": "nhút nhát, rụt rè", "ipa": "/ti.mid/", "pos": "adj", "example": { "fr": "Mon petit frère est un peu timide.", "vi": "Em trai tôi hơi nhút nhát." } },
+    { "fr": "drôle", "vi": "vui tính, hài hước", "ipa": "/dʁol/", "pos": "adj", "example": { "fr": "Lucas est très drôle.", "vi": "Lucas rất vui tính." } },
+    { "fr": "sérieux, sérieuse", "vi": "nghiêm túc, chăm chỉ (nam / nữ)", "ipa": "/se.ʁjø/ – /se.ʁjøz/", "pos": "adj", "example": { "fr": "C'est une étudiante sérieuse.", "vi": "Đó là một nữ sinh viên chăm chỉ." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Tính từ: hoà hợp giống, số và vị trí",
+      "body": [
+        "Bạn đã gặp quy tắc này với quốc tịch (vietnamien → vietnamienne): trong tiếng Pháp, **tính từ đổi theo danh từ** mà nó miêu tả. Thường thêm **-e** cho giống cái (grand → grande, brun → brune) và **-s** cho số nhiều (grands, grandes). Chữ -s số nhiều không đọc.",
+        "Tính từ đã tận cùng bằng **-e** thì giữ nguyên ở giống cái: jeune, mince, timide, drôle. Một số đuôi đổi đặc biệt: **-eux → -euse** (sérieux → sérieuse), **-if → -ive** (sportif → sportive), **gấp đôi phụ âm** (gentil → gentille, bon → bonne). Vài tính từ bất quy tắc phải học thuộc: **beau → belle**, **long → longue**.",
+        "**Vị trí**: phần lớn tính từ đứng **sau** danh từ, giống tiếng Việt: un garçon **timide** (một cậu bé nhút nhát), une fille **drôle**. Nhưng một nhóm tính từ ngắn, rất thường dùng lại đứng **trước** danh từ: **grand, petit, beau, joli, jeune, bon**: un **petit** garçon, une **belle** maison, un **jeune** homme.",
+        "Hỏi về một người: **Il est comment ?** / **Elle est comment, ta sœur ?** (Anh ấy / chị cậu trông thế nào?). Trả lời bằng **être** + tính từ: Elle est grande et sympa. Để thêm sắc thái: **très** (rất), **assez** (khá), **un peu** (hơi — thường dùng với nét chưa hay: un peu timide)."
+      ],
+      "table": {
+        "headers": ["Giống đực", "Giống cái", "Quy tắc", "Nghĩa"],
+        "rows": [
+          ["grand", "grande", "thêm -e", "cao, to"],
+          ["petit", "petite", "thêm -e", "thấp, nhỏ"],
+          ["jeune", "jeune", "đã có -e: giữ nguyên", "trẻ"],
+          ["sérieux", "sérieuse", "-eux → -euse", "nghiêm túc"],
+          ["sportif", "sportive", "-if → -ive", "mê thể thao"],
+          ["gentil", "gentille", "gấp đôi l + e", "tốt bụng"],
+          ["beau", "belle", "bất quy tắc", "đẹp"],
+          ["long", "longue", "bất quy tắc", "dài"]
+        ]
+      },
+      "examples": [
+        { "fr": "Mon père est grand. Ma mère est petite.", "vi": "Bố tôi cao. Mẹ tôi thấp." },
+        { "fr": "C'est un garçon sérieux et une fille sérieuse.", "vi": "Đó là một cậu bé chăm chỉ và một cô bé chăm chỉ." },
+        { "fr": "Il est comment, ton professeur ? – Il est jeune et très drôle.", "vi": "Thầy giáo cậu trông thế nào? – Thầy trẻ và rất vui tính." }
+      ],
+      "tip": "Tin vui: vì tiếng Việt cũng nói « cô gái vui tính », « cậu bé nhút nhát », nên đa số tính từ bạn đặt theo thói quen tiếng Việt là đúng. Chỉ cần nhớ nhóm ngắn đứng trước (petit, grand, beau, jeune, bon…). Khi nói, giống cái thường nghe khác ở **phụ âm cuối được đọc**: petit /pə.ti/ → petite /pə.tit/, grand /ɡʁɑ̃/ → grande /ɡʁɑ̃d/ — hãy bật rõ âm cuối."
+    },
+    {
+      "type": "grammar",
+      "title": "Tả tóc, mắt và dáng người",
+      "body": [
+        "Tả tóc và mắt, người Pháp dùng **avoir + les + cheveux / yeux + tính từ**: Elle **a les cheveux** longs (Cô ấy có tóc dài), Il **a les yeux** noirs (Anh ấy có mắt đen). Không nói « Elle est cheveux longs ».",
+        "Chú ý: **les cheveux** và **les yeux** là **giống đực số nhiều**, nên tính từ đi kèm luôn ở dạng **đực số nhiều**, kể cả khi tả một cô gái: Elle a les cheveux **noirs** (không phải « noires »). Riêng **marron** (nâu) **không bao giờ đổi**: les yeux marron.",
+        "Dáng người dùng **être**: Il est grand / petit / mince / de taille moyenne (tầm thước). Phụ kiện dùng **porter** (mang, đeo — động từ -er): Il **porte** des lunettes (Anh ấy đeo kính).",
+        "Tính cách cũng dùng **être**: Elle est sympa, gentille, drôle, timide, sérieuse."
+      ],
+      "table": {
+        "headers": ["Miêu tả", "Từ thường dùng", "Ví dụ"],
+        "rows": [
+          ["les cheveux (tóc)", "longs, courts, noirs, bruns, blonds", "Elle a les cheveux courts et blonds."],
+          ["les yeux (mắt)", "noirs, marron, bleus, verts", "Il a les yeux marron."],
+          ["la taille (vóc dáng)", "grand(e), petit(e), mince, de taille moyenne", "Il est grand et mince."],
+          ["porter (đeo, mang)", "des lunettes, une barbe", "Elle porte des lunettes."],
+          ["le caractère (tính cách)", "gentil(le), sympa, drôle, timide, sérieux / sérieuse", "Mon ami est drôle et gentil."]
+        ]
+      },
+      "examples": [
+        { "fr": "Ma sœur a les cheveux longs et les yeux noirs.", "vi": "Chị gái tôi có tóc dài và mắt đen." },
+        { "fr": "Il est brun, il porte des lunettes.", "vi": "Anh ấy tóc nâu sẫm, anh ấy đeo kính." }
+      ],
+      "tip": "Lỗi kinh điển: « Elle a les cheveux noires » — người Việt cho tính từ hoà hợp với « elle », nhưng phải hoà hợp với **les cheveux** (đực, số nhiều) → « noirs ». Ngoài ra, người Pháp tránh nhận xét thẳng về cân nặng: thay vì « gros / grosse » (béo), hãy nói nhẹ nhàng « un peu fort / forte » hoặc tốt nhất là không nhắc đến."
+    },
+    {
+      "type": "dialogue",
+      "title": "Đón người lạ ở nhà ga",
+      "context": "Mai sẽ ra ga đón Camille, chị gái của Lucas, nhưng Mai chưa gặp Camille bao giờ. Lucas tả chị mình cho Mai.",
+      "lines": [
+        { "speaker": "Mai", "fr": "Lucas, ta sœur arrive demain à la gare, c'est ça ?", "vi": "Lucas, chị cậu ngày mai đến ga, đúng không?" },
+        { "speaker": "Lucas", "fr": "Oui, à dix heures et demie. Tu es gentille, merci !", "vi": "Ừ, lúc 10 giờ rưỡi. Cậu tốt quá, cảm ơn nhé!" },
+        { "speaker": "Mai", "fr": "De rien ! Mais elle est comment, Camille ?", "vi": "Không có gì! Nhưng Camille trông thế nào?" },
+        { "speaker": "Lucas", "fr": "Elle est grande et mince. Elle a vingt-cinq ans.", "vi": "Chị ấy cao và thon thả. Chị ấy 25 tuổi." },
+        { "speaker": "Mai", "fr": "Elle a les cheveux longs ?", "vi": "Chị ấy tóc dài à?" },
+        { "speaker": "Lucas", "fr": "Non, elle a les cheveux courts et blonds, et les yeux bleus.", "vi": "Không, chị ấy tóc ngắn màu vàng, mắt xanh." },
+        { "speaker": "Mai", "fr": "Elle porte des lunettes ?", "vi": "Chị ấy có đeo kính không?" },
+        { "speaker": "Lucas", "fr": "Oui, des lunettes rouges.", "vi": "Có, kính màu đỏ." },
+        { "speaker": "Mai", "fr": "Et de caractère, elle est comment ?", "vi": "Còn tính cách, chị ấy thế nào?" },
+        { "speaker": "Lucas", "fr": "Elle est très drôle et sympa, mais un peu timide au début.", "vi": "Chị ấy rất vui tính và dễ mến, nhưng lúc đầu hơi nhút nhát." },
+        { "speaker": "Mai", "fr": "Parfait ! Une grande fille blonde avec des lunettes rouges. À demain !", "vi": "Tuyệt! Một cô gái cao, tóc vàng, đeo kính đỏ. Mai gặp nhé!" },
+        { "speaker": "Lucas", "fr": "Merci, Mai ! Tu es super !", "vi": "Cảm ơn Mai! Cậu tuyệt lắm!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu đúng để nói « Cô ấy cao »:",
+      "options": ["Elle est grand.", "Elle est grande.", "Elle a grande.", "Elle est grands."],
+      "answer": 1,
+      "explain": "Tính từ hoà hợp với « elle » (giống cái, số ít): grand → grande. Chiều cao dùng « être », không dùng « avoir »."
+    },
+    {
+      "type": "fill",
+      "sentence": "Ma sœur est très ___.",
+      "answers": ["gentille"],
+      "vi": "Chị gái tôi rất tốt bụng.",
+      "hint": "gentil ở giống cái",
+      "explain": "gentil → gentille: gấp đôi « l » rồi thêm « e ». Đọc /ʒɑ̃.tij/."
+    },
+    {
+      "type": "mcq",
+      "prompt": "« Il a les yeux marron » nghĩa là:",
+      "options": ["Anh ấy có mắt màu xanh.", "Anh ấy có tóc nâu.", "Anh ấy có mắt màu nâu.", "Anh ấy đeo kính."],
+      "answer": 2,
+      "explain": "« les yeux » = đôi mắt, « marron » = nâu (không đổi theo giống, số)."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "drôle", "vi": "vui tính" },
+        { "fr": "timide", "vi": "nhút nhát" },
+        { "fr": "sérieux", "vi": "nghiêm túc" },
+        { "fr": "mince", "vi": "thon thả" },
+        { "fr": "jeune", "vi": "trẻ" },
+        { "fr": "sympa", "vi": "dễ mến" }
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Elle a les cheveux ___.",
+      "answers": ["noirs"],
+      "vi": "Cô ấy có tóc đen.",
+      "hint": "« noir », hoà hợp với « les cheveux » (giống đực, số nhiều)",
+      "explain": "Tính từ hoà hợp với « les cheveux » chứ không phải với « elle »: les cheveux noirs."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn cách nói đúng « một cậu bé nhút nhát »:",
+      "options": ["un garçon timide", "un timide garçon", "une garçon timide", "un garçon timides"],
+      "answer": 0,
+      "explain": "« timide » đứng sau danh từ như phần lớn tính từ; garçon là giống đực số ít nên dùng « un » và « timide » không có -s."
+    },
+    {
+      "type": "fill",
+      "sentence": "Paris est une ___ ville.",
+      "answers": ["belle"],
+      "vi": "Paris là một thành phố đẹp.",
+      "hint": "beau ở giống cái, đứng trước danh từ",
+      "explain": "ville là giống cái → beau đổi thành « belle ». Beau/belle thuộc nhóm tính từ ngắn đứng trước danh từ."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn ý đúng:",
+      "audio": "Elle est petite, elle a les cheveux longs.",
+      "options": ["Cô ấy cao, tóc ngắn.", "Cô ấy thấp, tóc ngắn.", "Cô ấy cao, tóc dài.", "Cô ấy thấp, tóc dài."],
+      "answer": 3,
+      "explain": "« petite » = thấp, nhỏ người; « les cheveux longs » = tóc dài."
+    },
+    {
+      "type": "dictation",
+      "fr": "Il a les yeux bleus.",
+      "vi": "Anh ấy có đôi mắt xanh."
+    },
+    {
+      "type": "reorder",
+      "fr": "Elle a les cheveux courts.",
+      "vi": "Cô ấy có tóc ngắn."
+    },
+    {
+      "type": "reorder",
+      "fr": "Ma sœur porte des lunettes.",
+      "vi": "Chị gái tôi đeo kính."
+    },
+    {
+      "type": "speak",
+      "fr": "Il est jeune et très sympa.",
+      "vi": "Anh ấy trẻ và rất dễ mến."
+    }
+  ]
+}

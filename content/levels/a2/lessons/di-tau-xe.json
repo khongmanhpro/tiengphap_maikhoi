@@ -1,0 +1,189 @@
+{
+  "slug": "di-tau-xe",
+  "level": "a2",
+  "unit": "dich-vu",
+  "title": "Đi tàu, metro, xe buýt",
+  "titleFr": "Prendre les transports",
+  "summary": "Mua vé tàu, hỏi giờ tàu chạy, đi metro và xe buýt ở Pháp: động từ prendre, giới từ en / à với phương tiện và các câu hỏi thông tin khi đi lại.",
+  "minutes": 15,
+  "objectives": [
+    "Nói về phương tiện đi lại với prendre và giới từ en / à (en bus, à pied…)",
+    "Mua vé tàu: aller simple, aller-retour, hỏi giá và giờ tàu chạy",
+    "Hỏi đường trong metro: ligne, direction, changer à, correspondance",
+    "Dùng « il faut + nguyên mẫu » và « combien de temps » để hỏi thông tin"
+  ],
+  "vocab": [
+    { "fr": "gare", "vi": "ga tàu hỏa", "ipa": "/ɡaʁ/", "gender": "f", "pos": "n", "example": { "fr": "Le train pour Marseille part de la gare de Lyon.", "vi": "Tàu đi Marseille khởi hành từ ga Lyon (ở Paris)." } },
+    { "fr": "billet", "vi": "vé (tàu, máy bay, xem phim)", "ipa": "/bi.jɛ/", "gender": "m", "pos": "n", "example": { "fr": "J'ai acheté mon billet de train sur Internet.", "vi": "Tôi đã mua vé tàu trên mạng." } },
+    { "fr": "aller simple", "vi": "vé một chiều", "ipa": "/a.le sɛ̃pl/", "gender": "m", "pos": "n", "example": { "fr": "Un aller simple pour Bordeaux, s'il vous plaît.", "vi": "Cho tôi một vé một chiều đi Bordeaux." } },
+    { "fr": "aller-retour", "vi": "vé khứ hồi", "ipa": "/a.le ʁə.tuʁ/", "gender": "m", "pos": "n", "example": { "fr": "Un aller-retour Paris-Lille coûte cinquante euros.", "vi": "Vé khứ hồi Paris – Lille giá năm mươi euro." } },
+    { "fr": "quai", "vi": "sân ga, chỗ đứng chờ tàu", "ipa": "/kɛ/", "gender": "m", "pos": "n", "example": { "fr": "Attendez le train sur le quai, derrière la ligne blanche.", "vi": "Hãy chờ tàu trên sân ga, đứng sau vạch trắng." } },
+    { "fr": "voie", "vi": "đường ray (số…)", "ipa": "/vwa/", "gender": "f", "pos": "n", "example": { "fr": "Le TGV pour Lyon part de la voie sept.", "vi": "Tàu TGV đi Lyon chạy từ đường ray số bảy." } },
+    { "fr": "horaire", "vi": "giờ chạy, lịch giờ tàu xe", "ipa": "/ɔ.ʁɛʁ/", "gender": "m", "pos": "n", "example": { "fr": "Je regarde les horaires des bus sur l'application.", "vi": "Tôi xem giờ xe buýt trên ứng dụng." } },
+    { "fr": "arrêt", "vi": "trạm dừng, bến (xe buýt, tram)", "ipa": "/a.ʁɛ/", "gender": "m", "pos": "n", "example": { "fr": "Je descends au prochain arrêt.", "vi": "Tôi xuống ở trạm tới." } },
+    { "fr": "correspondance", "vi": "chỗ nối chuyến, đổi tuyến", "ipa": "/kɔ.ʁɛs.pɔ̃.dɑ̃s/", "gender": "f", "pos": "n", "example": { "fr": "À Châtelet, prenez la correspondance pour la ligne quatre.", "vi": "Đến Châtelet, hãy đổi sang tuyến số bốn." } },
+    { "fr": "changer", "vi": "đổi (tàu, tuyến)", "ipa": "/ʃɑ̃.ʒe/", "pos": "v", "example": { "fr": "Il faut changer à Montparnasse.", "vi": "Phải đổi tàu ở Montparnasse." } },
+    { "fr": "direction", "vi": "hướng (ga cuối của tuyến)", "ipa": "/di.ʁɛk.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Prenez la ligne un, direction La Défense.", "vi": "Hãy đi tuyến số một, hướng La Défense." } },
+    { "fr": "valider", "vi": "quẹt / dập vé (cho có hiệu lực)", "ipa": "/va.li.de/", "pos": "v", "example": { "fr": "N'oubliez pas de valider votre ticket dans le bus.", "vi": "Đừng quên quẹt vé khi lên xe buýt." } },
+    { "fr": "en retard", "vi": "trễ, muộn", "ipa": "/ɑ̃ ʁə.taʁ/", "pos": "expr", "example": { "fr": "Mon bus est encore en retard !", "vi": "Xe buýt của tôi lại trễ nữa rồi!" } },
+    { "fr": "à pied", "vi": "đi bộ", "ipa": "/a pje/", "pos": "expr", "example": { "fr": "La gare est à dix minutes à pied.", "vi": "Ga cách đây mười phút đi bộ." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Prendre + phương tiện; en hay à?",
+      "body": [
+        "Động từ **prendre** (lấy, đi) dùng để nói mình đi bằng phương tiện gì: **Je prends le métro.** / **Elle prend le bus.** Đây là động từ bất quy tắc, cần học thuộc (xem bảng).",
+        "Cũng có thể dùng **aller / venir + giới từ**: **en** với phương tiện có khoang, mình ngồi **bên trong**: en bus, en métro, en train, en tram, en voiture, en avion. **à** với phương tiện mình ngồi **bên trên**, hoặc khi đi bằng chân: à vélo, à moto, à cheval, à pied.",
+        "Các thì đã học của prendre: passé composé **j'ai pris**, imparfait **je prenais** (nous prenons → gốc pren-)."
+      ],
+      "table": {
+        "headers": ["Chủ ngữ", "prendre", "Ví dụ"],
+        "rows": [
+          ["je", "prends", "Je prends le bus 12."],
+          ["tu", "prends", "Tu prends le métro ?"],
+          ["il / elle / on", "prend", "On prend un taxi ?"],
+          ["nous", "prenons", "Nous prenons le TGV."],
+          ["vous", "prenez", "Vous prenez quelle ligne ?"],
+          ["ils / elles", "prennent", "Ils prennent le tram."]
+        ]
+      },
+      "examples": [
+        { "fr": "Je vais à la fac en tram, mais je rentre à pied.", "vi": "Tôi đi tàu điện đến trường, nhưng đi bộ về nhà." },
+        { "fr": "Au Vietnam, j'allais partout à moto ; ici, je prends le bus.", "vi": "Ở Việt Nam, tôi đi đâu cũng bằng xe máy; ở đây tôi đi xe buýt." },
+        { "fr": "Pour aller à Lyon, vous pouvez prendre le TGV.", "vi": "Để đi Lyon, anh/chị có thể đi tàu TGV." }
+      ],
+      "tip": "Tiếng Việt dùng một động từ « đi » cho mọi phương tiện (đi xe máy, đi xe buýt), nên người Việt hay nói « je vais le bus » ✗. Hãy nói **je prends le bus** hoặc **je vais à la fac en bus** ✓. Mẹo nhớ en / à: chui **vào trong** → **en** (en voiture); ngồi **lên trên** → **à** (à vélo, à moto)."
+    },
+    {
+      "type": "grammar",
+      "title": "Hỏi thông tin khi đi tàu xe",
+      "body": [
+        "**Il faut + động từ nguyên mẫu** = cần phải, phải: **Il faut changer à Châtelet.** / **Il faut valider le ticket.** Câu hỏi: **Où est-ce qu'il faut changer ?** / **Qu'est-ce qu'il faut faire ?**",
+        "Hỏi giờ: **À quelle heure part le prochain train pour Nantes ?** — **Il part à 14 h 10.** Hỏi thời gian đi: **Le trajet dure combien de temps ?** — **Environ deux heures.**",
+        "Hỏi đường trong metro: **Pour aller à la tour Eiffel, je prends quelle ligne ?** — **Prenez la ligne 6, direction Charles de Gaulle – Étoile, et descendez à Bir-Hakeim.**",
+        "Mua vé: **Un aller simple / Un aller-retour pour Lille, s'il vous plaît.** Nhân viên có thể hỏi: **En première ou en seconde classe ?** (hạng nhất hay hạng hai?)"
+      ],
+      "table": {
+        "headers": ["Bạn muốn biết…", "Câu hỏi", "Câu trả lời mẫu"],
+        "rows": [
+          ["giờ tàu chạy", "À quelle heure part le train ?", "Il part à dix heures vingt."],
+          ["thời gian đi", "Le trajet dure combien de temps ?", "Il dure une heure et demie."],
+          ["đường ray", "Le train part de quelle voie ?", "De la voie B."],
+          ["giá vé", "C'est combien, l'aller-retour ?", "Quarante-huit euros."],
+          ["chỗ đổi tàu", "Où est-ce qu'il faut changer ?", "À Châtelet."]
+        ]
+      },
+      "examples": [
+        { "fr": "Il faut acheter un billet avant de monter dans le train.", "vi": "Phải mua vé trước khi lên tàu." },
+        { "fr": "Excusez-moi, ce bus va à la gare ?", "vi": "Xin lỗi, xe buýt này có đến ga không ạ?" },
+        { "fr": "Le prochain métro arrive dans trois minutes.", "vi": "Ba phút nữa chuyến metro tiếp theo đến." }
+      ],
+      "tip": "Ở Pháp, vé metro, tram, xe buýt phải **valider** (quẹt hoặc dập vé) khi lên xe hoặc trước khi vào ga. Đi tàu xe mà không có vé hợp lệ có thể bị phạt (**une amende**) khá nặng. Khi nghe loa ở ga, hãy để ý từ **voie** (đường ray số mấy) và **retard** (trễ bao lâu)."
+    },
+    {
+      "type": "dialogue",
+      "title": "Ở quầy bán vé",
+      "context": "Mai, du học sinh ở Lille, muốn đi Paris vào thứ bảy. Cô hỏi nhân viên ở quầy bán vé của ga Lille-Flandres.",
+      "lines": [
+        { "speaker": "L'agent", "fr": "Bonjour, madame. Je peux vous aider ?", "vi": "Chào chị. Tôi có thể giúp gì cho chị?" },
+        { "speaker": "Mai", "fr": "Bonjour. Je voudrais un billet pour Paris samedi matin, s'il vous plaît.", "vi": "Chào anh. Tôi muốn mua một vé đi Paris sáng thứ bảy." },
+        { "speaker": "L'agent", "fr": "Un aller simple ou un aller-retour ?", "vi": "Vé một chiều hay khứ hồi ạ?" },
+        { "speaker": "Mai", "fr": "Un aller-retour. Je rentre dimanche soir.", "vi": "Khứ hồi. Tối chủ nhật tôi về." },
+        { "speaker": "L'agent", "fr": "Il y a un TGV à huit heures douze. Le trajet dure une heure.", "vi": "Có chuyến TGV lúc tám giờ mười hai. Đi mất một tiếng." },
+        { "speaker": "Mai", "fr": "Parfait. C'est combien ?", "vi": "Tốt quá. Bao nhiêu tiền ạ?" },
+        { "speaker": "L'agent", "fr": "Avec votre carte Avantage Jeune, c'est quarante-deux euros. Vous voulez une place côté fenêtre ?", "vi": "Có thẻ giảm giá cho người trẻ thì là bốn mươi hai euro. Chị muốn ngồi cạnh cửa sổ không?" },
+        { "speaker": "Mai", "fr": "Oui, merci. Et à Paris, pour aller à la tour Eiffel, je prends quel métro ?", "vi": "Có, cảm ơn anh. À, đến Paris rồi thì muốn đi tháp Eiffel, tôi đi metro tuyến nào?" },
+        { "speaker": "L'agent", "fr": "Vous arrivez à la gare du Nord. Prenez la ligne quatre jusqu'à Montparnasse, puis la ligne six, direction Charles de Gaulle – Étoile. Descendez à Bir-Hakeim.", "vi": "Chị sẽ đến ga Bắc. Chị đi tuyến số bốn đến Montparnasse, rồi đi tuyến số sáu, hướng Charles de Gaulle – Étoile. Xuống ở ga Bir-Hakeim." },
+        { "speaker": "Mai", "fr": "Donc il faut changer à Montparnasse. Merci beaucoup !", "vi": "Vậy là phải đổi tàu ở Montparnasse. Cảm ơn anh nhiều!" },
+        { "speaker": "L'agent", "fr": "Je vous en prie. Bon voyage, madame !", "vi": "Không có gì. Chúc chị đi vui vẻ!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chọn giới từ đúng: « Je vais à l'université ___ vélo. »",
+      "options": ["en", "dans", "par", "à"],
+      "answer": 3,
+      "explain": "Xe đạp là phương tiện mình ngồi lên trên → dùng « à »: à vélo."
+    },
+    {
+      "type": "fill",
+      "sentence": "Nous ___ le métro tous les matins.",
+      "answers": ["prenons"],
+      "vi": "Sáng nào chúng tôi cũng đi metro.",
+      "hint": "prendre, ngôi nous",
+      "explain": "Prendre ở ngôi nous: nous prenons."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "aller simple", "vi": "vé một chiều" },
+        { "fr": "aller-retour", "vi": "vé khứ hồi" },
+        { "fr": "quai", "vi": "sân ga" },
+        { "fr": "correspondance", "vi": "chỗ đổi tuyến" },
+        { "fr": "horaire", "vi": "giờ chạy" },
+        { "fr": "arrêt", "vi": "trạm dừng" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe thông báo và chọn thông tin đúng:",
+      "audio": "Le train pour Nantes part de la voie trois à dix heures vingt.",
+      "options": ["Tàu đi Nantes chạy lúc 10 giờ 20, đường ray số 3.", "Tàu đi Nantes chạy lúc 3 giờ 20, đường ray số 10.", "Tàu từ Nantes đến lúc 10 giờ 20.", "Tàu đi Nantes bị trễ 20 phút."],
+      "answer": 0,
+      "explain": "« part de la voie trois » = chạy từ đường ray số ba; « à dix heures vingt » = lúc 10 giờ 20."
+    },
+    {
+      "type": "fill",
+      "sentence": "Pour aller à Montmartre, il ___ changer à Pigalle.",
+      "answers": ["faut"],
+      "vi": "Để đi Montmartre, phải đổi tàu ở Pigalle.",
+      "hint": "« cần phải » + nguyên mẫu",
+      "explain": "Il faut + động từ nguyên mẫu = cần phải: il faut changer."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je prends le bus pour aller à la gare.",
+      "vi": "Tôi đi xe buýt ra ga."
+    },
+    {
+      "type": "dictation",
+      "fr": "Un aller-retour pour Lyon, s'il vous plaît.",
+      "vi": "Cho tôi một vé khứ hồi đi Lyon."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào đúng?",
+      "options": ["Je vais à la fac en pied.", "Je vais le bus.", "Elle va au travail en voiture.", "Nous allons à train."],
+      "answer": 2,
+      "explain": "Ô tô là phương tiện có khoang → en voiture. Các câu đúng khác phải là: à pied, je prends le bus, en train."
+    },
+    {
+      "type": "fill",
+      "sentence": "Ils ___ toujours le tram pour aller au marché.",
+      "answers": ["prennent"],
+      "vi": "Họ luôn đi tàu điện ra chợ.",
+      "hint": "prendre, ngôi ils",
+      "explain": "Prendre ở ngôi ils/elles có hai chữ n: ils prennent."
+    },
+    {
+      "type": "mcq",
+      "prompt": "« Le trajet dure combien de temps ? » nghĩa là:",
+      "options": ["Vé giá bao nhiêu?", "Chuyến đi mất bao lâu?", "Tàu chạy lúc mấy giờ?", "Tàu chạy từ đường ray số mấy?"],
+      "answer": 1,
+      "explain": "« le trajet » = quãng đường, chuyến đi; « durer » = kéo dài; « combien de temps » = bao lâu."
+    },
+    {
+      "type": "reorder",
+      "fr": "Il faut valider votre ticket.",
+      "vi": "Anh/chị phải quẹt vé."
+    },
+    {
+      "type": "speak",
+      "fr": "Excusez-moi, où est-ce qu'il faut changer ?",
+      "vi": "Xin lỗi, phải đổi tàu ở đâu ạ?"
+    }
+  ]
+}

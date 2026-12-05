@@ -1,0 +1,188 @@
+{
+  "slug": "viet-email-ngan",
+  "level": "a2",
+  "unit": "ke-hoach",
+  "title": "Viết email ngắn",
+  "titleFr": "Écrire un e-mail",
+  "summary": "Viết email ngắn cho bạn bè và cho thầy cô, chủ nhà: cách mở đầu, kết thư cho phù hợp, và dùng đại từ bổ ngữ gián tiếp lui, leur, vous… để câu văn tự nhiên hơn.",
+  "minutes": 16,
+  "objectives": [
+    "Nắm bố cục một email: tiêu đề, lời chào, nội dung, lời kết, chữ ký",
+    "Chọn lời chào và lời kết hợp với người nhận: thân mật (tu) hay trang trọng (vous)",
+    "Dùng đại từ bổ ngữ gián tiếp me, te, lui, nous, vous, leur với écrire à, répondre à, téléphoner à…",
+    "Viết email xin nghỉ học, cảm ơn, hẹn gặp, kết hợp passé composé và futur proche"
+  ],
+  "vocab": [
+    { "fr": "e-mail", "vi": "thư điện tử, email", "ipa": "/i.mɛl/", "gender": "m", "pos": "n", "example": { "fr": "Je t'envoie un e-mail ce soir.", "vi": "Tối nay mình gửi email cho bạn." } },
+    { "fr": "objet", "vi": "tiêu đề (email); đồ vật", "ipa": "/ɔb.ʒɛ/", "gender": "m", "pos": "n", "example": { "fr": "N'oubliez pas d'écrire l'objet de votre message.", "vi": "Đừng quên ghi tiêu đề cho thư của anh/chị." } },
+    { "fr": "pièce jointe", "vi": "tệp đính kèm", "ipa": "/pjɛs ʒwɛ̃t/", "gender": "f", "pos": "n", "example": { "fr": "Vous trouverez mon CV en pièce jointe.", "vi": "CV của tôi ở trong tệp đính kèm." } },
+    { "fr": "envoyer", "vi": "gửi", "ipa": "/ɑ̃.vwa.je/", "pos": "v", "example": { "fr": "J'ai envoyé le dossier à la secrétaire hier.", "vi": "Hôm qua tôi đã gửi hồ sơ cho cô thư ký." } },
+    { "fr": "répondre à", "vi": "trả lời (ai, cái gì)", "ipa": "/ʁe.pɔ̃dʁ a/", "pos": "v", "example": { "fr": "Je réponds à ton message ce soir.", "vi": "Tối nay mình trả lời tin nhắn của bạn." } },
+    { "fr": "remercier", "vi": "cảm ơn", "ipa": "/ʁə.mɛʁ.sje/", "pos": "v", "example": { "fr": "Je vous remercie pour votre aide.", "vi": "Tôi xin cảm ơn anh/chị đã giúp đỡ." } },
+    { "fr": "cher, chère", "vi": "thân mến (lời chào đầu thư)", "ipa": "/ʃɛʁ/", "pos": "adj", "example": { "fr": "Chère Camille, merci pour ton message !", "vi": "Camille thân mến, cảm ơn bạn đã nhắn tin!" } },
+    { "fr": "Madame, Monsieur", "vi": "Kính gửi Ông/Bà (khi không biết tên người nhận)", "ipa": "/ma.dam mə.sjø/", "pos": "expr", "example": { "fr": "Madame, Monsieur, je vous écris pour demander des informations.", "vi": "Kính gửi Ông/Bà, tôi viết thư này để hỏi thông tin." } },
+    { "fr": "bises", "vi": "hôn nhé (lời kết thân mật)", "ipa": "/biz/", "gender": "f", "pos": "n", "example": { "fr": "À bientôt ! Bises, Linh", "vi": "Hẹn sớm gặp lại! Hôn bạn, Linh" } },
+    { "fr": "cordialement", "vi": "trân trọng (lời kết trang trọng)", "ipa": "/kɔʁ.djal.mɑ̃/", "pos": "adv", "example": { "fr": "Merci d'avance. Cordialement, Trần Văn Bảo", "vi": "Cảm ơn trước. Trân trọng, Trần Văn Bảo" } },
+    { "fr": "message", "vi": "tin nhắn, thư", "ipa": "/me.saʒ/", "gender": "m", "pos": "n", "example": { "fr": "J'ai bien reçu votre message.", "vi": "Tôi đã nhận được thư của anh/chị." } },
+    { "fr": "absence", "vi": "sự vắng mặt", "ipa": "/ap.sɑ̃s/", "gender": "f", "pos": "n", "example": { "fr": "Je suis désolé pour mon absence au cours de lundi.", "vi": "Em xin lỗi vì đã vắng mặt ở buổi học thứ hai." } },
+    { "fr": "disponible", "vi": "rảnh, có thời gian", "ipa": "/dis.pɔ.nibl/", "pos": "adj", "example": { "fr": "Est-ce que vous êtes disponible jeudi après-midi ?", "vi": "Chiều thứ năm anh/chị có rảnh không?" } },
+    { "fr": "à bientôt", "vi": "hẹn sớm gặp lại", "ipa": "/a bjɛ̃.to/", "pos": "expr", "example": { "fr": "J'attends ta réponse. À bientôt !", "vi": "Mình chờ bạn trả lời. Hẹn sớm gặp lại!" } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Bố cục email: thân mật hay trang trọng?",
+      "body": [
+        "Một email ngắn có 5 phần: **l'objet** (tiêu đề, ngắn gọn), **la formule d'appel** (lời chào), **le message** (nội dung: lý do viết, thông tin, yêu cầu), **la formule finale** (lời kết) và **la signature** (chữ ký).",
+        "Với **bạn bè, người thân** (xưng tu): **Salut Lucas,** / **Coucou Marie,** / **Cher Paul,** / **Chère Julie,** … và kết bằng **Bises**, **Grosses bises**, **À bientôt**, **À plus** (rất thân mật).",
+        "Với **thầy cô, chủ nhà, cơ quan** (xưng vous): **Bonjour Madame,** / **Bonjour Monsieur,** / **Madame, Monsieur,** (khi không biết tên người nhận) … và kết bằng **Cordialement** hoặc **Bien cordialement**.",
+        "Câu mở đầu hay dùng: **Je vous écris pour…** (Tôi viết thư này để…), **Merci pour ton message !**, **J'espère que tu vas bien.** Câu kết: **J'attends votre réponse.** / **Merci d'avance pour votre réponse.**"
+      ],
+      "table": {
+        "headers": ["Phần", "Thân mật (tu)", "Trang trọng (vous)"],
+        "rows": [
+          ["Lời chào", "Salut Lucas, / Chère Julie,", "Bonjour Madame, / Madame, Monsieur,"],
+          ["Mở đầu", "Merci pour ton message !", "Je vous écris pour…"],
+          ["Hỏi thăm", "Comment vas-tu ?", "J'espère que vous allez bien."],
+          ["Kết thúc", "À bientôt ! / À plus !", "Merci d'avance pour votre réponse."],
+          ["Lời kết", "Bises / Grosses bises", "Cordialement / Bien cordialement"]
+        ]
+      },
+      "examples": [
+        { "fr": "Objet : Absence au cours du lundi 3 mars", "vi": "Tiêu đề: Vắng mặt ở buổi học thứ hai, ngày 3 tháng Ba" },
+        { "fr": "Bonjour Monsieur, je vous écris pour demander un rendez-vous.", "vi": "Chào thầy, em viết thư này để xin một cuộc hẹn." },
+        { "fr": "Coucou Lan ! Merci pour les photos, elles sont super. Bises, Mai", "vi": "Chào Lan! Cảm ơn cậu vì mấy tấm ảnh, đẹp lắm. Hôn cậu, Mai" }
+      ],
+      "tip": "Trong email tiếng Pháp, sau lời chào dùng **dấu phẩy** (Bonjour Madame,) rồi xuống dòng. Người Việt hay dịch thẳng « Kính gửi cô » thành những câu rất nặng nề, nhưng với thầy cô ở Pháp, **« Bonjour Madame, »** là đủ lịch sự. Và đừng bao giờ viết **Bises** cho thầy cô hay chủ nhà: lời kết này chỉ dành cho bạn bè, người thân!"
+    },
+    {
+      "type": "grammar",
+      "title": "Đại từ bổ ngữ gián tiếp: me, te, lui, nous, vous, leur",
+      "body": [
+        "Nhiều động từ hay dùng trong email đi với **à + người**: écrire **à** qqn, répondre **à** qqn, téléphoner **à** qqn, envoyer qqch **à** qqn, parler **à** qqn, donner qqch **à** qqn. Phần « à + người » gọi là **bổ ngữ gián tiếp (COI)**.",
+        "Để khỏi lặp lại tên người, ta thay bằng **đại từ COI**: **me (m'), te (t'), lui, nous, vous, leur**. **Lui** thay cho **một người** (nam hay nữ đều được), **leur** thay cho **nhiều người**.",
+        "Vị trí giống đại từ COD (le, la, les): **trước động từ**. **J'écris à Mme Martin → Je lui écris.** / **Tu réponds à tes parents ? → Tu leur réponds ?** Ở passé composé, đại từ đứng trước trợ động từ: **Je lui ai envoyé un e-mail.** Ở futur proche, đại từ đứng trước nguyên mẫu: **Je vais lui téléphoner.**",
+        "Phủ định: **Je ne lui ai pas encore répondu.** (Tôi vẫn chưa trả lời cô ấy.)"
+      ],
+      "table": {
+        "headers": ["Thay cho", "Đại từ COI", "Ví dụ"],
+        "rows": [
+          ["à moi", "me / m'", "Tu m'écris bientôt ?"],
+          ["à toi", "te / t'", "Je t'envoie les photos."],
+          ["à lui / à elle", "lui", "Je lui téléphone ce soir."],
+          ["à nous", "nous", "Le professeur nous a répondu."],
+          ["à vous", "vous", "Je vous écris pour demander un rendez-vous."],
+          ["à eux / à elles", "leur", "Je leur écris tous les dimanches."]
+        ]
+      },
+      "examples": [
+        { "fr": "Mon propriétaire ? Je lui ai écrit hier, mais il ne m'a pas répondu.", "vi": "Chủ nhà của tôi à? Hôm qua tôi đã viết thư cho ông ấy, nhưng ông ấy chưa trả lời tôi." },
+        { "fr": "Mes amis français ? Je vais leur envoyer une carte pour le Nouvel An.", "vi": "Mấy người bạn Pháp của tôi à? Tôi sẽ gửi cho họ một tấm thiệp mừng năm mới." },
+        { "fr": "Est-ce que tu peux me répondre avant vendredi ?", "vi": "Bạn trả lời mình trước thứ sáu được không?" }
+      ],
+      "tip": "Đại từ **leur** (đứng trước động từ) **không bao giờ thêm -s**: je **leur** écris ✓. Đừng nhầm với tính từ sở hữu **leur / leurs** đứng trước danh từ: **leurs** enfants. Người Việt cũng hay nghĩ « lui » chỉ dành cho nam giới, nhưng **lui** (COI) dùng cho cả nam lẫn nữ: J'écris à Marie → Je **lui** écris ✓ (không nói « je la écris » ✗, vì écrire đi với **à**)."
+    },
+    {
+      "type": "dialogue",
+      "title": "Email xin nghỉ học",
+      "context": "Bảo học tiếng Pháp ở trung tâm ngôn ngữ của một trường đại học ở Montpellier. Cậu bị ốm nên viết email cho cô giáo, bà Martin. Đây là các email qua lại giữa hai người.",
+      "lines": [
+        { "speaker": "Bảo", "fr": "Objet : Absence au cours de lundi. Bonjour Madame, je suis Bảo, étudiant dans votre groupe A2.", "vi": "Tiêu đề: Vắng mặt ở buổi học thứ hai. Em chào cô, em là Bảo, học viên lớp A2 của cô." },
+        { "speaker": "Bảo", "fr": "Je vous écris parce que je suis malade depuis samedi. Le médecin m'a dit de rester à la maison, donc je ne vais pas venir en cours lundi.", "vi": "Em viết thư này vì em bị ốm từ thứ bảy. Bác sĩ dặn em ở nhà nghỉ, nên thứ hai em sẽ không đến lớp được." },
+        { "speaker": "Bảo", "fr": "Est-ce que vous pouvez m'envoyer les exercices ? Merci d'avance pour votre réponse. Cordialement, Trần Văn Bảo", "vi": "Cô có thể gửi bài tập cho em được không ạ? Em cảm ơn cô trước. Trân trọng, Trần Văn Bảo" },
+        { "speaker": "Mme Martin", "fr": "Bonjour Bảo, merci pour votre message. Reposez-vous bien !", "vi": "Chào Bảo, cảm ơn em đã báo cho cô. Em nghỉ ngơi cho khỏe nhé!" },
+        { "speaker": "Mme Martin", "fr": "Je vous envoie les exercices en pièce jointe. Lundi, nous allons étudier l'imparfait.", "vi": "Cô gửi bài tập cho em trong tệp đính kèm. Thứ hai, cả lớp sẽ học thì imparfait." },
+        { "speaker": "Mme Martin", "fr": "Votre camarade Hoa peut aussi vous donner ses notes : je lui ai déjà parlé. Bien cordialement, Claire Martin", "vi": "Bạn Hoa cùng lớp cũng có thể cho em mượn vở ghi: cô đã nói với bạn ấy rồi. Thân mến, Claire Martin" },
+        { "speaker": "Bảo", "fr": "Bonjour Madame, merci beaucoup pour les exercices ! Je vais les faire ce week-end.", "vi": "Em chào cô, em cảm ơn cô nhiều vì đã gửi bài tập! Cuối tuần này em sẽ làm." },
+        { "speaker": "Bảo", "fr": "J'ai aussi écrit à Hoa : elle va m'expliquer la leçon mardi. Je vais mieux, donc je vais revenir en cours mercredi. Cordialement, Bảo", "vi": "Em cũng đã nhắn cho Hoa rồi: thứ ba bạn ấy sẽ giảng lại bài cho em. Em đã đỡ hơn, nên thứ tư em sẽ đi học lại. Trân trọng, Bảo" },
+        { "speaker": "Mme Martin", "fr": "Parfait ! Bon rétablissement et à mercredi. Bien cordialement, Claire Martin", "vi": "Tốt quá! Chúc em mau khỏe, hẹn gặp em thứ tư. Thân mến, Claire Martin" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Bạn viết email cho chủ nhà mà bạn chưa quen thân. Lời chào nào phù hợp nhất?",
+      "options": ["Salut !", "Coucou Monsieur,", "Bonjour Monsieur,", "Bises,"],
+      "answer": 2,
+      "explain": "Với người không thân (chủ nhà, thầy cô…), dùng « Bonjour Monsieur, » / « Bonjour Madame, ». « Salut », « Coucou » chỉ dùng với bạn bè; « Bises » là lời kết, không phải lời chào."
+    },
+    {
+      "type": "fill",
+      "sentence": "J'écris à ma grand-mère. → Je ___ écris.",
+      "answers": ["lui"],
+      "vi": "Tôi viết thư cho bà tôi. → Tôi viết thư cho bà.",
+      "hint": "Thay cho « à ma grand-mère » (một người)",
+      "explain": "Écrire à + một người → đại từ COI « lui », dùng cho cả nam lẫn nữ."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "Bises", "vi": "Hôn nhé (thân mật)" },
+        { "fr": "Cordialement", "vi": "Trân trọng" },
+        { "fr": "pièce jointe", "vi": "tệp đính kèm" },
+        { "fr": "objet", "vi": "tiêu đề email" },
+        { "fr": "Madame, Monsieur", "vi": "Kính gửi Ông/Bà" },
+        { "fr": "Merci d'avance", "vi": "Cảm ơn trước" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Je lui ai envoyé un e-mail hier.",
+      "options": ["Hôm qua anh ấy đã gửi email cho tôi.", "Hôm qua tôi đã gửi email cho anh ấy (hoặc cô ấy).", "Ngày mai tôi sẽ gửi email cho cô ấy.", "Hôm qua tôi đã gửi email cho họ."],
+      "answer": 1,
+      "explain": "« Je lui ai envoyé » = tôi đã gửi cho anh ấy / cô ấy (lui = một người). « Cho họ » phải là « leur »."
+    },
+    {
+      "type": "fill",
+      "sentence": "Tes parents ? Tu ___ téléphones souvent ?",
+      "answers": ["leur"],
+      "vi": "Bố mẹ bạn à? Bạn có hay gọi điện cho bố mẹ không?",
+      "hint": "Thay cho « à tes parents » (nhiều người)",
+      "explain": "Téléphoner à + nhiều người → « leur » (không thêm -s)."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je vous écris pour demander un rendez-vous.",
+      "vi": "Tôi viết thư này để xin một cuộc hẹn."
+    },
+    {
+      "type": "dictation",
+      "fr": "Merci d'avance pour votre réponse.",
+      "vi": "Cảm ơn anh/chị trước vì đã trả lời."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn lời kết phù hợp cho email gửi giáo sư:",
+      "options": ["Cordialement,", "Grosses bises,", "À plus !", "Bisous,"],
+      "answer": 0,
+      "explain": "« Cordialement » là lời kết trang trọng. « Grosses bises », « À plus », « Bisous » chỉ dùng với bạn bè, người thân."
+    },
+    {
+      "type": "fill",
+      "sentence": "Le professeur m'a écrit, mais je ne ___ ai pas encore répondu.",
+      "answers": ["lui"],
+      "vi": "Thầy giáo đã viết thư cho tôi, nhưng tôi vẫn chưa trả lời thầy.",
+      "hint": "Thay cho « au professeur »",
+      "explain": "Répondre à + một người → « lui », đứng trước trợ động từ: je ne lui ai pas répondu."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào đúng? (« Tôi viết email cho họ. »)",
+      "options": ["Je écris leur un e-mail.", "Je leurs écris un e-mail.", "J'écris les un e-mail.", "Je leur écris un e-mail."],
+      "answer": 3,
+      "explain": "Đại từ COI « leur » đứng trước động từ và không bao giờ thêm -s: Je leur écris un e-mail."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je ne lui ai pas encore répondu.",
+      "vi": "Tôi vẫn chưa trả lời anh ấy."
+    },
+    {
+      "type": "speak",
+      "fr": "Je vous remercie pour votre aide.",
+      "vi": "Tôi xin cảm ơn anh/chị đã giúp đỡ."
+    }
+  ]
+}

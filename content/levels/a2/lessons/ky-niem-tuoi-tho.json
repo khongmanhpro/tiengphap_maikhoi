@@ -1,0 +1,188 @@
+{
+  "slug": "ky-niem-tuoi-tho",
+  "level": "a2",
+  "unit": "qua-khu",
+  "title": "Kỷ niệm tuổi thơ",
+  "titleFr": "Mes souvenirs d'enfance",
+  "summary": "Kể về tuổi thơ của bạn với thì imparfait: hồi nhỏ bạn sống ở đâu, thường làm gì, là đứa trẻ thế nào. Bài này cũng giúp bạn phân biệt imparfait với passé composé.",
+  "minutes": 16,
+  "objectives": [
+    "Chia động từ ở thì imparfait từ gốc của ngôi nous ở thì hiện tại",
+    "Dùng imparfait để kể thói quen và miêu tả trong quá khứ (quand j'étais petit…)",
+    "Phân biệt imparfait (bối cảnh, thói quen) với passé composé (sự việc xảy ra một lần)",
+    "Kể vài kỷ niệm tuổi thơ ở Việt Nam bằng tiếng Pháp"
+  ],
+  "vocab": [
+    { "fr": "enfance", "vi": "tuổi thơ", "ipa": "/ɑ̃.fɑ̃s/", "gender": "f", "pos": "n", "example": { "fr": "Mon enfance à Huế était très heureuse.", "vi": "Tuổi thơ của tôi ở Huế rất hạnh phúc." } },
+    { "fr": "souvenir", "vi": "kỷ niệm, ký ức", "ipa": "/suv.niʁ/", "gender": "m", "pos": "n", "example": { "fr": "J'ai beaucoup de bons souvenirs de cette maison.", "vi": "Tôi có rất nhiều kỷ niệm đẹp về ngôi nhà này." } },
+    { "fr": "quand j'étais petit(e)", "vi": "hồi tôi còn nhỏ", "ipa": "/kɑ̃ ʒe.tɛ pə.ti(t)/", "pos": "expr", "example": { "fr": "Quand j'étais petite, j'habitais à Đà Nẵng.", "vi": "Hồi còn nhỏ, tôi (nữ) sống ở Đà Nẵng." } },
+    { "fr": "avant", "vi": "trước đây, trước kia", "ipa": "/a.vɑ̃/", "pos": "adv", "example": { "fr": "Avant, je jouais au football ; maintenant, je fais du yoga.", "vi": "Trước đây tôi đá bóng; bây giờ tôi tập yoga." } },
+    { "fr": "autrefois", "vi": "ngày xưa, thuở trước", "ipa": "/o.tʁə.fwa/", "pos": "adv", "example": { "fr": "Autrefois, il n'y avait pas de supermarché dans mon village.", "vi": "Ngày xưa, làng tôi không có siêu thị." } },
+    { "fr": "tous les jours", "vi": "mỗi ngày, hằng ngày", "ipa": "/tu le ʒuʁ/", "pos": "expr", "example": { "fr": "Tous les jours, ma grand-mère préparait le petit-déjeuner.", "vi": "Ngày nào bà tôi cũng chuẩn bị bữa sáng." } },
+    { "fr": "grandir", "vi": "lớn lên", "ipa": "/ɡʁɑ̃.diʁ/", "pos": "v", "example": { "fr": "J'ai grandi à la campagne, près de Hải Phòng.", "vi": "Tôi lớn lên ở nông thôn, gần Hải Phòng." } },
+    { "fr": "village", "vi": "làng, ngôi làng", "ipa": "/vi.laʒ/", "gender": "m", "pos": "n", "example": { "fr": "Mon village était entouré de rizières.", "vi": "Làng tôi được bao quanh bởi những cánh đồng lúa." } },
+    { "fr": "rizière", "vi": "ruộng lúa", "ipa": "/ʁi.zjɛʁ/", "gender": "f", "pos": "n", "example": { "fr": "Les enfants couraient dans les rizières après l'école.", "vi": "Bọn trẻ chạy nhảy trên đồng lúa sau giờ học." } },
+    { "fr": "grimper", "vi": "trèo, leo", "ipa": "/ɡʁɛ̃.pe/", "pos": "v", "example": { "fr": "Nous grimpions aux arbres pour cueillir des mangues.", "vi": "Chúng tôi hay trèo cây để hái xoài." } },
+    { "fr": "jouer à cache-cache", "vi": "chơi trốn tìm", "ipa": "/ʒwe a kaʃ.kaʃ/", "pos": "expr", "example": { "fr": "Le soir, les enfants jouaient à cache-cache dans la cour.", "vi": "Buổi tối, bọn trẻ thường chơi trốn tìm ngoài sân." } },
+    { "fr": "école primaire", "vi": "trường tiểu học", "ipa": "/e.kɔl pʁi.mɛʁ/", "gender": "f", "pos": "n", "example": { "fr": "J'allais à l'école primaire à vélo.", "vi": "Hồi đó tôi đạp xe đi học tiểu học." } },
+    { "fr": "gentil, gentille", "vi": "tốt bụng, hiền", "ipa": "/ʒɑ̃.ti, ʒɑ̃.tij/", "pos": "adj", "example": { "fr": "Mon institutrice était très gentille.", "vi": "Cô giáo tiểu học của tôi rất hiền." } },
+    { "fr": "timide", "vi": "nhút nhát", "ipa": "/ti.mid/", "pos": "adj", "example": { "fr": "J'étais un enfant très timide.", "vi": "Hồi nhỏ tôi là một đứa trẻ rất nhút nhát." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Cách chia thì imparfait",
+      "body": [
+        "**Imparfait** là thì quá khứ dùng để **miêu tả** và kể **thói quen** trong quá khứ, giống « hồi đó tôi thường… », « ngày xưa… » trong tiếng Việt.",
+        "Cách tạo rất đều: lấy động từ chia ở ngôi **nous** thì hiện tại, bỏ đuôi **-ons** để có gốc, rồi thêm đuôi **-ais, -ais, -ait, -ions, -iez, -aient**. Ví dụ: nous **parl**ons → je parlais; nous **finiss**ons → je finissais; nous **fais**ons → je faisais; nous **pren**ons → je prenais.",
+        "Chỉ có **một ngoại lệ**: **être → gốc ét-**: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient.",
+        "Lưu ý chính tả: động từ đuôi **-ger** giữ chữ e trước a (je mangeais, nous mangions); động từ đuôi **-cer** đổi c → **ç** trước a (je commençais, nous commencions)."
+      ],
+      "table": {
+        "headers": ["Chủ ngữ", "Đuôi", "habiter", "être"],
+        "rows": [
+          ["je", "-ais", "j'habitais", "j'étais"],
+          ["tu", "-ais", "tu habitais", "tu étais"],
+          ["il / elle / on", "-ait", "il habitait", "elle était"],
+          ["nous", "-ions", "nous habitions", "nous étions"],
+          ["vous", "-iez", "vous habitiez", "vous étiez"],
+          ["ils / elles", "-aient", "ils habitaient", "elles étaient"]
+        ]
+      },
+      "examples": [
+        { "fr": "Quand j'étais petit, j'habitais avec mes grands-parents.", "vi": "Hồi nhỏ, tôi sống với ông bà." },
+        { "fr": "Ma mère faisait du phở tous les dimanches.", "vi": "Chủ nhật nào mẹ tôi cũng nấu phở." },
+        { "fr": "En été, nous allions à la plage de Sầm Sơn.", "vi": "Mùa hè, chúng tôi thường đi biển Sầm Sơn." }
+      ],
+      "tip": "Tin vui cho người mới: **-ais, -ait, -aient** đều đọc giống nhau là /ɛ/ (j'habitais, il habitait, ils habitaient nghe y hệt nhau). Chỉ có **nous (-ions)** và **vous (-iez)** nghe khác. Khi viết, hãy nhìn chủ ngữ để chọn đúng đuôi, và đừng quên **-ent câm** ở ngôi ils/elles."
+    },
+    {
+      "type": "grammar",
+      "title": "Imparfait hay passé composé?",
+      "body": [
+        "Dùng **imparfait** cho: **thói quen** lặp lại trong quá khứ (tous les jours, souvent, le dimanche…); **miêu tả** người, nơi chốn, thời tiết, cảm xúc (c'était, il y avait, il faisait beau, j'étais content…); và **bối cảnh** đang diễn ra.",
+        "Dùng **passé composé** (đã học ở bài trước) cho: **một sự việc** xảy ra một lần, có điểm bắt đầu và kết thúc rõ ràng (un jour, soudain, hier, en 2010…).",
+        "Hai thì thường đi cùng nhau: imparfait vẽ **khung cảnh**, passé composé kể **sự việc chen vào**: **Il pleuvait quand je suis arrivé.** (Trời đang mưa thì tôi đến.)",
+        "Kiểu câu so sánh « trước đây – bây giờ » rất thông dụng: **Avant, j'habitais à Hanoï ; maintenant, j'habite à Lyon.**"
+      ],
+      "table": {
+        "headers": ["Imparfait (bối cảnh, thói quen)", "Passé composé (sự việc)"],
+        "rows": [
+          ["Tous les étés, nous allions chez ma tante.", "L'été dernier, nous sommes allés à Nice."],
+          ["Il faisait beau et les enfants jouaient.", "Soudain, il a commencé à pleuvoir."],
+          ["Je lisais un livre…", "… quand le téléphone a sonné."],
+          ["C'était une petite maison.", "Nous avons déménagé en 2015."]
+        ]
+      },
+      "examples": [
+        { "fr": "Quand j'avais dix ans, je jouais au badminton tous les soirs.", "vi": "Hồi mười tuổi, tối nào tôi cũng chơi cầu lông." },
+        { "fr": "Un jour, je suis tombé d'un arbre.", "vi": "Một hôm, tôi bị ngã từ trên cây xuống." },
+        { "fr": "Le jour du Têt, il y avait beaucoup de monde au marché.", "vi": "Ngày Tết, chợ rất đông người." }
+      ],
+      "tip": "Động từ tiếng Việt không đổi theo thì; ta dùng « hồi đó », « thường », « một hôm » để phân biệt. Mẹo: nếu câu tiếng Việt thêm được **« hồi đó thường… »** hoặc đang **tả cảnh**, hãy dùng imparfait; nếu thêm được **« một hôm… »**, **« rồi bỗng… »**, hãy dùng passé composé."
+    },
+    {
+      "type": "dialogue",
+      "title": "Tấm ảnh hồi nhỏ",
+      "context": "Hương cho Julien, bạn người Pháp, xem một tấm ảnh cũ chụp ở quê. Hai người kể cho nhau nghe về tuổi thơ của mình.",
+      "lines": [
+        { "speaker": "Julien", "fr": "C'est qui, la petite fille sur la photo ? C'est toi ?", "vi": "Cô bé trong ảnh là ai thế? Cậu à?" },
+        { "speaker": "Hương", "fr": "Oui, c'est moi ! J'avais sept ans. J'habitais dans un petit village près de Nam Định.", "vi": "Ừ, tớ đấy! Hồi đó tớ bảy tuổi. Tớ sống ở một ngôi làng nhỏ gần Nam Định." },
+        { "speaker": "Julien", "fr": "Il est joli, ton village ! C'était comment, ta vie là-bas ?", "vi": "Làng cậu đẹp quá! Cuộc sống của cậu ở đó hồi ấy thế nào?" },
+        { "speaker": "Hương", "fr": "C'était simple. Il y avait des rizières partout. Tous les matins, j'allais à l'école à vélo avec mon frère.", "vi": "Đơn giản lắm. Đâu đâu cũng là ruộng lúa. Sáng nào tớ cũng đạp xe đi học với anh trai." },
+        { "speaker": "Julien", "fr": "Et après l'école, qu'est-ce que vous faisiez ?", "vi": "Thế tan học thì hai anh em làm gì?" },
+        { "speaker": "Hương", "fr": "Nous jouions à cache-cache avec les enfants du village et nous grimpions aux arbres.", "vi": "Bọn tớ chơi trốn tìm với lũ trẻ trong làng và trèo cây." },
+        { "speaker": "Julien", "fr": "Moi, j'ai grandi à Paris. Je jouais souvent aux jeux vidéo à la maison.", "vi": "Tớ thì lớn lên ở Paris. Tớ hay chơi điện tử ở nhà." },
+        { "speaker": "Hương", "fr": "Tu étais un enfant sage ?", "vi": "Hồi nhỏ cậu có ngoan không?" },
+        { "speaker": "Julien", "fr": "Pas vraiment ! Un jour, j'ai cassé la fenêtre du voisin avec mon ballon.", "vi": "Không hẳn đâu! Có lần tớ làm vỡ cửa sổ nhà hàng xóm bằng quả bóng." },
+        { "speaker": "Hương", "fr": "Ha ha ! Moi, j'étais très timide. Je ne parlais presque jamais en classe.", "vi": "Ha ha! Tớ thì rất nhút nhát. Ở lớp tớ gần như chẳng bao giờ nói gì." },
+        { "speaker": "Julien", "fr": "Toi, timide ? Je ne te crois pas !", "vi": "Cậu mà nhút nhát á? Tớ không tin đâu!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Imparfait của « faire » ở ngôi « je » là:",
+      "options": ["je fais", "je faisais", "j'ai fait", "je faisait"],
+      "answer": 1,
+      "explain": "nous faisons → gốc fais- + đuôi -ais → je faisais. « je faisait » sai đuôi (-ait dành cho il/elle/on)."
+    },
+    {
+      "type": "fill",
+      "sentence": "Quand j'___ petite, j'habitais à Huế.",
+      "answers": ["étais"],
+      "vi": "Hồi nhỏ, tôi (nữ) sống ở Huế.",
+      "hint": "être ở thì imparfait, ngôi je",
+      "explain": "Être là ngoại lệ duy nhất, gốc ét-: j'étais."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "avant", "vi": "trước đây" },
+        { "fr": "autrefois", "vi": "ngày xưa" },
+        { "fr": "tous les jours", "vi": "mỗi ngày" },
+        { "fr": "un jour", "vi": "một hôm" },
+        { "fr": "soudain", "vi": "bỗng nhiên" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Nous allions à la plage tous les étés.",
+      "options": ["Mùa hè này chúng tôi sẽ đi biển.", "Chúng tôi đã đi biển một lần vào mùa hè.", "Chúng tôi đang ở bãi biển.", "Mùa hè nào chúng tôi cũng đi biển."],
+      "answer": 3,
+      "explain": "« Nous allions » là imparfait của aller, đi với « tous les étés » để chỉ thói quen lặp lại trong quá khứ."
+    },
+    {
+      "type": "fill",
+      "sentence": "Tous les dimanches, mes grands-parents ___ du phở.",
+      "answers": ["mangeaient"],
+      "vi": "Chủ nhật nào ông bà tôi cũng ăn phở.",
+      "hint": "manger ở thì imparfait, ngôi ils",
+      "explain": "Động từ đuôi -ger giữ chữ e trước a: ils mangeaient."
+    },
+    {
+      "type": "reorder",
+      "fr": "Quand j'étais petit, j'habitais à Hanoï.",
+      "vi": "Hồi nhỏ, tôi sống ở Hà Nội."
+    },
+    {
+      "type": "dictation",
+      "fr": "Il faisait beau et les enfants jouaient.",
+      "vi": "Trời đẹp và bọn trẻ đang chơi đùa."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn dạng đúng: « Je regardais la télé quand le téléphone ___. »",
+      "options": ["a sonné", "ont sonné", "sonne", "va sonner"],
+      "answer": 0,
+      "explain": "« Je regardais » là bối cảnh (imparfait); tiếng chuông là sự việc chen vào, xảy ra một lần → passé composé: a sonné."
+    },
+    {
+      "type": "fill",
+      "sentence": "Avant, j'habitais à Hanoï ; maintenant, j'___ à Lyon.",
+      "answers": ["habite"],
+      "vi": "Trước đây tôi sống ở Hà Nội; bây giờ tôi sống ở Lyon.",
+      "hint": "habiter ở thì hiện tại, ngôi je",
+      "explain": "« Maintenant » chỉ hiện tại nên dùng thì hiện tại: j'habite."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào khi dịch sang tiếng Pháp cần dùng passé composé?",
+      "options": ["Hồi nhỏ, tôi thường đi học bằng xe đạp.", "Ngôi nhà của bà tôi rất nhỏ.", "Năm 2015, gia đình tôi chuyển vào Sài Gòn.", "Mùa hè nào chúng tôi cũng về quê."],
+      "answer": 2,
+      "explain": "Chuyển nhà năm 2015 là một sự việc xảy ra một lần → passé composé (nous avons déménagé). Các câu còn lại là thói quen hoặc miêu tả → imparfait."
+    },
+    {
+      "type": "reorder",
+      "fr": "Ma grand-mère était très gentille.",
+      "vi": "Bà tôi rất hiền."
+    },
+    {
+      "type": "speak",
+      "fr": "Quand j'étais petite, j'allais à l'école à vélo.",
+      "vi": "Hồi nhỏ, tôi (nữ) đạp xe đi học."
+    }
+  ]
+}

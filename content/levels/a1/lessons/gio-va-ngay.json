@@ -1,0 +1,194 @@
+{
+  "slug": "gio-va-ngay",
+  "level": "a1",
+  "unit": "con-so",
+  "title": "Giờ giấc, ngày, tháng",
+  "titleFr": "L'heure, les jours et les mois",
+  "summary": "Hỏi và nói giờ (et quart, et demie, moins le quart), gọi tên các thứ trong tuần, các tháng trong năm và nói ngày sinh nhật, ngày hẹn.",
+  "minutes": 15,
+  "objectives": [
+    "Hỏi và nói giờ theo cách thường ngày và cách chính thức (24 giờ)",
+    "Gọi tên 7 thứ trong tuần và 12 tháng trong năm",
+    "Nói ngày tháng: le premier mai, le douze juin; hỏi « Hôm nay là ngày mấy? »",
+    "Hẹn giờ với « à + giờ » và « à + ngày »"
+  ],
+  "vocab": [
+    { "fr": "l'heure", "vi": "giờ; tiếng đồng hồ", "ipa": "/œʁ/", "gender": "f", "pos": "n", "example": { "fr": "Il est quelle heure ?", "vi": "Mấy giờ rồi?" } },
+    { "fr": "midi", "vi": "12 giờ trưa", "ipa": "/mi.di/", "gender": "m", "pos": "n", "example": { "fr": "Il est midi.", "vi": "Bây giờ là 12 giờ trưa." } },
+    { "fr": "et quart", "vi": "(giờ) mười lăm phút", "ipa": "/e kaʁ/", "pos": "expr", "example": { "fr": "Il est huit heures et quart.", "vi": "Bây giờ là 8 giờ 15." } },
+    { "fr": "et demie", "vi": "(giờ) rưỡi", "ipa": "/e də.mi/", "pos": "expr", "example": { "fr": "Il est deux heures et demie.", "vi": "Bây giờ là 2 giờ rưỡi." } },
+    { "fr": "moins le quart", "vi": "kém mười lăm", "ipa": "/mwɛ̃ lə kaʁ/", "pos": "expr", "example": { "fr": "Il est neuf heures moins le quart.", "vi": "Bây giờ là 9 giờ kém 15 (8 giờ 45)." } },
+    { "fr": "le soir", "vi": "buổi tối", "ipa": "/swaʁ/", "gender": "m", "pos": "n", "example": { "fr": "Le film est à huit heures du soir.", "vi": "Bộ phim bắt đầu lúc 8 giờ tối." } },
+    { "fr": "le jour", "vi": "ngày", "ipa": "/ʒuʁ/", "gender": "m", "pos": "n", "example": { "fr": "On est quel jour ?", "vi": "Hôm nay là thứ mấy?" } },
+    { "fr": "aujourd'hui", "vi": "hôm nay", "ipa": "/o.ʒuʁ.dɥi/", "pos": "adv", "example": { "fr": "Aujourd'hui, c'est lundi.", "vi": "Hôm nay là thứ Hai." } },
+    { "fr": "demain", "vi": "ngày mai", "ipa": "/də.mɛ̃/", "pos": "adv", "example": { "fr": "À demain !", "vi": "Hẹn mai gặp nhé!" } },
+    { "fr": "la semaine", "vi": "tuần", "ipa": "/sə.mɛn/", "gender": "f", "pos": "n", "example": { "fr": "Une semaine a sept jours.", "vi": "Một tuần có bảy ngày." } },
+    { "fr": "le mois", "vi": "tháng", "ipa": "/mwa/", "gender": "m", "pos": "n", "example": { "fr": "Décembre, c'est le mois de mon anniversaire.", "vi": "Tháng Mười Hai là tháng sinh nhật tôi." } },
+    { "fr": "lundi", "vi": "thứ Hai", "ipa": "/lœ̃.di/", "gender": "m", "pos": "n", "example": { "fr": "J'ai un cours lundi.", "vi": "Tôi có một buổi học vào thứ Hai." } },
+    { "fr": "l'anniversaire", "vi": "sinh nhật", "ipa": "/a.ni.vɛʁ.sɛʁ/", "gender": "m", "pos": "n", "example": { "fr": "Mon anniversaire, c'est le douze mai.", "vi": "Sinh nhật tôi là ngày 12 tháng 5." } },
+    { "fr": "le rendez-vous", "vi": "cuộc hẹn, lịch hẹn", "ipa": "/ʁɑ̃.de.vu/", "gender": "m", "pos": "n", "example": { "fr": "J'ai un rendez-vous à dix heures.", "vi": "Tôi có hẹn lúc 10 giờ." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Hỏi và nói giờ",
+      "body": [
+        "Hỏi giờ: **Il est quelle heure ?** (thường ngày) hoặc **Quelle heure est-il ?** (trang trọng hơn). Trả lời luôn bắt đầu bằng **Il est…** + số + **heure(s)**: Il est **une heure**, Il est **trois heures**. Từ 2 trở lên, « heures » có « s ».",
+        "Phút đứng ngay sau « heures »: Il est huit heures **dix** (8:10). Với 15 và 30 phút người ta hay nói **et quart** (8:15) và **et demie** (8:30). Sau 30 phút, người Pháp thường tính **giờ sau trừ đi**: neuf heures **moins le quart** (9 giờ kém 15 = 8:45), neuf heures **moins dix** (8:50).",
+        "Giờ trưa và nửa đêm có tên riêng, không dùng « heures »: **midi** (12 giờ trưa), **minuit** (12 giờ đêm). Muốn rõ sáng hay tối, thêm **du matin** (sáng), **de l'après-midi** (chiều), **du soir** (tối).",
+        "Ở nhà ga, trên lịch hẹn, trong thông báo, người Pháp dùng **giờ 24**: dix-sept heures trente (17h30), vingt heures quinze (20h15). Với giờ 24 thì **không dùng** quart, demie hay moins. Muốn nói « lúc mấy giờ », dùng **à**: Le cours est **à** neuf heures. — **À quelle heure ?** (Lúc mấy giờ?)"
+      ],
+      "table": {
+        "headers": ["Giờ", "Cách nói thường ngày", "Giờ chính thức (24 giờ)"],
+        "rows": [
+          ["8:00", "huit heures (du matin)", "huit heures"],
+          ["8:15", "huit heures et quart", "huit heures quinze"],
+          ["8:30", "huit heures et demie", "huit heures trente"],
+          ["8:45", "neuf heures moins le quart", "huit heures quarante-cinq"],
+          ["8:50", "neuf heures moins dix", "huit heures cinquante"],
+          ["12:00", "midi", "douze heures"],
+          ["14:20", "deux heures vingt (de l'après-midi)", "quatorze heures vingt"],
+          ["19:30", "sept heures et demie (du soir)", "dix-neuf heures trente"],
+          ["0:00", "minuit", "zéro heure"]
+        ]
+      },
+      "examples": [
+        { "fr": "Il est quelle heure ? – Il est dix heures et quart.", "vi": "Mấy giờ rồi? – 10 giờ 15." },
+        { "fr": "Le train est à dix-sept heures trente.", "vi": "Tàu chạy lúc 17 giờ 30." },
+        { "fr": "À quelle heure ? – À midi.", "vi": "Lúc mấy giờ? – Lúc 12 giờ trưa." }
+      ],
+      "tip": "Tin vui: cách nói « neuf heures moins le quart » giống hệt « 9 giờ kém 15 » của tiếng Việt! Nhưng nhớ nối âm với « heure » (h câm): deux‿heures /dø.zœʁ/, trois‿heures /tʁwa.zœʁ/, six‿heures /si.zœʁ/, dix‿heures /di.zœʁ/; riêng **neuf heures** đọc /nœ.vœʁ/ (f thành /v/)."
+    },
+    {
+      "type": "grammar",
+      "title": "Thứ, tháng và ngày tháng",
+      "body": [
+        "Tên thứ và tên tháng đều **giống đực** và **viết thường** (không viết hoa như tiếng Anh): lundi, mardi…; janvier, février… Tuần của người Pháp bắt đầu từ **thứ Hai**.",
+        "Nói về một ngày cụ thể **không cần giới từ**: J'ai un cours **lundi** (thứ Hai này). Thêm **le** để nói thói quen: **le lundi** = mọi thứ Hai, thứ Hai nào cũng vậy. Với tháng dùng **en**: **en** mai, **en** décembre.",
+        "Ngày tháng: **le** + số + tháng — **le douze mai** (12/5), **le vingt-cinq décembre**. Riêng ngày mùng 1 dùng **le premier**: le premier janvier (viết tắt le 1er janvier). Thứ tự ngày trước, tháng sau giống tiếng Việt.",
+        "Hỏi thứ: **On est quel jour ?** – **On est mardi.** Hỏi ngày: **On est le combien ?** hoặc **Quelle est la date ?** – **On est le cinq décembre.** (« On est… » ở đây có nghĩa « Hôm nay là… ».) Hẹn gặp lại: **À lundi !**, **À demain !**"
+      ],
+      "table": {
+        "headers": ["Thứ", "Nghĩa", "Tháng 1–6", "Tháng 7–12"],
+        "rows": [
+          ["lundi", "thứ Hai", "janvier (1)", "juillet (7)"],
+          ["mardi", "thứ Ba", "février (2)", "août (8)"],
+          ["mercredi", "thứ Tư", "mars (3)", "septembre (9)"],
+          ["jeudi", "thứ Năm", "avril (4)", "octobre (10)"],
+          ["vendredi", "thứ Sáu", "mai (5)", "novembre (11)"],
+          ["samedi", "thứ Bảy", "juin (6)", "décembre (12)"],
+          ["dimanche", "Chủ nhật", "—", "—"]
+        ]
+      },
+      "examples": [
+        { "fr": "On est quel jour ? – On est vendredi.", "vi": "Hôm nay thứ mấy? – Hôm nay thứ Sáu." },
+        { "fr": "Mon anniversaire, c'est le premier avril.", "vi": "Sinh nhật tôi là ngày 1 tháng 4." },
+        { "fr": "Le samedi, je travaille au café.", "vi": "Thứ Bảy nào tôi cũng làm ở quán cà phê." }
+      ],
+      "tip": "Tiếng Việt gọi thứ bằng số (thứ Hai, thứ Ba…), còn tiếng Pháp mỗi thứ có tên riêng — hãy học theo thứ tự như học thuộc một bài hát. Người Việt hay viết hoa « Lundi », « Mai » giữa câu: sai chính tả trong tiếng Pháp! Ngày tháng viết số theo kiểu ngày/tháng giống Việt Nam: 05/12 = le cinq décembre (không phải 12 tháng 5 như kiểu Mỹ)."
+    },
+    {
+      "type": "dialogue",
+      "title": "Hẹn đi xem phim",
+      "context": "Lucas muốn rủ Linh, bạn cùng lớp, đi xem phim nhân dịp sinh nhật của cô ấy.",
+      "lines": [
+        { "speaker": "Lucas", "fr": "Linh, ton anniversaire, c'est quand ?", "vi": "Linh ơi, sinh nhật cậu là khi nào?" },
+        { "speaker": "Linh", "fr": "C'est samedi, le quatorze décembre !", "vi": "Thứ Bảy này, ngày 14 tháng 12!" },
+        { "speaker": "Lucas", "fr": "Samedi ? Super ! Tu es libre le soir ?", "vi": "Thứ Bảy à? Tuyệt! Tối hôm đó cậu rảnh không?" },
+        { "speaker": "Linh", "fr": "Oui. Le matin, je travaille au café, mais le soir, je suis libre.", "vi": "Có. Buổi sáng mình làm ở quán cà phê, nhưng buổi tối thì mình rảnh." },
+        { "speaker": "Lucas", "fr": "Cinéma samedi soir ? Le film est à vingt heures quinze.", "vi": "Tối thứ Bảy đi xem phim nhé? Phim chiếu lúc 20 giờ 15." },
+        { "speaker": "Linh", "fr": "Vingt heures quinze… huit heures et quart, c'est ça ?", "vi": "20 giờ 15… tức là 8 giờ 15 tối, đúng không?" },
+        { "speaker": "Lucas", "fr": "Oui. Rendez-vous à huit heures devant le cinéma ?", "vi": "Ừ. Hẹn nhau lúc 8 giờ trước cửa rạp nhé?" },
+        { "speaker": "Linh", "fr": "D'accord ! Euh… il est quelle heure maintenant ?", "vi": "Đồng ý! À… bây giờ là mấy giờ rồi?" },
+        { "speaker": "Lucas", "fr": "Il est midi moins dix.", "vi": "12 giờ kém 10." },
+        { "speaker": "Linh", "fr": "Oh là là ! J'ai un cours à midi. À samedi, Lucas !", "vi": "Chết rồi! Mình có tiết học lúc 12 giờ. Hẹn thứ Bảy nhé, Lucas!" },
+        { "speaker": "Lucas", "fr": "À samedi, Linh !", "vi": "Hẹn thứ Bảy, Linh!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "8:30 nói theo cách thường ngày là:",
+      "options": ["huit heures et quart", "huit heures et demie", "huit heures moins le quart", "neuf heures moins le quart"],
+      "answer": 1,
+      "explain": "30 phút = « et demie »: huit heures et demie. « et quart » là 15 phút; « neuf heures moins le quart » là 8:45."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn giờ đúng:",
+      "audio": "Il est neuf heures moins le quart.",
+      "options": ["9:15", "9:45", "8:15", "8:45"],
+      "answer": 3,
+      "explain": "« neuf heures moins le quart » = 9 giờ kém 15 = 8:45."
+    },
+    {
+      "type": "fill",
+      "sentence": "Il est trois heures et ___.",
+      "answers": ["demie"],
+      "vi": "Bây giờ là 3 giờ rưỡi.",
+      "hint": "« rưỡi », nửa giờ",
+      "explain": "Nửa giờ sau giờ chẵn là « et demie »: trois heures et demie (3:30)."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "lundi", "vi": "thứ Hai" },
+        { "fr": "mercredi", "vi": "thứ Tư" },
+        { "fr": "vendredi", "vi": "thứ Sáu" },
+        { "fr": "samedi", "vi": "thứ Bảy" },
+        { "fr": "dimanche", "vi": "Chủ nhật" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ngày 1 tháng 5 nói thế nào?",
+      "options": ["le premier mai", "le un mai", "la première mai", "le mai un"],
+      "answer": 0,
+      "explain": "Ngày mùng 1 dùng « le premier »: le premier mai. Các ngày khác dùng số đếm: le deux mai, le trois mai…"
+    },
+    {
+      "type": "fill",
+      "sentence": "Le cours est ___ neuf heures.",
+      "answers": ["à"],
+      "vi": "Buổi học bắt đầu lúc 9 giờ.",
+      "hint": "Giới từ đứng trước giờ (« lúc »)",
+      "explain": "« lúc + giờ » = « à + giờ »: à neuf heures, à midi."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào viết đúng?",
+      "options": ["Mon anniversaire, c'est le trois Mars.", "Mon anniversaire, c'est en trois mars.", "Mon anniversaire, c'est le trois mars."],
+      "answer": 2,
+      "explain": "Ngày tháng = le + số + tháng, và tên tháng viết thường: le trois mars."
+    },
+    {
+      "type": "fill",
+      "sentence": "Il est ___ heure ?",
+      "answers": ["quelle"],
+      "vi": "Mấy giờ rồi?",
+      "hint": "Từ để hỏi « nào, mấy »; heure là giống cái",
+      "explain": "heure là giống cái nên dùng « quelle »: Il est quelle heure ?"
+    },
+    {
+      "type": "dictation",
+      "fr": "Il est sept heures et quart.",
+      "vi": "Bây giờ là 7 giờ 15."
+    },
+    {
+      "type": "reorder",
+      "fr": "Mon anniversaire, c'est le douze mai.",
+      "vi": "Sinh nhật tôi là ngày 12 tháng 5."
+    },
+    {
+      "type": "reorder",
+      "fr": "Le cours est à dix heures.",
+      "vi": "Buổi học bắt đầu lúc 10 giờ."
+    },
+    {
+      "type": "speak",
+      "fr": "Rendez-vous demain à huit heures.",
+      "vi": "Hẹn gặp ngày mai lúc 8 giờ."
+    }
+  ]
+}

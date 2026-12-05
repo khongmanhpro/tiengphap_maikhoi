@@ -1,0 +1,189 @@
+{
+  "slug": "dat-phong-khach-san",
+  "level": "a2",
+  "unit": "dich-vu",
+  "title": "Đặt phòng khách sạn",
+  "titleFr": "Réserver une chambre d'hôtel",
+  "summary": "Gọi điện hoặc đến quầy lễ tân để đặt phòng, hỏi giá và tiện nghi — với cách hỏi lịch sự và đại từ bổ ngữ trực tiếp le, la, les.",
+  "minutes": 15,
+  "objectives": [
+    "Đặt phòng: loại phòng, số đêm, ngày đến và ngày đi (du… au…)",
+    "Hỏi lịch sự với je voudrais, est-ce que vous avez…, est-ce que je peux…",
+    "Dùng đại từ bổ ngữ trực tiếp le, la, l', les để tránh lặp lại danh từ",
+    "Hỏi về tiện nghi và quy định của khách sạn (bữa sáng, wifi, giờ trả phòng…)"
+  ],
+  "vocab": [
+    { "fr": "réserver", "vi": "đặt (phòng, bàn, vé)", "ipa": "/ʁe.zɛʁ.ve/", "pos": "v", "example": { "fr": "Je voudrais réserver une chambre pour deux nuits.", "vi": "Tôi muốn đặt một phòng cho hai đêm." } },
+    { "fr": "réservation", "vi": "sự đặt chỗ, đặt phòng", "ipa": "/ʁe.zɛʁ.va.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "J'ai une réservation au nom de Nguyễn.", "vi": "Tôi có đặt phòng dưới tên Nguyễn." } },
+    { "fr": "chambre simple", "vi": "phòng đơn", "ipa": "/ʃɑ̃bʁ sɛ̃pl/", "gender": "f", "pos": "n", "example": { "fr": "Une chambre simple coûte soixante-dix euros la nuit.", "vi": "Một phòng đơn giá bảy mươi euro một đêm." } },
+    { "fr": "chambre double", "vi": "phòng đôi", "ipa": "/ʃɑ̃bʁ dubl/", "gender": "f", "pos": "n", "example": { "fr": "Nous voulons une chambre double avec un grand lit.", "vi": "Chúng tôi muốn một phòng đôi có giường lớn." } },
+    { "fr": "nuit", "vi": "đêm", "ipa": "/nɥi/", "gender": "f", "pos": "n", "example": { "fr": "C'est combien, la nuit ?", "vi": "Một đêm bao nhiêu tiền?" } },
+    { "fr": "réception", "vi": "quầy lễ tân", "ipa": "/ʁe.sɛp.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "La réception est ouverte vingt-quatre heures sur vingt-quatre.", "vi": "Quầy lễ tân mở cửa 24/24." } },
+    { "fr": "clé", "vi": "chìa khóa", "ipa": "/kle/", "gender": "f", "pos": "n", "example": { "fr": "Voici votre clé : chambre trente-deux.", "vi": "Đây là chìa khóa của anh/chị: phòng ba mươi hai." } },
+    { "fr": "étage", "vi": "tầng (lầu)", "ipa": "/e.taʒ/", "gender": "m", "pos": "n", "example": { "fr": "Votre chambre est au deuxième étage.", "vi": "Phòng của anh/chị ở tầng hai." } },
+    { "fr": "ascenseur", "vi": "thang máy", "ipa": "/a.sɑ̃.sœʁ/", "gender": "m", "pos": "n", "example": { "fr": "L'ascenseur est à droite, après la réception.", "vi": "Thang máy ở bên phải, sau quầy lễ tân." } },
+    { "fr": "compris, comprise", "vi": "đã bao gồm", "ipa": "/kɔ̃.pʁi, kɔ̃.pʁiz/", "pos": "adj", "example": { "fr": "Le petit-déjeuner est compris dans le prix ?", "vi": "Giá phòng có bao gồm bữa sáng không?" } },
+    { "fr": "salle de bains", "vi": "phòng tắm", "ipa": "/sal də bɛ̃/", "gender": "f", "pos": "n", "example": { "fr": "Toutes les chambres ont une salle de bains privée.", "vi": "Tất cả các phòng đều có phòng tắm riêng." } },
+    { "fr": "complet, complète", "vi": "kín chỗ, hết phòng", "ipa": "/kɔ̃.plɛ, kɔ̃.plɛt/", "pos": "adj", "example": { "fr": "Désolé, l'hôtel est complet ce week-end.", "vi": "Xin lỗi, cuối tuần này khách sạn hết phòng." } },
+    { "fr": "libre", "vi": "trống, còn trống", "ipa": "/libʁ/", "pos": "adj", "example": { "fr": "Est-ce que vous avez une chambre libre pour ce soir ?", "vi": "Anh/chị còn phòng trống cho tối nay không?" } },
+    { "fr": "quitter la chambre", "vi": "trả phòng", "ipa": "/ki.te la ʃɑ̃bʁ/", "pos": "expr", "example": { "fr": "Il faut quitter la chambre avant midi.", "vi": "Phải trả phòng trước mười hai giờ trưa." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Đặt phòng một cách lịch sự",
+      "body": [
+        "Để yêu cầu lịch sự, dùng **je voudrais + danh từ / nguyên mẫu** (đã học ở bài « Ở quán cà phê »): **Je voudrais une chambre double.** / **Je voudrais réserver pour trois nuits.**",
+        "Hỏi xem có không: **Est-ce que vous avez une chambre libre ?** Xin phép làm gì: **Est-ce que je peux + nguyên mẫu ?** → **Est-ce que je peux payer par carte ?** / **Est-ce que je peux laisser ma valise ici ?**",
+        "Nói thời gian ở: **du + ngày đến + au + ngày đi**: **du 12 au 15 mai** (từ ngày 12 đến ngày 15 tháng Năm). Hoặc: **pour deux nuits** (cho hai đêm), **à partir du 3 juin** (bắt đầu từ ngày 3 tháng Sáu).",
+        "Hỏi giá và tiện nghi: **C'est combien, la nuit ?** / **Le petit-déjeuner est compris ?** / **Il y a le wifi dans la chambre ?**"
+      ],
+      "table": {
+        "headers": ["Tình huống", "Câu mẫu"],
+        "rows": [
+          ["Đặt phòng", "Je voudrais réserver une chambre simple, s'il vous plaît."],
+          ["Nói ngày", "Du vendredi 10 au dimanche 12 mars."],
+          ["Hỏi giá", "Quel est le prix de la chambre ?"],
+          ["Hỏi bữa sáng", "Est-ce que le petit-déjeuner est compris ?"],
+          ["Nhận phòng", "Bonsoir, j'ai une réservation au nom de Trần."],
+          ["Xin phép", "Est-ce que je peux laisser mes bagages à la réception ?"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je voudrais une chambre calme, avec vue sur la mer.", "vi": "Tôi muốn một phòng yên tĩnh, nhìn ra biển." },
+        { "fr": "Est-ce que vous avez une chambre pour deux personnes du 5 au 8 août ?", "vi": "Anh/chị có phòng cho hai người từ ngày 5 đến ngày 8 tháng Tám không?" },
+        { "fr": "La chambre coûte quatre-vingt-dix euros la nuit, petit-déjeuner compris.", "vi": "Phòng giá chín mươi euro một đêm, đã bao gồm bữa sáng." }
+      ],
+      "tip": "Khi đặt phòng qua điện thoại, hãy chuẩn bị **đánh vần họ** của mình bằng bảng chữ cái tiếng Pháp (N-G-U-Y-E-N…), vì lễ tân không quen tên Việt. Và lưu ý: ở Pháp, tầng sát mặt đất là **rez-de-chaussée** (tầng trệt); **premier étage** là tầng ở **ngay trên** tầng trệt, tương đương « tầng 2 » ở nhiều nơi tại Việt Nam."
+    },
+    {
+      "type": "grammar",
+      "title": "Đại từ bổ ngữ trực tiếp: le, la, l', les",
+      "body": [
+        "Để khỏi lặp lại danh từ đã nói, tiếng Pháp dùng **đại từ bổ ngữ trực tiếp (COD)**: **le** thay cho danh từ giống đực số ít, **la** cho giống cái số ít, **les** cho số nhiều. Trước nguyên âm hoặc h câm, le / la → **l'**.",
+        "Đại từ đứng **trước động từ** (khác tiếng Việt!): **Vous prenez la chambre ? — Oui, je la prends.** / **Vous avez votre passeport ? — Oui, je l'ai.**",
+        "Khi có **động từ + nguyên mẫu** (je voudrais, je peux, il faut…), đại từ đứng **ngay trước động từ nguyên mẫu**: **Je peux voir la chambre ? — Oui, vous pouvez la voir.**",
+        "Phủ định: **ne + đại từ + động từ + pas**: **Je ne la prends pas.** / **Je ne les trouve pas.**"
+      ],
+      "table": {
+        "headers": ["Danh từ", "Đại từ", "Ví dụ"],
+        "rows": [
+          ["le passeport (m)", "le / l'", "Votre passeport ? — Je l'ai ici."],
+          ["la chambre (f)", "la / l'", "La chambre douze ? — Je la prends."],
+          ["les bagages (số nhiều)", "les", "Vos bagages ? — Je les laisse à la réception."],
+          ["le petit-déjeuner (m)", "le / l'", "Le petit-déjeuner ? — Nous le servons à sept heures."]
+        ]
+      },
+      "examples": [
+        { "fr": "La clé ? Je la laisse à la réception.", "vi": "Chìa khóa à? Tôi để nó ở quầy lễ tân." },
+        { "fr": "Votre valise est lourde ? Je peux la porter.", "vi": "Va li của anh/chị nặng à? Tôi xách giúp nhé." },
+        { "fr": "Les serviettes ? Nous les changeons tous les jours.", "vi": "Khăn tắm à? Chúng tôi thay hằng ngày." }
+      ],
+      "tip": "Người Việt quen đặt tân ngữ **sau** động từ (« tôi lấy **nó** »), nên hay nói « je prends la » ✗. Trong tiếng Pháp, le / la / les **đứng trước** động từ: **je la prends** ✓. Khi có nguyên mẫu, đại từ « dính » vào nguyên mẫu: je voudrais **la** voir ✓ (không nói « je la voudrais voir » ✗)."
+    },
+    {
+      "type": "dialogue",
+      "title": "Gọi điện đặt phòng",
+      "context": "Huy muốn đặt phòng khách sạn ở Nice cho chuyến du lịch cuối tuần với một người bạn. Anh gọi điện cho lễ tân khách sạn.",
+      "lines": [
+        { "speaker": "La réceptionniste", "fr": "Hôtel Bellevue, bonjour ! Je vous écoute.", "vi": "Khách sạn Bellevue xin nghe!" },
+        { "speaker": "Huy", "fr": "Bonjour, madame. Je voudrais réserver une chambre double, du vendredi douze au dimanche quatorze avril.", "vi": "Chào chị. Tôi muốn đặt một phòng đôi, từ thứ sáu ngày mười hai đến chủ nhật ngày mười bốn tháng Tư." },
+        { "speaker": "La réceptionniste", "fr": "Pour deux nuits, alors. Un instant, s'il vous plaît… Oui, nous avons une chambre libre avec vue sur la mer.", "vi": "Vậy là hai đêm. Anh chờ một chút nhé… Vâng, chúng tôi còn một phòng trống nhìn ra biển." },
+        { "speaker": "Huy", "fr": "Parfait ! C'est combien, la nuit ? Le petit-déjeuner est compris ?", "vi": "Tuyệt! Một đêm bao nhiêu tiền ạ? Có bao gồm bữa sáng không?" },
+        { "speaker": "La réceptionniste", "fr": "Cent dix euros la nuit, petit-déjeuner compris. Vous prenez la chambre ?", "vi": "Một trăm mười euro một đêm, đã bao gồm bữa sáng. Anh lấy phòng này chứ?" },
+        { "speaker": "Huy", "fr": "Oui, je la prends. Est-ce qu'il y a le wifi ?", "vi": "Vâng, tôi lấy. Có wifi không chị?" },
+        { "speaker": "La réceptionniste", "fr": "Oui, il est gratuit dans tout l'hôtel. C'est à quel nom ?", "vi": "Có, wifi miễn phí trong toàn khách sạn. Anh đặt phòng tên gì ạ?" },
+        { "speaker": "Huy", "fr": "Nguyễn. Je l'épelle : N-G-U-Y-E-N.", "vi": "Nguyễn. Tôi đánh vần nhé: N-G-U-Y-E-N." },
+        { "speaker": "La réceptionniste", "fr": "Merci, monsieur Nguyễn. Vous arrivez à quelle heure ?", "vi": "Cảm ơn anh Nguyễn. Anh đến lúc mấy giờ ạ?" },
+        { "speaker": "Huy", "fr": "Vers dix-huit heures. Est-ce que je peux payer par carte à l'arrivée ?", "vi": "Khoảng mười tám giờ. Lúc đến tôi trả bằng thẻ được không?" },
+        { "speaker": "La réceptionniste", "fr": "Bien sûr, vous pouvez payer à la réception. À vendredi, monsieur !", "vi": "Tất nhiên, anh có thể thanh toán ở quầy lễ tân. Hẹn gặp anh thứ sáu!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chọn cách yêu cầu lịch sự nhất ở quầy lễ tân:",
+      "options": ["Je veux une chambre !", "Je voudrais une chambre, s'il vous plaît.", "Donne-moi une chambre.", "Une chambre, vite."],
+      "answer": 1,
+      "explain": "« Je voudrais… , s'il vous plaît » là cách yêu cầu lịch sự. « Je veux » nghe cộc lốc, còn « donne-moi » dùng tu, không hợp với lễ tân."
+    },
+    {
+      "type": "fill",
+      "sentence": "Vous prenez la chambre ? — Oui, je ___ prends.",
+      "answers": ["la"],
+      "vi": "Anh lấy phòng này chứ? — Vâng, tôi lấy (nó).",
+      "hint": "Thay cho « la chambre »",
+      "explain": "« La chambre » là danh từ giống cái số ít → đại từ « la », đứng trước động từ."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "chambre double", "vi": "phòng đôi" },
+        { "fr": "clé", "vi": "chìa khóa" },
+        { "fr": "étage", "vi": "tầng" },
+        { "fr": "ascenseur", "vi": "thang máy" },
+        { "fr": "complet", "vi": "hết phòng" },
+        { "fr": "réception", "vi": "quầy lễ tân" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn thông tin đúng:",
+      "audio": "Je voudrais réserver une chambre du douze au quinze mai.",
+      "options": ["Từ ngày 12 đến ngày 15 tháng Ba", "Từ ngày 2 đến ngày 5 tháng Năm", "Ngày 12 tháng Năm, một đêm", "Từ ngày 12 đến ngày 15 tháng Năm"],
+      "answer": 3,
+      "explain": "« du douze au quinze mai » = từ ngày 12 đến ngày 15 tháng Năm (mai = tháng Năm, mars = tháng Ba)."
+    },
+    {
+      "type": "fill",
+      "sentence": "Vos bagages ? Je ___ laisse à la réception.",
+      "answers": ["les"],
+      "vi": "Hành lý của anh/chị à? Tôi để ở quầy lễ tân.",
+      "hint": "Thay cho danh từ số nhiều",
+      "explain": "« Vos bagages » là số nhiều → đại từ « les »."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je voudrais une chambre pour deux nuits.",
+      "vi": "Tôi muốn một phòng cho hai đêm."
+    },
+    {
+      "type": "dictation",
+      "fr": "La chambre est au troisième étage.",
+      "vi": "Phòng ở tầng ba."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Thay « la chambre » bằng đại từ: « Vous pouvez voir la chambre. »",
+      "options": ["Vous la pouvez voir.", "Vous pouvez voir la.", "Vous pouvez la voir.", "Vous pouvez le voir."],
+      "answer": 2,
+      "explain": "Với động từ + nguyên mẫu, đại từ đứng ngay trước nguyên mẫu; « chambre » giống cái → la: Vous pouvez la voir."
+    },
+    {
+      "type": "fill",
+      "sentence": "Je voudrais une chambre ___ 3 au 5 juin.",
+      "answers": ["du"],
+      "vi": "Tôi muốn một phòng từ ngày 3 đến ngày 5 tháng Sáu.",
+      "hint": "« từ ngày… » (de + le)",
+      "explain": "Cấu trúc du… au…: du 3 au 5 juin."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Lễ tân nói « Désolée, l'hôtel est complet. » Nghĩa là:",
+      "options": ["Xin lỗi, khách sạn đã hết phòng.", "Xin lỗi, khách sạn đóng cửa để sửa chữa.", "Xin lỗi, phòng chưa dọn xong.", "Xin lỗi, giá phòng chưa gồm bữa sáng."],
+      "answer": 0,
+      "explain": "« Complet » = kín chỗ, hết phòng."
+    },
+    {
+      "type": "reorder",
+      "fr": "Le petit-déjeuner est compris dans le prix.",
+      "vi": "Bữa sáng đã bao gồm trong giá phòng."
+    },
+    {
+      "type": "speak",
+      "fr": "Bonjour, je voudrais réserver une chambre double pour deux nuits.",
+      "vi": "Xin chào, tôi muốn đặt một phòng đôi cho hai đêm."
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "slug": "moi-truong",
+  "level": "b2",
+  "unit": "xa-hoi",
+  "title": "Môi trường & phát triển bền vững",
+  "titleFr": "Environnement et développement durable",
+  "summary": "Từ vựng B2 về khí hậu, năng lượng, rác thải; diễn đạt nguyên nhân – hệ quả bằng động từ (entraîner, provoquer, être dû à…) và danh từ hoá để viết theo văn phong học thuật.",
+  "minutes": 20,
+  "objectives": [
+    "Nắm từ vựng then chốt về biến đổi khí hậu, năng lượng và tiêu dùng bền vững",
+    "Diễn đạt nguyên nhân và hệ quả bằng động từ và danh từ, không chỉ bằng từ nối",
+    "Danh từ hoá động từ và tính từ để viết câu cô đọng, trang trọng",
+    "Tham gia thảo luận về một vấn đề môi trường và đề xuất giải pháp"
+  ],
+  "vocab": [
+    { "fr": "réchauffement climatique", "vi": "sự nóng lên toàn cầu", "ipa": "/ʁe.ʃof.mɑ̃ kli.ma.tik/", "gender": "m", "pos": "n", "example": { "fr": "Le réchauffement climatique menace de nombreux écosystèmes.", "vi": "Sự nóng lên toàn cầu đe doạ nhiều hệ sinh thái." } },
+    { "fr": "gaz à effet de serre", "vi": "khí nhà kính", "ipa": "/ɡaz a e.fɛ də sɛʁ/", "gender": "m", "pos": "n", "example": { "fr": "Les transports émettent beaucoup de gaz à effet de serre.", "vi": "Giao thông vận tải thải ra nhiều khí nhà kính." } },
+    { "fr": "émission", "vi": "sự phát thải, lượng khí thải", "ipa": "/e.mi.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Il faut réduire les émissions de carbone.", "vi": "Cần giảm lượng khí thải carbon." } },
+    { "fr": "énergie renouvelable", "vi": "năng lượng tái tạo", "ipa": "/e.nɛʁ.ʒi ʁə.nu.vlabl/", "gender": "f", "pos": "n", "example": { "fr": "Le solaire et l'éolien sont des énergies renouvelables.", "vi": "Điện mặt trời và điện gió là những nguồn năng lượng tái tạo." } },
+    { "fr": "biodiversité", "vi": "đa dạng sinh học", "ipa": "/bjo.di.vɛʁ.si.te/", "gender": "f", "pos": "n", "example": { "fr": "La destruction des forêts menace la biodiversité.", "vi": "Việc tàn phá rừng đe doạ đa dạng sinh học." } },
+    { "fr": "développement durable", "vi": "phát triển bền vững", "ipa": "/de.vlɔp.mɑ̃ dy.ʁabl/", "gender": "m", "pos": "n", "example": { "fr": "Le développement durable cherche à concilier économie, société et environnement.", "vi": "Phát triển bền vững tìm cách dung hoà kinh tế, xã hội và môi trường." } },
+    { "fr": "empreinte carbone", "vi": "dấu chân carbon (lượng khí thải do một người, một hoạt động gây ra)", "ipa": "/ɑ̃.pʁɛ̃t kaʁ.bɔn/", "gender": "f", "pos": "n", "example": { "fr": "Prendre l'avion augmente fortement notre empreinte carbone.", "vi": "Đi máy bay làm tăng mạnh dấu chân carbon của chúng ta." } },
+    { "fr": "déchet", "vi": "rác thải", "ipa": "/de.ʃɛ/", "gender": "m", "pos": "n", "example": { "fr": "Il faut trier ses déchets avant de les jeter.", "vi": "Cần phân loại rác trước khi vứt." } },
+    { "fr": "gaspillage", "vi": "sự lãng phí", "ipa": "/ɡas.pi.jaʒ/", "gender": "m", "pos": "n", "example": { "fr": "Le gaspillage alimentaire est un problème majeur.", "vi": "Lãng phí thực phẩm là một vấn đề lớn." } },
+    { "fr": "recyclage", "vi": "sự tái chế", "ipa": "/ʁə.si.klaʒ/", "gender": "m", "pos": "n", "example": { "fr": "Le recyclage permet de donner une seconde vie aux objets.", "vi": "Tái chế giúp mang lại cuộc sống thứ hai cho đồ vật." } },
+    { "fr": "sobriété", "vi": "sự tiết chế, tiêu dùng điều độ", "ipa": "/sɔ.bʁi.je.te/", "gender": "f", "pos": "n", "example": { "fr": "La sobriété énergétique consiste à consommer moins et mieux.", "vi": "Tiết chế năng lượng nghĩa là tiêu dùng ít hơn và hợp lý hơn." } },
+    { "fr": "transition écologique", "vi": "chuyển đổi sinh thái", "ipa": "/tʁɑ̃.zi.sjɔ̃ e.kɔ.lɔ.ʒik/", "gender": "f", "pos": "n", "example": { "fr": "La transition écologique exige des efforts de tous.", "vi": "Chuyển đổi sinh thái đòi hỏi nỗ lực của tất cả mọi người." } },
+    { "fr": "circuit court", "vi": "kênh phân phối ngắn (mua trực tiếp từ nhà sản xuất)", "ipa": "/siʁ.kɥi kuʁ/", "gender": "m", "pos": "n", "example": { "fr": "J'achète mes légumes en circuit court, au marché de producteurs.", "vi": "Tôi mua rau theo kênh phân phối ngắn, ở chợ của nhà sản xuất." } },
+    { "fr": "engendrer", "vi": "gây ra, sinh ra", "ipa": "/ɑ̃.ʒɑ̃.dʁe/", "pos": "v", "example": { "fr": "La pollution de l'air engendre de graves problèmes de santé.", "vi": "Ô nhiễm không khí gây ra những vấn đề sức khoẻ nghiêm trọng." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Nguyên nhân – hệ quả bằng động từ và danh từ",
+      "body": [
+        "Ở bài Từ nối lập luận, bạn đã diễn đạt nguyên nhân – hệ quả bằng **từ nối** (car, donc, par conséquent). Ở B2, để văn phong phong phú hơn, hãy dùng **động từ** và **danh từ** mang nghĩa nhân quả.",
+        "Chú ý **chiều** của động từ: **nguyên nhân + entraîner / provoquer / engendrer / causer / favoriser / contribuer à + hệ quả**; ngược lại, **hệ quả + être dû à / résulter de / découler de / s'expliquer par + nguyên nhân**.",
+        "**Être dû à** hoà hợp với chủ ngữ: « Le réchauffement est **dû** à… », « La pollution est **due** à… », « Les inondations sont **dues** à… ». Sau **à**, nhớ rút gọn: à + le = **au**, à + les = **aux**.",
+        "Danh từ hữu ích: phía nguyên nhân có **la cause, l'origine (f), le facteur**; phía hệ quả có **la conséquence, l'effet (m), l'impact (m), la répercussion**. Cấu trúc: « **être à l'origine de** », « **avoir un impact sur** », « **avoir des répercussions sur** »."
+      ],
+      "table": {
+        "headers": ["Chiều", "Cấu trúc", "Ví dụ"],
+        "rows": [
+          ["Nguyên nhân → hệ quả", "entraîner, provoquer, engendrer, causer", "La déforestation entraîne une perte de biodiversité."],
+          ["Nguyên nhân → hệ quả (dần dần, thường tích cực)", "favoriser, contribuer à", "Les pistes cyclables favorisent l'usage du vélo."],
+          ["Nguyên nhân → hệ quả", "être à l'origine de, avoir un impact sur", "Le trafic routier est en partie à l'origine de la pollution de l'air en ville."],
+          ["Hệ quả ← nguyên nhân", "être dû à, résulter de, découler de", "L'augmentation des canicules est due en partie au réchauffement climatique."],
+          ["Hệ quả ← nguyên nhân", "s'expliquer par", "La hausse des prix de l'énergie s'explique par plusieurs facteurs."]
+        ]
+      },
+      "examples": [
+        { "fr": "Le gaspillage alimentaire engendre des émissions inutiles de gaz à effet de serre.", "vi": "Lãng phí thực phẩm gây ra lượng khí nhà kính phát thải không cần thiết." },
+        { "fr": "Les inondations de cette année résultent de pluies exceptionnelles.", "vi": "Những trận lũ năm nay là kết quả của những đợt mưa bất thường." }
+      ],
+      "tip": "Người Việt hay **đảo chiều** khi dùng **être dû à**. « Le réchauffement est dû à la pollution » = nóng lên **là do** ô nhiễm. Nếu muốn nói ô nhiễm **gây ra** nóng lên mà lại viết « La pollution est due au réchauffement » thì sai hoàn toàn về nghĩa. Mẹo: **être dû à = « là do »** — nguyên nhân luôn đứng **sau** « à »; **entraîner = « dẫn đến »** — nguyên nhân đứng **trước** động từ."
+    },
+    {
+      "type": "grammar",
+      "title": "Danh từ hoá (nominalisation)",
+      "body": [
+        "**Danh từ hoá** là biến một động từ hoặc tính từ thành danh từ: « Les émissions **augmentent** » → « **L'augmentation** des émissions ». Đây là dấu hiệu của **văn phong học thuật và báo chí**: câu ngắn gọn, khách quan, dễ ghép thêm thông tin.",
+        "Hậu tố thường gặp khi đi từ động từ: **-tion / -sion** (polluer → la pollution, réduire → la réduction), **-ment** (réchauffer → le réchauffement, développer → le développement), **-age** (recycler → le recyclage, gaspiller → le gaspillage), **-ure** (ouvrir → l'ouverture). Một số danh từ **bất quy tắc**: baisser → la baisse, hausser → la hausse, choisir → le choix, protéger → la protection.",
+        "Từ tính từ: **-ité** (rare → la rareté, durable → la durabilité), **-ence / -ance** (urgent → l'urgence, abondant → l'abondance), **-eur** (chaud → la chaleur). Khi danh từ hoá, **trạng từ → tính từ** và **chủ ngữ → bổ ngữ với de**: « Les prix augmentent **fortement** » → « **La forte augmentation des** prix ».",
+        "Hãy **học danh từ kèm giống**: các hậu tố **-tion, -sion, -ure, -ité, -ence / -ance** phần lớn là **giống cái**; **-ment, -age** phần lớn là **giống đực**."
+      ],
+      "table": {
+        "headers": ["Động từ / tính từ", "Danh từ", "Cụm danh từ hoá"],
+        "rows": [
+          ["réduire", "la réduction", "la réduction des déchets"],
+          ["réchauffer", "le réchauffement", "le réchauffement des océans"],
+          ["gaspiller", "le gaspillage", "le gaspillage de l'eau"],
+          ["baisser", "la baisse", "la baisse de la consommation"],
+          ["rare", "la rareté", "la rareté des ressources"],
+          ["urgent", "l'urgence (f)", "l'urgence climatique"]
+        ]
+      },
+      "examples": [
+        { "fr": "L'interdiction des sacs plastiques a été bien accueillie.", "vi": "Lệnh cấm túi nhựa đã được đón nhận tích cực. (← On a interdit les sacs plastiques.)" },
+        { "fr": "La forte baisse de la consommation d'énergie montre l'efficacité de ces mesures.", "vi": "Mức tiêu thụ năng lượng giảm mạnh cho thấy hiệu quả của các biện pháp này. (← La consommation d'énergie a fortement baissé.)" }
+      ],
+      "tip": "Mẹo DELF B2: danh từ hoá rất hữu ích để **đặt tiêu đề** (khi đề yêu cầu viết bài báo), **viết problématique** và **ghi chép** khi nghe. Ví dụ tiêu đề: « **Réduction** des déchets : les villes passent à l'action ». Nhưng đừng lạm dụng: một bài toàn danh từ sẽ nặng nề — hãy xen kẽ với động từ chia ở thì để bài viết sinh động."
+    },
+    {
+      "type": "dialogue",
+      "title": "Về Việt Nam ăn Tết bằng máy bay: có mâu thuẫn với lối sống xanh?",
+      "context": "Trong bếp chung của ký túc xá ở Grenoble, Claire, thành viên một hội sinh viên vì môi trường, trò chuyện với Minh, người sắp bay về Việt Nam ăn Tết.",
+      "lines": [
+        { "speaker": "Claire", "fr": "Minh, tu as vu l'affiche ? Notre association organise une semaine sur la sobriété énergétique. Tu viendras ?", "vi": "Minh, cậu thấy tấm áp phích chưa? Hội của tụi mình tổ chức một tuần lễ về tiết chế năng lượng. Cậu sẽ đến chứ?" },
+        { "speaker": "Minh", "fr": "Avec plaisir, même si je pars au Vietnam juste après, pour le Têt.", "vi": "Rất sẵn lòng, dù là ngay sau đó mình sẽ về Việt Nam ăn Tết." },
+        { "speaker": "Claire", "fr": "En avion, j'imagine… Tu sais qu'un long-courrier augmente beaucoup l'empreinte carbone ?", "vi": "Bằng máy bay, mình đoán thế… Cậu có biết một chuyến bay đường dài làm tăng dấu chân carbon rất nhiều không?" },
+        { "speaker": "Minh", "fr": "Je le sais, oui. Mais je ne suis pas rentré chez moi depuis deux ans, et il n'y a pas d'autre moyen de voir ma famille.", "vi": "Mình biết chứ. Nhưng đã hai năm rồi mình chưa về nhà, và không có cách nào khác để gặp gia đình." },
+        { "speaker": "Claire", "fr": "Je comprends, ce n'est pas un reproche. Pour moi, le problème vient surtout de nos modes de production et de consommation, pas de quelques voyages personnels.", "vi": "Mình hiểu, mình không trách cậu đâu. Với mình, vấn đề chủ yếu nằm ở cách chúng ta sản xuất và tiêu dùng, chứ không phải ở vài chuyến đi cá nhân." },
+        { "speaker": "Minh", "fr": "C'est vrai. Et au quotidien, j'essaie de limiter mon impact : je me déplace à vélo, j'achète en circuit court et je trie mes déchets.", "vi": "Đúng vậy. Và hằng ngày, mình cố gắng hạn chế tác động của bản thân: mình đi lại bằng xe đạp, mua hàng theo kênh ngắn và phân loại rác." },
+        { "speaker": "Claire", "fr": "C'est déjà beaucoup ! La lutte contre le gaspillage alimentaire, par exemple, contribue vraiment à la réduction des émissions.", "vi": "Thế là nhiều rồi! Chẳng hạn, việc chống lãng phí thực phẩm thực sự góp phần giảm phát thải." },
+        { "speaker": "Minh", "fr": "Au Vietnam aussi, la question devient urgente. À Hô Chi Minh-Ville, les inondations perturbent souvent la vie quotidienne, et la montée des eaux inquiète beaucoup les habitants du delta du Mékong.", "vi": "Ở Việt Nam, vấn đề này cũng đang trở nên cấp bách. Ở Thành phố Hồ Chí Minh, ngập lụt thường làm xáo trộn cuộc sống hằng ngày, còn mực nước biển dâng khiến người dân đồng bằng sông Cửu Long rất lo lắng." },
+        { "speaker": "Claire", "fr": "C'est justement le sujet de notre conférence : la transition écologique doit se faire partout, mais pas de la même façon.", "vi": "Đó chính là chủ đề hội thảo của tụi mình: chuyển đổi sinh thái phải diễn ra ở khắp nơi, nhưng không theo cùng một cách." },
+        { "speaker": "Minh", "fr": "Je pourrais présenter la situation au Vietnam, si tu veux. Ce serait une façon de compenser un peu mon voyage !", "vi": "Nếu cậu muốn, mình có thể trình bày về tình hình ở Việt Nam. Coi như là một cách để bù lại phần nào chuyến bay của mình!" },
+        { "speaker": "Claire", "fr": "Excellente idée ! La sensibilisation, c'est aussi une forme d'action.", "vi": "Ý hay đấy! Nâng cao nhận thức cũng là một hình thức hành động." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "La déforestation ___ une perte de biodiversité.",
+      "options": ["est due à", "entraîne", "résulte de", "s'explique par"],
+      "answer": 1,
+      "explain": "Nạn phá rừng là nguyên nhân, mất đa dạng sinh học là hệ quả → nguyên nhân + entraîne + hệ quả. Ba lựa chọn còn lại đi theo chiều ngược lại (hệ quả + … + nguyên nhân)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Danh từ hoá của « réduire » là:",
+      "options": ["le réduisement", "la réduite", "la réductance", "la réduction"],
+      "answer": 3,
+      "explain": "Réduire → la réduction (hậu tố -tion, giống cái)."
+    },
+    {
+      "type": "fill",
+      "sentence": "L'augmentation des canicules est ___ en partie au réchauffement climatique.",
+      "answers": ["due"],
+      "vi": "Sự gia tăng các đợt nắng nóng một phần là do sự nóng lên toàn cầu.",
+      "hint": "être dû à — hoà hợp với « l'augmentation » (giống cái, số ít)",
+      "explain": "Chủ ngữ là « l'augmentation » (giống cái, số ít) → due."
+    },
+    {
+      "type": "fill",
+      "sentence": "Le ___ alimentaire est un problème majeur.",
+      "answers": ["gaspillage"],
+      "vi": "Lãng phí thực phẩm là một vấn đề lớn.",
+      "hint": "danh từ của « gaspiller »",
+      "explain": "Gaspiller → le gaspillage (hậu tố -age, giống đực)."
+    },
+    {
+      "type": "fill",
+      "sentence": "Les inondations sont dues ___ fortes pluies.",
+      "answers": ["aux"],
+      "vi": "Lũ lụt là do mưa lớn.",
+      "hint": "à + les = ?",
+      "explain": "Être dû à + les fortes pluies → à + les = aux."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "réchauffement climatique", "vi": "sự nóng lên toàn cầu" },
+        { "fr": "énergie renouvelable", "vi": "năng lượng tái tạo" },
+        { "fr": "empreinte carbone", "vi": "dấu chân carbon" },
+        { "fr": "gaspillage", "vi": "sự lãng phí" },
+        { "fr": "déchet", "vi": "rác thải" },
+        { "fr": "biodiversité", "vi": "đa dạng sinh học" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào là dạng danh từ hoá ĐÚNG của « Les prix de l'énergie augmentent fortement »?",
+      "options": ["La forte augmentation des prix de l'énergie", "L'augmentation fortement des prix de l'énergie", "La fortement augmentation des prix de l'énergie", "Les prix de l'énergie forte augmentation"],
+      "answer": 0,
+      "explain": "Khi danh từ hoá: động từ → danh từ (augmentation), trạng từ → tính từ (fortement → forte), chủ ngữ → bổ ngữ với « de » (des prix)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào diễn đạt ĐÚNG ý: « Ô nhiễm không khí gây ra bệnh hô hấp »?",
+      "options": ["La pollution de l'air est due aux maladies respiratoires.", "La pollution de l'air résulte des maladies respiratoires.", "La pollution de l'air provoque des maladies respiratoires.", "La pollution de l'air s'explique par les maladies respiratoires."],
+      "answer": 2,
+      "explain": "Ô nhiễm là nguyên nhân, đứng trước động từ → « provoque ». Các câu còn lại biến bệnh hô hấp thành nguyên nhân của ô nhiễm — sai nghĩa."
+    },
+    {
+      "type": "dictation",
+      "fr": "La transition écologique exige des efforts de la part de tous les citoyens.",
+      "vi": "Chuyển đổi sinh thái đòi hỏi nỗ lực từ phía tất cả công dân."
+    },
+    {
+      "type": "reorder",
+      "fr": "Le recyclage permet de réduire les déchets.",
+      "vi": "Tái chế giúp giảm lượng rác thải."
+    },
+    {
+      "type": "reorder",
+      "fr": "Il faut lutter contre le gaspillage alimentaire.",
+      "vi": "Cần chống lại lãng phí thực phẩm."
+    },
+    {
+      "type": "speak",
+      "fr": "Le réchauffement climatique engendre des conséquences graves pour la biodiversité.",
+      "vi": "Sự nóng lên toàn cầu gây ra những hậu quả nghiêm trọng cho đa dạng sinh học."
+    }
+  ]
+}

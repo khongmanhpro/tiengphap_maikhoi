@@ -1,0 +1,185 @@
+{
+  "slug": "dong-y-phan-doi",
+  "level": "b1",
+  "unit": "y-kien",
+  "title": "Đồng ý, phản đối, nhượng bộ",
+  "titleFr": "Accord, désaccord et concession",
+  "summary": "Đồng ý hay phản đối ở nhiều mức độ khác nhau, rồi nhượng bộ khéo léo với c'est vrai que… mais, même si, bien que, malgré, pourtant — kỹ năng cốt lõi cho phần thi nói DELF B1.",
+  "minutes": 18,
+  "objectives": [
+    "Diễn đạt đồng ý và phản đối theo mức độ: tout à fait, plutôt, pas vraiment, pas du tout",
+    "Phản hồi nhanh với moi aussi, moi non plus, moi si, pas moi",
+    "Nhượng bộ với c'est vrai que… mais, même si + indicatif, bien que + subjonctif, malgré, pourtant",
+    "Bảo vệ quan điểm của mình mà vẫn lịch sự trong một cuộc thảo luận"
+  ],
+  "vocab": [
+    { "fr": "tout à fait", "vi": "hoàn toàn (đồng ý)", "ipa": "/tu.t‿a.fɛ/", "pos": "adv", "example": { "fr": "Je suis tout à fait d'accord avec vous.", "vi": "Tôi hoàn toàn đồng ý với anh/chị." } },
+    { "fr": "pas du tout", "vi": "hoàn toàn không", "ipa": "/pa dy tu/", "pos": "expr", "example": { "fr": "Je ne suis pas du tout d'accord.", "vi": "Tôi hoàn toàn không đồng ý." } },
+    { "fr": "avoir tort", "vi": "sai, không có lý", "ipa": "/a.vwaʁ tɔʁ/", "pos": "expr", "example": { "fr": "Je pense que tu as tort sur ce point.", "vi": "Tôi nghĩ bạn sai ở điểm này." } },
+    { "fr": "se tromper", "vi": "nhầm, lầm", "ipa": "/sə tʁɔ̃.pe/", "pos": "v", "example": { "fr": "Je crois que tu te trompes.", "vi": "Tôi nghĩ là bạn nhầm rồi." } },
+    { "fr": "être contre", "vi": "phản đối, chống lại (ngược với être pour)", "ipa": "/ɛtʁ kɔ̃tʁ/", "pos": "expr", "example": { "fr": "Tu es pour ou contre les cours en ligne ?", "vi": "Bạn ủng hộ hay phản đối việc học trực tuyến?" } },
+    { "fr": "certes", "vi": "đành rằng, quả thật (thường đi với mais)", "ipa": "/sɛʁt/", "pos": "adv", "example": { "fr": "Certes, c'est cher, mais c'est pratique.", "vi": "Đành rằng đắt, nhưng tiện." } },
+    { "fr": "pourtant", "vi": "vậy mà, thế nhưng", "ipa": "/puʁ.tɑ̃/", "pos": "adv", "example": { "fr": "Il a beaucoup révisé, pourtant il a raté l'examen.", "vi": "Anh ấy đã ôn rất nhiều, vậy mà vẫn trượt." } },
+    { "fr": "même si", "vi": "cho dù, ngay cả khi (+ indicatif)", "ipa": "/mɛm si/", "pos": "conj", "example": { "fr": "Même si c'est difficile, je vais continuer.", "vi": "Cho dù khó, tôi vẫn sẽ tiếp tục." } },
+    { "fr": "bien que", "vi": "mặc dù (+ subjonctif)", "ipa": "/bjɛ̃ kə/", "pos": "conj", "example": { "fr": "Bien qu'il soit fatigué, il vient au cours.", "vi": "Mặc dù mệt, anh ấy vẫn đến lớp." } },
+    { "fr": "malgré", "vi": "bất chấp, mặc dù (+ danh từ)", "ipa": "/mal.ɡʁe/", "pos": "prep", "example": { "fr": "Malgré la pluie, nous sommes sortis.", "vi": "Bất chấp trời mưa, chúng tôi vẫn ra ngoài." } },
+    { "fr": "argument", "vi": "lý lẽ, luận điểm", "ipa": "/aʁ.ɡy.mɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "C'est un bon argument.", "vi": "Đó là một lý lẽ hay." } },
+    { "fr": "avantage", "vi": "ưu điểm, lợi ích", "ipa": "/a.vɑ̃.taʒ/", "gender": "m", "pos": "n", "example": { "fr": "La colocation a beaucoup d'avantages.", "vi": "Ở ghép có nhiều ưu điểm." } },
+    { "fr": "inconvénient", "vi": "nhược điểm, bất tiện", "ipa": "/ɛ̃.kɔ̃.ve.njɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Le principal inconvénient, c'est le bruit.", "vi": "Nhược điểm chính là tiếng ồn." } },
+    { "fr": "convaincre", "vi": "thuyết phục", "ipa": "/kɔ̃.vɛ̃kʁ/", "pos": "v", "example": { "fr": "Tes arguments ne m'ont pas convaincu.", "vi": "Lý lẽ của bạn chưa thuyết phục được tôi." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Đồng ý và phản đối: chọn đúng mức độ",
+      "body": [
+        "Trong thảo luận, người Pháp ít khi chỉ nói « oui » hay « non ». Họ cho biết **mức độ** đồng ý, từ rất mạnh đến rất nhẹ.",
+        "**Đồng ý**: Je suis (tout à fait) d'accord avec toi / vous. — Tu as raison. — C'est vrai. — Exactement ! — Je partage ton avis.",
+        "**Phản đối**: Je ne suis pas d'accord. — Je ne suis pas du tout d'accord. — Tu as tort. Mềm mỏng hơn: **Je ne suis pas sûr(e)**, **Pas vraiment**, **Je ne vois pas les choses comme ça**.",
+        "Để phản hồi nhanh một câu của người khác: câu khẳng định + mình cũng vậy → **moi aussi**; câu phủ định + mình cũng vậy → **moi non plus**; câu phủ định + mình thì khác → **moi si**; câu khẳng định + mình thì khác → **pas moi**."
+      ],
+      "table": {
+        "headers": ["Mức độ", "Mẫu câu"],
+        "rows": [
+          ["Đồng ý hoàn toàn", "Je suis tout à fait d'accord. / Absolument ! / Exactement !"],
+          ["Đồng ý", "Je suis d'accord avec toi. / Tu as raison. / Je partage ton avis."],
+          ["Đồng ý một phần", "Je suis plutôt d'accord. / Oui, en partie. / Pas tout à fait."],
+          ["Phản đối nhẹ", "Je ne suis pas sûr(e). / Pas vraiment. / Je ne vois pas les choses comme ça."],
+          ["Phản đối mạnh", "Je ne suis pas du tout d'accord. / Tu as tort. / Absolument pas !"]
+        ]
+      },
+      "examples": [
+        { "fr": "J'aime les cours du matin. — Moi aussi !", "vi": "Tớ thích học buổi sáng. — Tớ cũng vậy!" },
+        { "fr": "Je n'aime pas les examens oraux. — Moi non plus.", "vi": "Tớ không thích thi vấn đáp. — Tớ cũng không." },
+        { "fr": "Je ne suis pas fatigué. — Moi si, je suis épuisé !", "vi": "Tớ không mệt. — Tớ thì có, tớ kiệt sức rồi!" },
+        { "fr": "Je trouve ce film génial. — Pas moi, je me suis ennuyé.", "vi": "Tớ thấy phim này tuyệt. — Tớ thì không, tớ thấy chán." }
+      ],
+      "tip": "Người Việt thường ngại nói « không » thẳng mặt, nhưng ở Pháp, phản đối trong thảo luận là bình thường và được tôn trọng — miễn là bạn **đưa ra lý lẽ**. Đừng chỉ nói « Je ne suis pas d'accord », hãy thêm **parce que…**. Lưu ý: « D'accord ! » đứng một mình chỉ có nghĩa là « OK, được », chưa chắc là đồng tình với quan điểm."
+    },
+    {
+      "type": "grammar",
+      "title": "Nhượng bộ: thừa nhận ý người khác rồi phản bác",
+      "body": [
+        "**Nhượng bộ** (la concession) là thừa nhận một phần ý kiến của người đối diện, rồi đưa ra ý của mình. Cách lập luận này được đánh giá cao trong bài thi DELF.",
+        "**C'est vrai que… mais…** hoặc **Certes…, mais…** (trang trọng hơn): C'est vrai que le studio est cher, mais il est près de la fac.",
+        "**Même si + indicatif**: Même si le loyer est élevé, je préfère vivre seul. **Bien que + subjonctif**: Bien que le loyer soit élevé, je préfère vivre seul. Hai câu cùng nghĩa, nhưng bien que trang trọng hơn và bắt buộc đi với subjonctif.",
+        "**Malgré + danh từ**: Malgré le prix, je préfère vivre seul. **Pourtant** (vậy mà) và **quand même** (dù sao vẫn) nằm ở vế thứ hai: Le loyer est élevé, pourtant je préfère vivre seul. / Le loyer est élevé, mais je préfère quand même vivre seul."
+      ],
+      "table": {
+        "headers": ["Từ nối", "Theo sau là", "Ví dụ"],
+        "rows": [
+          ["c'est vrai que… mais / certes… mais", "indicatif", "Certes, c'est loin, mais c'est calme."],
+          ["même si", "indicatif", "Même si c'est loin, j'y vais à vélo."],
+          ["bien que", "subjonctif", "Bien que ce soit loin, j'y vais à vélo."],
+          ["malgré", "danh từ", "Malgré la distance, j'y vais à vélo."],
+          ["pourtant / quand même", "mệnh đề (indicatif)", "C'est loin, pourtant j'y vais à vélo."]
+        ]
+      },
+      "tip": "Lỗi rất hay gặp: dùng subjonctif sau même si (« même si ce soit » ✗) hoặc indicatif sau bien que (« bien que c'est » ✗). Mẹo nhớ: **même si** có chữ **si**, mà sau si không bao giờ có subjonctif → **indicatif**. **Bien que** thì luôn đi với **subjonctif**, giống **il faut que**."
+    },
+    {
+      "type": "dialogue",
+      "title": "Sinh viên có nên đi làm thêm?",
+      "context": "Trong giờ thảo luận ở lớp tiếng Pháp, Khoa và Camille tranh luận: sinh viên có nên đi làm thêm trong năm học không?",
+      "lines": [
+        { "speaker": "Camille", "fr": "Moi, je pense que tous les étudiants devraient avoir un petit boulot. On apprend beaucoup de choses.", "vi": "Tớ nghĩ là sinh viên nào cũng nên đi làm thêm. Mình học được rất nhiều thứ." },
+        { "speaker": "Khoa", "fr": "Je suis plutôt d'accord : c'est utile pour l'expérience. Mais travailler pendant l'année, c'est fatigant.", "vi": "Tớ khá đồng ý: làm thêm có ích cho kinh nghiệm. Nhưng vừa học vừa làm trong năm học thì mệt lắm." },
+        { "speaker": "Camille", "fr": "C'est vrai que c'est fatigant, mais ça permet d'être indépendant. Moi, je ne demande plus d'argent à mes parents.", "vi": "Đúng là mệt thật, nhưng nó giúp mình tự lập. Tớ không còn xin tiền bố mẹ nữa." },
+        { "speaker": "Khoa", "fr": "Je comprends. Pourtant, certains étudiants ratent leurs examens à cause du travail.", "vi": "Tớ hiểu. Thế nhưng có những sinh viên trượt thi vì đi làm." },
+        { "speaker": "Camille", "fr": "Là, je ne suis pas d'accord. Même si on travaille, on peut réussir. Il faut juste bien s'organiser.", "vi": "Chỗ này thì tớ không đồng ý. Cho dù đi làm, mình vẫn có thể học tốt. Chỉ cần biết sắp xếp thôi." },
+        { "speaker": "Khoa", "fr": "Bien que tu aies raison sur l'organisation, ce n'est pas facile pour tout le monde. Pour un étudiant étranger, les cours en français demandent beaucoup de temps.", "vi": "Mặc dù cậu nói đúng về chuyện sắp xếp, nhưng không phải ai cũng làm được dễ dàng. Với sinh viên nước ngoài, học bằng tiếng Pháp tốn rất nhiều thời gian." },
+        { "speaker": "Camille", "fr": "Ça, c'est un bon argument. Je n'y avais pas pensé.", "vi": "Cái đó là một lý lẽ hay. Tớ chưa nghĩ tới." },
+        { "speaker": "Khoa", "fr": "Et puis, les étudiants étrangers ne peuvent pas travailler autant qu'ils veulent : le nombre d'heures est limité.", "vi": "Hơn nữa, sinh viên nước ngoài không được làm bao nhiêu tuỳ thích: số giờ làm bị giới hạn." },
+        { "speaker": "Camille", "fr": "Certes, mais quelques heures par semaine, c'est quand même possible, non ?", "vi": "Đành vậy, nhưng làm vài giờ mỗi tuần thì vẫn được mà, đúng không?" },
+        { "speaker": "Khoa", "fr": "Oui, là, je suis tout à fait d'accord. Un petit boulot le week-end, pourquoi pas !", "vi": "Ừ, cái này thì tớ hoàn toàn đồng ý. Làm thêm cuối tuần thì sao lại không!" },
+        { "speaker": "Camille", "fr": "Alors, on est d'accord : travailler un peu, oui, mais pas au détriment des études.", "vi": "Vậy là mình thống nhất nhé: làm thêm một chút thì được, nhưng không được ảnh hưởng đến việc học." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Même si le loyer ___ cher, je préfère vivre seul.",
+      "options": ["soit", "est", "être", "sois"],
+      "answer": 1,
+      "explain": "« Même si » luôn đi với indicatif: est."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Bien que le loyer ___ cher, je préfère vivre seul.",
+      "options": ["est", "sera", "a", "soit"],
+      "answer": 3,
+      "explain": "« Bien que » luôn đi với subjonctif: soit."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Bạn của bạn nói: « Je n'aime pas les examens oraux. » Bạn cũng không thích. Bạn trả lời:",
+      "options": ["Moi non plus.", "Moi aussi.", "Moi si.", "Pas moi."],
+      "answer": 0,
+      "explain": "Câu gốc là phủ định, và bạn đồng tình → moi non plus (tớ cũng không)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và cho biết người nói:",
+      "audio": "Je ne suis pas du tout d'accord avec toi.",
+      "options": ["hoàn toàn đồng ý", "đồng ý một phần", "hoàn toàn không đồng ý", "chưa có ý kiến"],
+      "answer": 2,
+      "explain": "« Pas du tout » = hoàn toàn không → phản đối mạnh."
+    },
+    {
+      "type": "fill",
+      "sentence": "___ la grève, je suis allé en cours.",
+      "answers": ["Malgré", "malgré"],
+      "vi": "Mặc dù có đình công, tôi vẫn đi học.",
+      "hint": "Từ nhượng bộ đứng trước danh từ, nghĩa là « bất chấp »",
+      "explain": "Trước một danh từ (la grève), dùng malgré. Bien que và même si phải đi với một mệnh đề."
+    },
+    {
+      "type": "fill",
+      "sentence": "Bien que ce cours ___ difficile, je l'adore.",
+      "answers": ["soit"],
+      "vi": "Mặc dù môn học này khó, tôi rất thích nó.",
+      "hint": "être, subjonctif, ngôi il",
+      "explain": "« Bien que » + subjonctif. Être ở subjonctif, ngôi il: qu'il soit."
+    },
+    {
+      "type": "fill",
+      "sentence": "Je pense que tu as ___ : ce n'est pas vrai.",
+      "answers": ["tort"],
+      "vi": "Tớ nghĩ là cậu sai: điều đó không đúng.",
+      "hint": "Trái nghĩa với « avoir raison »",
+      "explain": "Avoir raison = nói đúng; avoir tort = sai."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "tout à fait d'accord", "vi": "hoàn toàn đồng ý" },
+        { "fr": "pas du tout", "vi": "hoàn toàn không" },
+        { "fr": "certes", "vi": "đành rằng, quả thật" },
+        { "fr": "pourtant", "vi": "vậy mà, thế nhưng" },
+        { "fr": "malgré", "vi": "bất chấp (+ danh từ)" },
+        { "fr": "un inconvénient", "vi": "một nhược điểm" }
+      ]
+    },
+    {
+      "type": "dictation",
+      "fr": "C'est vrai que c'est cher, mais c'est pratique.",
+      "vi": "Đúng là đắt thật, nhưng tiện."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je partage tout à fait ton avis.",
+      "vi": "Tôi hoàn toàn đồng quan điểm với bạn."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je ne vois pas les choses comme ça.",
+      "vi": "Tôi không nhìn nhận mọi việc như vậy."
+    },
+    {
+      "type": "speak",
+      "fr": "Je comprends ton point de vue, mais je ne suis pas tout à fait d'accord.",
+      "vi": "Tôi hiểu quan điểm của bạn, nhưng tôi không hoàn toàn đồng ý."
+    }
+  ]
+}

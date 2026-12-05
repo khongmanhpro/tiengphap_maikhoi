@@ -17,7 +17,7 @@ export function Footer() {
         <FooterCol title="Du học" links={[["/cam-nang", "Cẩm nang du học"], ["/cam-nang/quy-trinh-campus-france", "Quy trình Campus France"], ["/cam-nang/visa-du-hoc", "Visa du học"]]} />
       </div>
       <div className="border-t border-paper/15 py-5 text-center text-xs text-paper/50">
-        © {new Date().getFullYear()} Bonjour Bạn · Nội dung miễn phí cho mục đích học tập
+        © {new Date().getFullYear()} Mạnh Khôi · Nội dung miễn phí cho mục đích học tập
       </div>
     </footer>
   );

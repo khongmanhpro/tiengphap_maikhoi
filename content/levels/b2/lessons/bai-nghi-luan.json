@@ -1,0 +1,187 @@
+{
+  "slug": "bai-nghi-luan",
+  "level": "b2",
+  "unit": "van-viet",
+  "title": "Bài nghị luận DELF B2",
+  "titleFr": "L'essai argumenté",
+  "summary": "Lập dàn ý và viết một bài nghị luận DELF B2 hoàn chỉnh: mở bài có problématique, thân bài theo dàn ý biện chứng hoặc phân tích, kết bài có tổng kết và mở rộng — kèm các cấu trúc khách quan, trang trọng.",
+  "minutes": 20,
+  "objectives": [
+    "Hiểu yêu cầu phần production écrite DELF B2 và các dạng đề thường gặp",
+    "Viết mở bài 4 bước: accroche – giới thiệu chủ đề – problématique – annonce du plan",
+    "Chọn dàn ý phù hợp (biện chứng, phân tích, chủ đề) và viết kết bài có bilan và ouverture",
+    "Dùng cấu trúc khách quan: il est indéniable que, force est de constater que, il est essentiel que + subjonctif, câu hỏi gián tiếp"
+  ],
+  "vocab": [
+    { "fr": "essai argumenté", "vi": "bài nghị luận", "ipa": "/e.sɛ aʁ.ɡy.mɑ̃.te/", "gender": "m", "pos": "n", "example": { "fr": "Au DELF B2, on vous demande souvent de rédiger un essai argumenté.", "vi": "Ở kỳ thi DELF B2, bạn thường được yêu cầu viết một bài nghị luận." } },
+    { "fr": "accroche", "vi": "câu dẫn dắt, câu mở đầu gây chú ý", "ipa": "/a.kʁɔʃ/", "gender": "f", "pos": "n", "example": { "fr": "Une bonne accroche éveille immédiatement l'intérêt du lecteur.", "vi": "Một câu dẫn dắt hay khơi gợi ngay sự quan tâm của người đọc." } },
+    { "fr": "enjeu", "vi": "vấn đề then chốt, điều được mất", "ipa": "/ɑ̃.ʒø/", "gender": "m", "pos": "n", "example": { "fr": "La réussite des étudiants salariés est un enjeu majeur pour les universités.", "vi": "Thành công của sinh viên đi làm là một vấn đề then chốt đối với các trường đại học." } },
+    { "fr": "prendre position", "vi": "bày tỏ lập trường", "ipa": "/pʁɑ̃dʁ pɔ.zi.sjɔ̃/", "pos": "expr", "example": { "fr": "Dans votre essai, il faut prendre position clairement.", "vi": "Trong bài nghị luận, cần bày tỏ lập trường rõ ràng." } },
+    { "fr": "dans quelle mesure", "vi": "đến mức độ nào, trong chừng mực nào", "ipa": "/dɑ̃ kɛl mə.zyʁ/", "pos": "expr", "example": { "fr": "Dans quelle mesure le travail étudiant nuit-il à la réussite des études ?", "vi": "Việc đi làm thêm ảnh hưởng xấu đến kết quả học tập của sinh viên đến mức nào?" } },
+    { "fr": "plan dialectique", "vi": "dàn ý biện chứng (luận đề – phản đề – tổng hợp)", "ipa": "/plɑ̃ dja.lɛk.tik/", "gender": "m", "pos": "n", "example": { "fr": "Le plan dialectique convient bien aux sujets « pour ou contre ».", "vi": "Dàn ý biện chứng rất hợp với các đề « ủng hộ hay phản đối »." } },
+    { "fr": "thèse", "vi": "luận đề, quan điểm được bảo vệ", "ipa": "/tɛz/", "gender": "f", "pos": "n", "example": { "fr": "Dans la première partie, je présente la thèse des partisans du projet.", "vi": "Trong phần thứ nhất, tôi trình bày luận đề của những người ủng hộ dự án." } },
+    { "fr": "antithèse", "vi": "phản đề, quan điểm đối lập", "ipa": "/ɑ̃.ti.tɛz/", "gender": "f", "pos": "n", "example": { "fr": "Dans l'antithèse, on examine les arguments opposés.", "vi": "Trong phần phản đề, ta xem xét các lý lẽ trái chiều." } },
+    { "fr": "développement", "vi": "thân bài", "ipa": "/de.vlɔp.mɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Le développement comporte généralement deux ou trois parties.", "vi": "Thân bài thường gồm hai hoặc ba phần." } },
+    { "fr": "il est indéniable que", "vi": "không thể phủ nhận rằng (+ indicatif)", "ipa": "/il ɛ.t‿ɛ̃.de.njabl kə/", "pos": "expr", "example": { "fr": "Il est indéniable que travailler pendant ses études développe l'autonomie.", "vi": "Không thể phủ nhận rằng đi làm trong khi học giúp phát triển tính tự lập." } },
+    { "fr": "force est de constater que", "vi": "phải thừa nhận rằng (+ indicatif)", "ipa": "/fɔʁs ɛ d(ə) kɔ̃s.ta.te kə/", "pos": "expr", "example": { "fr": "Force est de constater que ce problème persiste.", "vi": "Phải thừa nhận rằng vấn đề này vẫn còn tồn tại." } },
+    { "fr": "en définitive", "vi": "rốt cuộc, tóm lại", "ipa": "/ɑ̃ de.fi.ni.tiv/", "pos": "adv", "example": { "fr": "En définitive, tout dépend du nombre d'heures travaillées.", "vi": "Rốt cuộc, mọi thứ phụ thuộc vào số giờ làm việc." } },
+    { "fr": "bilan", "vi": "sự tổng kết, đánh giá tổng thể", "ipa": "/bi.lɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "La conclusion commence par un bilan de la réflexion.", "vi": "Kết bài bắt đầu bằng phần tổng kết những gì đã phân tích." } },
+    { "fr": "ouverture", "vi": "phần mở rộng (ở cuối kết bài)", "ipa": "/u.vɛʁ.tyʁ/", "gender": "f", "pos": "n", "example": { "fr": "Terminez par une ouverture sur une question plus large.", "vi": "Hãy kết thúc bằng một phần mở rộng sang một vấn đề rộng hơn." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Bố cục bài nghị luận: mở bài – thân bài – kết bài",
+      "body": [
+        "Phần **production écrite** của DELF B2 kéo dài **1 giờ**, yêu cầu tối thiểu **250 từ**. Đề có thể yêu cầu một **bài nghị luận**, một **bài báo**, một **thư gửi toà soạn** hay một **bài đóng góp trên diễn đàn** — nhưng tất cả đều đòi hỏi bạn **prendre position** và lập luận có tổ chức. Cách viết từng đoạn thân bài bạn đã học ở bài Từ nối lập luận; bài này tập trung vào **bố cục toàn bài**.",
+        "**Mở bài (introduction)** gồm 4 bước: (1) **accroche** — một câu dẫn dắt (một hiện tượng thời sự, một nhận định chung, một câu hỏi); (2) **giới thiệu chủ đề**; (3) **problématique** — câu hỏi trung tâm mà bài viết sẽ trả lời; (4) **annonce du plan** — báo trước các phần.",
+        "**Thân bài (développement)**: chọn một dàn ý. **Dàn ý biện chứng (plan dialectique)**: thèse → antithèse → synthèse, hợp với đề « pour ou contre ». **Dàn ý phân tích (plan analytique)**: hiện trạng → nguyên nhân → hệ quả → giải pháp, hợp với đề về một vấn đề xã hội. **Dàn ý chủ đề (plan thématique)**: xét lần lượt các khía cạnh kinh tế, xã hội, cá nhân…",
+        "**Kết bài (conclusion)**: (1) **bilan** — tóm tắt câu trả lời cho problématique và khẳng định quan điểm; (2) **ouverture** — mở rộng sang một vấn đề liên quan. **Không** đưa luận điểm mới vào kết bài."
+      ],
+      "table": {
+        "headers": ["Phần", "Bước", "Câu mẫu"],
+        "rows": [
+          ["Mở bài", "Accroche", "Aujourd'hui, de plus en plus d'étudiants exercent un emploi pendant leurs études."],
+          ["Mở bài", "Problématique", "On peut dès lors se demander si le travail étudiant constitue un atout ou un obstacle."],
+          ["Mở bài", "Annonce du plan", "Nous verrons dans un premier temps ses avantages, puis nous en examinerons les limites."],
+          ["Thân bài", "Chuyển phần", "Cependant, cette expérience présente aussi des inconvénients."],
+          ["Kết bài", "Bilan", "En définitive, le travail étudiant est bénéfique, à condition de rester raisonnable."],
+          ["Kết bài", "Ouverture", "Ne faudrait-il pas, dès lors, mieux aider financièrement les étudiants ?"]
+        ]
+      },
+      "examples": [
+        { "fr": "Dans quelle mesure l'apprentissage d'une langue étrangère favorise-t-il l'ouverture d'esprit ?", "vi": "Việc học một ngoại ngữ thúc đẩy sự cởi mở đến mức nào?" },
+        { "fr": "Nous analyserons d'abord les causes de ce phénomène, puis nous envisagerons des solutions.", "vi": "Trước hết chúng ta sẽ phân tích nguyên nhân của hiện tượng này, sau đó sẽ xem xét các giải pháp." }
+      ],
+      "tip": "Mẹo thi DELF B2: **đọc kỹ đề để xác định dạng văn bản** (essai, article, lettre, forum) và **vai trò** bạn được giao — viết sai dạng sẽ mất điểm phần « respect de la consigne ». Gợi ý phân bổ thời gian: khoảng **10 phút lập dàn ý**, 40 phút viết, 10 phút soát lỗi (hoà hợp giống – số, đuôi động từ, subjonctif). Ghi số từ ở cuối bài nếu đề yêu cầu. Người Việt hay viết mở bài quá dài: 4–5 câu là đủ."
+    },
+    {
+      "type": "grammar",
+      "title": "Văn phong khách quan: cấu trúc vô nhân xưng và câu hỏi gián tiếp",
+      "body": [
+        "Bài nghị luận B2 cần **giọng văn khách quan**, hạn chế lặp đi lặp lại « je pense que ». Hãy dùng **cấu trúc vô nhân xưng (tournures impersonnelles)** để nêu nhận định, và chú ý **thức** của động từ theo sau.",
+        "Cấu trúc chỉ **sự chắc chắn** đi với **indicatif**: il est indéniable que, il est évident que, il est clair que, force est de constater que. Cấu trúc chỉ **sự cần thiết, đánh giá, cảm xúc, nghi ngờ** đi với **subjonctif**: il faut que, il est essentiel que, il est souhaitable que, il est regrettable que, il est peu probable que.",
+        "**Problématique** thường viết dưới dạng **câu hỏi trực tiếp có đảo ngữ** (« Dans quelle mesure le travail étudiant nuit-il aux études ? ») hoặc **câu hỏi gián tiếp** (« On peut se demander **si** le travail étudiant nuit aux études. »). Trong câu hỏi gián tiếp: **không đảo ngữ, không dấu chấm hỏi**; « est-ce que » → **si**, « qu'est-ce que » → **ce que**.",
+        "Để tránh lặp « je », có thể dùng **on** hoặc **nous** (« Nous verrons que… », « On constate que… »). Tuy vậy, khi **nêu quan điểm cá nhân**, nhất là ở kết bài, « je » hoàn toàn được chấp nhận trong DELF."
+      ],
+      "table": {
+        "headers": ["Cấu trúc", "Thức theo sau", "Ví dụ"],
+        "rows": [
+          ["il est indéniable que", "indicatif", "Il est indéniable que le travail étudiant développe l'autonomie."],
+          ["force est de constater que", "indicatif", "Force est de constater que ce problème persiste."],
+          ["il est essentiel que", "subjonctif", "Il est essentiel que les universités soient plus flexibles."],
+          ["il est regrettable que", "subjonctif", "Il est regrettable que certains étudiants aient autant de difficultés financières."],
+          ["on peut se demander si", "indicatif (câu hỏi gián tiếp)", "On peut se demander si cette mesure est efficace."]
+        ]
+      },
+      "examples": [
+        { "fr": "Il est souhaitable que chaque étudiant puisse se consacrer pleinement à ses études.", "vi": "Điều đáng mong muốn là mỗi sinh viên có thể toàn tâm cho việc học." },
+        { "fr": "On peut se demander si le travail étudiant est un obstacle à la réussite.", "vi": "Có thể đặt câu hỏi liệu việc đi làm thêm có phải là trở ngại cho thành công trong học tập hay không." }
+      ],
+      "tip": "Lỗi kinh điển của người Việt: viết « Il est évident que… » rồi chia **subjonctif**, hoặc « Il faut que… » rồi chia **indicatif**. Quy tắc nhớ nhanh: **chắc chắn → indicatif**; **cần thiết / mong muốn / cảm xúc / nghi ngờ → subjonctif**. Và nhớ: câu hỏi gián tiếp **không bao giờ** chứa « est-ce que » hay dấu « ? »."
+    },
+    {
+      "type": "dialogue",
+      "title": "Sửa dàn ý bài nghị luận",
+      "context": "Minh luyện thi DELF B2 tại Alliance française. Đề bài: « Le travail étudiant : un atout ou un obstacle à la réussite ? Vous rédigerez un essai argumenté. » Cô Garnier xem dàn ý của Minh.",
+      "lines": [
+        { "speaker": "Mme Garnier", "fr": "Alors, Minh, montrez-moi votre introduction. Quelle est votre accroche ?", "vi": "Nào Minh, cho cô xem phần mở bài. Câu dẫn dắt của em là gì?" },
+        { "speaker": "Minh", "fr": "J'ai écrit : « Aujourd'hui, beaucoup d'étudiants travaillent pendant leurs études. » Ensuite, je donne directement mon opinion.", "vi": "Em viết: « Ngày nay, nhiều sinh viên đi làm trong khi học. » Sau đó, em nêu thẳng ý kiến của mình." },
+        { "speaker": "Mme Garnier", "fr": "L'accroche convient. En revanche, il vous manque la problématique. Il faut poser la question centrale avant de prendre position.", "vi": "Câu dẫn dắt ổn. Ngược lại, em còn thiếu problématique. Cần đặt câu hỏi trung tâm trước khi bày tỏ lập trường." },
+        { "speaker": "Minh", "fr": "Je pourrais écrire : « On peut se demander si le travail étudiant est-il un obstacle » ?", "vi": "Em có thể viết: « On peut se demander si le travail étudiant est-il un obstacle » được không ạ?" },
+        { "speaker": "Mme Garnier", "fr": "Presque ! Dans une question indirecte, pas d'inversion : « On peut se demander si le travail étudiant est un obstacle. » Ou alors une question directe : « Dans quelle mesure le travail étudiant est-il un obstacle ? »", "vi": "Gần đúng rồi! Trong câu hỏi gián tiếp thì không đảo ngữ: « On peut se demander si le travail étudiant est un obstacle. » Hoặc dùng câu hỏi trực tiếp: « Dans quelle mesure le travail étudiant est-il un obstacle ? »" },
+        { "speaker": "Minh", "fr": "D'accord. Pour le plan, je pensais faire thèse, antithèse, synthèse.", "vi": "Vâng ạ. Về dàn ý, em định làm luận đề, phản đề, tổng hợp." },
+        { "speaker": "Mme Garnier", "fr": "Bonne idée, c'est un sujet « pour ou contre ». Mais avec deux cent cinquante mots, deux parties bien développées suffisent souvent. Annoncez-les clairement à la fin de l'introduction.", "vi": "Ý hay, đây là một đề « ủng hộ hay phản đối ». Nhưng với hai trăm năm mươi từ, hai phần được phát triển kỹ thường là đủ. Hãy báo trước chúng thật rõ ở cuối mở bài." },
+        { "speaker": "Minh", "fr": "Alors : « Nous verrons d'abord les avantages du travail étudiant, puis nous en examinerons les limites. »", "vi": "Vậy thì: « Trước hết chúng ta sẽ xem xét những lợi ích của việc đi làm thêm, sau đó sẽ phân tích những giới hạn của nó. »" },
+        { "speaker": "Mme Garnier", "fr": "Parfait. Et dans la conclusion, n'oubliez ni le bilan ni l'ouverture. Il est essentiel que votre conclusion réponde à la problématique.", "vi": "Hoàn hảo. Và ở kết bài, đừng quên cả phần tổng kết lẫn phần mở rộng. Điều thiết yếu là kết bài phải trả lời được problématique." },
+        { "speaker": "Minh", "fr": "Pour l'ouverture, je pourrais demander : « Ne faudrait-il pas mieux aider financièrement les étudiants ? »", "vi": "Về phần mở rộng, em có thể đặt câu hỏi: « Chẳng phải nên hỗ trợ tài chính cho sinh viên tốt hơn sao? »" },
+        { "speaker": "Mme Garnier", "fr": "Excellent. Force est de constater que vous progressez !", "vi": "Xuất sắc. Phải thừa nhận là em đang tiến bộ đấy!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Trong mở bài của bài nghị luận DELF B2, thứ tự hợp lý là:",
+      "options": ["Problématique → accroche → annonce du plan → giới thiệu chủ đề", "Accroche → giới thiệu chủ đề → problématique → annonce du plan", "Annonce du plan → accroche → bilan → problématique", "Accroche → bilan → ouverture → problématique"],
+      "answer": 1,
+      "explain": "Mở bài đi từ chung đến riêng: câu dẫn dắt → giới thiệu chủ đề → câu hỏi trung tâm → báo trước dàn ý. Bilan và ouverture thuộc về kết bài."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Đề bài: « Faut-il interdire la voiture en centre-ville ? Vous êtes pour ou contre ? » Dàn ý nào phù hợp nhất?",
+      "options": ["Kể lại một câu chuyện cá nhân theo trình tự thời gian", "Liệt kê từ vựng về giao thông", "Chỉ trình bày lý lẽ ủng hộ, bỏ qua mọi ý kiến trái chiều", "Dàn ý biện chứng: thèse – antithèse – synthèse"],
+      "answer": 3,
+      "explain": "Đề « pour ou contre » hợp với dàn ý biện chứng: xem xét lý lẽ hai phía rồi đưa ra quan điểm có sắc thái."
+    },
+    {
+      "type": "fill",
+      "sentence": "Il est essentiel que les universités ___ plus flexibles.",
+      "answers": ["soient"],
+      "vi": "Điều thiết yếu là các trường đại học phải linh hoạt hơn.",
+      "hint": "être, subjonctif, ngôi ils",
+      "explain": "« Il est essentiel que » diễn tả sự cần thiết → subjonctif: qu'elles soient."
+    },
+    {
+      "type": "fill",
+      "sentence": "On peut se demander ___ cette mesure est vraiment efficace.",
+      "answers": ["si"],
+      "vi": "Có thể đặt câu hỏi liệu biện pháp này có thực sự hiệu quả hay không.",
+      "hint": "câu hỏi gián tiếp dạng có/không",
+      "explain": "Trong câu hỏi gián tiếp, « est-ce que » trở thành « si », không đảo ngữ, không dấu chấm hỏi."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào là một problématique ĐÚNG ngữ pháp?",
+      "options": ["On peut se demander si le télétravail est-il efficace.", "On peut se demander est-ce que le télétravail est efficace.", "Dans quelle mesure le télétravail est-il efficace ?", "Dans quelle mesure est-ce que le télétravail est-il efficace ?"],
+      "answer": 2,
+      "explain": "Câu hỏi trực tiếp với đảo ngữ phức (le télétravail est-il) là đúng. Câu hỏi gián tiếp không đảo ngữ, không dùng « est-ce que »; không kết hợp « est-ce que » với đảo ngữ."
+    },
+    {
+      "type": "fill",
+      "sentence": "Il est indéniable que cette expérience ___ très enrichissante pour les jeunes.",
+      "answers": ["est"],
+      "vi": "Không thể phủ nhận rằng trải nghiệm này rất bổ ích đối với người trẻ.",
+      "hint": "être, indicatif présent, ngôi elle",
+      "explain": "« Il est indéniable que » diễn tả sự chắc chắn → indicatif, không dùng subjonctif."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "accroche", "vi": "câu dẫn dắt" },
+        { "fr": "problématique", "vi": "câu hỏi trung tâm" },
+        { "fr": "bilan", "vi": "phần tổng kết" },
+        { "fr": "ouverture", "vi": "phần mở rộng" },
+        { "fr": "thèse", "vi": "luận đề" },
+        { "fr": "antithèse", "vi": "phản đề" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Trong kết bài (conclusion), điều nào KHÔNG nên làm?",
+      "options": ["Đưa ra một luận điểm hoàn toàn mới chưa được phân tích", "Tóm tắt câu trả lời cho problématique", "Mở rộng sang một vấn đề liên quan", "Khẳng định lại quan điểm cá nhân"],
+      "answer": 0,
+      "explain": "Kết bài gồm bilan (tổng kết, khẳng định quan điểm) và ouverture (mở rộng). Luận điểm mới phải nằm trong thân bài."
+    },
+    {
+      "type": "dictation",
+      "fr": "Force est de constater que ce problème concerne de nombreux étudiants.",
+      "vi": "Phải thừa nhận rằng vấn đề này liên quan đến nhiều sinh viên."
+    },
+    {
+      "type": "reorder",
+      "fr": "Nous verrons d'abord les avantages de cette mesure.",
+      "vi": "Trước hết chúng ta sẽ xem xét những lợi ích của biện pháp này."
+    },
+    {
+      "type": "reorder",
+      "fr": "En définitive, tout dépend de la situation personnelle.",
+      "vi": "Rốt cuộc, mọi thứ phụ thuộc vào hoàn cảnh cá nhân."
+    },
+    {
+      "type": "speak",
+      "fr": "Dans quelle mesure le travail étudiant est-il un obstacle à la réussite ?",
+      "vi": "Việc đi làm thêm là trở ngại cho thành công trong học tập đến mức nào?"
+    }
+  ]
+}

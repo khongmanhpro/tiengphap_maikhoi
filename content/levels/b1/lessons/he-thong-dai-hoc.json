@@ -1,0 +1,183 @@
+{
+  "slug": "he-thong-dai-hoc",
+  "level": "b1",
+  "unit": "hoc-tap",
+  "title": "Hệ thống đại học Pháp (LMD)",
+  "titleFr": "Le système universitaire LMD",
+  "summary": "Hiểu cấu trúc Licence – Master – Doctorat, tín chỉ ECTS, các hình thức học (CM, TD) và cách chấm điểm trên 20; đồng thời biết nói về việc học của mình với être en, faire des études de, depuis, il y a, pendant.",
+  "minutes": 18,
+  "objectives": [
+    "Hiểu hệ thống LMD: Licence, Master, Doctorat và tín chỉ ECTS",
+    "Nắm từ vựng đời sống đại học: cours magistral, TD, partiels, rattrapage, mémoire…",
+    "Nói về cấp học, ngành học với être en, faire des études de, s'inscrire à",
+    "Diễn đạt thời gian với depuis, il y a, pendant, dans"
+  ],
+  "vocab": [
+    { "fr": "licence", "vi": "bằng cử nhân (3 năm sau bac)", "ipa": "/li.sɑ̃s/", "gender": "f", "pos": "n", "example": { "fr": "Je suis en troisième année de licence d'économie.", "vi": "Tôi đang học năm ba cử nhân kinh tế." } },
+    { "fr": "master", "vi": "thạc sĩ (2 năm: M1, M2)", "ipa": "/mas.tœʁ/", "gender": "m", "pos": "n", "example": { "fr": "Elle prépare un master de droit.", "vi": "Cô ấy đang học thạc sĩ luật." } },
+    { "fr": "doctorat", "vi": "tiến sĩ", "ipa": "/dɔk.tɔ.ʁa/", "gender": "m", "pos": "n", "example": { "fr": "Après mon master, j'aimerais faire un doctorat.", "vi": "Sau thạc sĩ, tôi muốn học tiến sĩ." } },
+    { "fr": "crédit", "vi": "tín chỉ (crédit ECTS)", "ipa": "/kʁe.di/", "gender": "m", "pos": "n", "example": { "fr": "Un semestre correspond à trente crédits ECTS.", "vi": "Một học kỳ tương ứng với ba mươi tín chỉ ECTS." } },
+    { "fr": "cours magistral", "vi": "bài giảng lý thuyết ở giảng đường (CM)", "ipa": "/kuʁ ma.ʒis.tʁal/", "gender": "m", "pos": "n", "example": { "fr": "Le cours magistral a lieu dans le grand amphi.", "vi": "Bài giảng lý thuyết diễn ra ở giảng đường lớn." } },
+    { "fr": "travaux dirigés", "vi": "giờ bài tập theo nhóm nhỏ (TD)", "ipa": "/tʁa.vo di.ʁi.ʒe/", "gender": "m", "pos": "n", "example": { "fr": "En travaux dirigés, nous faisons des exercices en petits groupes.", "vi": "Trong giờ TD, chúng tôi làm bài tập theo nhóm nhỏ." } },
+    { "fr": "amphithéâtre", "vi": "giảng đường lớn (thường gọi tắt: amphi)", "ipa": "/ɑ̃.fi.te.ɑtʁ/", "gender": "m", "pos": "n", "example": { "fr": "L'amphithéâtre est plein le lundi matin.", "vi": "Sáng thứ hai giảng đường kín chỗ." } },
+    { "fr": "partiel", "vi": "kỳ thi cuối học kỳ (thường dùng số nhiều: les partiels)", "ipa": "/paʁ.sjɛl/", "gender": "m", "pos": "n", "example": { "fr": "Je révise mes partiels à la bibliothèque.", "vi": "Tôi ôn thi cuối kỳ ở thư viện." } },
+    { "fr": "rattrapage", "vi": "kỳ thi lại", "ipa": "/ʁa.tʁa.paʒ/", "gender": "m", "pos": "n", "example": { "fr": "Si on échoue, il y a une session de rattrapage.", "vi": "Nếu trượt thì có kỳ thi lại." } },
+    { "fr": "mémoire", "vi": "luận văn (le mémoire; còn la mémoire là trí nhớ)", "ipa": "/me.mwaʁ/", "gender": "m", "pos": "n", "example": { "fr": "Je dois rendre mon mémoire de master en juin.", "vi": "Tôi phải nộp luận văn thạc sĩ vào tháng sáu." } },
+    { "fr": "stage", "vi": "kỳ thực tập", "ipa": "/staʒ/", "gender": "m", "pos": "n", "example": { "fr": "Mon master comprend un stage en entreprise.", "vi": "Chương trình thạc sĩ của tôi có một kỳ thực tập ở doanh nghiệp." } },
+    { "fr": "s'inscrire", "vi": "đăng ký (nhập học, ghi danh)", "ipa": "/sɛ̃s.kʁiʁ/", "pos": "v", "example": { "fr": "Je me suis inscrite à l'université de Lille.", "vi": "Tôi đã đăng ký nhập học ở Đại học Lille." } },
+    { "fr": "moyenne", "vi": "điểm trung bình; avoir la moyenne = đạt 10/20", "ipa": "/mwa.jɛn/", "gender": "f", "pos": "n", "example": { "fr": "Pour valider le semestre, il faut avoir la moyenne.", "vi": "Để qua học kỳ, cần đạt điểm trung bình." } },
+    { "fr": "grande école", "vi": "« trường lớn » tuyển chọn gắt (trường kỹ sư, trường kinh doanh…)", "ipa": "/ɡʁɑ̃.d‿e.kɔl/", "gender": "f", "pos": "n", "example": { "fr": "Il prépare le concours d'une grande école d'ingénieurs.", "vi": "Anh ấy đang ôn thi vào một trường kỹ sư lớn." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Hệ thống LMD và cách nói về việc học",
+      "body": [
+        "Đại học Pháp theo hệ **LMD**: **Licence** (3 năm sau bac, tương đương cử nhân), **Master** (2 năm: M1 và M2), **Doctorat** (tiến sĩ, thường khoảng 3 năm). Người Pháp hay nói theo số năm học sau bac: licence = **bac + 3**, master = **bac + 5**, doctorat = **bac + 8**.",
+        "Mỗi năm học có **hai học kỳ** (semestres); mỗi học kỳ tương ứng **30 crédits ECTS**, nên licence = 180 crédits, master = 120 crédits. Tín chỉ ECTS dùng chung ở châu Âu, giúp công nhận kết quả khi đi trao đổi.",
+        "Ngoài **université** (đại học công), còn có các **grandes écoles** (trường kỹ sư, trường kinh doanh…) tuyển chọn rất gắt, và các **IUT** đào tạo **BUT** (bachelor universitaire de technologie, 3 năm, thiên về thực hành). Điều kiện tuyển sinh và học phí khác nhau tuỳ trường và có thể thay đổi — hãy kiểm tra trên trang chính thức của trường và Campus France.",
+        "Cách nói về việc học: **être en** + cấp / năm học: je suis **en** licence, **en** master 1, **en** deuxième année. **Faire des études de** + ngành: je fais des études **de** droit. **S'inscrire à** + trường: je me suis inscrit(e) **à** l'université de Bordeaux."
+      ],
+      "table": {
+        "headers": ["Bằng cấp", "Thời gian", "Tín chỉ ECTS", "Cách gọi"],
+        "rows": [
+          ["Licence", "3 năm (L1, L2, L3)", "180", "bac + 3"],
+          ["BUT (tại IUT)", "3 năm", "180", "bac + 3"],
+          ["Master", "2 năm (M1, M2)", "120", "bac + 5"],
+          ["Doctorat", "thường khoảng 3 năm", "—", "bac + 8"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je suis en master 1 de marketing à Lille.", "vi": "Tôi đang học năm nhất thạc sĩ marketing ở Lille." },
+        { "fr": "Ma sœur fait des études de médecine.", "vi": "Chị gái tôi học ngành y." },
+        { "fr": "Pour valider le semestre, il faut avoir la moyenne.", "vi": "Để qua học kỳ, cần đạt điểm trung bình." }
+      ],
+      "tip": "Điểm ở Pháp tính **trên 20**, và **10/20 là đủ qua** (avoir la moyenne). Được 14 hay 15 đã là rất tốt, 16 trở lên là xuất sắc — đừng hoảng khi thấy điểm thấp hơn ở Việt Nam. Khi giới thiệu bản thân, nhớ nói « je suis **en** L3 », không nói « je suis dans L3 » ✗."
+    },
+    {
+      "type": "grammar",
+      "title": "Depuis, il y a, pendant, dans: nói về thời gian",
+      "body": [
+        "**Depuis** + mốc hoặc khoảng thời gian, động từ ở **hiện tại**: hành động **bắt đầu trong quá khứ và vẫn đang tiếp diễn**. J'apprends le français **depuis** deux ans. J'habite à Lyon **depuis** septembre.",
+        "**Il y a** + khoảng thời gian, động từ thường ở **passé composé**: việc **đã xảy ra** cách đây bao lâu. J'ai obtenu ma licence **il y a** un an.",
+        "**Pendant** + khoảng thời gian: **thời lượng** của hành động (trong suốt). J'ai fait un stage **pendant** six mois. Với động từ **durer** thì không cần pendant: La licence dure trois ans.",
+        "**Dans** + khoảng thời gian: **sau bao lâu nữa**, ở tương lai. Les partiels commencent **dans** deux semaines."
+      ],
+      "table": {
+        "headers": ["Từ", "Nghĩa", "Thì thường dùng", "Ví dụ"],
+        "rows": [
+          ["depuis", "từ… đến nay", "présent", "J'étudie le droit depuis trois ans."],
+          ["il y a", "cách đây", "passé composé", "Je suis arrivé en France il y a six mois."],
+          ["pendant", "trong (suốt)", "mọi thì", "J'ai travaillé pendant l'été."],
+          ["dans", "… nữa (tương lai)", "présent / futur", "Je rends mon mémoire dans un mois."]
+        ]
+      },
+      "tip": "Người Việt hay dịch « tôi đã học tiếng Pháp được hai năm » thành « J'ai appris le français depuis deux ans » ✗. Nếu bạn **vẫn đang học**, phải dùng **hiện tại**: **J'apprends le français depuis deux ans** ✓. Đây là câu gần như chắc chắn bạn sẽ nói trong buổi phỏng vấn Campus France!"
+    },
+    {
+      "type": "dialogue",
+      "title": "Tuần lễ đón tân sinh viên",
+      "context": "Tuần đầu năm học ở Đại học Bordeaux. Ngọc vừa sang học năm nhất thạc sĩ kinh tế; cô hỏi Hugo, sinh viên năm hai thạc sĩ làm tình nguyện viên, về cách học ở Pháp.",
+      "lines": [
+        { "speaker": "Hugo", "fr": "Salut ! Tu es nouvelle ? Je peux t'aider ?", "vi": "Chào cậu! Cậu là sinh viên mới à? Tớ giúp gì được không?" },
+        { "speaker": "Ngọc", "fr": "Oui, merci ! Je suis arrivée du Vietnam il y a une semaine. Je suis en master 1 d'économie.", "vi": "Có, cảm ơn cậu! Tớ từ Việt Nam sang được một tuần. Tớ học năm nhất thạc sĩ kinh tế." },
+        { "speaker": "Hugo", "fr": "Bienvenue ! Moi, je suis en master 2. Tu as déjà ton emploi du temps ?", "vi": "Chào mừng cậu! Tớ đang học năm hai thạc sĩ. Cậu có thời khoá biểu chưa?" },
+        { "speaker": "Ngọc", "fr": "Oui, mais je ne comprends pas tout. Qu'est-ce que ça veut dire, « CM » et « TD » ?", "vi": "Có rồi, nhưng tớ không hiểu hết. « CM » với « TD » nghĩa là gì vậy?" },
+        { "speaker": "Hugo", "fr": "Le CM, c'est le cours magistral, en amphi : le professeur parle et tu prends des notes. Le TD, ce sont les travaux dirigés : on fait des exercices en petit groupe.", "vi": "CM là bài giảng lý thuyết ở giảng đường: giáo sư giảng còn cậu ghi chép. TD là giờ bài tập: mọi người làm bài tập theo nhóm nhỏ." },
+        { "speaker": "Ngọc", "fr": "D'accord. Et les TD sont obligatoires ?", "vi": "Hiểu rồi. Thế giờ TD có bắt buộc không?" },
+        { "speaker": "Hugo", "fr": "En général, oui, les absences sont contrôlées. Et attention : il y a souvent du contrôle continu pendant le semestre.", "vi": "Thường là có, người ta điểm danh. Và lưu ý: trong học kỳ thường có các bài kiểm tra thường xuyên." },
+        { "speaker": "Ngọc", "fr": "Et les examens de fin de semestre, ce sont les partiels, c'est ça ?", "vi": "Còn các kỳ thi cuối học kỳ gọi là partiels, đúng không?" },
+        { "speaker": "Hugo", "fr": "Exactement. Pour valider, il faut avoir au moins dix sur vingt.", "vi": "Chính xác. Muốn qua thì cần ít nhất mười trên hai mươi điểm." },
+        { "speaker": "Ngọc", "fr": "Seulement dix ? Au Vietnam, on note sur dix, alors je dois m'habituer !", "vi": "Chỉ mười thôi á? Ở Việt Nam chấm trên thang mười, nên tớ phải làm quen dần!" },
+        { "speaker": "Hugo", "fr": "Et si tu rates un examen, pas de panique : il y a une session de rattrapage.", "vi": "Mà nếu cậu trượt môn nào thì đừng hoảng: còn có kỳ thi lại." },
+        { "speaker": "Ngọc", "fr": "Merci beaucoup, Hugo ! J'apprends le français depuis trois ans, mais la vie universitaire, c'est tout un nouveau vocabulaire !", "vi": "Cảm ơn Hugo nhiều! Tớ học tiếng Pháp được ba năm rồi, nhưng đời sống đại học đúng là cả một kho từ vựng mới!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Bằng master ở Pháp thường được gọi là:",
+      "options": ["bac + 3", "bac + 5", "bac + 8", "bac + 2"],
+      "answer": 1,
+      "explain": "Licence (3 năm) + master (2 năm) = 5 năm sau bac → bac + 5."
+    },
+    {
+      "type": "mcq",
+      "prompt": "J'apprends le français ___ deux ans.",
+      "options": ["il y a", "pendant", "dans", "depuis"],
+      "answer": 3,
+      "explain": "Hành động bắt đầu trong quá khứ và vẫn đang tiếp diễn, động từ ở hiện tại → depuis."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Je suis arrivée en France ___ six mois.",
+      "options": ["il y a", "depuis", "dans", "pendant"],
+      "answer": 0,
+      "explain": "Việc đã xảy ra (passé composé) cách đây sáu tháng → il y a."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Pour valider le semestre, il faut avoir la moyenne.",
+      "options": ["Để qua học kỳ, cần đạt ít nhất 15/20.", "Học kỳ này có điểm trung bình rất cao.", "Để qua học kỳ, cần đạt điểm trung bình (10/20).", "Cần đi học đầy đủ để được qua học kỳ."],
+      "answer": 2,
+      "explain": "« Avoir la moyenne » = đạt điểm trung bình, tức 10/20."
+    },
+    {
+      "type": "fill",
+      "sentence": "Je suis ___ troisième année de licence.",
+      "answers": ["en"],
+      "vi": "Tôi đang học năm ba cử nhân.",
+      "hint": "Giới từ đi với cấp học / năm học",
+      "explain": "Être en + năm học / cấp học: je suis en troisième année, en master 1."
+    },
+    {
+      "type": "fill",
+      "sentence": "Si on échoue aux partiels, il y a une session de ___.",
+      "answers": ["rattrapage"],
+      "vi": "Nếu trượt kỳ thi cuối kỳ thì có kỳ thi lại.",
+      "hint": "Kỳ thi lại, bắt đầu bằng r-",
+      "explain": "La session de rattrapage = kỳ thi lại dành cho người chưa đạt."
+    },
+    {
+      "type": "fill",
+      "sentence": "J'ai fait un stage ___ six mois dans une banque.",
+      "answers": ["pendant", "de"],
+      "vi": "Tôi đã thực tập sáu tháng ở một ngân hàng.",
+      "hint": "Chỉ thời lượng: « trong suốt »",
+      "explain": "Pendant + khoảng thời gian chỉ thời lượng. Cũng có thể nói « un stage de six mois » (một kỳ thực tập sáu tháng)."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "un amphi", "vi": "giảng đường lớn" },
+        { "fr": "les partiels", "vi": "kỳ thi cuối học kỳ" },
+        { "fr": "un mémoire", "vi": "luận văn" },
+        { "fr": "un stage", "vi": "kỳ thực tập" },
+        { "fr": "la moyenne", "vi": "điểm trung bình (10/20)" },
+        { "fr": "une grande école", "vi": "trường lớn tuyển chọn gắt" }
+      ]
+    },
+    {
+      "type": "dictation",
+      "fr": "J'étudie le français depuis trois ans.",
+      "vi": "Tôi học tiếng Pháp được ba năm rồi."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je suis en première année de master.",
+      "vi": "Tôi đang học năm nhất thạc sĩ."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je me suis inscrite à l'université de Bordeaux.",
+      "vi": "Tôi đã đăng ký nhập học ở Đại học Bordeaux."
+    },
+    {
+      "type": "speak",
+      "fr": "J'ai obtenu ma licence il y a un an, et maintenant je suis en master.",
+      "vi": "Tôi tốt nghiệp cử nhân cách đây một năm, và bây giờ tôi đang học thạc sĩ."
+    }
+  ]
+}

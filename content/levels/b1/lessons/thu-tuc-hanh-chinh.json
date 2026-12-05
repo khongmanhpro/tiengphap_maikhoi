@@ -1,0 +1,184 @@
+{
+  "slug": "thu-tuc-hanh-chinh",
+  "level": "b1",
+  "unit": "song-o-phap",
+  "title": "Thủ tục hành chính (CAF, ngân hàng)",
+  "titleFr": "Les démarches administratives",
+  "summary": "Từ vựng để mở tài khoản ngân hàng, xin trợ cấp nhà ở của CAF và làm giấy tờ ở Pháp; cách đưa ra yêu cầu lịch sự ở quầy và dùng đại từ y, en để trả lời ngắn gọn.",
+  "minutes": 18,
+  "objectives": [
+    "Hiểu tên các giấy tờ hay bị yêu cầu: pièce d'identité, justificatif de domicile, RIB, attestation…",
+    "Đưa ra yêu cầu lịch sự với je voudrais, pourriez-vous, est-ce que je pourrais…",
+    "Dùng đại từ y và en để trả lời ngắn gọn, tránh lặp từ",
+    "Mở tài khoản ngân hàng và hỏi về hồ sơ CAF bằng tiếng Pháp"
+  ],
+  "vocab": [
+    { "fr": "démarche", "vi": "thủ tục, việc giấy tờ phải làm", "ipa": "/de.maʁʃ/", "gender": "f", "pos": "n", "example": { "fr": "J'ai beaucoup de démarches à faire ce mois-ci.", "vi": "Tháng này tôi có rất nhiều thủ tục phải làm." } },
+    { "fr": "compte bancaire", "vi": "tài khoản ngân hàng", "ipa": "/kɔ̃t bɑ̃.kɛʁ/", "gender": "m", "pos": "n", "example": { "fr": "Je voudrais ouvrir un compte bancaire.", "vi": "Tôi muốn mở một tài khoản ngân hàng." } },
+    { "fr": "RIB", "vi": "giấy thông tin tài khoản ngân hàng (relevé d'identité bancaire, có số IBAN)", "ipa": "/ʁib/", "gender": "m", "pos": "n", "example": { "fr": "La CAF me demande un RIB pour verser l'aide.", "vi": "CAF yêu cầu tôi nộp RIB để chuyển tiền trợ cấp." } },
+    { "fr": "carte bancaire", "vi": "thẻ ngân hàng", "ipa": "/kaʁt bɑ̃.kɛʁ/", "gender": "f", "pos": "n", "example": { "fr": "Ma carte bancaire arrive par courrier.", "vi": "Thẻ ngân hàng của tôi sẽ được gửi qua bưu điện." } },
+    { "fr": "justificatif de domicile", "vi": "giấy chứng minh địa chỉ (hợp đồng thuê, hoá đơn điện…)", "ipa": "/ʒys.ti.fi.ka.tif də dɔ.mi.sil/", "gender": "m", "pos": "n", "example": { "fr": "Une facture d'électricité peut servir de justificatif de domicile.", "vi": "Hoá đơn tiền điện có thể dùng làm giấy chứng minh địa chỉ." } },
+    { "fr": "pièce d'identité", "vi": "giấy tờ tuỳ thân", "ipa": "/pjɛs di.dɑ̃.ti.te/", "gender": "f", "pos": "n", "example": { "fr": "N'oubliez pas votre pièce d'identité.", "vi": "Đừng quên mang giấy tờ tuỳ thân." } },
+    { "fr": "titre de séjour", "vi": "giấy tờ cư trú (thẻ cư trú, visa dài hạn đã xác nhận…)", "ipa": "/titʁ də se.ʒuʁ/", "gender": "m", "pos": "n", "example": { "fr": "Il faut un titre de séjour valide pour demander l'aide au logement.", "vi": "Cần có giấy tờ cư trú còn hạn để xin trợ cấp nhà ở." } },
+    { "fr": "attestation", "vi": "giấy xác nhận", "ipa": "/a.tɛs.ta.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "Pouvez-vous me donner une attestation de scolarité ?", "vi": "Anh/chị có thể cấp cho tôi giấy xác nhận đang đi học không?" } },
+    { "fr": "formulaire", "vi": "mẫu đơn", "ipa": "/fɔʁ.my.lɛʁ/", "gender": "m", "pos": "n", "example": { "fr": "Remplissez ce formulaire en ligne.", "vi": "Hãy điền mẫu đơn này trên mạng." } },
+    { "fr": "pièce justificative", "vi": "giấy tờ chứng minh (nộp kèm hồ sơ)", "ipa": "/pjɛs ʒys.ti.fi.ka.tiv/", "gender": "f", "pos": "n", "example": { "fr": "Il manque une pièce justificative dans votre dossier.", "vi": "Hồ sơ của bạn còn thiếu một giấy tờ chứng minh." } },
+    { "fr": "remplir", "vi": "điền (đơn, mẫu)", "ipa": "/ʁɑ̃.pliʁ/", "pos": "v", "example": { "fr": "J'ai rempli ma demande sur le site de la CAF.", "vi": "Tôi đã điền đơn trên trang web của CAF." } },
+    { "fr": "fournir", "vi": "cung cấp, nộp (giấy tờ)", "ipa": "/fuʁ.niʁ/", "pos": "v", "example": { "fr": "Vous devez fournir une copie de votre passeport.", "vi": "Bạn phải nộp một bản sao hộ chiếu." } },
+    { "fr": "verser", "vi": "chi trả, chuyển (tiền)", "ipa": "/vɛʁ.se/", "pos": "v", "example": { "fr": "La CAF verse l'aide chaque mois sur votre compte.", "vi": "CAF chuyển tiền trợ cấp vào tài khoản của bạn mỗi tháng." } },
+    { "fr": "délai", "vi": "thời gian chờ, thời hạn", "ipa": "/de.lɛ/", "gender": "m", "pos": "n", "example": { "fr": "Quel est le délai pour recevoir la carte ?", "vi": "Phải chờ bao lâu thì nhận được thẻ?" } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Đưa ra yêu cầu lịch sự ở quầy",
+      "body": [
+        "Ở ngân hàng, CAF hay préfecture, người Pháp rất coi trọng phép lịch sự. Luôn mở đầu bằng **Bonjour, madame / Bonjour, monsieur** rồi mới nói việc của mình — bỏ qua lời chào bị coi là thiếu lịch sự.",
+        "Để nói điều mình muốn, dùng **conditionnel de politesse**: **Je voudrais** + danh từ / động từ nguyên mẫu, hoặc **Je souhaiterais** + nguyên mẫu (trang trọng hơn).",
+        "Để nhờ người khác làm gì: **Pourriez-vous** + nguyên mẫu ? Để xin phép: **Est-ce que je pourrais** + nguyên mẫu ? hoặc **Puis-je** + nguyên mẫu ?",
+        "Để hỏi giấy tờ cần nộp: **Quels documents faut-il fournir ?** **Qu'est-ce qu'il faut apporter ?** **Il me manque quelque chose ?** Danh sách giấy tờ có thể thay đổi, nên trước khi đi hãy kiểm tra trên trang chính thức (caf.fr, trang của ngân hàng…)."
+      ],
+      "table": {
+        "headers": ["Mục đích", "Mẫu câu", "Ví dụ"],
+        "rows": [
+          ["Nói điều mình muốn", "Je voudrais / Je souhaiterais + nguyên mẫu", "Je voudrais ouvrir un compte bancaire."],
+          ["Nhờ người khác", "Pourriez-vous + nguyên mẫu ?", "Pourriez-vous m'expliquer ce formulaire ?"],
+          ["Xin phép", "Est-ce que je pourrais / Puis-je + nguyên mẫu ?", "Est-ce que je pourrais envoyer les documents par e-mail ?"],
+          ["Hỏi giấy tờ", "Quels documents faut-il fournir ?", "Quels documents faut-il fournir pour la CAF ?"],
+          ["Hỏi thời gian chờ", "Quel est le délai pour… ?", "Quel est le délai pour recevoir la carte ?"]
+        ]
+      },
+      "examples": [
+        { "fr": "Bonjour, madame. Je voudrais prendre rendez-vous avec un conseiller.", "vi": "Chào chị. Tôi muốn đặt lịch hẹn với một nhân viên tư vấn." },
+        { "fr": "Excusez-moi, pourriez-vous répéter plus lentement, s'il vous plaît ?", "vi": "Xin lỗi, anh/chị có thể nhắc lại chậm hơn được không ạ?" }
+      ],
+      "tip": "Nghe không kịp thì đừng ngại nói **Pourriez-vous répéter plus lentement, s'il vous plaît ?** hoặc **Pouvez-vous me l'écrire ?** Nhân viên quen làm việc với sinh viên nước ngoài. Và luôn mang theo **cả bản gốc lẫn bản sao** giấy tờ: hồ sơ thiếu một tờ là phải quay lại lần sau."
+    },
+    {
+      "type": "grammar",
+      "title": "Đại từ y và en: trả lời ngắn gọn",
+      "body": [
+        "**En** thay cho một cụm có **de** (du, de la, des, de) hoặc danh từ đi sau một **số lượng** (un, deux, beaucoup de…): Vous avez **des justificatifs** ? → Oui, j'**en** ai. Vous avez **un RIB** ? → Oui, j'**en** ai **un**. Vous avez besoin **d'une attestation** ? → Oui, j'**en** ai besoin.",
+        "**Y** thay cho một **nơi chốn** (à, en, chez, dans… + nơi) hoặc cụm **à + sự vật**: Vous êtes allé **à la CAF** ? → Oui, j'**y** suis allé. Tu penses **à ton rendez-vous** ? → Oui, j'**y** pense.",
+        "**Vị trí**: y và en đứng **trước động từ đã chia**; ở passé composé thì đứng **trước trợ động từ**; nếu có động từ nguyên mẫu thì đứng **trước nguyên mẫu**: Je dois **y** aller demain. Ở phủ định: Je n'**en** ai pas. Je n'**y** suis pas allé.",
+        "Với **người**, không dùng y: Je pense à ma mère → Je pense **à elle** (không nói « j'y pense »)."
+      ],
+      "table": {
+        "headers": ["Câu hỏi", "Trả lời với en / y"],
+        "rows": [
+          ["Vous avez des photos d'identité ?", "Oui, j'en ai deux."],
+          ["Il vous faut une attestation ?", "Oui, il m'en faut une."],
+          ["Vous avez besoin d'un RIB ?", "Oui, j'en ai besoin."],
+          ["Vous allez à la banque cet après-midi ?", "Oui, j'y vais à quinze heures."],
+          ["Tu es déjà allé à la préfecture ?", "Non, je n'y suis jamais allé."]
+        ]
+      },
+      "tip": "Người Việt hay trả lời lặp lại cả câu (« Oui, j'ai un RIB ») — không sai nhưng nặng nề. Với nhân viên ngân hàng, câu ngắn **« Oui, j'en ai un »** nghe tự nhiên hơn nhiều. Nhớ giữ số lượng ở cuối: j'en ai **un**, j'en ai **deux**."
+    },
+    {
+      "type": "dialogue",
+      "title": "Mở tài khoản ngân hàng",
+      "context": "Thảo vừa sang Lyon học thạc sĩ. Cô có hẹn với một nhân viên tư vấn ngân hàng để mở tài khoản — cô cần RIB để nộp hồ sơ xin trợ cấp nhà ở của CAF.",
+      "lines": [
+        { "speaker": "Le conseiller", "fr": "Bonjour, madame. Asseyez-vous, je vous en prie. Que puis-je faire pour vous ?", "vi": "Chào chị. Mời chị ngồi. Tôi có thể giúp gì cho chị?" },
+        { "speaker": "Thảo", "fr": "Bonjour, monsieur. Je suis étudiante étrangère et je voudrais ouvrir un compte bancaire.", "vi": "Chào anh. Tôi là sinh viên nước ngoài và tôi muốn mở một tài khoản ngân hàng." },
+        { "speaker": "Le conseiller", "fr": "Très bien. Vous avez une pièce d'identité et un justificatif de domicile ?", "vi": "Được ạ. Chị có giấy tờ tuỳ thân và giấy chứng minh địa chỉ không?" },
+        { "speaker": "Thảo", "fr": "Oui, j'en ai. Voici mon passeport avec mon visa, et mon bail. Est-ce que le bail suffit comme justificatif ?", "vi": "Có ạ. Đây là hộ chiếu có visa và hợp đồng thuê nhà của tôi. Hợp đồng thuê có đủ để làm giấy chứng minh không ạ?" },
+        { "speaker": "Le conseiller", "fr": "Oui, il convient. Il me faut aussi votre certificat de scolarité.", "vi": "Được, giấy này hợp lệ. Tôi cũng cần giấy xác nhận đang đi học của chị." },
+        { "speaker": "Thảo", "fr": "Le voici. Pourriez-vous me dire quand j'aurai mon RIB ? J'en ai besoin pour ma demande à la CAF.", "vi": "Đây ạ. Anh có thể cho tôi biết khi nào tôi có RIB không? Tôi cần nó để nộp đơn cho CAF." },
+        { "speaker": "Le conseiller", "fr": "Vous pourrez le télécharger dans l'application dès l'ouverture du compte. Votre carte bancaire, vous la recevrez par courrier.", "vi": "Chị có thể tải RIB trong ứng dụng ngay khi tài khoản được mở. Còn thẻ ngân hàng thì chị sẽ nhận qua bưu điện." },
+        { "speaker": "Thảo", "fr": "Parfait. Avez-vous une offre pour les étudiants ?", "vi": "Tuyệt quá. Ngân hàng có gói ưu đãi cho sinh viên không ạ?" },
+        { "speaker": "Le conseiller", "fr": "Oui, nous avons une formule pour les jeunes, sans frais de tenue de compte. Je vous donne la brochure.", "vi": "Có, chúng tôi có gói dành cho người trẻ, không mất phí duy trì tài khoản. Tôi gửi chị tờ giới thiệu." },
+        { "speaker": "Thảo", "fr": "Merci. Je dois aussi aller à la CAF cette semaine. Je n'y suis jamais allée…", "vi": "Cảm ơn anh. Tuần này tôi cũng phải đến CAF. Tôi chưa đến đó bao giờ…" },
+        { "speaker": "Le conseiller", "fr": "En général, vous n'avez pas besoin d'y aller : la demande d'aide au logement se fait en ligne, sur le site de la CAF.", "vi": "Thường thì chị không cần đến đó đâu: đơn xin trợ cấp nhà ở được nộp trực tuyến, trên trang web của CAF." },
+        { "speaker": "Thảo", "fr": "Ah, très bien ! Merci beaucoup pour votre aide, monsieur.", "vi": "À, hay quá! Cảm ơn anh rất nhiều vì đã giúp đỡ." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Bạn muốn mở tài khoản ở ngân hàng. Câu nào lịch sự và phù hợp nhất?",
+      "options": ["Je veux un compte.", "Donnez-moi un compte.", "Bonjour, je voudrais ouvrir un compte bancaire.", "Ouvrez un compte pour moi."],
+      "answer": 2,
+      "explain": "Chào trước, rồi dùng « je voudrais » + nguyên mẫu. « Je veux » và câu mệnh lệnh nghe cộc lốc ở quầy giao dịch."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Vous avez un RIB ? — Oui, j'___ ai un.",
+      "options": ["y", "en", "le", "lui"],
+      "answer": 1,
+      "explain": "« un RIB » là danh từ đi với số lượng (un) → dùng en, và giữ « un » ở cuối: j'en ai un."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Tu es allé à la banque ? Chọn câu trả lời ĐÚNG:",
+      "options": ["Oui, je suis y allé.", "Oui, je suis allé y.", "Oui, y je suis allé.", "Oui, j'y suis allé."],
+      "answer": 3,
+      "explain": "Ở passé composé, y đứng trước trợ động từ: j'y suis allé."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Quels documents faut-il fournir ?",
+      "options": ["Cần nộp những giấy tờ nào?", "Giấy tờ này để ở đâu?", "Ai sẽ nộp hồ sơ?", "Khi nào tôi nhận được giấy tờ?"],
+      "answer": 0,
+      "explain": "« Quels documents » = những giấy tờ nào; « faut-il fournir » = cần phải nộp."
+    },
+    {
+      "type": "fill",
+      "sentence": "___-vous m'expliquer ce formulaire, s'il vous plaît ?",
+      "answers": ["Pourriez", "pourriez"],
+      "vi": "Anh/chị có thể giải thích mẫu đơn này cho tôi được không ạ?",
+      "hint": "pouvoir, conditionnel, ngôi vous, đảo ngữ",
+      "explain": "Conditionnel de politesse của pouvoir ở ngôi vous: pourriez → Pourriez-vous… ?"
+    },
+    {
+      "type": "fill",
+      "sentence": "La CAF ? Non, je n'___ suis jamais allée.",
+      "answers": ["y"],
+      "vi": "CAF à? Không, tôi chưa bao giờ đến đó.",
+      "hint": "Đại từ thay cho nơi chốn",
+      "explain": "« à la CAF » là nơi chốn → y. Ở phủ định: je n'y suis jamais allée."
+    },
+    {
+      "type": "fill",
+      "sentence": "Pour ouvrir un compte, il faut un justificatif de ___ : une facture ou un bail.",
+      "answers": ["domicile"],
+      "vi": "Để mở tài khoản, cần giấy chứng minh địa chỉ: một hoá đơn hoặc hợp đồng thuê nhà.",
+      "hint": "Từ chỉ nơi ở chính thức, bắt đầu bằng d-",
+      "explain": "Thuật ngữ cố định: un justificatif de domicile (giấy chứng minh địa chỉ)."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "RIB", "vi": "giấy thông tin tài khoản ngân hàng" },
+        { "fr": "pièce d'identité", "vi": "giấy tờ tuỳ thân" },
+        { "fr": "titre de séjour", "vi": "giấy tờ cư trú" },
+        { "fr": "formulaire", "vi": "mẫu đơn" },
+        { "fr": "délai", "vi": "thời gian chờ" },
+        { "fr": "verser", "vi": "chi trả, chuyển tiền" }
+      ]
+    },
+    {
+      "type": "dictation",
+      "fr": "Je voudrais ouvrir un compte bancaire, s'il vous plaît.",
+      "vi": "Tôi muốn mở một tài khoản ngân hàng ạ."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je dois fournir une copie de mon passeport.",
+      "vi": "Tôi phải nộp một bản sao hộ chiếu."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je n'y suis jamais allé.",
+      "vi": "Tôi chưa bao giờ đến đó."
+    },
+    {
+      "type": "speak",
+      "fr": "Bonjour, madame. Pourriez-vous me dire quels documents il faut fournir ?",
+      "vi": "Chào chị. Chị có thể cho tôi biết cần nộp những giấy tờ nào không ạ?"
+    }
+  ]
+}

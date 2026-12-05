@@ -1,0 +1,192 @@
+{
+  "slug": "di-cho-mua-sam",
+  "level": "a1",
+  "unit": "doi-song",
+  "title": "Đi chợ & mua sắm",
+  "titleFr": "Faire les courses",
+  "summary": "Mua rau quả ở chợ với un kilo de, une bouteille de…; chỉ món đồ mình muốn bằng ce, cet, cette, ces; hỏi giá, hỏi cỡ và thử quần áo.",
+  "minutes": 14,
+  "objectives": [
+    "Nói số lượng khi mua hàng: un kilo de tomates, une bouteille d'eau",
+    "Chỉ đồ vật bằng tính từ chỉ định ce, cet, cette, ces",
+    "Hỏi giá với « Ça coûte combien ? » và hiểu giá theo kilo",
+    "Hỏi cỡ, xin thử đồ và từ chối lịch sự khi thấy quá đắt"
+  ],
+  "vocab": [
+    { "fr": "le marché", "vi": "chợ", "ipa": "/maʁ.ʃe/", "gender": "m", "pos": "n", "example": { "fr": "Le marché, c'est le samedi matin.", "vi": "Chợ họp vào sáng thứ Bảy." } },
+    { "fr": "les courses", "vi": "việc đi chợ, mua sắm hằng ngày", "ipa": "/kuʁs/", "gender": "f", "pos": "n", "example": { "fr": "Je fais les courses le samedi.", "vi": "Tôi đi chợ vào thứ Bảy." } },
+    { "fr": "la pomme", "vi": "quả táo", "ipa": "/pɔm/", "gender": "f", "pos": "n", "example": { "fr": "Un kilo de pommes, s'il vous plaît.", "vi": "Cho tôi một ký táo." } },
+    { "fr": "la tomate", "vi": "quả cà chua", "ipa": "/tɔ.mat/", "gender": "f", "pos": "n", "example": { "fr": "Ces tomates sont très bonnes.", "vi": "Mấy quả cà chua này rất ngon." } },
+    { "fr": "le fromage", "vi": "phô mai", "ipa": "/fʁɔ.maʒ/", "gender": "m", "pos": "n", "example": { "fr": "Je voudrais un morceau de fromage.", "vi": "Tôi muốn một miếng phô mai." } },
+    { "fr": "la bouteille", "vi": "cái chai", "ipa": "/bu.tɛj/", "gender": "f", "pos": "n", "example": { "fr": "Une bouteille d'eau, s'il vous plaît.", "vi": "Cho tôi một chai nước." } },
+    { "fr": "le kilo", "vi": "ký, kilôgam", "ipa": "/ki.lo/", "gender": "m", "pos": "n", "example": { "fr": "Les tomates, c'est trois euros le kilo.", "vi": "Cà chua giá ba euro một ký." } },
+    { "fr": "le pull", "vi": "áo len", "ipa": "/pyl/", "gender": "m", "pos": "n", "example": { "fr": "Ce pull est très beau.", "vi": "Cái áo len này đẹp quá." } },
+    { "fr": "la robe", "vi": "váy liền, đầm", "ipa": "/ʁɔb/", "gender": "f", "pos": "n", "example": { "fr": "Cette robe coûte cinquante euros.", "vi": "Cái váy này giá năm mươi euro." } },
+    { "fr": "la taille", "vi": "cỡ (quần áo); chiều cao", "ipa": "/taj/", "gender": "f", "pos": "n", "example": { "fr": "Vous faites quelle taille ?", "vi": "Anh/chị mặc cỡ nào?" } },
+    { "fr": "cher, chère", "vi": "đắt (nam / nữ)", "ipa": "/ʃɛʁ/", "pos": "adj", "example": { "fr": "C'est trop cher pour moi.", "vi": "Đắt quá so với tôi." } },
+    { "fr": "coûter", "vi": "có giá, trị giá", "ipa": "/ku.te/", "pos": "v", "example": { "fr": "Ça coûte combien ?", "vi": "Cái này giá bao nhiêu?" } },
+    { "fr": "essayer", "vi": "thử (quần áo)", "ipa": "/e.se.je/", "pos": "v", "example": { "fr": "Je peux essayer ce pull ?", "vi": "Tôi thử cái áo len này được không?" } },
+    { "fr": "le sac", "vi": "cái túi", "ipa": "/sak/", "gender": "m", "pos": "n", "example": { "fr": "Vous avez un sac ?", "vi": "Anh/chị có túi không?" } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Nói số lượng: un kilo de, une bouteille de…",
+      "body": [
+        "Ở quán cà phê bạn đã học **un / une / des** và **du / de la** (một ít). Khi đi chợ, bạn thường nói **số lượng cụ thể**: một ký, một chai, một miếng… Lúc đó công thức là: **từ chỉ lượng + de + danh từ**, và **bỏ mạo từ**: un kilo **de** tomates, une bouteille **d'**eau (de → d' trước nguyên âm).",
+        "So sánh: **du fromage** = (một ít) phô mai, không nói rõ bao nhiêu; **un morceau de fromage** = một miếng phô mai. Không nói « un kilo des tomates » hay « une bouteille de l'eau ».",
+        "Gọi hàng như ở quán: **Je voudrais…** hoặc **Je prends…** (tôi lấy…). Người bán sẽ hỏi **Et avec ça ?** (Lấy thêm gì nữa không?) và bạn trả lời **C'est tout, merci** (Thế thôi, cảm ơn).",
+        "Hỏi giá: **Ça coûte combien ?** hoặc **C'est combien ?**. Ở chợ, giá thường tính **theo ký**, nói bằng **le**: « Trois euros **le** kilo » = 3 euro một ký. Với nhiều món: **Elles coûtent combien, ces pommes ?** (đuôi -ent của coûtent không đọc)."
+      ],
+      "table": {
+        "headers": ["Số lượng", "Ví dụ", "Nghĩa"],
+        "rows": [
+          ["un kilo de", "un kilo de pommes", "một ký táo"],
+          ["un demi-kilo de", "un demi-kilo de tomates", "nửa ký cà chua"],
+          ["cent grammes de", "cent grammes de fromage", "100 gam (một lạng) phô mai"],
+          ["une bouteille de", "une bouteille d'eau", "một chai nước"],
+          ["un morceau de", "un morceau de fromage", "một miếng phô mai"],
+          ["une tranche de", "quatre tranches de jambon", "bốn lát giăm bông"],
+          ["un paquet de", "un paquet de riz", "một gói gạo"],
+          ["un peu de / beaucoup de", "un peu de sucre", "một chút / nhiều đường"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je voudrais un kilo de tomates et une bouteille d'eau.", "vi": "Tôi muốn một ký cà chua và một chai nước." },
+        { "fr": "Et avec ça ? – C'est tout, merci.", "vi": "Lấy thêm gì nữa không? – Thế thôi, cảm ơn." },
+        { "fr": "Les pommes, c'est combien le kilo ? – Deux euros cinquante.", "vi": "Táo bao nhiêu một ký? – 2,50 euro." }
+      ],
+      "tip": "Người Việt quen đơn vị « lạng » (100 gam): ở Pháp hãy nói **cent grammes** (100 g), **deux cents grammes** (200 g). Ở chợ Pháp, nhiều sạp không cho khách tự chọn và bóp thử rau quả — người bán sẽ lấy giúp bạn; nếu muốn tự chọn, hãy hỏi trước « Je peux choisir ? ». Mặc cả cũng hầu như không có, trừ ở chợ đồ cũ (brocante)."
+    },
+    {
+      "type": "grammar",
+      "title": "Ce, cet, cette, ces — mua quần áo",
+      "body": [
+        "Muốn chỉ món đồ trước mặt (« cái… này / cái… kia »), dùng **tính từ chỉ định**, đặt trước danh từ và đổi theo giống, số: **ce** pull (giống đực), **cette** robe (giống cái), **ces** tomates (số nhiều).",
+        "Trước danh từ giống đực bắt đầu bằng **nguyên âm hoặc h câm**, dùng **cet** để dễ đọc (và nối âm /t/): **cet** hôtel, **cet** ami. Bạn còn nhớ « mon amie » ở bài gia đình không? Cùng một lý do!",
+        "Mua quần áo: **Je cherche un pull** (Tôi tìm một cái áo len). Người bán hỏi cỡ: **Vous faites quelle taille ?** – **Je fais du M** / **du trente-huit**. Xin thử: **Je peux essayer cette robe ?** Sau khi thử: **C'est trop grand / trop petit** (rộng quá / chật quá). Quyết định mua: **Je prends ce pull.**",
+        "Hỏi giá một món: **Il coûte combien, ce pull ?** / **Elle coûte combien, cette robe ?** — hoặc đơn giản **Ça coûte combien ?**"
+      ],
+      "table": {
+        "headers": ["Từ", "Dùng với", "Ví dụ"],
+        "rows": [
+          ["ce", "danh từ giống đực số ít", "ce pull, ce fromage"],
+          ["cet", "giống đực số ít, trước nguyên âm / h câm", "cet hôtel, cet ami"],
+          ["cette", "danh từ giống cái số ít", "cette robe, cette pomme"],
+          ["ces", "danh từ số nhiều (đực hoặc cái)", "ces tomates, ces pulls"]
+        ]
+      },
+      "examples": [
+        { "fr": "Je peux essayer ce pull ? – Bien sûr. Vous faites quelle taille ?", "vi": "Tôi thử cái áo len này được không? – Tất nhiên rồi. Anh/chị mặc cỡ nào?" },
+        { "fr": "Cette robe est belle, mais elle est trop chère.", "vi": "Cái váy này đẹp, nhưng đắt quá." },
+        { "fr": "Je prends ces pommes, s'il vous plaît.", "vi": "Tôi lấy mấy quả táo này." }
+      ],
+      "tip": "Phân biệt **très** (rất) và **trop** (quá): « C'est **très** cher » chỉ là nhận xét (rất đắt, có khi vẫn mua), còn « C'est **trop** cher » nghĩa là đắt quá, không mua nổi. Người Việt hay nói « đắt quá » theo nghĩa « rất đắt », nên dễ dùng nhầm « trop ». Cỡ quần áo ở Pháp tính bằng số (36, 38, 40…) và thường to hơn cỡ ở Việt Nam một chút — hãy luôn thử trước khi mua."
+    },
+    {
+      "type": "dialogue",
+      "title": "Ở chợ sáng thứ Bảy",
+      "context": "Linh đi chợ phiên sáng thứ Bảy ở Nantes và dừng lại ở một sạp rau quả kiêm bán phô mai.",
+      "lines": [
+        { "speaker": "Le vendeur", "fr": "Bonjour, mademoiselle ! Qu'est-ce que je vous sers ?", "vi": "Chào cô! Cô cần gì ạ?" },
+        { "speaker": "Linh", "fr": "Bonjour ! Elles coûtent combien, ces tomates ?", "vi": "Chào anh! Mấy quả cà chua này giá bao nhiêu ạ?" },
+        { "speaker": "Le vendeur", "fr": "Trois euros le kilo. Elles sont très bonnes aujourd'hui !", "vi": "Ba euro một ký. Hôm nay cà chua ngon lắm!" },
+        { "speaker": "Linh", "fr": "Alors, un kilo de tomates, s'il vous plaît.", "vi": "Vậy cho tôi một ký cà chua." },
+        { "speaker": "Le vendeur", "fr": "Voilà. Et avec ça ?", "vi": "Của cô đây. Cô lấy thêm gì nữa không?" },
+        { "speaker": "Linh", "fr": "Je voudrais aussi un morceau de ce fromage.", "vi": "Tôi muốn thêm một miếng phô mai này nữa." },
+        { "speaker": "Le vendeur", "fr": "Ce comté ? Deux cents grammes, ça va ?", "vi": "Phô mai comté này à? Hai lạng (200 gam) được không cô?" },
+        { "speaker": "Linh", "fr": "Oui, parfait. Et une bouteille de jus de pomme, s'il vous plaît.", "vi": "Vâng, được ạ. Và cho tôi một chai nước táo." },
+        { "speaker": "Le vendeur", "fr": "Très bien. C'est tout ?", "vi": "Được rồi. Thế thôi hả cô?" },
+        { "speaker": "Linh", "fr": "Oui, c'est tout. Ça fait combien ?", "vi": "Vâng, thế thôi. Hết bao nhiêu ạ?" },
+        { "speaker": "Le vendeur", "fr": "Ça fait onze euros cinquante. Vous avez un sac ?", "vi": "Hết 11,50 euro. Cô có mang túi không?" },
+        { "speaker": "Linh", "fr": "Oui, j'ai un sac, merci. Voilà douze euros.", "vi": "Có, tôi có túi rồi, cảm ơn anh. Gửi anh 12 euro." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "« Một chai nước » nói thế nào?",
+      "options": ["une bouteille de l'eau", "une bouteille d'eau", "une bouteille des eaux", "un bouteille d'eau"],
+      "answer": 1,
+      "explain": "Sau từ chỉ lượng dùng « de » và bỏ mạo từ; trước nguyên âm de → d': une bouteille d'eau. « bouteille » là giống cái nên dùng « une »."
+    },
+    {
+      "type": "fill",
+      "sentence": "Je voudrais un kilo ___ pommes.",
+      "answers": ["de"],
+      "vi": "Tôi muốn một ký táo.",
+      "hint": "Từ nối sau từ chỉ lượng",
+      "explain": "Từ chỉ lượng + de + danh từ: un kilo de pommes (không nói « un kilo des pommes »)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn từ đúng: « ___ robe est très belle. »",
+      "options": ["Ce", "Cet", "Cette", "Ces"],
+      "answer": 2,
+      "explain": "robe là giống cái số ít → « cette robe »."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "le marché", "vi": "chợ" },
+        { "fr": "la bouteille", "vi": "cái chai" },
+        { "fr": "le fromage", "vi": "phô mai" },
+        { "fr": "la taille", "vi": "cỡ quần áo" },
+        { "fr": "le sac", "vi": "cái túi" },
+        { "fr": "cher", "vi": "đắt" }
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Je peux essayer ___ pull ?",
+      "answers": ["ce"],
+      "vi": "Tôi thử cái áo len này được không?",
+      "hint": "pull là giống đực, số ít, bắt đầu bằng phụ âm",
+      "explain": "Danh từ giống đực số ít bắt đầu bằng phụ âm dùng « ce »: ce pull."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Bạn thấy giá quá cao so với túi tiền và quyết định không mua. Bạn nói:",
+      "options": ["C'est trop cher.", "C'est très bon.", "C'est tout.", "Je prends ce pull."],
+      "answer": 0,
+      "explain": "« C'est trop cher » = đắt quá (không mua nổi). « C'est tout » = thế thôi; « Je prends… » = tôi lấy…"
+    },
+    {
+      "type": "fill",
+      "sentence": "Ça ___ combien ?",
+      "answers": ["coûte", "fait"],
+      "vi": "Cái này giá bao nhiêu? / Hết bao nhiêu tiền?",
+      "hint": "Động từ « có giá » (coûter), ngôi il / ça",
+      "explain": "« Ça coûte combien ? » hỏi giá một món; « Ça fait combien ? » hỏi tổng tiền. Cả hai đều đúng ở đây."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn ý đúng:",
+      "audio": "Les tomates, c'est trois euros le kilo.",
+      "options": ["3 € một quả", "13 € một ký", "30 € một ký", "3 € một ký"],
+      "answer": 3,
+      "explain": "« trois euros le kilo » = 3 euro một ký. Giá theo đơn vị dùng « le »: le kilo."
+    },
+    {
+      "type": "dictation",
+      "fr": "Un kilo de tomates, s'il vous plaît.",
+      "vi": "Cho tôi một ký cà chua."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je voudrais une bouteille d'eau.",
+      "vi": "Tôi muốn một chai nước."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je peux essayer cette robe ?",
+      "vi": "Tôi thử cái váy này được không?"
+    },
+    {
+      "type": "speak",
+      "fr": "C'est trop cher pour moi.",
+      "vi": "Đắt quá so với tôi."
+    }
+  ]
+}

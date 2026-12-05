@@ -1,0 +1,190 @@
+{
+  "slug": "am-mui-va-noi-am",
+  "level": "a1",
+  "unit": "am-thanh",
+  "title": "Âm mũi và nối âm (liaison)",
+  "titleFr": "Les voyelles nasales et la liaison",
+  "summary": "Bốn nguyên âm mũi đặc trưng của tiếng Pháp (an, on, in, un), khi nào chữ n/m không còn làm âm mũi, và cách nối âm để nói trôi chảy như người Pháp.",
+  "minutes": 14,
+  "objectives": [
+    "Phân biệt và đọc đúng các nguyên âm mũi /ɑ̃/, /ɔ̃/, /ɛ̃/, /œ̃/",
+    "Nhận ra khi nào n, m không tạo âm mũi: bon / bonne, un / une",
+    "Nối âm (liaison) đúng trong các cụm thường gặp: les‿amis, vous‿avez, un‿enfant",
+    "Biết chỗ không được nối âm, ví dụ sau « et »"
+  ],
+  "vocab": [
+    { "fr": "le pain", "vi": "bánh mì (« ain » đọc /ɛ̃/)", "ipa": "/pɛ̃/", "gender": "m", "pos": "n", "example": { "fr": "Un pain, s'il vous plaît.", "vi": "Cho tôi một ổ bánh mì." } },
+    { "fr": "le vin", "vi": "rượu vang (« in » đọc /ɛ̃/)", "ipa": "/vɛ̃/", "gender": "m", "pos": "n", "example": { "fr": "Un bon vin blanc.", "vi": "Một ly vang trắng ngon." } },
+    { "fr": "le jardin", "vi": "khu vườn", "ipa": "/ʒaʁ.dɛ̃/", "gender": "m", "pos": "n", "example": { "fr": "Les enfants sont dans le jardin.", "vi": "Bọn trẻ đang ở trong vườn." } },
+    { "fr": "le parfum", "vi": "nước hoa (« um » đọc /œ̃/)", "ipa": "/paʁ.fœ̃/", "gender": "m", "pos": "n", "example": { "fr": "C'est un parfum français.", "vi": "Đó là một loại nước hoa Pháp." } },
+    { "fr": "l'enfant", "vi": "đứa trẻ, con (« en », « an » đều đọc /ɑ̃/)", "ipa": "/ɑ̃.fɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Vous avez un enfant ?", "vi": "Anh/chị có một con à?" } },
+    { "fr": "la chambre", "vi": "phòng ngủ (« am » đọc /ɑ̃/)", "ipa": "/ʃɑ̃bʁ/", "gender": "f", "pos": "n", "example": { "fr": "La chambre est petite.", "vi": "Phòng ngủ nhỏ." } },
+    { "fr": "le temps", "vi": "thời gian; thời tiết (« em » đọc /ɑ̃/, « ps » câm)", "ipa": "/tɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Le temps est beau.", "vi": "Trời đẹp." } },
+    { "fr": "le bonbon", "vi": "kẹo (« on » đọc /ɔ̃/)", "ipa": "/bɔ̃.bɔ̃/", "gender": "m", "pos": "n", "example": { "fr": "Un bonbon pour l'enfant.", "vi": "Một cái kẹo cho đứa bé." } },
+    { "fr": "le garçon", "vi": "cậu bé, chàng trai", "ipa": "/ɡaʁ.sɔ̃/", "gender": "m", "pos": "n", "example": { "fr": "Un garçon et une fille.", "vi": "Một cậu bé và một cô bé." } },
+    { "fr": "la maison", "vi": "ngôi nhà", "ipa": "/mɛ.zɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "La maison a un jardin.", "vi": "Ngôi nhà có một khu vườn." } },
+    { "fr": "la boulangerie", "vi": "tiệm bánh mì", "ipa": "/bu.lɑ̃ʒ.ʁi/", "gender": "f", "pos": "n", "example": { "fr": "La boulangerie est à côté.", "vi": "Tiệm bánh mì ở ngay bên cạnh." } },
+    { "fr": "un, une", "vi": "một (giống đực / giống cái) — « une » không còn âm mũi", "ipa": "/œ̃/ – /yn/", "pos": "art", "example": { "fr": "un garçon, une maison", "vi": "một cậu bé, một ngôi nhà" } },
+    { "fr": "bon, bonne", "vi": "ngon, tốt (giống đực / giống cái) — « bonne » không còn âm mũi", "ipa": "/bɔ̃/ – /bɔn/", "pos": "adj", "example": { "fr": "Le pain est très bon.", "vi": "Bánh mì rất ngon." } },
+    { "fr": "l'ami, l'amie", "vi": "bạn (nam / nữ)", "ipa": "/a.mi/", "gender": "m", "pos": "n", "example": { "fr": "Mon ami habite à Paris.", "vi": "Bạn tôi sống ở Paris." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Bốn nguyên âm mũi",
+      "body": [
+        "Nguyên âm mũi là « đặc sản » của tiếng Pháp: khi đọc, hơi đi ra **cả đằng miệng lẫn đằng mũi**, và **lưỡi không chạm vào đâu cả** ở cuối âm. Chữ n hoặc m chỉ là dấu hiệu cho biết nguyên âm đứng trước nó được đọc bằng mũi; bản thân n, m **không được đọc**.",
+        "Có bốn cách viết chính: **an, am, en, em** → /ɑ̃/ (enfant, chambre, temps); **on, om** → /ɔ̃/ (bonbon, garçon, nom); **in, im, ain, ein** → /ɛ̃/ (vin, pain, jardin); **un, um** → /œ̃/ (un, parfum). Ngày nay rất nhiều người Pháp đọc /œ̃/ giống hệt /ɛ̃/, nên bạn chỉ cần phân biệt rõ ba âm đầu.",
+        "**Khi nào KHÔNG còn âm mũi?** Khi sau n/m là **một nguyên âm**, hoặc khi có **nn / mm**. Lúc đó nguyên âm đọc bình thường và chữ n/m được đọc rõ: bon /bɔ̃/ → bonne /bɔn/; un /œ̃/ → une /yn/; ami /a.mi/ (không phải « ăng-mi »).",
+        "Ba từ chỉ khác nhau ở âm mũi: **vin** /vɛ̃/ (rượu vang) – **vent** /vɑ̃/ (gió) – **vont** /vɔ̃/ (họ đi). Nghe nhầm âm mũi là hiểu nhầm nghĩa!"
+      ],
+      "table": {
+        "headers": ["Âm", "Cách viết", "Ví dụ", "Gợi ý cho người Việt"],
+        "rows": [
+          ["/ɑ̃/", "an, am, en, em", "enfant, chambre, temps", "mở miệng như « a », cho hơi thoát qua mũi; gần « ăng » nhưng KHÔNG có « ng » ở cuối"],
+          ["/ɔ̃/", "on, om", "bonbon, garçon, maison", "môi tròn như « ô », hơi qua mũi; gần « ông » nhưng không ngậm miệng ở cuối"],
+          ["/ɛ̃/", "in, im, ain, ein", "vin, pain, jardin", "miệng mở như « e », hơi qua mũi; tránh đọc thành « anh » hay « in »"],
+          ["/œ̃/", "un, um", "un, parfum", "nhiều người đọc giống /ɛ̃/ — bạn có thể đọc như vậy"],
+          ["(không mũi)", "nguyên âm + n/m + nguyên âm, nn, mm", "bonne, une, ami", "đọc nguyên âm bình thường và bật rõ « n », « m »"]
+        ]
+      },
+      "examples": [
+        { "fr": "Un bon vin blanc.", "vi": "Một ly vang trắng ngon — câu luyện quen thuộc có đủ các âm mũi /œ̃/, /ɔ̃/, /ɛ̃/, /ɑ̃/." },
+        { "fr": "Le pain est très bon.", "vi": "Bánh mì rất ngon." },
+        { "fr": "un bon garçon, une bonne amie", "vi": "một cậu bé ngoan, một người bạn (nữ) tốt — so sánh âm mũi và không mũi" }
+      ],
+      "tip": "Người Việt hay thêm « ng » hoặc « nh » vào cuối âm mũi: « bonjour » thành « bông-giua », « enfant » thành « ăng-phăng », « vin » thành « vanh ». Mẹo: bịt nhẹ mũi khi đọc — nếu âm bị « tắc » thì bạn đọc đúng là âm mũi; đồng thời giữ lưỡi nằm yên, đừng để cuống lưỡi nâng lên như khi đọc « ng »."
+    },
+    {
+      "type": "grammar",
+      "title": "Nối âm: liaison, enchaînement và élision",
+      "body": [
+        "Ở bài trước bạn đã biết phụ âm cuối từ thường **câm**: les /le/, vous /vu/, un /œ̃/. Nhưng khi từ đứng sau bắt đầu bằng **nguyên âm hoặc h câm**, phụ âm câm ấy có thể « sống lại » và nối sang từ sau. Đó là **liaison**: les amis /le.za.mi/, vous avez /vu.za.ve/.",
+        "Khi nối, âm có thể thay đổi: **s, x → /z/** (les‿amis, deux‿enfants); **t, d → /t/** (petit‿ami, grand‿homme); **n → /n/** (un‿enfant, mon‿ami — âm mũi vẫn giữ).",
+        "**Phải nối**: giữa mạo từ, số, tính từ sở hữu và danh từ (les‿enfants, un‿ami, deux‿heures, mon‿ami); giữa đại từ và động từ (vous‿avez, nous‿avons, ils‿ont); sau các từ ngắn như très, chez, dans, en (très‿important). **Không được nối**: sau **et** — « un garçon et | une fille », không đọc « et‿une ».",
+        "Còn hai hiện tượng nữa: **enchaînement** — phụ âm cuối vốn được đọc thì luôn dính sang nguyên âm sau: il‿est /i.lɛ/, une‿amie /y.na.mi/; và **élision** — le, la, je bỏ nguyên âm và thêm dấu nháy trước nguyên âm: l'enfant, l'amie, j'habite."
+      ],
+      "table": {
+        "headers": ["Viết", "Đọc", "Âm nối"],
+        "rows": [
+          ["les amis", "/le.za.mi/", "s → /z/"],
+          ["deux enfants", "/dø.zɑ̃.fɑ̃/", "x → /z/"],
+          ["vous avez", "/vu.za.ve/", "s → /z/"],
+          ["un enfant", "/œ̃.nɑ̃.fɑ̃/", "n → /n/"],
+          ["mon ami", "/mɔ̃.na.mi/", "n → /n/"],
+          ["petit ami", "/pə.ti.ta.mi/", "t → /t/"],
+          ["il est", "/i.lɛ/", "enchaînement (l vốn được đọc)"],
+          ["un garçon et une fille", "/… e | yn fij/", "KHÔNG nối sau « et »"]
+        ]
+      },
+      "examples": [
+        { "fr": "Vous avez un enfant ?", "vi": "Anh/chị có một con à? — đọc /vu.za.ve œ̃.nɑ̃.fɑ̃/" },
+        { "fr": "Les enfants sont dans le jardin.", "vi": "Bọn trẻ đang ở trong vườn. — đọc /le.zɑ̃.fɑ̃/" },
+        { "fr": "Mon ami habite à Paris.", "vi": "Bạn tôi sống ở Paris. — đọc /mɔ̃.na.mi.a.bi.ta.pa.ʁi/" }
+      ],
+      "tip": "Tiếng Việt đọc từng tiếng tách rời, nên người Việt hay nói « vu – a – vê » thay vì « vu-za-vê ». Người Pháp nghe cả cụm như **một từ dài**. Mẹo luyện: viết dấu ‿ vào chỗ cần nối, đọc thật chậm cả cụm không ngắt hơi, rồi tăng dần tốc độ. Và nhớ: chữ « s » khi nối đọc là /z/ chứ không phải « s »."
+    },
+    {
+      "type": "dialogue",
+      "title": "Ở tiệm bánh mì",
+      "context": "Minh ghé tiệm bánh mì gần nhà vào buổi sáng. Hãy chú ý các âm mũi và chỗ nối âm.",
+      "lines": [
+        { "speaker": "La boulangère", "fr": "Bonjour, monsieur ! Vous désirez ?", "vi": "Chào anh! Anh dùng gì ạ?" },
+        { "speaker": "Minh", "fr": "Bonjour, madame ! Un pain, s'il vous plaît.", "vi": "Chào chị! Cho tôi một ổ bánh mì." },
+        { "speaker": "La boulangère", "fr": "Un pain… Et avec ça ?", "vi": "Một ổ bánh mì… Anh lấy thêm gì nữa không?" },
+        { "speaker": "Minh", "fr": "Deux pains au chocolat, pour mes enfants.", "vi": "Hai bánh sô-cô-la cho các con tôi. (mes‿enfants: /me.zɑ̃.fɑ̃/)" },
+        { "speaker": "La boulangère", "fr": "Ah, vous avez deux enfants ?", "vi": "À, anh có hai con à? (vous‿avez, deux‿enfants)" },
+        { "speaker": "Minh", "fr": "Oui, un garçon et une fille.", "vi": "Vâng, một trai một gái. (không nối sau « et »)" },
+        { "speaker": "La boulangère", "fr": "Voilà ! Et un bonbon pour les enfants.", "vi": "Của anh đây! Và một cái kẹo cho bọn trẻ." },
+        { "speaker": "Minh", "fr": "Oh, merci, madame, vous êtes très gentille !", "vi": "Ôi, cảm ơn chị, chị thật tốt bụng! (vous‿êtes /vu.zɛt/)" },
+        { "speaker": "La boulangère", "fr": "Avec plaisir. Bonne journée, monsieur !", "vi": "Không có gì. Chúc anh một ngày tốt lành!" },
+        { "speaker": "Minh", "fr": "Bonne journée, madame. Au revoir !", "vi": "Chúc chị một ngày tốt lành. Tạm biệt!" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn từ đúng:",
+      "audio": "le vent",
+      "options": ["le vin", "le vent", "ils vont"],
+      "answer": 1,
+      "explain": "« vent » /vɑ̃/ (gió): miệng mở như « a ». « vin » /vɛ̃/ miệng mở như « e », « vont » /vɔ̃/ môi tròn như « ô »."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "an, en (enfant)", "vi": "/ɑ̃/" },
+        { "fr": "on (bonbon)", "vi": "/ɔ̃/" },
+        { "fr": "in, ain (pain)", "vi": "/ɛ̃/" },
+        { "fr": "un (parfum)", "vi": "/œ̃/" },
+        { "fr": "onne (bonne)", "vi": "/ɔn/ — không mũi" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Từ nào KHÔNG có nguyên âm mũi?",
+      "options": ["bon", "pain", "enfant", "bonne"],
+      "answer": 3,
+      "explain": "« bonne » có « nn » nên không đọc mũi: /bɔn/. Còn bon /bɔ̃/, pain /pɛ̃/, enfant /ɑ̃.fɑ̃/ đều có âm mũi."
+    },
+    {
+      "type": "fill",
+      "sentence": "Un p___ au chocolat, s'il vous plaît.",
+      "answers": ["ain"],
+      "vi": "Cho tôi một bánh sô-cô-la.",
+      "hint": "Âm /ɛ̃/, viết bằng ba chữ cái",
+      "explain": "« pain » viết với « ain » và đọc /pɛ̃/. Âm /ɛ̃/ có nhiều cách viết: in (vin), ain (pain), ein."
+    },
+    {
+      "type": "mcq",
+      "prompt": "« vous avez » được đọc là:",
+      "options": ["/vu.a.ve/", "/vu.sa.ve/", "/vu.za.ve/"],
+      "answer": 2,
+      "explain": "Giữa đại từ và động từ phải nối âm, và chữ « s » khi nối đọc là /z/: vous‿avez /vu.za.ve/."
+    },
+    {
+      "type": "fill",
+      "sentence": "Les enf___ts sont dans le jardin.",
+      "answers": ["an"],
+      "vi": "Bọn trẻ đang ở trong vườn.",
+      "hint": "Âm /ɑ̃/ — ở âm tiết thứ hai này viết bằng chữ « a »",
+      "explain": "« enfant » có hai âm /ɑ̃/ nhưng viết khác nhau: « en » ở đầu và « an » ở sau: en-fant."
+    },
+    {
+      "type": "fill",
+      "sentence": "___ fête !",
+      "answers": ["Bonne"],
+      "vi": "Chúc mừng ngày lễ!",
+      "hint": "« bon » ở giống cái (fête là giống cái)",
+      "explain": "fête là giống cái nên dùng « bonne » /bɔn/ — có « nn » nên không còn âm mũi, chữ n được đọc rõ."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ở chỗ nào KHÔNG được nối âm?",
+      "options": ["et | une (un garçon et une fille)", "les | amis", "vous | êtes", "un | enfant"],
+      "answer": 0,
+      "explain": "Không bao giờ nối sau « et ». Các cụm les‿amis, vous‿êtes, un‿enfant đều bắt buộc nối."
+    },
+    {
+      "type": "dictation",
+      "fr": "Vous avez un enfant ?",
+      "vi": "Anh/chị có một con à?"
+    },
+    {
+      "type": "reorder",
+      "fr": "Le pain est très bon.",
+      "vi": "Bánh mì rất ngon."
+    },
+    {
+      "type": "reorder",
+      "fr": "Mon ami habite à Paris.",
+      "vi": "Bạn tôi sống ở Paris."
+    },
+    {
+      "type": "speak",
+      "fr": "Les enfants sont dans le jardin.",
+      "vi": "Bọn trẻ đang ở trong vườn."
+    }
+  ]
+}
