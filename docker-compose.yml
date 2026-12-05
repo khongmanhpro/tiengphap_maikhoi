@@ -1,0 +1,35 @@
+# Chạy trên VPS:  docker compose up -d --build
+# Cấu hình lấy từ file .env cùng thư mục (xem .env.example)
+services:
+  app:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:?Cần đặt NEXT_PUBLIC_SITE_URL trong .env}
+        NEXT_PUBLIC_SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL:-}
+        NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY:-}
+    image: manhkhoi-web:latest
+    restart: unless-stopped
+    expose:
+      - "3000"
+
+  # Reverse proxy + HTTPS tự động (Let's Encrypt)
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      - app
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN:?Cần đặt DOMAIN trong .env (vd. tiengphap.example.com, hoặc :80 nếu chưa có tên miền)}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  caddy_data:
+  caddy_config:

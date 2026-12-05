@@ -56,11 +56,55 @@ File được lưu ở `public/audio/<mã băm>.mp3`, tên file theo (giọng + 
 1. Tạo project tại supabase.com, chạy SQL trong `supabase/migrations/0001_user_progress.sql` (SQL Editor).
 2. Authentication → Providers → bật **Google** (cần Google OAuth Client ID/Secret).
 3. Authentication → URL Configuration: thêm `https://<domain>/auth/callback` và `http://localhost:3000/auth/callback` vào Redirect URLs.
-4. Điền `NEXT_PUBLIC_SUPABASE_URL` và `NEXT_PUBLIC_SUPABASE_ANON_KEY` vào `.env.local` (và biến môi trường trên Vercel).
+4. Điền `NEXT_PUBLIC_SUPABASE_URL` và `NEXT_PUBLIC_SUPABASE_ANON_KEY` vào `.env.local` khi dev, và vào `.env` trên VPS.
 
-## Deploy
+## Triển khai lên VPS (Docker + Caddy, HTTPS tự động)
 
-Đẩy lên GitHub rồi import vào Vercel, đặt các biến môi trường như `.env.example` (nhớ `NEXT_PUBLIC_SITE_URL` = domain thật).
+Cần một VPS Ubuntu/Debian (tối thiểu 1 vCPU, 1 GB RAM — nên thêm swap 2 GB vì bước build Next.js tốn RAM), mở cổng 80 và 443, và một tên miền có bản ghi **A** trỏ về IP của VPS.
+
+**1. Cài Docker trên VPS** (một lần):
+
+```bash
+curl -fsSL https://get.docker.com | sh
+sudo usermod -aG docker $USER   # đăng xuất rồi đăng nhập lại
+```
+
+**2. Lấy code và cấu hình:**
+
+```bash
+git clone https://github.com/khongmanhpro/tiengphap_maikhoi.git
+cd tiengphap_maikhoi
+cp .env.example .env
+nano .env
+```
+
+Trong `.env` đặt tối thiểu:
+
+```
+DOMAIN=tiengphap.example.com
+NEXT_PUBLIC_SITE_URL=https://tiengphap.example.com
+```
+
+Chưa có tên miền thì đặt `DOMAIN=:80` và `NEXT_PUBLIC_SITE_URL=http://<IP-VPS>` để chạy tạm qua HTTP. Muốn bật đăng nhập Google thì điền thêm hai biến Supabase (xem mục trên) và thêm `https://<domain>/auth/callback` vào Redirect URLs của Supabase.
+
+**3. Chạy:**
+
+```bash
+docker compose up -d --build
+```
+
+Caddy tự xin chứng chỉ Let's Encrypt cho `DOMAIN` ở lần chạy đầu. Xem log: `docker compose logs -f`.
+
+**4. Cập nhật khi có code/bài học mới** (sau khi đã push lên GitHub):
+
+```bash
+./deploy/update.sh
+```
+
+Ghi chú:
+- Biến `NEXT_PUBLIC_*` được đóng vào mã lúc build, nên đổi chúng thì phải build lại (`docker compose up -d --build`).
+- File audio mp3 (`public/audio/`) được đóng gói vào image. Tạo audio ở máy cá nhân bằng `npm run audio`, commit cả `public/audio` và `content/audio-manifest.json`, rồi cập nhật VPS. Không cần đặt khoá ElevenLabs trên VPS.
+- Không dùng Docker? Có thể chạy trực tiếp bằng Node 22: `npm ci && npm run build`, rồi `cp -r public .next/standalone/ && cp -r .next/static .next/standalone/.next/ && cp -r content .next/standalone/`, chạy `node .next/standalone/server.js` (cổng 3000) sau Nginx/Caddy, giữ tiến trình bằng PM2 hoặc systemd.
 
 ## Lưu ý
 

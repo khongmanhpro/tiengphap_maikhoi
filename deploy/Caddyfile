@@ -1,0 +1,16 @@
+# DOMAIN lấy từ biến môi trường (file .env). Caddy tự xin chứng chỉ HTTPS.
+# Chưa có tên miền: đặt DOMAIN=:80 để chạy HTTP qua địa chỉ IP.
+{$DOMAIN} {
+	encode zstd gzip
+
+	@static path /_next/static/* /audio/* /images/*
+	header @static Cache-Control "public, max-age=31536000, immutable"
+
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+
+	reverse_proxy app:3000
+}
