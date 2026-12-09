@@ -75,7 +75,9 @@
           ["nous", "devons", "Nous devons appeler le médecin."],
           ["vous", "devez", "Vous devez boire beaucoup d'eau."],
           ["ils / elles", "doivent", "Ils doivent rester à la maison."]
-        ]
+        ],
+        "speak": [1, 2],
+        "subject": 0
       },
       "examples": [
         { "fr": "Depuis combien de temps avez-vous mal au dos ? — Depuis une semaine.", "vi": "Anh/chị đau lưng bao lâu rồi? — Một tuần rồi." },

@@ -46,7 +46,9 @@
           ["nous", "parlerions", "serions", "irions", "pourrions"],
           ["vous", "parleriez", "seriez", "iriez", "pourriez"],
           ["ils / elles", "parleraient", "seraient", "iraient", "pourraient"]
-        ]
+        ],
+        "speak": [1, 2, 3, 4],
+        "subject": 0
       },
       "examples": [
         { "fr": "J'aimerais étudier à Bordeaux.", "vi": "Tôi muốn được học ở Bordeaux." },

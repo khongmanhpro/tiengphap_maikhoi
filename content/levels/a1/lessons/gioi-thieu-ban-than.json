@@ -44,7 +44,13 @@
           ["tu (bạn – thân mật)", "tu es", "tu as", "tu t'appelles"],
           ["il / elle (anh ấy / cô ấy)", "il / elle est", "il / elle a", "il / elle s'appelle"],
           ["vous (ông, bà – lịch sự)", "vous êtes", "vous avez", "vous vous appelez"]
-        ]
+        ],
+        "speak": [1, 2, 3],
+        "say": {
+          "il / elle est": "il est, elle est",
+          "il / elle a": "il a, elle a",
+          "il / elle s'appelle": "il s'appelle, elle s'appelle"
+        }
       },
       "examples": [
         { "fr": "Je m'appelle Minh. J'ai vingt et un ans.", "vi": "Tôi tên là Minh. Tôi 21 tuổi." },

@@ -46,7 +46,9 @@
           ["nous", "prenons", "Nous prenons le TGV."],
           ["vous", "prenez", "Vous prenez quelle ligne ?"],
           ["ils / elles", "prennent", "Ils prennent le tram."]
-        ]
+        ],
+        "speak": [1, 2],
+        "subject": 0
       },
       "examples": [
         { "fr": "Je vais à la fac en tram, mais je rentre à pied.", "vi": "Tôi đi tàu điện đến trường, nhưng đi bộ về nhà." },

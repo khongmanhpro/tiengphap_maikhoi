@@ -46,7 +46,8 @@
           ["nous", "nous nous levons", "nous nous habillons"],
           ["vous", "vous vous levez", "vous vous habillez"],
           ["ils / elles", "ils se lèvent", "elles s'habillent"]
-        ]
+        ],
+        "speak": [1, 2]
       },
       "examples": [
         { "fr": "Je me réveille à sept heures, mais je me lève à sept heures et quart.", "vi": "Tôi thức giấc lúc bảy giờ, nhưng bảy giờ mười lăm mới ra khỏi giường." },

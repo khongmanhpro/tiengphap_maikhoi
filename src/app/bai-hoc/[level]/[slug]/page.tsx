@@ -8,6 +8,7 @@ import { AudioButton } from "@/components/ui/AudioButton";
 import { Rich } from "@/components/lesson/Rich";
 import { LessonPractice } from "@/components/lesson/LessonPractice";
 import { voiceMap } from "@/lib/audio/voices";
+import { tableCellSpeech } from "@/lib/audio/hash";
 import { LEVEL_LABEL } from "@/lib/utils";
 import { SITE } from "@/lib/site";
 
@@ -145,8 +146,8 @@ export default async function LessonPage({ params }: { params: Promise<Params> }
                 <table className="w-full min-w-[480px] text-left text-[15px]">
                   <thead className="bg-bleu-soft">
                     <tr>
-                      {s.table.headers.map((h) => (
-                        <th key={h} className="border-b-2 border-ink px-4 py-2.5 font-bold">
+                      {s.table.headers.map((h, hi) => (
+                        <th key={hi} className="border-b-2 border-ink px-4 py-2.5 font-bold">
                           {h}
                         </th>
                       ))}
@@ -157,7 +158,20 @@ export default async function LessonPage({ params }: { params: Promise<Params> }
                       <tr key={ri} className="odd:bg-paper/60">
                         {row.map((c, ci) => (
                           <td key={ci} className="border-t border-ink/15 px-4 py-2.5">
-                            <Rich text={c} />
+                            {s.table?.speak?.includes(ci) && c.trim() ? (
+                              <span className="inline-flex items-center gap-2.5">
+                                <AudioButton
+                                  text={tableCellSpeech(s.table, ri, ci)}
+                                  size="sm"
+                                  label={`Nghe: ${c.replace(/\*\*/g, "")}`}
+                                />
+                                <span className="font-semibold">
+                                  <Rich text={c} />
+                                </span>
+                              </span>
+                            ) : (
+                              <Rich text={c} />
+                            )}
                           </td>
                         ))}
                       </tr>

@@ -47,7 +47,8 @@
           ["nous", "-ions", "nous habitions", "nous étions"],
           ["vous", "-iez", "vous habitiez", "vous étiez"],
           ["ils / elles", "-aient", "ils habitaient", "elles étaient"]
-        ]
+        ],
+        "speak": [2, 3]
       },
       "examples": [
         { "fr": "Quand j'étais petit, j'habitais avec mes grands-parents.", "vi": "Hồi nhỏ, tôi sống với ông bà." },

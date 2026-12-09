@@ -47,7 +47,9 @@
           ["nous", "allons", "Nous allons déménager."],
           ["vous", "allez", "Vous allez réussir !"],
           ["ils / elles", "vont", "Ils vont fêter le Têt."]
-        ]
+        ],
+        "speak": [1, 2],
+        "subject": 0
       },
       "examples": [
         { "fr": "Demain, je vais acheter mon billet de train.", "vi": "Ngày mai tôi sẽ mua vé tàu." },

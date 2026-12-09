@@ -17,7 +17,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { config } from "dotenv";
-import { audioKey, cleanForSpeech, type Voice } from "../src/lib/audio/hash";
+import { audioKey, cleanForSpeech, tableCellSpeech, type Voice } from "../src/lib/audio/hash";
 import { voiceMap } from "../src/lib/audio/voices";
 
 config({ path: ".env.local" });
@@ -55,7 +55,14 @@ for (const level of fs.readdirSync(path.join(CONTENT, "levels"))) {
       add(v.example?.fr);
     }
     for (const s of l.sections ?? []) {
-      if (s.type === "grammar") for (const e of s.examples ?? []) add(e.fr);
+      if (s.type === "grammar") {
+        for (const e of s.examples ?? []) add(e.fr);
+        const t = s.table;
+        if (t?.speak)
+          t.rows.forEach((row: string[], ri: number) => {
+            for (const ci of t.speak) if (row[ci]?.trim()) add(tableCellSpeech(t, ri, ci));
+          });
+      }
       if (s.type === "dialogue") {
         const vm = voiceMap(s.lines.map((x: { speaker: string }) => x.speaker));
         for (const line of s.lines) add(line.fr, vm[line.speaker]);

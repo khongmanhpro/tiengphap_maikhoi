@@ -20,3 +20,28 @@ export function audioKey(text: string, voice: Voice = "f") {
   }
   return (h1 >>> 0).toString(16).padStart(8, "0") + (h2 >>> 0).toString(16).padStart(8, "0");
 }
+
+type SpeakTable = { rows: string[][]; say?: Record<string, string>; subject?: number };
+
+/** Chủ ngữ để đọc: bỏ phần chú thích trong ngoặc, lấy lựa chọn đầu ("il / elle / on" → "il") */
+function subjectOf(cell: string) {
+  return cell.replace(/\([^)]*\)/g, "").split("/")[0].trim();
+}
+
+/**
+ * Câu cần đọc cho ô (ri, ci) của bảng có nút loa:
+ * - ưu tiên câu trong "say";
+ * - ô chỉ có một từ thì ghép chủ ngữ ("je" + "irais" → "j'irais");
+ * - bỏ **in đậm**, dấu giống/số "(e)", "(s)" và đọc "/" thành dấu phẩy.
+ */
+export function tableCellSpeech(table: SpeakTable, ri: number, ci: number) {
+  const cell = table.rows[ri]?.[ci] ?? "";
+  if (table.say?.[cell]) return cleanForSpeech(table.say[cell]);
+  let t = cell.replace(/\*\*/g, "").replace(/\((?:e|s|es)\)/g, "").trim();
+  if (table.subject !== undefined && ci !== table.subject && !/\s/.test(t)) {
+    const subj = subjectOf(table.rows[ri]?.[table.subject] ?? "");
+    if (subj) t = /(^|\s)je$/i.test(subj) && /^[aeiouyéèêâîôûh]/i.test(t) ? `${subj.slice(0, -1)}'${t}` : `${subj} ${t}`;
+  }
+  t = t.replace(/([.!?])\s*\/\s*/g, "$1 ").replace(/\s+\/\s+/g, ", ");
+  return cleanForSpeech(t);
+}

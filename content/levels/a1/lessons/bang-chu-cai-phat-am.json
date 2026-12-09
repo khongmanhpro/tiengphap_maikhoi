@@ -52,7 +52,36 @@
           ["K", "/ka/", "X", "/iks/"],
           ["L", "/ɛl/", "Y", "/i.ɡʁɛk/"],
           ["M", "/ɛm/", "Z", "/zɛd/"]
-        ]
+        ],
+        "speak": [0, 2],
+        "say": {
+          "A": "a",
+          "B": "bé",
+          "C": "cé",
+          "D": "dé",
+          "E": "e",
+          "F": "effe",
+          "G": "gé",
+          "H": "hache",
+          "I": "i",
+          "J": "ji",
+          "K": "ka",
+          "L": "elle",
+          "M": "emme",
+          "N": "ène",
+          "O": "o",
+          "P": "pé",
+          "Q": "cu",
+          "R": "erre",
+          "S": "esse",
+          "T": "té",
+          "U": "u",
+          "V": "vé",
+          "W": "double vé",
+          "X": "ixe",
+          "Y": "i grec",
+          "Z": "zède"
+        }
       },
       "examples": [
         { "fr": "Ça s'écrit comment ?", "vi": "Viết như thế nào?" },

@@ -46,7 +46,9 @@
           ["nous", "travaillerons", "serons", "ferons", "reviendrons"],
           ["vous", "travaillerez", "serez", "ferez", "reviendrez"],
           ["ils / elles", "travailleront", "seront", "feront", "reviendront"]
-        ]
+        ],
+        "speak": [1, 2, 3, 4],
+        "subject": 0
       },
       "examples": [
         { "fr": "Après mon master, je ferai un stage dans une entreprise française.", "vi": "Sau khi học xong thạc sĩ, tôi sẽ thực tập ở một công ty Pháp." },

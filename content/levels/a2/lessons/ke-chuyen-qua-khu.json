@@ -48,7 +48,8 @@
           ["boire", "bu", "Ils ont bu un café."],
           ["lire", "lu", "J'ai lu un roman."],
           ["avoir / être", "eu / été", "J'ai eu un examen. / J'ai été malade."]
-        ]
+        ],
+        "speak": [0, 1, 2]
       },
       "examples": [
         { "fr": "Hier soir, j'ai mangé des bánh cuốn chez une amie.", "vi": "Tối qua tôi đã ăn bánh cuốn ở nhà một người bạn." },
@@ -73,7 +74,8 @@
           ["nous", "nous sommes allé(e)s", "nous nous sommes levé(e)s"],
           ["vous", "vous êtes allé(e)(s)", "vous vous êtes levé(e)(s)"],
           ["ils / elles", "ils sont allés / elles sont allées", "ils se sont levés / elles se sont levées"]
-        ]
+        ],
+        "speak": [1, 2]
       },
       "examples": [
         { "fr": "Lan est partie à Paris samedi matin.", "vi": "Lan đã đi Paris sáng thứ bảy." },

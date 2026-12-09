@@ -34,6 +34,12 @@ export const GrammarSectionSchema = z.object({
     .object({
       headers: z.array(z.string()),
       rows: z.array(z.array(z.string())),
+      /** Chỉ số các cột chứa chữ tiếng Pháp — mỗi ô trong cột có nút loa */
+      speak: z.array(z.number().int().nonnegative()).optional(),
+      /** Câu đọc thay cho nội dung ô (vd. "W" → "double vé"), khoá là nội dung ô */
+      say: z.record(z.string(), z.string()).optional(),
+      /** Cột chủ ngữ: ô chỉ có một từ (vd. "prends") sẽ được đọc kèm chủ ngữ ("je prends") */
+      subject: z.number().int().nonnegative().optional(),
     })
     .optional(),
   examples: z.array(PhraseSchema).optional(),

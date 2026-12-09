@@ -68,7 +68,9 @@
           ["que nous", "parlions", "finissions", "prenions"],
           ["que vous", "parliez", "finissiez", "preniez"],
           ["qu'ils / qu'elles", "parlent", "finissent", "prennent"]
-        ]
+        ],
+        "speak": [1, 2, 3],
+        "subject": 0
       },
       "examples": [
         { "fr": "Il faut que nous prenions rendez-vous à la préfecture.", "vi": "Chúng ta cần đặt lịch hẹn ở préfecture (cơ quan hành chính cấp tỉnh)." },
