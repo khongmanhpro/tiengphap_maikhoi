@@ -6,10 +6,12 @@ import {
   LEVELS,
   ExamSchema,
   LessonSchema,
+  LevelTestSchema,
   PlacementSchema,
   PronunciationSchema,
   RubricsSchema,
   SyllabusSchema,
+  VerbsSchema,
   type Exam,
   type Rubric,
   type SpeakingTask,
@@ -89,6 +91,18 @@ export function getLevelOutline(level: Level) {
       lessons: u.lessons.map((l) => ({ ...l, order: ++order, available: available.has(l.slug) })),
     })),
   };
+}
+
+export type CourseLesson = { key: string; level: Level; title: string };
+
+/** Mọi bài đã soạn theo đúng thứ tự lộ trình A1 → B2 */
+export function getCourseOrder(): CourseLesson[] {
+  return LEVELS.flatMap((level) =>
+    getLevelOutline(level)
+      .units.flatMap((u) => u.lessons)
+      .filter((l) => l.available)
+      .map((l) => ({ key: `${level}/${l.slug}`, level, title: l.title })),
+  );
 }
 
 /** Bài kế tiếp đã soạn: trong cùng cấp độ, hết cấp thì sang bài đầu tiên của cấp sau */
@@ -211,4 +225,27 @@ export function getGuides(): (GuideMeta & { body: string })[] {
 
 export function getGuide(slug: string) {
   return getGuides().find((g) => g.slug === slug);
+}
+
+export function getVerbs() {
+  const file = path.join(CONTENT, "verbs.json");
+  return memo("verbs", () => (fs.existsSync(file) ? parseOrThrow(VerbsSchema, readJson(file), file).verbs : []));
+}
+
+/** Bài kiểm tra cuối cấp (nếu đã soạn) */
+export function getLevelTest(level: Level) {
+  const file = path.join(CONTENT, "levels", level, "test.json");
+  return memo(`test:${level}`, () => (fs.existsSync(file) ? parseOrThrow(LevelTestSchema, readJson(file), file) : undefined));
+}
+
+/** Mọi mục ngữ pháp theo cấp, theo thứ tự lộ trình, kèm bài học chứa nó */
+export function getGrammarIndex(level: Level) {
+  const lessons = new Map(getLessons(level).map((l) => [l.slug, l]));
+  return getLevelOutline(level)
+    .units.flatMap((u) => u.lessons)
+    .flatMap((o) => {
+      const l = lessons.get(o.slug);
+      if (!l) return [];
+      return l.sections.flatMap((s, i) => (s.type === "grammar" ? [{ lesson: l, section: s, anchor: `${l.slug}-${i}` }] : []));
+    });
 }

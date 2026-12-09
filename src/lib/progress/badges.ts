@@ -20,5 +20,13 @@ export const BADGES: Badge[] = [
   { id: "memoire", name: "Trí nhớ tốt", emoji: "🧠", description: "Ôn 50 thẻ flashcard", test: (s) => s.reviews >= 50 },
   { id: "examen", name: "Thí sinh", emoji: "📝", description: "Làm xong một đề luyện thi", test: (s) => Object.keys(s.exams).length >= 1 },
   { id: "accent", name: "Giọng Pháp", emoji: "🎙️", description: "Đạt 80% ở một bài luyện phát âm", test: (s) => Object.values(s.pronunciation).some((v) => v >= 80) },
+  ...(["a1", "a2", "b1", "b2"] as const).map((lv) => ({
+    id: `chung-nhan-${lv}`,
+    name: `Hoàn thành ${lv.toUpperCase()}`,
+    emoji: { a1: "🥉", a2: "🥈", b1: "🥇", b2: "🏆" }[lv],
+    description: `Đạt bài kiểm tra cuối cấp ${lv.toUpperCase()}`,
+    test: (s: ProgressState) => Boolean(s.levelTests?.[lv]?.passed),
+  })),
+  { id: "sua-loi", name: "Sửa sai", emoji: "🩹", description: "Sửa xong 10 câu trong sổ lỗi sai", test: (s) => Object.values(s.mistakes ?? {}).filter((m) => m.done).length >= 10 },
   { id: "placement", name: "Biết mình ở đâu", emoji: "🧭", description: "Làm bài kiểm tra đầu vào", test: (s) => Boolean(s.placement) },
 ];

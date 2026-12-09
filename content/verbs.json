@@ -1,0 +1,3542 @@
+{
+  "verbs": [
+    {
+      "inf": "être",
+      "vi": "là; thì, ở",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "été",
+      "level": "a1",
+      "note": "Bất quy tắc hoàn toàn. Tương lai gốc \"ser-\"; subjonctif \"sois\", \"que nous soyons\". Là trợ động từ passé composé của động từ chỉ chuyển động và động từ phản thân.",
+      "tenses": {
+        "present": [
+          "je suis",
+          "tu es",
+          "il/elle/on est",
+          "nous sommes",
+          "vous êtes",
+          "ils/elles sont"
+        ],
+        "passeCompose": [
+          "j'ai été",
+          "tu as été",
+          "il/elle/on a été",
+          "nous avons été",
+          "vous avez été",
+          "ils/elles ont été"
+        ],
+        "imparfait": [
+          "j'étais",
+          "tu étais",
+          "il/elle/on était",
+          "nous étions",
+          "vous étiez",
+          "ils/elles étaient"
+        ],
+        "futur": [
+          "je serai",
+          "tu seras",
+          "il/elle/on sera",
+          "nous serons",
+          "vous serez",
+          "ils/elles seront"
+        ],
+        "conditionnel": [
+          "je serais",
+          "tu serais",
+          "il/elle/on serait",
+          "nous serions",
+          "vous seriez",
+          "ils/elles seraient"
+        ],
+        "subjonctif": [
+          "que je sois",
+          "que tu sois",
+          "qu'il/elle/on soit",
+          "que nous soyons",
+          "que vous soyez",
+          "qu'ils/elles soient"
+        ]
+      }
+    },
+    {
+      "inf": "avoir",
+      "vi": "có",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "eu",
+      "level": "a1",
+      "note": "Bất quy tắc hoàn toàn. Tương lai gốc \"aur-\"; subjonctif \"que j'aie\", \"qu'il ait\", \"que nous ayons\". Là trợ động từ chính của passé composé. Phân từ \"eu\" đọc là /y/.",
+      "tenses": {
+        "present": [
+          "j'ai",
+          "tu as",
+          "il/elle/on a",
+          "nous avons",
+          "vous avez",
+          "ils/elles ont"
+        ],
+        "passeCompose": [
+          "j'ai eu",
+          "tu as eu",
+          "il/elle/on a eu",
+          "nous avons eu",
+          "vous avez eu",
+          "ils/elles ont eu"
+        ],
+        "imparfait": [
+          "j'avais",
+          "tu avais",
+          "il/elle/on avait",
+          "nous avions",
+          "vous aviez",
+          "ils/elles avaient"
+        ],
+        "futur": [
+          "j'aurai",
+          "tu auras",
+          "il/elle/on aura",
+          "nous aurons",
+          "vous aurez",
+          "ils/elles auront"
+        ],
+        "conditionnel": [
+          "j'aurais",
+          "tu aurais",
+          "il/elle/on aurait",
+          "nous aurions",
+          "vous auriez",
+          "ils/elles auraient"
+        ],
+        "subjonctif": [
+          "que j'aie",
+          "que tu aies",
+          "qu'il/elle/on ait",
+          "que nous ayons",
+          "que vous ayez",
+          "qu'ils/elles aient"
+        ]
+      }
+    },
+    {
+      "inf": "aller",
+      "vi": "đi",
+      "group": "3",
+      "aux": "être",
+      "ppart": "allé",
+      "level": "a1",
+      "note": "Tận cùng -er nhưng là nhóm 3, bất quy tắc. Tương lai gốc \"ir-\" (j'irai); subjonctif \"que j'aille\" nhưng \"que nous allions\". Passé composé dùng être.",
+      "tenses": {
+        "present": [
+          "je vais",
+          "tu vas",
+          "il/elle/on va",
+          "nous allons",
+          "vous allez",
+          "ils/elles vont"
+        ],
+        "passeCompose": [
+          "je suis allé(e)",
+          "tu es allé(e)",
+          "il/elle/on est allé(e)",
+          "nous sommes allé(e)s",
+          "vous êtes allé(e)(s)",
+          "ils/elles sont allé(e)s"
+        ],
+        "imparfait": [
+          "j'allais",
+          "tu allais",
+          "il/elle/on allait",
+          "nous allions",
+          "vous alliez",
+          "ils/elles allaient"
+        ],
+        "futur": [
+          "j'irai",
+          "tu iras",
+          "il/elle/on ira",
+          "nous irons",
+          "vous irez",
+          "ils/elles iront"
+        ],
+        "conditionnel": [
+          "j'irais",
+          "tu irais",
+          "il/elle/on irait",
+          "nous irions",
+          "vous iriez",
+          "ils/elles iraient"
+        ],
+        "subjonctif": [
+          "que j'aille",
+          "que tu ailles",
+          "qu'il/elle/on aille",
+          "que nous allions",
+          "que vous alliez",
+          "qu'ils/elles aillent"
+        ]
+      }
+    },
+    {
+      "inf": "faire",
+      "vi": "làm",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "fait",
+      "level": "a1",
+      "note": "\"vous faites\", \"ils font\" (không phải \"faisez\"). \"nous faisons\" đọc /fəzɔ̃/. Tương lai gốc \"fer-\"; subjonctif \"que je fasse\".",
+      "tenses": {
+        "present": [
+          "je fais",
+          "tu fais",
+          "il/elle/on fait",
+          "nous faisons",
+          "vous faites",
+          "ils/elles font"
+        ],
+        "passeCompose": [
+          "j'ai fait",
+          "tu as fait",
+          "il/elle/on a fait",
+          "nous avons fait",
+          "vous avez fait",
+          "ils/elles ont fait"
+        ],
+        "imparfait": [
+          "je faisais",
+          "tu faisais",
+          "il/elle/on faisait",
+          "nous faisions",
+          "vous faisiez",
+          "ils/elles faisaient"
+        ],
+        "futur": [
+          "je ferai",
+          "tu feras",
+          "il/elle/on fera",
+          "nous ferons",
+          "vous ferez",
+          "ils/elles feront"
+        ],
+        "conditionnel": [
+          "je ferais",
+          "tu ferais",
+          "il/elle/on ferait",
+          "nous ferions",
+          "vous feriez",
+          "ils/elles feraient"
+        ],
+        "subjonctif": [
+          "que je fasse",
+          "que tu fasses",
+          "qu'il/elle/on fasse",
+          "que nous fassions",
+          "que vous fassiez",
+          "qu'ils/elles fassent"
+        ]
+      }
+    },
+    {
+      "inf": "venir",
+      "vi": "đến, tới",
+      "group": "3",
+      "aux": "être",
+      "ppart": "venu",
+      "level": "a1",
+      "note": "Ba gốc: vien- / ven- / vienn-. Tương lai \"je viendrai\"; subjonctif \"que je vienne\", \"que nous venions\". Passé composé dùng être. Chia giống: revenir, devenir.",
+      "tenses": {
+        "present": [
+          "je viens",
+          "tu viens",
+          "il/elle/on vient",
+          "nous venons",
+          "vous venez",
+          "ils/elles viennent"
+        ],
+        "passeCompose": [
+          "je suis venu(e)",
+          "tu es venu(e)",
+          "il/elle/on est venu(e)",
+          "nous sommes venu(e)s",
+          "vous êtes venu(e)(s)",
+          "ils/elles sont venu(e)s"
+        ],
+        "imparfait": [
+          "je venais",
+          "tu venais",
+          "il/elle/on venait",
+          "nous venions",
+          "vous veniez",
+          "ils/elles venaient"
+        ],
+        "futur": [
+          "je viendrai",
+          "tu viendras",
+          "il/elle/on viendra",
+          "nous viendrons",
+          "vous viendrez",
+          "ils/elles viendront"
+        ],
+        "conditionnel": [
+          "je viendrais",
+          "tu viendrais",
+          "il/elle/on viendrait",
+          "nous viendrions",
+          "vous viendriez",
+          "ils/elles viendraient"
+        ],
+        "subjonctif": [
+          "que je vienne",
+          "que tu viennes",
+          "qu'il/elle/on vienne",
+          "que nous venions",
+          "que vous veniez",
+          "qu'ils/elles viennent"
+        ]
+      }
+    },
+    {
+      "inf": "pouvoir",
+      "vi": "có thể",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "pu",
+      "level": "a1",
+      "note": "Tương lai \"je pourrai\" (hai chữ r); subjonctif \"que je puisse\". Câu hỏi trang trọng: \"Puis-je… ?\". \"Je pourrais\" = lịch sự.",
+      "tenses": {
+        "present": [
+          "je peux",
+          "tu peux",
+          "il/elle/on peut",
+          "nous pouvons",
+          "vous pouvez",
+          "ils/elles peuvent"
+        ],
+        "passeCompose": [
+          "j'ai pu",
+          "tu as pu",
+          "il/elle/on a pu",
+          "nous avons pu",
+          "vous avez pu",
+          "ils/elles ont pu"
+        ],
+        "imparfait": [
+          "je pouvais",
+          "tu pouvais",
+          "il/elle/on pouvait",
+          "nous pouvions",
+          "vous pouviez",
+          "ils/elles pouvaient"
+        ],
+        "futur": [
+          "je pourrai",
+          "tu pourras",
+          "il/elle/on pourra",
+          "nous pourrons",
+          "vous pourrez",
+          "ils/elles pourront"
+        ],
+        "conditionnel": [
+          "je pourrais",
+          "tu pourrais",
+          "il/elle/on pourrait",
+          "nous pourrions",
+          "vous pourriez",
+          "ils/elles pourraient"
+        ],
+        "subjonctif": [
+          "que je puisse",
+          "que tu puisses",
+          "qu'il/elle/on puisse",
+          "que nous puissions",
+          "que vous puissiez",
+          "qu'ils/elles puissent"
+        ]
+      }
+    },
+    {
+      "inf": "vouloir",
+      "vi": "muốn",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "voulu",
+      "level": "a1",
+      "note": "Tương lai \"je voudrai\"; subjonctif \"que je veuille\" nhưng \"que nous voulions\". \"Je voudrais…\" = cách xin lịch sự.",
+      "tenses": {
+        "present": [
+          "je veux",
+          "tu veux",
+          "il/elle/on veut",
+          "nous voulons",
+          "vous voulez",
+          "ils/elles veulent"
+        ],
+        "passeCompose": [
+          "j'ai voulu",
+          "tu as voulu",
+          "il/elle/on a voulu",
+          "nous avons voulu",
+          "vous avez voulu",
+          "ils/elles ont voulu"
+        ],
+        "imparfait": [
+          "je voulais",
+          "tu voulais",
+          "il/elle/on voulait",
+          "nous voulions",
+          "vous vouliez",
+          "ils/elles voulaient"
+        ],
+        "futur": [
+          "je voudrai",
+          "tu voudras",
+          "il/elle/on voudra",
+          "nous voudrons",
+          "vous voudrez",
+          "ils/elles voudront"
+        ],
+        "conditionnel": [
+          "je voudrais",
+          "tu voudrais",
+          "il/elle/on voudrait",
+          "nous voudrions",
+          "vous voudriez",
+          "ils/elles voudraient"
+        ],
+        "subjonctif": [
+          "que je veuille",
+          "que tu veuilles",
+          "qu'il/elle/on veuille",
+          "que nous voulions",
+          "que vous vouliez",
+          "qu'ils/elles veuillent"
+        ]
+      }
+    },
+    {
+      "inf": "devoir",
+      "vi": "phải; nợ",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "dû",
+      "level": "a1",
+      "note": "Phân từ \"dû\" có dấu mũ (để phân biệt với \"du\"). Tương lai \"je devrai\"; subjonctif \"que je doive\", \"que nous devions\".",
+      "tenses": {
+        "present": [
+          "je dois",
+          "tu dois",
+          "il/elle/on doit",
+          "nous devons",
+          "vous devez",
+          "ils/elles doivent"
+        ],
+        "passeCompose": [
+          "j'ai dû",
+          "tu as dû",
+          "il/elle/on a dû",
+          "nous avons dû",
+          "vous avez dû",
+          "ils/elles ont dû"
+        ],
+        "imparfait": [
+          "je devais",
+          "tu devais",
+          "il/elle/on devait",
+          "nous devions",
+          "vous deviez",
+          "ils/elles devaient"
+        ],
+        "futur": [
+          "je devrai",
+          "tu devras",
+          "il/elle/on devra",
+          "nous devrons",
+          "vous devrez",
+          "ils/elles devront"
+        ],
+        "conditionnel": [
+          "je devrais",
+          "tu devrais",
+          "il/elle/on devrait",
+          "nous devrions",
+          "vous devriez",
+          "ils/elles devraient"
+        ],
+        "subjonctif": [
+          "que je doive",
+          "que tu doives",
+          "qu'il/elle/on doive",
+          "que nous devions",
+          "que vous deviez",
+          "qu'ils/elles doivent"
+        ]
+      }
+    },
+    {
+      "inf": "savoir",
+      "vi": "biết (kiến thức, biết làm gì)",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "su",
+      "level": "a1",
+      "note": "Tương lai \"je saurai\"; subjonctif \"que je sache\". Phân biệt với connaître (biết người, nơi chốn).",
+      "tenses": {
+        "present": [
+          "je sais",
+          "tu sais",
+          "il/elle/on sait",
+          "nous savons",
+          "vous savez",
+          "ils/elles savent"
+        ],
+        "passeCompose": [
+          "j'ai su",
+          "tu as su",
+          "il/elle/on a su",
+          "nous avons su",
+          "vous avez su",
+          "ils/elles ont su"
+        ],
+        "imparfait": [
+          "je savais",
+          "tu savais",
+          "il/elle/on savait",
+          "nous savions",
+          "vous saviez",
+          "ils/elles savaient"
+        ],
+        "futur": [
+          "je saurai",
+          "tu sauras",
+          "il/elle/on saura",
+          "nous saurons",
+          "vous saurez",
+          "ils/elles sauront"
+        ],
+        "conditionnel": [
+          "je saurais",
+          "tu saurais",
+          "il/elle/on saurait",
+          "nous saurions",
+          "vous sauriez",
+          "ils/elles sauraient"
+        ],
+        "subjonctif": [
+          "que je sache",
+          "que tu saches",
+          "qu'il/elle/on sache",
+          "que nous sachions",
+          "que vous sachiez",
+          "qu'ils/elles sachent"
+        ]
+      }
+    },
+    {
+      "inf": "prendre",
+      "vi": "lấy, cầm; dùng (xe, bữa ăn)",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "pris",
+      "level": "a1",
+      "note": "\"nous prenons\" (một n) nhưng \"ils prennent\" (hai n). Subjonctif \"que je prenne\", \"que nous prenions\". Phân từ \"pris\". Chia giống: comprendre, apprendre.",
+      "tenses": {
+        "present": [
+          "je prends",
+          "tu prends",
+          "il/elle/on prend",
+          "nous prenons",
+          "vous prenez",
+          "ils/elles prennent"
+        ],
+        "passeCompose": [
+          "j'ai pris",
+          "tu as pris",
+          "il/elle/on a pris",
+          "nous avons pris",
+          "vous avez pris",
+          "ils/elles ont pris"
+        ],
+        "imparfait": [
+          "je prenais",
+          "tu prenais",
+          "il/elle/on prenait",
+          "nous prenions",
+          "vous preniez",
+          "ils/elles prenaient"
+        ],
+        "futur": [
+          "je prendrai",
+          "tu prendras",
+          "il/elle/on prendra",
+          "nous prendrons",
+          "vous prendrez",
+          "ils/elles prendront"
+        ],
+        "conditionnel": [
+          "je prendrais",
+          "tu prendrais",
+          "il/elle/on prendrait",
+          "nous prendrions",
+          "vous prendriez",
+          "ils/elles prendraient"
+        ],
+        "subjonctif": [
+          "que je prenne",
+          "que tu prennes",
+          "qu'il/elle/on prenne",
+          "que nous prenions",
+          "que vous preniez",
+          "qu'ils/elles prennent"
+        ]
+      }
+    },
+    {
+      "inf": "mettre",
+      "vi": "đặt, để; mặc (quần áo)",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "mis",
+      "level": "a1",
+      "note": "Số ít chỉ một t: \"je mets\", \"il met\". Phân từ \"mis\".",
+      "tenses": {
+        "present": [
+          "je mets",
+          "tu mets",
+          "il/elle/on met",
+          "nous mettons",
+          "vous mettez",
+          "ils/elles mettent"
+        ],
+        "passeCompose": [
+          "j'ai mis",
+          "tu as mis",
+          "il/elle/on a mis",
+          "nous avons mis",
+          "vous avez mis",
+          "ils/elles ont mis"
+        ],
+        "imparfait": [
+          "je mettais",
+          "tu mettais",
+          "il/elle/on mettait",
+          "nous mettions",
+          "vous mettiez",
+          "ils/elles mettaient"
+        ],
+        "futur": [
+          "je mettrai",
+          "tu mettras",
+          "il/elle/on mettra",
+          "nous mettrons",
+          "vous mettrez",
+          "ils/elles mettront"
+        ],
+        "conditionnel": [
+          "je mettrais",
+          "tu mettrais",
+          "il/elle/on mettrait",
+          "nous mettrions",
+          "vous mettriez",
+          "ils/elles mettraient"
+        ],
+        "subjonctif": [
+          "que je mette",
+          "que tu mettes",
+          "qu'il/elle/on mette",
+          "que nous mettions",
+          "que vous mettiez",
+          "qu'ils/elles mettent"
+        ]
+      }
+    },
+    {
+      "inf": "dire",
+      "vi": "nói, bảo",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "dit",
+      "level": "a1",
+      "note": "\"vous dites\" (không phải \"disez\"). Phân từ \"dit\".",
+      "tenses": {
+        "present": [
+          "je dis",
+          "tu dis",
+          "il/elle/on dit",
+          "nous disons",
+          "vous dites",
+          "ils/elles disent"
+        ],
+        "passeCompose": [
+          "j'ai dit",
+          "tu as dit",
+          "il/elle/on a dit",
+          "nous avons dit",
+          "vous avez dit",
+          "ils/elles ont dit"
+        ],
+        "imparfait": [
+          "je disais",
+          "tu disais",
+          "il/elle/on disait",
+          "nous disions",
+          "vous disiez",
+          "ils/elles disaient"
+        ],
+        "futur": [
+          "je dirai",
+          "tu diras",
+          "il/elle/on dira",
+          "nous dirons",
+          "vous direz",
+          "ils/elles diront"
+        ],
+        "conditionnel": [
+          "je dirais",
+          "tu dirais",
+          "il/elle/on dirait",
+          "nous dirions",
+          "vous diriez",
+          "ils/elles diraient"
+        ],
+        "subjonctif": [
+          "que je dise",
+          "que tu dises",
+          "qu'il/elle/on dise",
+          "que nous disions",
+          "que vous disiez",
+          "qu'ils/elles disent"
+        ]
+      }
+    },
+    {
+      "inf": "voir",
+      "vi": "nhìn thấy; gặp",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "vu",
+      "level": "a1",
+      "note": "\"nous voyons\" (i → y). Tương lai \"je verrai\"; subjonctif \"que je voie\", \"que nous voyions\". Phân từ \"vu\".",
+      "tenses": {
+        "present": [
+          "je vois",
+          "tu vois",
+          "il/elle/on voit",
+          "nous voyons",
+          "vous voyez",
+          "ils/elles voient"
+        ],
+        "passeCompose": [
+          "j'ai vu",
+          "tu as vu",
+          "il/elle/on a vu",
+          "nous avons vu",
+          "vous avez vu",
+          "ils/elles ont vu"
+        ],
+        "imparfait": [
+          "je voyais",
+          "tu voyais",
+          "il/elle/on voyait",
+          "nous voyions",
+          "vous voyiez",
+          "ils/elles voyaient"
+        ],
+        "futur": [
+          "je verrai",
+          "tu verras",
+          "il/elle/on verra",
+          "nous verrons",
+          "vous verrez",
+          "ils/elles verront"
+        ],
+        "conditionnel": [
+          "je verrais",
+          "tu verrais",
+          "il/elle/on verrait",
+          "nous verrions",
+          "vous verriez",
+          "ils/elles verraient"
+        ],
+        "subjonctif": [
+          "que je voie",
+          "que tu voies",
+          "qu'il/elle/on voie",
+          "que nous voyions",
+          "que vous voyiez",
+          "qu'ils/elles voient"
+        ]
+      }
+    },
+    {
+      "inf": "partir",
+      "vi": "rời đi, khởi hành",
+      "group": "3",
+      "aux": "être",
+      "ppart": "parti",
+      "level": "a1",
+      "note": "Số ít mất \"t\" của gốc: \"je pars\". Passé composé dùng être: \"je suis parti(e)\".",
+      "tenses": {
+        "present": [
+          "je pars",
+          "tu pars",
+          "il/elle/on part",
+          "nous partons",
+          "vous partez",
+          "ils/elles partent"
+        ],
+        "passeCompose": [
+          "je suis parti(e)",
+          "tu es parti(e)",
+          "il/elle/on est parti(e)",
+          "nous sommes parti(e)s",
+          "vous êtes parti(e)(s)",
+          "ils/elles sont parti(e)s"
+        ],
+        "imparfait": [
+          "je partais",
+          "tu partais",
+          "il/elle/on partait",
+          "nous partions",
+          "vous partiez",
+          "ils/elles partaient"
+        ],
+        "futur": [
+          "je partirai",
+          "tu partiras",
+          "il/elle/on partira",
+          "nous partirons",
+          "vous partirez",
+          "ils/elles partiront"
+        ],
+        "conditionnel": [
+          "je partirais",
+          "tu partirais",
+          "il/elle/on partirait",
+          "nous partirions",
+          "vous partiriez",
+          "ils/elles partiraient"
+        ],
+        "subjonctif": [
+          "que je parte",
+          "que tu partes",
+          "qu'il/elle/on parte",
+          "que nous partions",
+          "que vous partiez",
+          "qu'ils/elles partent"
+        ]
+      }
+    },
+    {
+      "inf": "sortir",
+      "vi": "đi ra ngoài, đi chơi",
+      "group": "3",
+      "aux": "être",
+      "ppart": "sorti",
+      "level": "a1",
+      "note": "Số ít mất \"t\" của gốc: \"je sors\". Passé composé dùng être (\"je suis sorti(e)\"); khi có tân ngữ trực tiếp thì dùng avoir: \"j'ai sorti la poubelle\".",
+      "tenses": {
+        "present": [
+          "je sors",
+          "tu sors",
+          "il/elle/on sort",
+          "nous sortons",
+          "vous sortez",
+          "ils/elles sortent"
+        ],
+        "passeCompose": [
+          "je suis sorti(e)",
+          "tu es sorti(e)",
+          "il/elle/on est sorti(e)",
+          "nous sommes sorti(e)s",
+          "vous êtes sorti(e)(s)",
+          "ils/elles sont sorti(e)s"
+        ],
+        "imparfait": [
+          "je sortais",
+          "tu sortais",
+          "il/elle/on sortait",
+          "nous sortions",
+          "vous sortiez",
+          "ils/elles sortaient"
+        ],
+        "futur": [
+          "je sortirai",
+          "tu sortiras",
+          "il/elle/on sortira",
+          "nous sortirons",
+          "vous sortirez",
+          "ils/elles sortiront"
+        ],
+        "conditionnel": [
+          "je sortirais",
+          "tu sortirais",
+          "il/elle/on sortirait",
+          "nous sortirions",
+          "vous sortiriez",
+          "ils/elles sortiraient"
+        ],
+        "subjonctif": [
+          "que je sorte",
+          "que tu sortes",
+          "qu'il/elle/on sorte",
+          "que nous sortions",
+          "que vous sortiez",
+          "qu'ils/elles sortent"
+        ]
+      }
+    },
+    {
+      "inf": "dormir",
+      "vi": "ngủ",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "dormi",
+      "level": "a1",
+      "note": "Số ít mất \"m\" của gốc: \"je dors\". Passé composé dùng avoir.",
+      "tenses": {
+        "present": [
+          "je dors",
+          "tu dors",
+          "il/elle/on dort",
+          "nous dormons",
+          "vous dormez",
+          "ils/elles dorment"
+        ],
+        "passeCompose": [
+          "j'ai dormi",
+          "tu as dormi",
+          "il/elle/on a dormi",
+          "nous avons dormi",
+          "vous avez dormi",
+          "ils/elles ont dormi"
+        ],
+        "imparfait": [
+          "je dormais",
+          "tu dormais",
+          "il/elle/on dormait",
+          "nous dormions",
+          "vous dormiez",
+          "ils/elles dormaient"
+        ],
+        "futur": [
+          "je dormirai",
+          "tu dormiras",
+          "il/elle/on dormira",
+          "nous dormirons",
+          "vous dormirez",
+          "ils/elles dormiront"
+        ],
+        "conditionnel": [
+          "je dormirais",
+          "tu dormirais",
+          "il/elle/on dormirait",
+          "nous dormirions",
+          "vous dormiriez",
+          "ils/elles dormiraient"
+        ],
+        "subjonctif": [
+          "que je dorme",
+          "que tu dormes",
+          "qu'il/elle/on dorme",
+          "que nous dormions",
+          "que vous dormiez",
+          "qu'ils/elles dorment"
+        ]
+      }
+    },
+    {
+      "inf": "lire",
+      "vi": "đọc",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "lu",
+      "level": "a1",
+      "note": "Số nhiều thêm \"s\": \"nous lisons\". Phân từ \"lu\".",
+      "tenses": {
+        "present": [
+          "je lis",
+          "tu lis",
+          "il/elle/on lit",
+          "nous lisons",
+          "vous lisez",
+          "ils/elles lisent"
+        ],
+        "passeCompose": [
+          "j'ai lu",
+          "tu as lu",
+          "il/elle/on a lu",
+          "nous avons lu",
+          "vous avez lu",
+          "ils/elles ont lu"
+        ],
+        "imparfait": [
+          "je lisais",
+          "tu lisais",
+          "il/elle/on lisait",
+          "nous lisions",
+          "vous lisiez",
+          "ils/elles lisaient"
+        ],
+        "futur": [
+          "je lirai",
+          "tu liras",
+          "il/elle/on lira",
+          "nous lirons",
+          "vous lirez",
+          "ils/elles liront"
+        ],
+        "conditionnel": [
+          "je lirais",
+          "tu lirais",
+          "il/elle/on lirait",
+          "nous lirions",
+          "vous liriez",
+          "ils/elles liraient"
+        ],
+        "subjonctif": [
+          "que je lise",
+          "que tu lises",
+          "qu'il/elle/on lise",
+          "que nous lisions",
+          "que vous lisiez",
+          "qu'ils/elles lisent"
+        ]
+      }
+    },
+    {
+      "inf": "écrire",
+      "vi": "viết",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "écrit",
+      "level": "a1",
+      "note": "Số nhiều thêm \"v\": \"nous écrivons\". Phân từ \"écrit\".",
+      "tenses": {
+        "present": [
+          "j'écris",
+          "tu écris",
+          "il/elle/on écrit",
+          "nous écrivons",
+          "vous écrivez",
+          "ils/elles écrivent"
+        ],
+        "passeCompose": [
+          "j'ai écrit",
+          "tu as écrit",
+          "il/elle/on a écrit",
+          "nous avons écrit",
+          "vous avez écrit",
+          "ils/elles ont écrit"
+        ],
+        "imparfait": [
+          "j'écrivais",
+          "tu écrivais",
+          "il/elle/on écrivait",
+          "nous écrivions",
+          "vous écriviez",
+          "ils/elles écrivaient"
+        ],
+        "futur": [
+          "j'écrirai",
+          "tu écriras",
+          "il/elle/on écrira",
+          "nous écrirons",
+          "vous écrirez",
+          "ils/elles écriront"
+        ],
+        "conditionnel": [
+          "j'écrirais",
+          "tu écrirais",
+          "il/elle/on écrirait",
+          "nous écririons",
+          "vous écririez",
+          "ils/elles écriraient"
+        ],
+        "subjonctif": [
+          "que j'écrive",
+          "que tu écrives",
+          "qu'il/elle/on écrive",
+          "que nous écrivions",
+          "que vous écriviez",
+          "qu'ils/elles écrivent"
+        ]
+      }
+    },
+    {
+      "inf": "boire",
+      "vi": "uống",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "bu",
+      "level": "a1",
+      "note": "\"nous buvons\", \"ils boivent\". Subjonctif \"que je boive\", \"que nous buvions\". Phân từ \"bu\".",
+      "tenses": {
+        "present": [
+          "je bois",
+          "tu bois",
+          "il/elle/on boit",
+          "nous buvons",
+          "vous buvez",
+          "ils/elles boivent"
+        ],
+        "passeCompose": [
+          "j'ai bu",
+          "tu as bu",
+          "il/elle/on a bu",
+          "nous avons bu",
+          "vous avez bu",
+          "ils/elles ont bu"
+        ],
+        "imparfait": [
+          "je buvais",
+          "tu buvais",
+          "il/elle/on buvait",
+          "nous buvions",
+          "vous buviez",
+          "ils/elles buvaient"
+        ],
+        "futur": [
+          "je boirai",
+          "tu boiras",
+          "il/elle/on boira",
+          "nous boirons",
+          "vous boirez",
+          "ils/elles boiront"
+        ],
+        "conditionnel": [
+          "je boirais",
+          "tu boirais",
+          "il/elle/on boirait",
+          "nous boirions",
+          "vous boiriez",
+          "ils/elles boiraient"
+        ],
+        "subjonctif": [
+          "que je boive",
+          "que tu boives",
+          "qu'il/elle/on boive",
+          "que nous buvions",
+          "que vous buviez",
+          "qu'ils/elles boivent"
+        ]
+      }
+    },
+    {
+      "inf": "manger",
+      "vi": "ăn",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "mangé",
+      "level": "a1",
+      "note": "Giữ \"e\" trước a/o để giữ âm /ʒ/: \"nous mangeons\", \"je mangeais\" (nhưng \"nous mangions\"). Giống: voyager, nager, changer.",
+      "tenses": {
+        "present": [
+          "je mange",
+          "tu manges",
+          "il/elle/on mange",
+          "nous mangeons",
+          "vous mangez",
+          "ils/elles mangent"
+        ],
+        "passeCompose": [
+          "j'ai mangé",
+          "tu as mangé",
+          "il/elle/on a mangé",
+          "nous avons mangé",
+          "vous avez mangé",
+          "ils/elles ont mangé"
+        ],
+        "imparfait": [
+          "je mangeais",
+          "tu mangeais",
+          "il/elle/on mangeait",
+          "nous mangions",
+          "vous mangiez",
+          "ils/elles mangeaient"
+        ],
+        "futur": [
+          "je mangerai",
+          "tu mangeras",
+          "il/elle/on mangera",
+          "nous mangerons",
+          "vous mangerez",
+          "ils/elles mangeront"
+        ],
+        "conditionnel": [
+          "je mangerais",
+          "tu mangerais",
+          "il/elle/on mangerait",
+          "nous mangerions",
+          "vous mangeriez",
+          "ils/elles mangeraient"
+        ],
+        "subjonctif": [
+          "que je mange",
+          "que tu manges",
+          "qu'il/elle/on mange",
+          "que nous mangions",
+          "que vous mangiez",
+          "qu'ils/elles mangent"
+        ]
+      }
+    },
+    {
+      "inf": "parler",
+      "vi": "nói",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "parlé",
+      "level": "a1",
+      "note": "Mẫu chuẩn của động từ nhóm 1 (-er).",
+      "tenses": {
+        "present": [
+          "je parle",
+          "tu parles",
+          "il/elle/on parle",
+          "nous parlons",
+          "vous parlez",
+          "ils/elles parlent"
+        ],
+        "passeCompose": [
+          "j'ai parlé",
+          "tu as parlé",
+          "il/elle/on a parlé",
+          "nous avons parlé",
+          "vous avez parlé",
+          "ils/elles ont parlé"
+        ],
+        "imparfait": [
+          "je parlais",
+          "tu parlais",
+          "il/elle/on parlait",
+          "nous parlions",
+          "vous parliez",
+          "ils/elles parlaient"
+        ],
+        "futur": [
+          "je parlerai",
+          "tu parleras",
+          "il/elle/on parlera",
+          "nous parlerons",
+          "vous parlerez",
+          "ils/elles parleront"
+        ],
+        "conditionnel": [
+          "je parlerais",
+          "tu parlerais",
+          "il/elle/on parlerait",
+          "nous parlerions",
+          "vous parleriez",
+          "ils/elles parleraient"
+        ],
+        "subjonctif": [
+          "que je parle",
+          "que tu parles",
+          "qu'il/elle/on parle",
+          "que nous parlions",
+          "que vous parliez",
+          "qu'ils/elles parlent"
+        ]
+      }
+    },
+    {
+      "inf": "aimer",
+      "vi": "yêu, thích",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "aimé",
+      "level": "a1",
+      "note": "Bắt đầu bằng nguyên âm nên \"je\" → \"j'\": \"j'aime\". \"J'aimerais…\" = tôi muốn (lịch sự).",
+      "tenses": {
+        "present": [
+          "j'aime",
+          "tu aimes",
+          "il/elle/on aime",
+          "nous aimons",
+          "vous aimez",
+          "ils/elles aiment"
+        ],
+        "passeCompose": [
+          "j'ai aimé",
+          "tu as aimé",
+          "il/elle/on a aimé",
+          "nous avons aimé",
+          "vous avez aimé",
+          "ils/elles ont aimé"
+        ],
+        "imparfait": [
+          "j'aimais",
+          "tu aimais",
+          "il/elle/on aimait",
+          "nous aimions",
+          "vous aimiez",
+          "ils/elles aimaient"
+        ],
+        "futur": [
+          "j'aimerai",
+          "tu aimeras",
+          "il/elle/on aimera",
+          "nous aimerons",
+          "vous aimerez",
+          "ils/elles aimeront"
+        ],
+        "conditionnel": [
+          "j'aimerais",
+          "tu aimerais",
+          "il/elle/on aimerait",
+          "nous aimerions",
+          "vous aimeriez",
+          "ils/elles aimeraient"
+        ],
+        "subjonctif": [
+          "que j'aime",
+          "que tu aimes",
+          "qu'il/elle/on aime",
+          "que nous aimions",
+          "que vous aimiez",
+          "qu'ils/elles aiment"
+        ]
+      }
+    },
+    {
+      "inf": "habiter",
+      "vi": "sống, cư trú (ở)",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "habité",
+      "level": "a1",
+      "note": "\"h\" câm nên nối âm và lược âm: \"j'habite\", \"nous‿habitons\".",
+      "tenses": {
+        "present": [
+          "j'habite",
+          "tu habites",
+          "il/elle/on habite",
+          "nous habitons",
+          "vous habitez",
+          "ils/elles habitent"
+        ],
+        "passeCompose": [
+          "j'ai habité",
+          "tu as habité",
+          "il/elle/on a habité",
+          "nous avons habité",
+          "vous avez habité",
+          "ils/elles ont habité"
+        ],
+        "imparfait": [
+          "j'habitais",
+          "tu habitais",
+          "il/elle/on habitait",
+          "nous habitions",
+          "vous habitiez",
+          "ils/elles habitaient"
+        ],
+        "futur": [
+          "j'habiterai",
+          "tu habiteras",
+          "il/elle/on habitera",
+          "nous habiterons",
+          "vous habiterez",
+          "ils/elles habiteront"
+        ],
+        "conditionnel": [
+          "j'habiterais",
+          "tu habiterais",
+          "il/elle/on habiterait",
+          "nous habiterions",
+          "vous habiteriez",
+          "ils/elles habiteraient"
+        ],
+        "subjonctif": [
+          "que j'habite",
+          "que tu habites",
+          "qu'il/elle/on habite",
+          "que nous habitions",
+          "que vous habitiez",
+          "qu'ils/elles habitent"
+        ]
+      }
+    },
+    {
+      "inf": "travailler",
+      "vi": "làm việc",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "travaillé",
+      "level": "a1",
+      "note": "Imparfait và subjonctif: \"nous travaillions\", \"vous travailliez\" (-ill- + -ions).",
+      "tenses": {
+        "present": [
+          "je travaille",
+          "tu travailles",
+          "il/elle/on travaille",
+          "nous travaillons",
+          "vous travaillez",
+          "ils/elles travaillent"
+        ],
+        "passeCompose": [
+          "j'ai travaillé",
+          "tu as travaillé",
+          "il/elle/on a travaillé",
+          "nous avons travaillé",
+          "vous avez travaillé",
+          "ils/elles ont travaillé"
+        ],
+        "imparfait": [
+          "je travaillais",
+          "tu travaillais",
+          "il/elle/on travaillait",
+          "nous travaillions",
+          "vous travailliez",
+          "ils/elles travaillaient"
+        ],
+        "futur": [
+          "je travaillerai",
+          "tu travailleras",
+          "il/elle/on travaillera",
+          "nous travaillerons",
+          "vous travaillerez",
+          "ils/elles travailleront"
+        ],
+        "conditionnel": [
+          "je travaillerais",
+          "tu travaillerais",
+          "il/elle/on travaillerait",
+          "nous travaillerions",
+          "vous travailleriez",
+          "ils/elles travailleraient"
+        ],
+        "subjonctif": [
+          "que je travaille",
+          "que tu travailles",
+          "qu'il/elle/on travaille",
+          "que nous travaillions",
+          "que vous travailliez",
+          "qu'ils/elles travaillent"
+        ]
+      }
+    },
+    {
+      "inf": "étudier",
+      "vi": "học, nghiên cứu",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "étudié",
+      "level": "a1",
+      "note": "Imparfait và subjonctif có hai chữ i: \"nous étudiions\", \"vous étudiiez\".",
+      "tenses": {
+        "present": [
+          "j'étudie",
+          "tu étudies",
+          "il/elle/on étudie",
+          "nous étudions",
+          "vous étudiez",
+          "ils/elles étudient"
+        ],
+        "passeCompose": [
+          "j'ai étudié",
+          "tu as étudié",
+          "il/elle/on a étudié",
+          "nous avons étudié",
+          "vous avez étudié",
+          "ils/elles ont étudié"
+        ],
+        "imparfait": [
+          "j'étudiais",
+          "tu étudiais",
+          "il/elle/on étudiait",
+          "nous étudiions",
+          "vous étudiiez",
+          "ils/elles étudiaient"
+        ],
+        "futur": [
+          "j'étudierai",
+          "tu étudieras",
+          "il/elle/on étudiera",
+          "nous étudierons",
+          "vous étudierez",
+          "ils/elles étudieront"
+        ],
+        "conditionnel": [
+          "j'étudierais",
+          "tu étudierais",
+          "il/elle/on étudierait",
+          "nous étudierions",
+          "vous étudieriez",
+          "ils/elles étudieraient"
+        ],
+        "subjonctif": [
+          "que j'étudie",
+          "que tu étudies",
+          "qu'il/elle/on étudie",
+          "que nous étudiions",
+          "que vous étudiiez",
+          "qu'ils/elles étudient"
+        ]
+      }
+    },
+    {
+      "inf": "regarder",
+      "vi": "nhìn, xem",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "regardé",
+      "level": "a1",
+      "tenses": {
+        "present": [
+          "je regarde",
+          "tu regardes",
+          "il/elle/on regarde",
+          "nous regardons",
+          "vous regardez",
+          "ils/elles regardent"
+        ],
+        "passeCompose": [
+          "j'ai regardé",
+          "tu as regardé",
+          "il/elle/on a regardé",
+          "nous avons regardé",
+          "vous avez regardé",
+          "ils/elles ont regardé"
+        ],
+        "imparfait": [
+          "je regardais",
+          "tu regardais",
+          "il/elle/on regardait",
+          "nous regardions",
+          "vous regardiez",
+          "ils/elles regardaient"
+        ],
+        "futur": [
+          "je regarderai",
+          "tu regarderas",
+          "il/elle/on regardera",
+          "nous regarderons",
+          "vous regarderez",
+          "ils/elles regarderont"
+        ],
+        "conditionnel": [
+          "je regarderais",
+          "tu regarderais",
+          "il/elle/on regarderait",
+          "nous regarderions",
+          "vous regarderiez",
+          "ils/elles regarderaient"
+        ],
+        "subjonctif": [
+          "que je regarde",
+          "que tu regardes",
+          "qu'il/elle/on regarde",
+          "que nous regardions",
+          "que vous regardiez",
+          "qu'ils/elles regardent"
+        ]
+      }
+    },
+    {
+      "inf": "écouter",
+      "vi": "nghe",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "écouté",
+      "level": "a1",
+      "tenses": {
+        "present": [
+          "j'écoute",
+          "tu écoutes",
+          "il/elle/on écoute",
+          "nous écoutons",
+          "vous écoutez",
+          "ils/elles écoutent"
+        ],
+        "passeCompose": [
+          "j'ai écouté",
+          "tu as écouté",
+          "il/elle/on a écouté",
+          "nous avons écouté",
+          "vous avez écouté",
+          "ils/elles ont écouté"
+        ],
+        "imparfait": [
+          "j'écoutais",
+          "tu écoutais",
+          "il/elle/on écoutait",
+          "nous écoutions",
+          "vous écoutiez",
+          "ils/elles écoutaient"
+        ],
+        "futur": [
+          "j'écouterai",
+          "tu écouteras",
+          "il/elle/on écoutera",
+          "nous écouterons",
+          "vous écouterez",
+          "ils/elles écouteront"
+        ],
+        "conditionnel": [
+          "j'écouterais",
+          "tu écouterais",
+          "il/elle/on écouterait",
+          "nous écouterions",
+          "vous écouteriez",
+          "ils/elles écouteraient"
+        ],
+        "subjonctif": [
+          "que j'écoute",
+          "que tu écoutes",
+          "qu'il/elle/on écoute",
+          "que nous écoutions",
+          "que vous écoutiez",
+          "qu'ils/elles écoutent"
+        ]
+      }
+    },
+    {
+      "inf": "acheter",
+      "vi": "mua",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "acheté",
+      "level": "a1",
+      "note": "e → è khi âm tiết sau câm: \"j'achète\" nhưng \"nous achetons\". Tương lai \"j'achèterai\".",
+      "tenses": {
+        "present": [
+          "j'achète",
+          "tu achètes",
+          "il/elle/on achète",
+          "nous achetons",
+          "vous achetez",
+          "ils/elles achètent"
+        ],
+        "passeCompose": [
+          "j'ai acheté",
+          "tu as acheté",
+          "il/elle/on a acheté",
+          "nous avons acheté",
+          "vous avez acheté",
+          "ils/elles ont acheté"
+        ],
+        "imparfait": [
+          "j'achetais",
+          "tu achetais",
+          "il/elle/on achetait",
+          "nous achetions",
+          "vous achetiez",
+          "ils/elles achetaient"
+        ],
+        "futur": [
+          "j'achèterai",
+          "tu achèteras",
+          "il/elle/on achètera",
+          "nous achèterons",
+          "vous achèterez",
+          "ils/elles achèteront"
+        ],
+        "conditionnel": [
+          "j'achèterais",
+          "tu achèterais",
+          "il/elle/on achèterait",
+          "nous achèterions",
+          "vous achèteriez",
+          "ils/elles achèteraient"
+        ],
+        "subjonctif": [
+          "que j'achète",
+          "que tu achètes",
+          "qu'il/elle/on achète",
+          "que nous achetions",
+          "que vous achetiez",
+          "qu'ils/elles achètent"
+        ]
+      }
+    },
+    {
+      "inf": "payer",
+      "vi": "trả tiền",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "payé",
+      "level": "a1",
+      "note": "y → i trước e câm: \"je paie\" (cũng viết được \"je paye\"). Tương lai \"je paierai\" hoặc \"je payerai\". Subjonctif \"que nous payions\".",
+      "tenses": {
+        "present": [
+          "je paie",
+          "tu paies",
+          "il/elle/on paie",
+          "nous payons",
+          "vous payez",
+          "ils/elles paient"
+        ],
+        "passeCompose": [
+          "j'ai payé",
+          "tu as payé",
+          "il/elle/on a payé",
+          "nous avons payé",
+          "vous avez payé",
+          "ils/elles ont payé"
+        ],
+        "imparfait": [
+          "je payais",
+          "tu payais",
+          "il/elle/on payait",
+          "nous payions",
+          "vous payiez",
+          "ils/elles payaient"
+        ],
+        "futur": [
+          "je paierai",
+          "tu paieras",
+          "il/elle/on paiera",
+          "nous paierons",
+          "vous paierez",
+          "ils/elles paieront"
+        ],
+        "conditionnel": [
+          "je paierais",
+          "tu paierais",
+          "il/elle/on paierait",
+          "nous paierions",
+          "vous paieriez",
+          "ils/elles paieraient"
+        ],
+        "subjonctif": [
+          "que je paie",
+          "que tu paies",
+          "qu'il/elle/on paie",
+          "que nous payions",
+          "que vous payiez",
+          "qu'ils/elles paient"
+        ]
+      }
+    },
+    {
+      "inf": "commencer",
+      "vi": "bắt đầu",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "commencé",
+      "level": "a1",
+      "note": "c → ç trước a/o để giữ âm /s/: \"nous commençons\", \"je commençais\" (nhưng \"nous commencions\"). Giống: lancer, placer.",
+      "tenses": {
+        "present": [
+          "je commence",
+          "tu commences",
+          "il/elle/on commence",
+          "nous commençons",
+          "vous commencez",
+          "ils/elles commencent"
+        ],
+        "passeCompose": [
+          "j'ai commencé",
+          "tu as commencé",
+          "il/elle/on a commencé",
+          "nous avons commencé",
+          "vous avez commencé",
+          "ils/elles ont commencé"
+        ],
+        "imparfait": [
+          "je commençais",
+          "tu commençais",
+          "il/elle/on commençait",
+          "nous commencions",
+          "vous commenciez",
+          "ils/elles commençaient"
+        ],
+        "futur": [
+          "je commencerai",
+          "tu commenceras",
+          "il/elle/on commencera",
+          "nous commencerons",
+          "vous commencerez",
+          "ils/elles commenceront"
+        ],
+        "conditionnel": [
+          "je commencerais",
+          "tu commencerais",
+          "il/elle/on commencerait",
+          "nous commencerions",
+          "vous commenceriez",
+          "ils/elles commenceraient"
+        ],
+        "subjonctif": [
+          "que je commence",
+          "que tu commences",
+          "qu'il/elle/on commence",
+          "que nous commencions",
+          "que vous commenciez",
+          "qu'ils/elles commencent"
+        ]
+      }
+    },
+    {
+      "inf": "finir",
+      "vi": "kết thúc, làm xong",
+      "group": "2",
+      "aux": "avoir",
+      "ppart": "fini",
+      "level": "a1",
+      "note": "Mẫu động từ nhóm 2: số nhiều chèn \"-iss-\" (nous finissons), imparfait \"je finissais\".",
+      "tenses": {
+        "present": [
+          "je finis",
+          "tu finis",
+          "il/elle/on finit",
+          "nous finissons",
+          "vous finissez",
+          "ils/elles finissent"
+        ],
+        "passeCompose": [
+          "j'ai fini",
+          "tu as fini",
+          "il/elle/on a fini",
+          "nous avons fini",
+          "vous avez fini",
+          "ils/elles ont fini"
+        ],
+        "imparfait": [
+          "je finissais",
+          "tu finissais",
+          "il/elle/on finissait",
+          "nous finissions",
+          "vous finissiez",
+          "ils/elles finissaient"
+        ],
+        "futur": [
+          "je finirai",
+          "tu finiras",
+          "il/elle/on finira",
+          "nous finirons",
+          "vous finirez",
+          "ils/elles finiront"
+        ],
+        "conditionnel": [
+          "je finirais",
+          "tu finirais",
+          "il/elle/on finirait",
+          "nous finirions",
+          "vous finiriez",
+          "ils/elles finiraient"
+        ],
+        "subjonctif": [
+          "que je finisse",
+          "que tu finisses",
+          "qu'il/elle/on finisse",
+          "que nous finissions",
+          "que vous finissiez",
+          "qu'ils/elles finissent"
+        ]
+      }
+    },
+    {
+      "inf": "choisir",
+      "vi": "chọn",
+      "group": "2",
+      "aux": "avoir",
+      "ppart": "choisi",
+      "level": "a1",
+      "note": "Nhóm 2, chia như finir.",
+      "tenses": {
+        "present": [
+          "je choisis",
+          "tu choisis",
+          "il/elle/on choisit",
+          "nous choisissons",
+          "vous choisissez",
+          "ils/elles choisissent"
+        ],
+        "passeCompose": [
+          "j'ai choisi",
+          "tu as choisi",
+          "il/elle/on a choisi",
+          "nous avons choisi",
+          "vous avez choisi",
+          "ils/elles ont choisi"
+        ],
+        "imparfait": [
+          "je choisissais",
+          "tu choisissais",
+          "il/elle/on choisissait",
+          "nous choisissions",
+          "vous choisissiez",
+          "ils/elles choisissaient"
+        ],
+        "futur": [
+          "je choisirai",
+          "tu choisiras",
+          "il/elle/on choisira",
+          "nous choisirons",
+          "vous choisirez",
+          "ils/elles choisiront"
+        ],
+        "conditionnel": [
+          "je choisirais",
+          "tu choisirais",
+          "il/elle/on choisirait",
+          "nous choisirions",
+          "vous choisiriez",
+          "ils/elles choisiraient"
+        ],
+        "subjonctif": [
+          "que je choisisse",
+          "que tu choisisses",
+          "qu'il/elle/on choisisse",
+          "que nous choisissions",
+          "que vous choisissiez",
+          "qu'ils/elles choisissent"
+        ]
+      }
+    },
+    {
+      "inf": "réussir",
+      "vi": "thành công; thi đỗ",
+      "group": "2",
+      "aux": "avoir",
+      "ppart": "réussi",
+      "level": "a2",
+      "note": "Nhóm 2, chia như finir. \"réussir un examen / à un examen\" = thi đỗ.",
+      "tenses": {
+        "present": [
+          "je réussis",
+          "tu réussis",
+          "il/elle/on réussit",
+          "nous réussissons",
+          "vous réussissez",
+          "ils/elles réussissent"
+        ],
+        "passeCompose": [
+          "j'ai réussi",
+          "tu as réussi",
+          "il/elle/on a réussi",
+          "nous avons réussi",
+          "vous avez réussi",
+          "ils/elles ont réussi"
+        ],
+        "imparfait": [
+          "je réussissais",
+          "tu réussissais",
+          "il/elle/on réussissait",
+          "nous réussissions",
+          "vous réussissiez",
+          "ils/elles réussissaient"
+        ],
+        "futur": [
+          "je réussirai",
+          "tu réussiras",
+          "il/elle/on réussira",
+          "nous réussirons",
+          "vous réussirez",
+          "ils/elles réussiront"
+        ],
+        "conditionnel": [
+          "je réussirais",
+          "tu réussirais",
+          "il/elle/on réussirait",
+          "nous réussirions",
+          "vous réussiriez",
+          "ils/elles réussiraient"
+        ],
+        "subjonctif": [
+          "que je réussisse",
+          "que tu réussisses",
+          "qu'il/elle/on réussisse",
+          "que nous réussissions",
+          "que vous réussissiez",
+          "qu'ils/elles réussissent"
+        ]
+      }
+    },
+    {
+      "inf": "attendre",
+      "vi": "chờ, đợi",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "attendu",
+      "level": "a1",
+      "note": "Động từ -dre: ngôi 3 số ít không thêm t (\"il attend\"). Phân từ \"attendu\". Không có giới từ: \"attendre le bus\".",
+      "tenses": {
+        "present": [
+          "j'attends",
+          "tu attends",
+          "il/elle/on attend",
+          "nous attendons",
+          "vous attendez",
+          "ils/elles attendent"
+        ],
+        "passeCompose": [
+          "j'ai attendu",
+          "tu as attendu",
+          "il/elle/on a attendu",
+          "nous avons attendu",
+          "vous avez attendu",
+          "ils/elles ont attendu"
+        ],
+        "imparfait": [
+          "j'attendais",
+          "tu attendais",
+          "il/elle/on attendait",
+          "nous attendions",
+          "vous attendiez",
+          "ils/elles attendaient"
+        ],
+        "futur": [
+          "j'attendrai",
+          "tu attendras",
+          "il/elle/on attendra",
+          "nous attendrons",
+          "vous attendrez",
+          "ils/elles attendront"
+        ],
+        "conditionnel": [
+          "j'attendrais",
+          "tu attendrais",
+          "il/elle/on attendrait",
+          "nous attendrions",
+          "vous attendriez",
+          "ils/elles attendraient"
+        ],
+        "subjonctif": [
+          "que j'attende",
+          "que tu attendes",
+          "qu'il/elle/on attende",
+          "que nous attendions",
+          "que vous attendiez",
+          "qu'ils/elles attendent"
+        ]
+      }
+    },
+    {
+      "inf": "répondre",
+      "vi": "trả lời",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "répondu",
+      "level": "a1",
+      "note": "Chia như attendre. \"répondre à quelqu'un / à une question\".",
+      "tenses": {
+        "present": [
+          "je réponds",
+          "tu réponds",
+          "il/elle/on répond",
+          "nous répondons",
+          "vous répondez",
+          "ils/elles répondent"
+        ],
+        "passeCompose": [
+          "j'ai répondu",
+          "tu as répondu",
+          "il/elle/on a répondu",
+          "nous avons répondu",
+          "vous avez répondu",
+          "ils/elles ont répondu"
+        ],
+        "imparfait": [
+          "je répondais",
+          "tu répondais",
+          "il/elle/on répondait",
+          "nous répondions",
+          "vous répondiez",
+          "ils/elles répondaient"
+        ],
+        "futur": [
+          "je répondrai",
+          "tu répondras",
+          "il/elle/on répondra",
+          "nous répondrons",
+          "vous répondrez",
+          "ils/elles répondront"
+        ],
+        "conditionnel": [
+          "je répondrais",
+          "tu répondrais",
+          "il/elle/on répondrait",
+          "nous répondrions",
+          "vous répondriez",
+          "ils/elles répondraient"
+        ],
+        "subjonctif": [
+          "que je réponde",
+          "que tu répondes",
+          "qu'il/elle/on réponde",
+          "que nous répondions",
+          "que vous répondiez",
+          "qu'ils/elles répondent"
+        ]
+      }
+    },
+    {
+      "inf": "vendre",
+      "vi": "bán",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "vendu",
+      "level": "a2",
+      "note": "Chia như attendre: \"il vend\", phân từ \"vendu\".",
+      "tenses": {
+        "present": [
+          "je vends",
+          "tu vends",
+          "il/elle/on vend",
+          "nous vendons",
+          "vous vendez",
+          "ils/elles vendent"
+        ],
+        "passeCompose": [
+          "j'ai vendu",
+          "tu as vendu",
+          "il/elle/on a vendu",
+          "nous avons vendu",
+          "vous avez vendu",
+          "ils/elles ont vendu"
+        ],
+        "imparfait": [
+          "je vendais",
+          "tu vendais",
+          "il/elle/on vendait",
+          "nous vendions",
+          "vous vendiez",
+          "ils/elles vendaient"
+        ],
+        "futur": [
+          "je vendrai",
+          "tu vendras",
+          "il/elle/on vendra",
+          "nous vendrons",
+          "vous vendrez",
+          "ils/elles vendront"
+        ],
+        "conditionnel": [
+          "je vendrais",
+          "tu vendrais",
+          "il/elle/on vendrait",
+          "nous vendrions",
+          "vous vendriez",
+          "ils/elles vendraient"
+        ],
+        "subjonctif": [
+          "que je vende",
+          "que tu vendes",
+          "qu'il/elle/on vende",
+          "que nous vendions",
+          "que vous vendiez",
+          "qu'ils/elles vendent"
+        ]
+      }
+    },
+    {
+      "inf": "comprendre",
+      "vi": "hiểu",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "compris",
+      "level": "a1",
+      "note": "Chia như prendre: \"nous comprenons\", \"ils comprennent\", phân từ \"compris\".",
+      "tenses": {
+        "present": [
+          "je comprends",
+          "tu comprends",
+          "il/elle/on comprend",
+          "nous comprenons",
+          "vous comprenez",
+          "ils/elles comprennent"
+        ],
+        "passeCompose": [
+          "j'ai compris",
+          "tu as compris",
+          "il/elle/on a compris",
+          "nous avons compris",
+          "vous avez compris",
+          "ils/elles ont compris"
+        ],
+        "imparfait": [
+          "je comprenais",
+          "tu comprenais",
+          "il/elle/on comprenait",
+          "nous comprenions",
+          "vous compreniez",
+          "ils/elles comprenaient"
+        ],
+        "futur": [
+          "je comprendrai",
+          "tu comprendras",
+          "il/elle/on comprendra",
+          "nous comprendrons",
+          "vous comprendrez",
+          "ils/elles comprendront"
+        ],
+        "conditionnel": [
+          "je comprendrais",
+          "tu comprendrais",
+          "il/elle/on comprendrait",
+          "nous comprendrions",
+          "vous comprendriez",
+          "ils/elles comprendraient"
+        ],
+        "subjonctif": [
+          "que je comprenne",
+          "que tu comprennes",
+          "qu'il/elle/on comprenne",
+          "que nous comprenions",
+          "que vous compreniez",
+          "qu'ils/elles comprennent"
+        ]
+      }
+    },
+    {
+      "inf": "apprendre",
+      "vi": "học; biết tin",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "appris",
+      "level": "a1",
+      "note": "Chia như prendre: \"j'apprends\", \"ils apprennent\", phân từ \"appris\".",
+      "tenses": {
+        "present": [
+          "j'apprends",
+          "tu apprends",
+          "il/elle/on apprend",
+          "nous apprenons",
+          "vous apprenez",
+          "ils/elles apprennent"
+        ],
+        "passeCompose": [
+          "j'ai appris",
+          "tu as appris",
+          "il/elle/on a appris",
+          "nous avons appris",
+          "vous avez appris",
+          "ils/elles ont appris"
+        ],
+        "imparfait": [
+          "j'apprenais",
+          "tu apprenais",
+          "il/elle/on apprenait",
+          "nous apprenions",
+          "vous appreniez",
+          "ils/elles apprenaient"
+        ],
+        "futur": [
+          "j'apprendrai",
+          "tu apprendras",
+          "il/elle/on apprendra",
+          "nous apprendrons",
+          "vous apprendrez",
+          "ils/elles apprendront"
+        ],
+        "conditionnel": [
+          "j'apprendrais",
+          "tu apprendrais",
+          "il/elle/on apprendrait",
+          "nous apprendrions",
+          "vous apprendriez",
+          "ils/elles apprendraient"
+        ],
+        "subjonctif": [
+          "que j'apprenne",
+          "que tu apprennes",
+          "qu'il/elle/on apprenne",
+          "que nous apprenions",
+          "que vous appreniez",
+          "qu'ils/elles apprennent"
+        ]
+      }
+    },
+    {
+      "inf": "connaître",
+      "vi": "biết (người, nơi chốn), quen",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "connu",
+      "level": "a1",
+      "note": "Dấu mũ trên i đứng trước t: \"il connaît\", \"je connaîtrai\" (chính tả mới 1990 cho phép bỏ: \"il connait\"). Phân từ \"connu\".",
+      "tenses": {
+        "present": [
+          "je connais",
+          "tu connais",
+          "il/elle/on connaît",
+          "nous connaissons",
+          "vous connaissez",
+          "ils/elles connaissent"
+        ],
+        "passeCompose": [
+          "j'ai connu",
+          "tu as connu",
+          "il/elle/on a connu",
+          "nous avons connu",
+          "vous avez connu",
+          "ils/elles ont connu"
+        ],
+        "imparfait": [
+          "je connaissais",
+          "tu connaissais",
+          "il/elle/on connaissait",
+          "nous connaissions",
+          "vous connaissiez",
+          "ils/elles connaissaient"
+        ],
+        "futur": [
+          "je connaîtrai",
+          "tu connaîtras",
+          "il/elle/on connaîtra",
+          "nous connaîtrons",
+          "vous connaîtrez",
+          "ils/elles connaîtront"
+        ],
+        "conditionnel": [
+          "je connaîtrais",
+          "tu connaîtrais",
+          "il/elle/on connaîtrait",
+          "nous connaîtrions",
+          "vous connaîtriez",
+          "ils/elles connaîtraient"
+        ],
+        "subjonctif": [
+          "que je connaisse",
+          "que tu connaisses",
+          "qu'il/elle/on connaisse",
+          "que nous connaissions",
+          "que vous connaissiez",
+          "qu'ils/elles connaissent"
+        ]
+      }
+    },
+    {
+      "inf": "croire",
+      "vi": "tin; nghĩ rằng",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "cru",
+      "level": "a2",
+      "note": "\"nous croyons\" (i → y). Subjonctif \"que je croie\", \"que nous croyions\". Phân từ \"cru\".",
+      "tenses": {
+        "present": [
+          "je crois",
+          "tu crois",
+          "il/elle/on croit",
+          "nous croyons",
+          "vous croyez",
+          "ils/elles croient"
+        ],
+        "passeCompose": [
+          "j'ai cru",
+          "tu as cru",
+          "il/elle/on a cru",
+          "nous avons cru",
+          "vous avez cru",
+          "ils/elles ont cru"
+        ],
+        "imparfait": [
+          "je croyais",
+          "tu croyais",
+          "il/elle/on croyait",
+          "nous croyions",
+          "vous croyiez",
+          "ils/elles croyaient"
+        ],
+        "futur": [
+          "je croirai",
+          "tu croiras",
+          "il/elle/on croira",
+          "nous croirons",
+          "vous croirez",
+          "ils/elles croiront"
+        ],
+        "conditionnel": [
+          "je croirais",
+          "tu croirais",
+          "il/elle/on croirait",
+          "nous croirions",
+          "vous croiriez",
+          "ils/elles croiraient"
+        ],
+        "subjonctif": [
+          "que je croie",
+          "que tu croies",
+          "qu'il/elle/on croie",
+          "que nous croyions",
+          "que vous croyiez",
+          "qu'ils/elles croient"
+        ]
+      }
+    },
+    {
+      "inf": "recevoir",
+      "vi": "nhận",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "reçu",
+      "level": "b1",
+      "note": "c → ç trước o/u: \"je reçois\", \"reçu\". \"ils reçoivent\"; tương lai \"je recevrai\"; subjonctif \"que je reçoive\", \"que nous recevions\".",
+      "tenses": {
+        "present": [
+          "je reçois",
+          "tu reçois",
+          "il/elle/on reçoit",
+          "nous recevons",
+          "vous recevez",
+          "ils/elles reçoivent"
+        ],
+        "passeCompose": [
+          "j'ai reçu",
+          "tu as reçu",
+          "il/elle/on a reçu",
+          "nous avons reçu",
+          "vous avez reçu",
+          "ils/elles ont reçu"
+        ],
+        "imparfait": [
+          "je recevais",
+          "tu recevais",
+          "il/elle/on recevait",
+          "nous recevions",
+          "vous receviez",
+          "ils/elles recevaient"
+        ],
+        "futur": [
+          "je recevrai",
+          "tu recevras",
+          "il/elle/on recevra",
+          "nous recevrons",
+          "vous recevrez",
+          "ils/elles recevront"
+        ],
+        "conditionnel": [
+          "je recevrais",
+          "tu recevrais",
+          "il/elle/on recevrait",
+          "nous recevrions",
+          "vous recevriez",
+          "ils/elles recevraient"
+        ],
+        "subjonctif": [
+          "que je reçoive",
+          "que tu reçoives",
+          "qu'il/elle/on reçoive",
+          "que nous recevions",
+          "que vous receviez",
+          "qu'ils/elles reçoivent"
+        ]
+      }
+    },
+    {
+      "inf": "ouvrir",
+      "vi": "mở",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "ouvert",
+      "level": "a2",
+      "note": "Đuôi -ir nhưng hiện tại chia như nhóm 1: \"j'ouvre\", \"tu ouvres\". Phân từ \"ouvert\".",
+      "tenses": {
+        "present": [
+          "j'ouvre",
+          "tu ouvres",
+          "il/elle/on ouvre",
+          "nous ouvrons",
+          "vous ouvrez",
+          "ils/elles ouvrent"
+        ],
+        "passeCompose": [
+          "j'ai ouvert",
+          "tu as ouvert",
+          "il/elle/on a ouvert",
+          "nous avons ouvert",
+          "vous avez ouvert",
+          "ils/elles ont ouvert"
+        ],
+        "imparfait": [
+          "j'ouvrais",
+          "tu ouvrais",
+          "il/elle/on ouvrait",
+          "nous ouvrions",
+          "vous ouvriez",
+          "ils/elles ouvraient"
+        ],
+        "futur": [
+          "j'ouvrirai",
+          "tu ouvriras",
+          "il/elle/on ouvrira",
+          "nous ouvrirons",
+          "vous ouvrirez",
+          "ils/elles ouvriront"
+        ],
+        "conditionnel": [
+          "j'ouvrirais",
+          "tu ouvrirais",
+          "il/elle/on ouvrirait",
+          "nous ouvririons",
+          "vous ouvririez",
+          "ils/elles ouvriraient"
+        ],
+        "subjonctif": [
+          "que j'ouvre",
+          "que tu ouvres",
+          "qu'il/elle/on ouvre",
+          "que nous ouvrions",
+          "que vous ouvriez",
+          "qu'ils/elles ouvrent"
+        ]
+      }
+    },
+    {
+      "inf": "offrir",
+      "vi": "tặng, biếu",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "offert",
+      "level": "a2",
+      "note": "Chia như ouvrir: \"j'offre\". Phân từ \"offert\".",
+      "tenses": {
+        "present": [
+          "j'offre",
+          "tu offres",
+          "il/elle/on offre",
+          "nous offrons",
+          "vous offrez",
+          "ils/elles offrent"
+        ],
+        "passeCompose": [
+          "j'ai offert",
+          "tu as offert",
+          "il/elle/on a offert",
+          "nous avons offert",
+          "vous avez offert",
+          "ils/elles ont offert"
+        ],
+        "imparfait": [
+          "j'offrais",
+          "tu offrais",
+          "il/elle/on offrait",
+          "nous offrions",
+          "vous offriez",
+          "ils/elles offraient"
+        ],
+        "futur": [
+          "j'offrirai",
+          "tu offriras",
+          "il/elle/on offrira",
+          "nous offrirons",
+          "vous offrirez",
+          "ils/elles offriront"
+        ],
+        "conditionnel": [
+          "j'offrirais",
+          "tu offrirais",
+          "il/elle/on offrirait",
+          "nous offririons",
+          "vous offririez",
+          "ils/elles offriraient"
+        ],
+        "subjonctif": [
+          "que j'offre",
+          "que tu offres",
+          "qu'il/elle/on offre",
+          "que nous offrions",
+          "que vous offriez",
+          "qu'ils/elles offrent"
+        ]
+      }
+    },
+    {
+      "inf": "courir",
+      "vi": "chạy",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "couru",
+      "level": "a2",
+      "note": "Tương lai và điều kiện có hai chữ r: \"je courrai\", \"je courrais\". Phân từ \"couru\".",
+      "tenses": {
+        "present": [
+          "je cours",
+          "tu cours",
+          "il/elle/on court",
+          "nous courons",
+          "vous courez",
+          "ils/elles courent"
+        ],
+        "passeCompose": [
+          "j'ai couru",
+          "tu as couru",
+          "il/elle/on a couru",
+          "nous avons couru",
+          "vous avez couru",
+          "ils/elles ont couru"
+        ],
+        "imparfait": [
+          "je courais",
+          "tu courais",
+          "il/elle/on courait",
+          "nous courions",
+          "vous couriez",
+          "ils/elles couraient"
+        ],
+        "futur": [
+          "je courrai",
+          "tu courras",
+          "il/elle/on courra",
+          "nous courrons",
+          "vous courrez",
+          "ils/elles courront"
+        ],
+        "conditionnel": [
+          "je courrais",
+          "tu courrais",
+          "il/elle/on courrait",
+          "nous courrions",
+          "vous courriez",
+          "ils/elles courraient"
+        ],
+        "subjonctif": [
+          "que je coure",
+          "que tu coures",
+          "qu'il/elle/on coure",
+          "que nous courions",
+          "que vous couriez",
+          "qu'ils/elles courent"
+        ]
+      }
+    },
+    {
+      "inf": "vivre",
+      "vi": "sống",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "vécu",
+      "level": "a2",
+      "note": "Số ít mất \"v\": \"je vis\". Phân từ \"vécu\".",
+      "tenses": {
+        "present": [
+          "je vis",
+          "tu vis",
+          "il/elle/on vit",
+          "nous vivons",
+          "vous vivez",
+          "ils/elles vivent"
+        ],
+        "passeCompose": [
+          "j'ai vécu",
+          "tu as vécu",
+          "il/elle/on a vécu",
+          "nous avons vécu",
+          "vous avez vécu",
+          "ils/elles ont vécu"
+        ],
+        "imparfait": [
+          "je vivais",
+          "tu vivais",
+          "il/elle/on vivait",
+          "nous vivions",
+          "vous viviez",
+          "ils/elles vivaient"
+        ],
+        "futur": [
+          "je vivrai",
+          "tu vivras",
+          "il/elle/on vivra",
+          "nous vivrons",
+          "vous vivrez",
+          "ils/elles vivront"
+        ],
+        "conditionnel": [
+          "je vivrais",
+          "tu vivrais",
+          "il/elle/on vivrait",
+          "nous vivrions",
+          "vous vivriez",
+          "ils/elles vivraient"
+        ],
+        "subjonctif": [
+          "que je vive",
+          "que tu vives",
+          "qu'il/elle/on vive",
+          "que nous vivions",
+          "que vous viviez",
+          "qu'ils/elles vivent"
+        ]
+      }
+    },
+    {
+      "inf": "suivre",
+      "vi": "đi theo; theo học (khóa học)",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "suivi",
+      "level": "b1",
+      "note": "\"je suis\" trùng với être (đoán theo ngữ cảnh). Phân từ \"suivi\".",
+      "tenses": {
+        "present": [
+          "je suis",
+          "tu suis",
+          "il/elle/on suit",
+          "nous suivons",
+          "vous suivez",
+          "ils/elles suivent"
+        ],
+        "passeCompose": [
+          "j'ai suivi",
+          "tu as suivi",
+          "il/elle/on a suivi",
+          "nous avons suivi",
+          "vous avez suivi",
+          "ils/elles ont suivi"
+        ],
+        "imparfait": [
+          "je suivais",
+          "tu suivais",
+          "il/elle/on suivait",
+          "nous suivions",
+          "vous suiviez",
+          "ils/elles suivaient"
+        ],
+        "futur": [
+          "je suivrai",
+          "tu suivras",
+          "il/elle/on suivra",
+          "nous suivrons",
+          "vous suivrez",
+          "ils/elles suivront"
+        ],
+        "conditionnel": [
+          "je suivrais",
+          "tu suivrais",
+          "il/elle/on suivrait",
+          "nous suivrions",
+          "vous suivriez",
+          "ils/elles suivraient"
+        ],
+        "subjonctif": [
+          "que je suive",
+          "que tu suives",
+          "qu'il/elle/on suive",
+          "que nous suivions",
+          "que vous suiviez",
+          "qu'ils/elles suivent"
+        ]
+      }
+    },
+    {
+      "inf": "s'appeler",
+      "vi": "tên là",
+      "group": "1",
+      "aux": "être",
+      "ppart": "appelé",
+      "level": "a1",
+      "note": "Gấp đôi l khi âm tiết sau câm: \"je m'appelle\" nhưng \"nous nous appelons\". Tương lai \"je m'appellerai\". Động từ phản thân → passé composé dùng être.",
+      "tenses": {
+        "present": [
+          "je m'appelle",
+          "tu t'appelles",
+          "il/elle/on s'appelle",
+          "nous nous appelons",
+          "vous vous appelez",
+          "ils/elles s'appellent"
+        ],
+        "passeCompose": [
+          "je me suis appelé(e)",
+          "tu t'es appelé(e)",
+          "il/elle/on s'est appelé(e)",
+          "nous nous sommes appelé(e)s",
+          "vous vous êtes appelé(e)(s)",
+          "ils/elles se sont appelé(e)s"
+        ],
+        "imparfait": [
+          "je m'appelais",
+          "tu t'appelais",
+          "il/elle/on s'appelait",
+          "nous nous appelions",
+          "vous vous appeliez",
+          "ils/elles s'appelaient"
+        ],
+        "futur": [
+          "je m'appellerai",
+          "tu t'appelleras",
+          "il/elle/on s'appellera",
+          "nous nous appellerons",
+          "vous vous appellerez",
+          "ils/elles s'appelleront"
+        ],
+        "conditionnel": [
+          "je m'appellerais",
+          "tu t'appellerais",
+          "il/elle/on s'appellerait",
+          "nous nous appellerions",
+          "vous vous appelleriez",
+          "ils/elles s'appelleraient"
+        ],
+        "subjonctif": [
+          "que je m'appelle",
+          "que tu t'appelles",
+          "qu'il/elle/on s'appelle",
+          "que nous nous appelions",
+          "que vous vous appeliez",
+          "qu'ils/elles s'appellent"
+        ]
+      }
+    },
+    {
+      "inf": "se lever",
+      "vi": "thức dậy; đứng dậy",
+      "group": "1",
+      "aux": "être",
+      "ppart": "levé",
+      "level": "a1",
+      "note": "e → è khi âm tiết sau câm: \"je me lève\" nhưng \"nous nous levons\". Tương lai \"je me lèverai\". Phản thân → passé composé dùng être.",
+      "tenses": {
+        "present": [
+          "je me lève",
+          "tu te lèves",
+          "il/elle/on se lève",
+          "nous nous levons",
+          "vous vous levez",
+          "ils/elles se lèvent"
+        ],
+        "passeCompose": [
+          "je me suis levé(e)",
+          "tu t'es levé(e)",
+          "il/elle/on s'est levé(e)",
+          "nous nous sommes levé(e)s",
+          "vous vous êtes levé(e)(s)",
+          "ils/elles se sont levé(e)s"
+        ],
+        "imparfait": [
+          "je me levais",
+          "tu te levais",
+          "il/elle/on se levait",
+          "nous nous levions",
+          "vous vous leviez",
+          "ils/elles se levaient"
+        ],
+        "futur": [
+          "je me lèverai",
+          "tu te lèveras",
+          "il/elle/on se lèvera",
+          "nous nous lèverons",
+          "vous vous lèverez",
+          "ils/elles se lèveront"
+        ],
+        "conditionnel": [
+          "je me lèverais",
+          "tu te lèverais",
+          "il/elle/on se lèverait",
+          "nous nous lèverions",
+          "vous vous lèveriez",
+          "ils/elles se lèveraient"
+        ],
+        "subjonctif": [
+          "que je me lève",
+          "que tu te lèves",
+          "qu'il/elle/on se lève",
+          "que nous nous levions",
+          "que vous vous leviez",
+          "qu'ils/elles se lèvent"
+        ]
+      }
+    },
+    {
+      "inf": "se coucher",
+      "vi": "đi ngủ",
+      "group": "1",
+      "aux": "être",
+      "ppart": "couché",
+      "level": "a1",
+      "note": "Động từ phản thân: passé composé dùng être (\"je me suis couché(e)\").",
+      "tenses": {
+        "present": [
+          "je me couche",
+          "tu te couches",
+          "il/elle/on se couche",
+          "nous nous couchons",
+          "vous vous couchez",
+          "ils/elles se couchent"
+        ],
+        "passeCompose": [
+          "je me suis couché(e)",
+          "tu t'es couché(e)",
+          "il/elle/on s'est couché(e)",
+          "nous nous sommes couché(e)s",
+          "vous vous êtes couché(e)(s)",
+          "ils/elles se sont couché(e)s"
+        ],
+        "imparfait": [
+          "je me couchais",
+          "tu te couchais",
+          "il/elle/on se couchait",
+          "nous nous couchions",
+          "vous vous couchiez",
+          "ils/elles se couchaient"
+        ],
+        "futur": [
+          "je me coucherai",
+          "tu te coucheras",
+          "il/elle/on se couchera",
+          "nous nous coucherons",
+          "vous vous coucherez",
+          "ils/elles se coucheront"
+        ],
+        "conditionnel": [
+          "je me coucherais",
+          "tu te coucherais",
+          "il/elle/on se coucherait",
+          "nous nous coucherions",
+          "vous vous coucheriez",
+          "ils/elles se coucheraient"
+        ],
+        "subjonctif": [
+          "que je me couche",
+          "que tu te couches",
+          "qu'il/elle/on se couche",
+          "que nous nous couchions",
+          "que vous vous couchiez",
+          "qu'ils/elles se couchent"
+        ]
+      }
+    },
+    {
+      "inf": "s'habiller",
+      "vi": "mặc quần áo",
+      "group": "1",
+      "aux": "être",
+      "ppart": "habillé",
+      "level": "a1",
+      "note": "\"h\" câm nên lược âm: \"je m'habille\". Phản thân → passé composé dùng être. Imparfait \"nous nous habillions\".",
+      "tenses": {
+        "present": [
+          "je m'habille",
+          "tu t'habilles",
+          "il/elle/on s'habille",
+          "nous nous habillons",
+          "vous vous habillez",
+          "ils/elles s'habillent"
+        ],
+        "passeCompose": [
+          "je me suis habillé(e)",
+          "tu t'es habillé(e)",
+          "il/elle/on s'est habillé(e)",
+          "nous nous sommes habillé(e)s",
+          "vous vous êtes habillé(e)(s)",
+          "ils/elles se sont habillé(e)s"
+        ],
+        "imparfait": [
+          "je m'habillais",
+          "tu t'habillais",
+          "il/elle/on s'habillait",
+          "nous nous habillions",
+          "vous vous habilliez",
+          "ils/elles s'habillaient"
+        ],
+        "futur": [
+          "je m'habillerai",
+          "tu t'habilleras",
+          "il/elle/on s'habillera",
+          "nous nous habillerons",
+          "vous vous habillerez",
+          "ils/elles s'habilleront"
+        ],
+        "conditionnel": [
+          "je m'habillerais",
+          "tu t'habillerais",
+          "il/elle/on s'habillerait",
+          "nous nous habillerions",
+          "vous vous habilleriez",
+          "ils/elles s'habilleraient"
+        ],
+        "subjonctif": [
+          "que je m'habille",
+          "que tu t'habilles",
+          "qu'il/elle/on s'habille",
+          "que nous nous habillions",
+          "que vous vous habilliez",
+          "qu'ils/elles s'habillent"
+        ]
+      }
+    },
+    {
+      "inf": "se promener",
+      "vi": "đi dạo",
+      "group": "1",
+      "aux": "être",
+      "ppart": "promené",
+      "level": "a2",
+      "note": "Chia như se lever: \"je me promène\", \"nous nous promenons\", tương lai \"je me promènerai\". Phản thân → passé composé dùng être.",
+      "tenses": {
+        "present": [
+          "je me promène",
+          "tu te promènes",
+          "il/elle/on se promène",
+          "nous nous promenons",
+          "vous vous promenez",
+          "ils/elles se promènent"
+        ],
+        "passeCompose": [
+          "je me suis promené(e)",
+          "tu t'es promené(e)",
+          "il/elle/on s'est promené(e)",
+          "nous nous sommes promené(e)s",
+          "vous vous êtes promené(e)(s)",
+          "ils/elles se sont promené(e)s"
+        ],
+        "imparfait": [
+          "je me promenais",
+          "tu te promenais",
+          "il/elle/on se promenait",
+          "nous nous promenions",
+          "vous vous promeniez",
+          "ils/elles se promenaient"
+        ],
+        "futur": [
+          "je me promènerai",
+          "tu te promèneras",
+          "il/elle/on se promènera",
+          "nous nous promènerons",
+          "vous vous promènerez",
+          "ils/elles se promèneront"
+        ],
+        "conditionnel": [
+          "je me promènerais",
+          "tu te promènerais",
+          "il/elle/on se promènerait",
+          "nous nous promènerions",
+          "vous vous promèneriez",
+          "ils/elles se promèneraient"
+        ],
+        "subjonctif": [
+          "que je me promène",
+          "que tu te promènes",
+          "qu'il/elle/on se promène",
+          "que nous nous promenions",
+          "que vous vous promeniez",
+          "qu'ils/elles se promènent"
+        ]
+      }
+    },
+    {
+      "inf": "s'asseoir",
+      "vi": "ngồi xuống",
+      "group": "3",
+      "aux": "être",
+      "ppart": "assis",
+      "level": "a2",
+      "note": "Có hai cách chia đều đúng: \"je m'assieds, nous nous asseyons\" (bảng này) và \"je m'assois, nous nous assoyons\". Tương lai \"je m'assiérai\" (hoặc \"je m'assoirai\"). Phân từ \"assis\"; passé composé dùng être.",
+      "tenses": {
+        "present": [
+          "je m'assieds",
+          "tu t'assieds",
+          "il/elle/on s'assied",
+          "nous nous asseyons",
+          "vous vous asseyez",
+          "ils/elles s'asseyent"
+        ],
+        "passeCompose": [
+          "je me suis assis(e)",
+          "tu t'es assis(e)",
+          "il/elle/on s'est assis(e)",
+          "nous nous sommes assis(es)",
+          "vous vous êtes assis(e)(es)",
+          "ils/elles se sont assis(es)"
+        ],
+        "imparfait": [
+          "je m'asseyais",
+          "tu t'asseyais",
+          "il/elle/on s'asseyait",
+          "nous nous asseyions",
+          "vous vous asseyiez",
+          "ils/elles s'asseyaient"
+        ],
+        "futur": [
+          "je m'assiérai",
+          "tu t'assiéras",
+          "il/elle/on s'assiéra",
+          "nous nous assiérons",
+          "vous vous assiérez",
+          "ils/elles s'assiéront"
+        ],
+        "conditionnel": [
+          "je m'assiérais",
+          "tu t'assiérais",
+          "il/elle/on s'assiérait",
+          "nous nous assiérions",
+          "vous vous assiériez",
+          "ils/elles s'assiéraient"
+        ],
+        "subjonctif": [
+          "que je m'asseye",
+          "que tu t'asseyes",
+          "qu'il/elle/on s'asseye",
+          "que nous nous asseyions",
+          "que vous vous asseyiez",
+          "qu'ils/elles s'asseyent"
+        ]
+      }
+    },
+    {
+      "inf": "falloir",
+      "vi": "cần phải (il faut)",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "fallu",
+      "level": "a1",
+      "note": "Động từ vô nhân xưng: chỉ chia với \"il\" (các ngôi khác để trống). \"Il faut + nguyên mẫu\" hoặc \"il faut que + subjonctif\". Tương lai \"il faudra\".",
+      "tenses": {
+        "present": [
+          "—",
+          "—",
+          "il faut",
+          "—",
+          "—",
+          "—"
+        ],
+        "passeCompose": [
+          "—",
+          "—",
+          "il a fallu",
+          "—",
+          "—",
+          "—"
+        ],
+        "imparfait": [
+          "—",
+          "—",
+          "il fallait",
+          "—",
+          "—",
+          "—"
+        ],
+        "futur": [
+          "—",
+          "—",
+          "il faudra",
+          "—",
+          "—",
+          "—"
+        ],
+        "conditionnel": [
+          "—",
+          "—",
+          "il faudrait",
+          "—",
+          "—",
+          "—"
+        ],
+        "subjonctif": [
+          "—",
+          "—",
+          "qu'il faille",
+          "—",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "inf": "pleuvoir",
+      "vi": "mưa",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "plu",
+      "level": "a1",
+      "note": "Động từ vô nhân xưng chỉ thời tiết: chỉ chia với \"il\" (các ngôi khác để trống). Phân từ \"plu\" (trùng với phân từ của plaire).",
+      "tenses": {
+        "present": [
+          "—",
+          "—",
+          "il pleut",
+          "—",
+          "—",
+          "—"
+        ],
+        "passeCompose": [
+          "—",
+          "—",
+          "il a plu",
+          "—",
+          "—",
+          "—"
+        ],
+        "imparfait": [
+          "—",
+          "—",
+          "il pleuvait",
+          "—",
+          "—",
+          "—"
+        ],
+        "futur": [
+          "—",
+          "—",
+          "il pleuvra",
+          "—",
+          "—",
+          "—"
+        ],
+        "conditionnel": [
+          "—",
+          "—",
+          "il pleuvrait",
+          "—",
+          "—",
+          "—"
+        ],
+        "subjonctif": [
+          "—",
+          "—",
+          "qu'il pleuve",
+          "—",
+          "—",
+          "—"
+        ]
+      }
+    },
+    {
+      "inf": "naître",
+      "vi": "sinh ra",
+      "group": "3",
+      "aux": "être",
+      "ppart": "né",
+      "level": "a2",
+      "note": "Passé composé dùng être: \"je suis né(e) en 2000\". Dấu mũ trên i trước t: \"il naît\".",
+      "tenses": {
+        "present": [
+          "je nais",
+          "tu nais",
+          "il/elle/on naît",
+          "nous naissons",
+          "vous naissez",
+          "ils/elles naissent"
+        ],
+        "passeCompose": [
+          "je suis né(e)",
+          "tu es né(e)",
+          "il/elle/on est né(e)",
+          "nous sommes né(e)s",
+          "vous êtes né(e)(s)",
+          "ils/elles sont né(e)s"
+        ],
+        "imparfait": [
+          "je naissais",
+          "tu naissais",
+          "il/elle/on naissait",
+          "nous naissions",
+          "vous naissiez",
+          "ils/elles naissaient"
+        ],
+        "futur": [
+          "je naîtrai",
+          "tu naîtras",
+          "il/elle/on naîtra",
+          "nous naîtrons",
+          "vous naîtrez",
+          "ils/elles naîtront"
+        ],
+        "conditionnel": [
+          "je naîtrais",
+          "tu naîtrais",
+          "il/elle/on naîtrait",
+          "nous naîtrions",
+          "vous naîtriez",
+          "ils/elles naîtraient"
+        ],
+        "subjonctif": [
+          "que je naisse",
+          "que tu naisses",
+          "qu'il/elle/on naisse",
+          "que nous naissions",
+          "que vous naissiez",
+          "qu'ils/elles naissent"
+        ]
+      }
+    },
+    {
+      "inf": "mourir",
+      "vi": "chết, qua đời",
+      "group": "3",
+      "aux": "être",
+      "ppart": "mort",
+      "level": "b1",
+      "note": "\"je meurs\" nhưng \"nous mourons\". Tương lai \"je mourrai\" (hai chữ r); subjonctif \"que je meure\", \"que nous mourions\". Passé composé dùng être: \"il est mort\".",
+      "tenses": {
+        "present": [
+          "je meurs",
+          "tu meurs",
+          "il/elle/on meurt",
+          "nous mourons",
+          "vous mourez",
+          "ils/elles meurent"
+        ],
+        "passeCompose": [
+          "je suis mort(e)",
+          "tu es mort(e)",
+          "il/elle/on est mort(e)",
+          "nous sommes mort(e)s",
+          "vous êtes mort(e)(s)",
+          "ils/elles sont mort(e)s"
+        ],
+        "imparfait": [
+          "je mourais",
+          "tu mourais",
+          "il/elle/on mourait",
+          "nous mourions",
+          "vous mouriez",
+          "ils/elles mouraient"
+        ],
+        "futur": [
+          "je mourrai",
+          "tu mourras",
+          "il/elle/on mourra",
+          "nous mourrons",
+          "vous mourrez",
+          "ils/elles mourront"
+        ],
+        "conditionnel": [
+          "je mourrais",
+          "tu mourrais",
+          "il/elle/on mourrait",
+          "nous mourrions",
+          "vous mourriez",
+          "ils/elles mourraient"
+        ],
+        "subjonctif": [
+          "que je meure",
+          "que tu meures",
+          "qu'il/elle/on meure",
+          "que nous mourions",
+          "que vous mouriez",
+          "qu'ils/elles meurent"
+        ]
+      }
+    },
+    {
+      "inf": "tenir",
+      "vi": "cầm, giữ",
+      "group": "3",
+      "aux": "avoir",
+      "ppart": "tenu",
+      "level": "b1",
+      "note": "Chia như venir nhưng passé composé dùng avoir: \"j'ai tenu\". Tương lai \"je tiendrai\"; subjonctif \"que je tienne\", \"que nous tenions\". \"Tenir à\" = quý, muốn bằng được.",
+      "tenses": {
+        "present": [
+          "je tiens",
+          "tu tiens",
+          "il/elle/on tient",
+          "nous tenons",
+          "vous tenez",
+          "ils/elles tiennent"
+        ],
+        "passeCompose": [
+          "j'ai tenu",
+          "tu as tenu",
+          "il/elle/on a tenu",
+          "nous avons tenu",
+          "vous avez tenu",
+          "ils/elles ont tenu"
+        ],
+        "imparfait": [
+          "je tenais",
+          "tu tenais",
+          "il/elle/on tenait",
+          "nous tenions",
+          "vous teniez",
+          "ils/elles tenaient"
+        ],
+        "futur": [
+          "je tiendrai",
+          "tu tiendras",
+          "il/elle/on tiendra",
+          "nous tiendrons",
+          "vous tiendrez",
+          "ils/elles tiendront"
+        ],
+        "conditionnel": [
+          "je tiendrais",
+          "tu tiendrais",
+          "il/elle/on tiendrait",
+          "nous tiendrions",
+          "vous tiendriez",
+          "ils/elles tiendraient"
+        ],
+        "subjonctif": [
+          "que je tienne",
+          "que tu tiennes",
+          "qu'il/elle/on tienne",
+          "que nous tenions",
+          "que vous teniez",
+          "qu'ils/elles tiennent"
+        ]
+      }
+    },
+    {
+      "inf": "envoyer",
+      "vi": "gửi",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "envoyé",
+      "level": "a2",
+      "note": "y → i trước e câm: \"j'envoie\", \"nous envoyons\". Tương lai bất quy tắc: \"j'enverrai\". Subjonctif \"que nous envoyions\".",
+      "tenses": {
+        "present": [
+          "j'envoie",
+          "tu envoies",
+          "il/elle/on envoie",
+          "nous envoyons",
+          "vous envoyez",
+          "ils/elles envoient"
+        ],
+        "passeCompose": [
+          "j'ai envoyé",
+          "tu as envoyé",
+          "il/elle/on a envoyé",
+          "nous avons envoyé",
+          "vous avez envoyé",
+          "ils/elles ont envoyé"
+        ],
+        "imparfait": [
+          "j'envoyais",
+          "tu envoyais",
+          "il/elle/on envoyait",
+          "nous envoyions",
+          "vous envoyiez",
+          "ils/elles envoyaient"
+        ],
+        "futur": [
+          "j'enverrai",
+          "tu enverras",
+          "il/elle/on enverra",
+          "nous enverrons",
+          "vous enverrez",
+          "ils/elles enverront"
+        ],
+        "conditionnel": [
+          "j'enverrais",
+          "tu enverrais",
+          "il/elle/on enverrait",
+          "nous enverrions",
+          "vous enverriez",
+          "ils/elles enverraient"
+        ],
+        "subjonctif": [
+          "que j'envoie",
+          "que tu envoies",
+          "qu'il/elle/on envoie",
+          "que nous envoyions",
+          "que vous envoyiez",
+          "qu'ils/elles envoient"
+        ]
+      }
+    },
+    {
+      "inf": "essayer",
+      "vi": "thử; cố gắng",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "essayé",
+      "level": "a2",
+      "note": "Như payer: \"j'essaie\" (hoặc \"j'essaye\"), tương lai \"j'essaierai\" (hoặc \"j'essayerai\"). \"essayer de + nguyên mẫu\" = cố gắng.",
+      "tenses": {
+        "present": [
+          "j'essaie",
+          "tu essaies",
+          "il/elle/on essaie",
+          "nous essayons",
+          "vous essayez",
+          "ils/elles essaient"
+        ],
+        "passeCompose": [
+          "j'ai essayé",
+          "tu as essayé",
+          "il/elle/on a essayé",
+          "nous avons essayé",
+          "vous avez essayé",
+          "ils/elles ont essayé"
+        ],
+        "imparfait": [
+          "j'essayais",
+          "tu essayais",
+          "il/elle/on essayait",
+          "nous essayions",
+          "vous essayiez",
+          "ils/elles essayaient"
+        ],
+        "futur": [
+          "j'essaierai",
+          "tu essaieras",
+          "il/elle/on essaiera",
+          "nous essaierons",
+          "vous essaierez",
+          "ils/elles essaieront"
+        ],
+        "conditionnel": [
+          "j'essaierais",
+          "tu essaierais",
+          "il/elle/on essaierait",
+          "nous essaierions",
+          "vous essaieriez",
+          "ils/elles essaieraient"
+        ],
+        "subjonctif": [
+          "que j'essaie",
+          "que tu essaies",
+          "qu'il/elle/on essaie",
+          "que nous essayions",
+          "que vous essayiez",
+          "qu'ils/elles essaient"
+        ]
+      }
+    },
+    {
+      "inf": "préférer",
+      "vi": "thích hơn",
+      "group": "1",
+      "aux": "avoir",
+      "ppart": "préféré",
+      "level": "a1",
+      "note": "é → è khi âm tiết sau câm: \"je préfère\" nhưng \"nous préférons\". Tương lai giữ é: \"je préférerai\" (chính tả 1990 chấp nhận \"préfèrerai\").",
+      "tenses": {
+        "present": [
+          "je préfère",
+          "tu préfères",
+          "il/elle/on préfère",
+          "nous préférons",
+          "vous préférez",
+          "ils/elles préfèrent"
+        ],
+        "passeCompose": [
+          "j'ai préféré",
+          "tu as préféré",
+          "il/elle/on a préféré",
+          "nous avons préféré",
+          "vous avez préféré",
+          "ils/elles ont préféré"
+        ],
+        "imparfait": [
+          "je préférais",
+          "tu préférais",
+          "il/elle/on préférait",
+          "nous préférions",
+          "vous préfériez",
+          "ils/elles préféraient"
+        ],
+        "futur": [
+          "je préférerai",
+          "tu préféreras",
+          "il/elle/on préférera",
+          "nous préférerons",
+          "vous préférerez",
+          "ils/elles préféreront"
+        ],
+        "conditionnel": [
+          "je préférerais",
+          "tu préférerais",
+          "il/elle/on préférerait",
+          "nous préférerions",
+          "vous préféreriez",
+          "ils/elles préféreraient"
+        ],
+        "subjonctif": [
+          "que je préfère",
+          "que tu préfères",
+          "qu'il/elle/on préfère",
+          "que nous préférions",
+          "que vous préfériez",
+          "qu'ils/elles préfèrent"
+        ]
+      }
+    }
+  ]
+}

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight, Compass, Headphones, Layers, Mic, ClipboardCheck, Plane } from "lucide-react";
 import { MetroLine } from "@/components/home/MetroLine";
 import { TodayPanel } from "@/components/home/TodayPanel";
-import { getAllLessons } from "@/lib/content";
+import { getAllLessons, getCourseOrder } from "@/lib/content";
 
 const FEATURES = [
   { icon: Headphones, title: "Nghe giọng Pháp chuẩn", text: "Mọi từ, mọi câu đều có audio. Bấm 🐌 để nghe chậm.", color: "bg-bleu-soft", tilt: "-rotate-1" },
@@ -89,7 +89,7 @@ export default function Home() {
         </div>
       </section>
 
-      <TodayPanel />
+      <TodayPanel course={getCourseOrder()} />
 
       {/* LỘ TRÌNH */}
       <section className="mx-auto max-w-6xl px-4">
@@ -160,7 +160,7 @@ export default function Home() {
           <div className="absolute -left-6 -top-6 h-28 w-28 rounded-full border-[3px] border-ink bg-beurre" aria-hidden />
           <div className="absolute -bottom-8 -right-4 h-32 w-32 rotate-12 rounded-3xl border-[3px] border-ink bg-rouge" aria-hidden />
           <h2 className="font-display relative text-3xl font-extrabold sm:text-4xl">Chưa biết mình ở trình độ nào?</h2>
-          <p className="relative mx-auto mt-3 max-w-xl text-white/85">20 câu hỏi, khoảng 5 phút. Chúng tôi sẽ gợi ý bạn nên bắt đầu từ đâu.</p>
+          <p className="relative mx-auto mt-3 max-w-xl text-white/85">32 câu hỏi có cả phần nghe, khoảng 10 phút. Chúng tôi sẽ gợi ý bạn nên bắt đầu từ đâu.</p>
           <Link href="/kiem-tra-dau-vao" className="btn btn-beurre relative mt-7">
             Làm bài kiểm tra đầu vào <ArrowRight size={18} />
           </Link>

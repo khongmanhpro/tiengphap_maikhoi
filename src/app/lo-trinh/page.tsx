@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Lock, Play } from "lucide-react";
 import { LEVELS } from "@/lib/content/schema";
-import { getLevelOutline } from "@/lib/content";
+import { getLevelOutline, getLevelTest } from "@/lib/content";
 import { MetroLine } from "@/components/home/MetroLine";
-import { LessonStatus, LevelProgress } from "@/components/lesson/LessonStatus";
+import { LessonStatus, LevelProgress, LevelTestCard } from "@/components/lesson/LessonStatus";
 
 export const metadata: Metadata = {
   title: "Lộ trình học tiếng Pháp A1 → B2",
@@ -93,6 +93,15 @@ export default function RoadmapPage() {
                   </div>
                 ))}
               </div>
+              {getLevelTest(lv.level) && <LevelTestCard level={lv.level} keys={keys} />}
+              <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold sm:ml-6">
+                <Link href={`/ngu-phap/${lv.level}`} className="text-bleu hover:underline">
+                  Tra ngữ pháp {lv.level.toUpperCase()} →
+                </Link>
+                <Link href={`/tu-vung/${lv.level}`} className="text-bleu hover:underline">
+                  Từ vựng {lv.level.toUpperCase()} →
+                </Link>
+              </p>
             </section>
           );
         })}

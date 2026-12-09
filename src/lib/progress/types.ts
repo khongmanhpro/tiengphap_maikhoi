@@ -41,7 +41,20 @@ export type ProgressState = {
   placement?: { level: string; score: number; at: string };
   /** Điểm bài viết / bài nói theo id đề: tự chấm và AI chấm (chỉ lưu điểm, không lưu bài làm) */
   productions: Record<string, ProductionScore>;
+  /** Sổ lỗi sai: khoá `${lessonKey}#${chỉ số bài tập}` */
+  mistakes: Record<string, MistakeEntry>;
+  /** Kiểm tra cuối cấp theo cấp độ (a1…b2) */
+  levelTests: Record<string, { best: number; passed: boolean; at: string }>;
   updatedAt: string;
+};
+
+export type MistakeEntry = {
+  /** Lần cập nhật gần nhất — gộp giữa các thiết bị lấy bản mới hơn */
+  at: string;
+  /** Số lần làm lại đúng liên tiếp; đủ 2 lần thì xoá khỏi sổ */
+  wins: number;
+  /** Đã làm đúng đủ — giữ lại làm dấu để thiết bị khác không thêm lại */
+  done?: boolean;
 };
 
 export type ProductionScore = {
@@ -70,5 +83,7 @@ export const EMPTY_PROGRESS: ProgressState = {
   exams: {},
   pronunciation: {},
   productions: {},
+  mistakes: {},
+  levelTests: {},
   updatedAt: new Date(0).toISOString(),
 };

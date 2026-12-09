@@ -1,0 +1,349 @@
+{
+  "level": "b2",
+  "title": "Kiểm tra cuối cấp B2",
+  "description": "Bài kiểm tra tổng hợp cấp B2 gồm 24 câu: nghe bài giảng, phỏng vấn và tranh luận, ngữ pháp lập luận, đọc bài báo quan điểm và văn bản hành chính của trường đại học. Đạt từ 70% số câu đúng để nhận chứng nhận hoàn thành cấp B2.",
+  "minutes": 40,
+  "passPct": 70,
+  "parts": [
+    {
+      "title": "Compréhension orale",
+      "kind": "listening",
+      "instructions": "Bạn sẽ nghe 3 tài liệu: trích đoạn một bài giảng đại học, một cuộc phỏng vấn trên radio và một đoạn tranh luận. Mỗi tài liệu được nghe tối đa 2 lần — đọc câu hỏi trước khi bấm nghe. Ở cấp B2, câu hỏi không chỉ hỏi thông tin mà còn hỏi cấu trúc bài nói, lập trường, hàm ý và giọng điệu của người nói: chú ý các « mots signaux » (dans un premier temps, autrement dit…), các cấu trúc nhượng bộ (certes, je comprends que… mais) và câu nói mỉa. Transcript sẽ hiện sau khi bạn nộp bài.",
+      "items": [
+        {
+          "stimulus": "Bien, nous allons aborder aujourd'hui une notion que vous avez sans doute déjà entendue : la fracture numérique. Dans un premier temps, je vais la définir ; dans un second temps, nous verrons pourquoi elle ne disparaît pas, contrairement à ce qu'on pourrait croire. Alors, qu'entend-on par fracture numérique ? Au départ, l'expression désignait simplement une inégalité d'accès aux équipements : certains avaient un ordinateur et une connexion, d'autres non. Or, aujourd'hui, la grande majorité de la population possède un smartphone. Faut-il en conclure que le problème est réglé ? Pas du tout. L'enjeu s'est déplacé : il ne s'agit plus seulement d'avoir accès à Internet, mais de savoir s'en servir — effectuer une démarche administrative en ligne, vérifier une information, protéger ses données. Autrement dit, on est passé d'une fracture d'accès à une fracture d'usages. Je fais une petite parenthèse : ce ne sont pas forcément les personnes âgées qui sont les plus en difficulté. Certains jeunes, très à l'aise sur les réseaux sociaux, se retrouvent démunis face à un formulaire administratif. Retenez donc bien ceci : la dématérialisation des services publics, si elle n'est pas accompagnée, risque d'aggraver les inégalités au lieu de les réduire.",
+          "questions": [
+            {
+              "prompt": "Quel plan l'enseignant annonce-t-il au début du cours ?",
+              "options": [
+                "Retracer l'histoire d'Internet, puis ses dangers.",
+                "Comparer les jeunes et les personnes âgées.",
+                "Définir la notion, puis expliquer pourquoi elle persiste.",
+                "Décrire les équipements disponibles, puis proposer des solutions."
+              ],
+              "answer": 2,
+              "explain": "Các « mots signaux »: « Dans un premier temps, je vais la définir ; dans un second temps, nous verrons pourquoi elle ne disparaît pas » — phần 1: định nghĩa khái niệm, phần 2: giải thích vì sao nó vẫn tồn tại."
+            },
+            {
+              "prompt": "Selon l'enseignant, en quoi la fracture numérique a-t-elle changé ?",
+              "options": [
+                "Elle porte désormais sur les usages plus que sur l'accès.",
+                "Elle a disparu grâce à la diffusion des smartphones.",
+                "Elle touche à présent surtout les personnes âgées.",
+                "Elle ne concerne plus que la qualité de la connexion Internet."
+              ],
+              "answer": 0,
+              "explain": "« on est passé d'une fracture d'accès à une fracture d'usages » — vấn đề nay là biết sử dụng (làm thủ tục online, kiểm chứng thông tin…), không chỉ là có thiết bị. Câu hỏi tu từ « Faut-il en conclure que le problème est réglé ? Pas du tout » bác bỏ ý « đã biến mất »."
+            },
+            {
+              "prompt": "Pourquoi l'enseignant fait-il une parenthèse sur certains jeunes ?",
+              "options": [
+                "Pour montrer que les réseaux sociaux sont dangereux.",
+                "Pour rappeler que beaucoup de jeunes n'ont pas d'ordinateur.",
+                "Pour illustrer la fracture d'accès aux équipements.",
+                "Pour nuancer une idée reçue sur les publics en difficulté."
+              ],
+              "answer": 3,
+              "explain": "« ce ne sont pas forcément les personnes âgées qui sont les plus en difficulté » — giảng viên sửa một định kiến phổ biến (idée reçue): thành thạo mạng xã hội không có nghĩa là biết làm thủ tục online (« démunis face à un formulaire administratif ». Đây là ví dụ về fracture d'usages, không phải fracture d'accès)."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Votre université a décidé de limiter les déplacements en avion de ses chercheurs. Ce n'est pas un peu radical ?\n— Je comprends qu'on puisse le voir ainsi. Mais quand nous avons fait le bilan carbone de l'établissement, les voyages professionnels pesaient très lourd. Nous ne pouvions pas enseigner la transition écologique à nos étudiants tout en ignorant nos propres pratiques.\n— Concrètement, qu'est-ce qui change ?\n— Pour tout trajet réalisable en train en moins de six heures, l'avion n'est plus remboursé. Pour les colloques lointains, nous encourageons la participation à distance.\n— Les jeunes chercheurs craignent pourtant de perdre en visibilité…\n— C'est une inquiétude légitime, et je ne vais pas prétendre qu'une visioconférence remplace parfaitement une rencontre en personne. C'est pourquoi les doctorants conservent un voyage international par an. Mais soyons honnêtes : il arrivait que des collègues traversent l'océan pour une intervention de vingt minutes. Ça, franchement, ce n'est plus tenable.\n— Et les étudiants, dans tout ça ?\n— Ce sont eux qui nous ont poussés ! Ils trouvaient que nos discours manquaient de cohérence.",
+          "questions": [
+            {
+              "prompt": "Quel argument principal la personne interviewée avance-t-elle pour justifier la mesure ?",
+              "options": [
+                "Les billets d'avion coûtent trop cher à l'établissement.",
+                "L'université doit appliquer à elle-même ce qu'elle enseigne.",
+                "Le train est désormais plus rapide que l'avion.",
+                "Les colloques à distance sont plus productifs que les rencontres."
+              ],
+              "answer": 1,
+              "explain": "« Nous ne pouvions pas enseigner la transition écologique à nos étudiants tout en ignorant nos propres pratiques » — lập luận về sự nhất quán (cohérence) giữa lời nói và việc làm, được nhắc lại ở cuối: sinh viên thấy « nos discours manquaient de cohérence ». Bài không nói gì về chi phí."
+            },
+            {
+              "prompt": "Comment répond-elle à l'inquiétude des jeunes chercheurs ?",
+              "options": [
+                "Elle la rejette, car la visio vaut une rencontre réelle.",
+                "Elle annonce que les doctorants ne seront pas concernés par la mesure.",
+                "Elle évite la question et parle des étudiants.",
+                "Elle la juge fondée et mentionne un aménagement prévu pour eux."
+              ],
+              "answer": 3,
+              "explain": "Mô hình nhượng bộ: « C'est une inquiétude légitime » (lo lắng chính đáng) → « C'est pourquoi les doctorants conservent un voyage international par an » — một ngoại lệ có giới hạn, chứ không phải miễn hoàn toàn cho nghiên cứu sinh. Bà còn nói rõ « je ne vais pas prétendre qu'une visioconférence remplace parfaitement une rencontre »."
+            },
+            {
+              "prompt": "Quelle attitude exprime-t-elle envers les collègues qui partaient « pour une intervention de vingt minutes » ?",
+              "options": [
+                "Une critique : ces voyages lui semblent injustifiables.",
+                "De l'admiration pour leur engagement scientifique.",
+                "De l'indifférence : chacun fait comme il l'entend.",
+                "De la compassion pour la fatigue que causent ces longs voyages."
+              ],
+              "answer": 0,
+              "explain": "« Mais soyons honnêtes… Ça, franchement, ce n'est plus tenable » — các từ « soyons honnêtes », « franchement », « plus tenable » (không thể chấp nhận được nữa) cho thấy thái độ phê phán việc bay xuyên đại dương chỉ để nói 20 phút."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Notre débat de ce soir : faut-il obliger les réseaux sociaux à supprimer les fausses informations ? Première réponse.\n— Oui, sans hésiter. Ces plateformes ne sont pas de simples hébergeurs : leurs algorithmes choisissent ce que nous voyons, et ils mettent en avant les contenus qui choquent, parce que ce sont eux qui retiennent l'attention. Elles ont donc une responsabilité, et il est temps qu'elles l'assument.\n— Je partage le constat, mais pas la solution. Qui décidera de ce qui est faux ? Confier ce pouvoir à des entreprises privées, c'est prendre le risque qu'elles suppriment, par prudence, des contenus parfaitement légitimes : de la satire, des opinions minoritaires…\n— Personne ne parle de censurer des opinions ! On parle de faits manifestement inventés.\n— La frontière est moins nette que vous ne le pensez. Je préfère qu'on investisse dans l'éducation aux médias : apprendre aux citoyens, dès l'école, à vérifier une source. C'est plus lent, certes, mais c'est la seule solution durable.\n— Plus lent… Et pendant ce temps, les rumeurs circulent !",
+          "questions": [
+            {
+              "prompt": "Quelle est la position du deuxième intervenant ?",
+              "options": [
+                "Il estime que les fausses informations ne sont pas un vrai problème.",
+                "Il souhaite que l'État supprime lui-même les contenus faux.",
+                "Il partage le constat mais refuse de laisser ce tri aux plateformes.",
+                "Il approuve totalement la proposition de son adversaire."
+              ],
+              "answer": 2,
+              "explain": "« Je partage le constat, mais pas la solution » — đồng ý với nhận định (có vấn đề tin giả) nhưng không đồng ý với giải pháp: « Confier ce pouvoir à des entreprises privées, c'est prendre le risque… ». Ông không đề xuất để Nhà nước xoá nội dung mà đề xuất « l'éducation aux médias »."
+            },
+            {
+              "prompt": "Que sous-entend la dernière réplique : « Plus lent… Et pendant ce temps, les rumeurs circulent ! » ?",
+              "options": [
+                "Que les rumeurs disparaîtront d'elles-mêmes avec le temps.",
+                "Que l'éducation aux médias ne répond pas à l'urgence.",
+                "Qu'il se range finalement à l'avis de son adversaire.",
+                "Que les rumeurs sont moins graves qu'on ne le dit."
+              ],
+              "answer": 1,
+              "explain": "Người thứ nhất lặp lại chữ « Plus lent… » của đối phương để phản bác: trong lúc chờ giáo dục phát huy tác dụng thì « les rumeurs circulent » — giải pháp này quá chậm so với tính cấp bách của vấn đề. Đây là hàm ý, không phải sự đồng tình."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Structures de la langue",
+      "kind": "grammar",
+      "instructions": "8 câu điền vào chỗ trống « ___ » về ngữ pháp trọng tâm của B2: nhượng bộ và đối lập (bien que, malgré, avoir beau, quel que soit), từ nối lập luận, danh từ hoá, cấu trúc trang trọng trong thư và các liên từ đi với subjonctif. Xác định trước: sau chỗ trống là danh từ, động từ nguyên mẫu hay một mệnh đề — và động từ của mệnh đề đó đang ở thức nào.",
+      "items": [
+        {
+          "questions": [
+            {
+              "prompt": "___ il ait obtenu d'excellentes notes, sa candidature n'a pas été retenue.",
+              "options": [
+                "Même s'",
+                "Bien qu'",
+                "Puisqu'",
+                "Alors qu'"
+              ],
+              "answer": 1,
+              "explain": "Động từ « ait obtenu » ở subjonctif passé → chỉ « Bien qu' » (mặc dù) + subjonctif là đúng. « Même si », « puisque », « alors que » đều đi với indicatif (même s'il a obtenu…)."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "J'ai beau ___ ce chapitre, je ne comprends toujours pas la notion de rente.",
+              "options": [
+                "relire",
+                "relu",
+                "relise",
+                "relisant"
+              ],
+              "answer": 0,
+              "explain": "Cấu trúc « avoir beau + infinitif » = dù có… cũng vô ích: « J'ai beau relire » (dù đọc lại bao nhiêu lần, mình vẫn không hiểu). Sau « beau » luôn là động từ nguyên mẫu."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "___ les efforts engagés, les émissions de gaz à effet de serre restent trop élevées.",
+              "options": [
+                "Bien que",
+                "Pourtant",
+                "Même si",
+                "Malgré"
+              ],
+              "answer": 3,
+              "explain": "Sau chỗ trống là một cụm danh từ (« les efforts engagés »), không có động từ chia → cần giới từ « Malgré » + danh từ. « Bien que », « même si » cần một mệnh đề; « pourtant » là trạng từ nối hai mệnh đề."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Quelles que ___ les difficultés, nous mènerons ce projet jusqu'au bout.",
+              "options": [
+                "sont",
+                "seront",
+                "soient",
+                "soit"
+              ],
+              "answer": 2,
+              "explain": "« Quel que soit » + danh từ (= dù… thế nào): động từ être ở subjonctif và hợp với chủ ngữ đứng sau. « les difficultés » là giống cái số nhiều → « Quelles que soient les difficultés »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Le télétravail réduit les déplacements ; ___, il peut renforcer l'isolement des salariés.",
+              "options": [
+                "par conséquent",
+                "en revanche",
+                "en effet",
+                "c'est pourquoi"
+              ],
+              "answer": 1,
+              "explain": "Hai vế trái ngược nhau (ưu điểm: giảm di chuyển / nhược điểm: tăng cô lập) → cần từ nối đối lập « en revanche » (ngược lại). « par conséquent », « c'est pourquoi » chỉ hệ quả; « en effet » dùng để giải thích, chứng minh."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Le gouvernement veut réduire les émissions de CO₂. → La ___ des émissions de CO₂ est une priorité du gouvernement.",
+              "options": [
+                "réduction",
+                "réduire",
+                "réduite",
+                "réduisant"
+              ],
+              "answer": 0,
+              "explain": "Danh từ hoá (nominalisation): sau mạo từ « La » và trước « des émissions » cần một danh từ giống cái → « réduire » → « la réduction ». Các phương án khác là động từ nguyên mẫu, phân từ quá khứ và phân từ hiện tại."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Je vous ___ gré de bien vouloir m'adresser le dossier de candidature au master.",
+              "options": [
+                "serais",
+                "aurais",
+                "ferais",
+                "saurais"
+              ],
+              "answer": 3,
+              "explain": "Công thức cố định trong thư trang trọng: « savoir gré à quelqu'un de… » → « Je vous saurais gré de… » (tôi sẽ rất biết ơn nếu…), dùng conditionnel de politesse. Không có « être / avoir / faire gré »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Vous pourrez consulter le polycopié en ligne, à condition que vous ___ inscrit au cours.",
+              "options": [
+                "êtes",
+                "serez",
+                "soyez",
+                "seriez"
+              ],
+              "answer": 2,
+              "explain": "« à condition que » (với điều kiện là) luôn đi với subjonctif → « que vous soyez ». Lưu ý « à condition de » + infinitif (à condition d'être inscrit) nếu cùng chủ ngữ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compréhension écrite",
+      "kind": "reading",
+      "instructions": "Đọc 2 tài liệu: một bài tribune (bài báo quan điểm) về lối sống tiết chế và một thông báo chính thức của khoa về việc dùng trí tuệ nhân tạo. Ở cấp B2, hãy xác định lập trường của tác giả, vai trò của từng đoạn trong lập luận (nhượng bộ, phản bác, kết luận) và giọng điệu. Với câu « Vrai / Faux / On ne sait pas »: chọn « On ne sait pas » khi văn bản không hề nhắc tới thông tin đó. Mỗi câu chỉ có một đáp án đúng.",
+      "items": [
+        {
+          "stimulus": "Tribune — Sobriété : cessons de tout faire reposer sur les individus\n\nÉteindre la lumière en quittant une pièce, trier ses déchets, renoncer à l'avion pour les vacances : depuis quelques années, les campagnes de sensibilisation se multiplient, et chacun est invité à « faire sa part ». On ne peut que s'en réjouir. Il n'empêche que ce discours, à force d'être répété, finit par produire l'effet inverse de celui recherché.\n\nD'abord, parce qu'il repose sur une illusion. Les choix individuels comptent, certes, mais ils dépendent largement de contraintes que personne ne choisit : comment renoncer à sa voiture quand on habite à trente kilomètres de son travail et qu'aucun bus ne passe ? Demander aux habitants des zones rurales de se passer de voiture sans leur proposer d'alternative, c'est leur reprocher une situation qu'ils subissent. Le reproche est d'autant plus injuste que ces ménages consacrent déjà une part importante de leur budget au carburant.\n\nEnsuite, parce que la culpabilisation décourage. Bien des citoyens, persuadés que leurs efforts ne sont qu'une goutte d'eau, finissent par ne plus rien faire. Pire : lorsqu'ils constatent que les plus aisés continuent de prendre l'avion comme on prend le métro, ils en concluent que les efforts sont toujours réservés aux mêmes.\n\nFaut-il pour autant renoncer aux gestes individuels ? Évidemment non. Mais ils n'auront de sens que s'ils s'inscrivent dans une transformation collective : des transports publics dignes de ce nom, des logements mieux isolés, des produits conçus pour durer. Bref, la sobriété ne doit pas être une vertu privée, mais un projet politique.\n\nTant que l'on demandera aux citoyens de compenser seuls l'inaction des pouvoirs publics, la transition écologique restera un slogan.",
+          "questions": [
+            {
+              "prompt": "Quelle est la thèse défendue par l'auteur ?",
+              "options": [
+                "Les gestes individuels n'ont de sens que dans un cadre collectif.",
+                "Il faut renoncer aux gestes individuels, devenus totalement inutiles.",
+                "Les campagnes de sensibilisation devraient se multiplier.",
+                "Les habitants des campagnes polluent plus que les citadins."
+              ],
+              "answer": 0,
+              "explain": "Câu then chốt ở đoạn 4: « Faut-il pour autant renoncer aux gestes individuels ? Évidemment non. Mais ils n'auront de sens que s'ils s'inscrivent dans une transformation collective ». Tác giả không bác bỏ hành động cá nhân, mà cho rằng chúng chỉ có ý nghĩa khi có chính sách chung."
+            },
+            {
+              "prompt": "Dans le premier paragraphe, quelle est la fonction de la phrase « On ne peut que s'en réjouir » ?",
+              "options": [
+                "Exprimer l'enthousiasme sans réserve de l'auteur.",
+                "Annoncer directement la conclusion de la tribune.",
+                "Concéder un point avant d'introduire une critique.",
+                "Se moquer des personnes qui trient leurs déchets."
+              ],
+              "answer": 2,
+              "explain": "Mô hình « nhượng bộ – phản bác »: tác giả thừa nhận điểm tích cực (« On ne peut que s'en réjouir ») rồi lập tức phản bác bằng « Il n'empêche que ce discours… finit par produire l'effet inverse ». Không có dấu hiệu chế giễu, và đây chưa phải kết luận."
+            },
+            {
+              "prompt": "Selon l'auteur, quel effet la culpabilisation peut-elle produire ?",
+              "options": [
+                "Les citoyens utilisent davantage les transports publics.",
+                "Certains citoyens finissent par abandonner tout effort.",
+                "Les plus aisés réduisent leurs voyages en avion.",
+                "Les pouvoirs publics investissent davantage."
+              ],
+              "answer": 1,
+              "explain": "« la culpabilisation décourage. Bien des citoyens… finissent par ne plus rien faire » — cảm giác tội lỗi làm nản lòng, nhiều người bỏ hẳn mọi nỗ lực. Còn người giàu thì « continuent de prendre l'avion », ngược với phương án 3."
+            },
+            {
+              "prompt": "Quel est le ton de la dernière phrase du texte ?",
+              "options": [
+                "Enthousiaste et plein de confiance en l'avenir.",
+                "Neutre et purement descriptif.",
+                "Humoristique et léger.",
+                "Critique, sous la forme d'un avertissement."
+              ],
+              "answer": 3,
+              "explain": "« Tant que l'on demandera aux citoyens de compenser seuls l'inaction des pouvoirs publics, la transition écologique restera un slogan » — cấu trúc « Tant que… » báo trước hậu quả, và các từ « l'inaction », « restera un slogan » phê phán chính quyền: giọng cảnh báo, phê phán."
+            }
+          ]
+        },
+        {
+          "stimulus": "Faculté des lettres et sciences humaines\nNote à l'attention des étudiants de master\n\nObjet : utilisation des outils d'intelligence artificielle générative dans les travaux évalués\n\nÀ la suite des nombreuses questions reçues depuis la rentrée, la commission pédagogique a adopté les règles suivantes, applicables à compter du second semestre.\n\nL'utilisation d'outils d'intelligence artificielle n'est pas interdite en tant que telle. Elle est autorisée pour la recherche documentaire, la reformulation de notes personnelles ou la correction orthographique, à condition que l'étudiant le signale explicitement dans une note méthodologique jointe à son travail. Cette note précisera l'outil utilisé et les tâches pour lesquelles il a été sollicité.\n\nEn revanche, la rédaction de tout ou partie d'un mémoire, d'un dossier ou d'une dissertation par un tel outil, sans mention, sera assimilée à un plagiat et pourra donner lieu à une procédure disciplinaire. Il est rappelé que l'étudiant demeure responsable de l'exactitude de toutes les informations qu'il présente, y compris lorsque celles-ci lui ont été suggérées par un outil automatisé. En cas de doute, l'enseignant pourra lui demander d'expliquer oralement la démarche suivie.\n\nChaque enseignant conserve par ailleurs la possibilité d'adopter des règles plus strictes pour son propre cours, sous réserve d'en informer les étudiants par écrit dès la première séance. Les épreuves sur table restent, quant à elles, soumises à l'interdiction de tout appareil électronique.\n\nConsciente que ces outils évoluent rapidement, la commission procédera à un bilan de ce dispositif à la fin de l'année universitaire. Les étudiants qui souhaitent faire part de leurs remarques peuvent s'adresser à leurs délégués ou écrire au secrétariat pédagogique.\n\nLa directrice des études",
+          "questions": [
+            {
+              "prompt": "Quelle est l'attitude générale de la faculté à l'égard de l'intelligence artificielle ?",
+              "options": [
+                "Elle l'interdit dans tous les travaux évalués.",
+                "Elle l'autorise librement, sans aucune condition.",
+                "Elle laisse chaque étudiant fixer ses propres règles.",
+                "Elle encadre son usage sans l'interdire."
+              ],
+              "answer": 3,
+              "explain": "« n'est pas interdite en tant que telle » (không bị cấm) nhưng « autorisée… à condition que l'étudiant le signale explicitement » — được phép có điều kiện, tức là khoa đặt khung quy định (encadrer). Quyền đặt luật chặt hơn thuộc về giảng viên, không phải sinh viên."
+            },
+            {
+              "prompt": "Que signifie la phrase : « l'étudiant demeure responsable de l'exactitude de toutes les informations qu'il présente » ?",
+              "options": [
+                "Une erreur suggérée par l'IA reste imputable à l'étudiant.",
+                "L'étudiant doit faire corriger son orthographe par l'IA.",
+                "L'outil d'IA est tenu pour responsable de ses erreurs.",
+                "Les enseignants vérifieront chaque information citée."
+              ],
+              "answer": 0,
+              "explain": "« demeure responsable… y compris lorsque celles-ci lui ont été suggérées par un outil automatisé » — kể cả khi thông tin do công cụ gợi ý, sinh viên vẫn chịu trách nhiệm nếu sai; không thể đổ lỗi cho AI."
+            },
+            {
+              "prompt": "Ces règles s'appliquent dès le premier semestre.",
+              "options": [
+                "Vrai",
+                "Faux",
+                "On ne sait pas"
+              ],
+              "answer": 1,
+              "explain": "Văn bản ghi rõ các quy định « applicables à compter du second semestre » — áp dụng từ học kỳ hai, không phải học kỳ một."
+            },
+            {
+              "prompt": "Les délégués étudiants ont été consultés avant l'adoption de ces règles.",
+              "options": [
+                "Vrai",
+                "Faux",
+                "On ne sait pas"
+              ],
+              "answer": 2,
+              "explain": "Văn bản chỉ nói sinh viên có thể góp ý sau này (« peuvent s'adresser à leurs délégués ») và các quy định do « la commission pédagogique » thông qua. Không có thông tin nào cho biết đại diện sinh viên có được hỏi ý kiến trước hay không → « On ne sait pas »."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

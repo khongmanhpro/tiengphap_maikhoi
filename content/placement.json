@@ -32,6 +32,31 @@
       "answer": 1
     },
     {
+      "level": "a1",
+      "prompt": "Nghe và chọn: người nói có bao nhiêu anh chị em?",
+      "audio": "J'ai deux frères et une sœur.",
+      "options": [
+        "1 anh/em trai và 2 chị/em gái",
+        "2 anh/em trai và 1 chị/em gái",
+        "3 anh/em trai",
+        "2 chị/em gái"
+      ],
+      "answer": 1
+    },
+    {
+      "level": "a1",
+      "prompt": "Nghe và chọn giá của ly cà phê.",
+      "audio": "Le café coûte trois euros cinquante.",
+      "options": ["13,50 €", "2,50 €", "3,15 €", "3,50 €"],
+      "answer": 3
+    },
+    {
+      "level": "a1",
+      "prompt": "Chọn câu hỏi phù hợp với câu trả lời: « J'ai vingt-cinq ans. »",
+      "options": ["Où habites-tu ?", "Comment vas-tu ?", "Quel âge as-tu ?", "Qu'est-ce que tu aimes ?"],
+      "answer": 2
+    },
+    {
       "level": "a2",
       "prompt": "Complétez : « Hier, nous ___ au cinéma. »",
       "options": ["avons allé", "allons", "sommes allés", "irons"],
@@ -68,6 +93,36 @@
       "answer": 2
     },
     {
+      "level": "a2",
+      "prompt": "Nghe và chọn câu đúng với nội dung bạn nghe.",
+      "audio": "Samedi dernier, je suis allée au marché avec ma mère, mais il pleuvait, alors nous sommes rentrées très vite.",
+      "options": [
+        "Thứ Bảy tới, cô ấy sẽ đi chợ cùng mẹ.",
+        "Thứ Bảy vừa rồi trời mưa nên hai mẹ con về ngay.",
+        "Thứ Bảy vừa rồi trời đẹp nên hai mẹ con ở chợ lâu.",
+        "Cô ấy đi chợ một mình vì mẹ bị ốm."
+      ],
+      "answer": 1
+    },
+    {
+      "level": "a2",
+      "prompt": "Nghe tin nhắn thoại. Julie gọi cho Thomas để làm gì?",
+      "audio": "Allô, Thomas ? C'est Julie. Je vais arriver en retard ce soir : mon bus n'est pas encore passé.",
+      "options": [
+        "Để hủy cuộc hẹn tối nay",
+        "Để hỏi đường đến bến xe buýt",
+        "Để báo rằng cô ấy sẽ đến muộn",
+        "Để mời Thomas đi ăn tối"
+      ],
+      "answer": 2
+    },
+    {
+      "level": "a2",
+      "prompt": "« Tu as téléphoné à ta mère ? — Oui, je ___ ai téléphoné hier. »",
+      "options": ["l'", "la", "y", "lui"],
+      "answer": 3
+    },
+    {
       "level": "b1",
       "prompt": "Complétez : « Si j'avais plus de temps, j'___ le piano. »",
       "options": ["apprendrais", "apprends", "apprendrai", "apprenne"],
@@ -102,6 +157,36 @@
       "prompt": "Chọn từ nối phù hợp: « Il pleuvait beaucoup ; ___, le match a été maintenu. »",
       "options": ["donc", "par conséquent", "pourtant", "puisque"],
       "answer": 2
+    },
+    {
+      "level": "b1",
+      "prompt": "Nghe ý kiến. Vì sao người này thích sống ở nông thôn?",
+      "audio": "Moi, je préfère vivre à la campagne. Les loyers sont moins chers et mes enfants peuvent jouer dehors. Par contre, il faut prendre la voiture pour tout, et ça, c'est fatigant.",
+      "options": [
+        "Vì không cần đi lại bằng ô tô",
+        "Vì ở gần nơi làm việc hơn",
+        "Vì nhà rẻ hơn và con cái được chơi ngoài trời",
+        "Vì có nhiều cửa hàng và dịch vụ"
+      ],
+      "answer": 2
+    },
+    {
+      "level": "b1",
+      "prompt": "Nghe và cho biết: người nói dự định làm gì trước tiên?",
+      "audio": "L'année prochaine, j'aimerais m'inscrire en master dans une université française. Avant cela, je compte passer le DELF B2, parce que la plupart des universités l'exigent.",
+      "options": [
+        "Thi lấy bằng DELF B2",
+        "Đăng ký học thạc sĩ ngay trong năm nay",
+        "Đi tìm việc làm ở Pháp",
+        "Học tiếng Pháp tại một trường đại học"
+      ],
+      "answer": 0
+    },
+    {
+      "level": "b1",
+      "prompt": "Complétez : « Si tu ___ moins tard, tu serais moins fatigué le matin. »",
+      "options": ["te coucherais", "te couches", "t'es couché", "te couchais"],
+      "answer": 3
     },
     {
       "level": "b2",
@@ -143,6 +228,36 @@
       "prompt": "Dans la phrase « Loin de résoudre le problème, cette mesure l'a aggravé », l'expression « loin de » exprime…",
       "options": ["une cause", "un but", "une condition", "une opposition"],
       "answer": 3
+    },
+    {
+      "level": "b2",
+      "prompt": "Nghe đoạn trích. Người nói có thái độ thế nào với cuộc cải cách?",
+      "audio": "On nous présente cette réforme comme une avancée majeure pour les usagers. Certes, les horaires d'ouverture seront élargis. Mais à quel prix ? Avec deux fois moins de personnel, on voit mal comment la qualité du service n'en pâtirait pas.",
+      "options": [
+        "Ủng hộ hoàn toàn vì giờ mở cửa dài hơn",
+        "Hoài nghi, lo chất lượng dịch vụ sẽ giảm",
+        "Trung lập, chỉ thuật lại thông tin",
+        "Phản đối vì giờ mở cửa bị rút ngắn"
+      ],
+      "answer": 1
+    },
+    {
+      "level": "b2",
+      "prompt": "Nghe và chọn câu tóm tắt đúng nhất quan điểm của người nói.",
+      "audio": "Je ne dis pas que le télétravail n'a que des avantages : il isole parfois les salariés les plus jeunes. Reste que, pour la majorité des employés, le gain en qualité de vie est indéniable, et il serait absurde de revenir en arrière.",
+      "options": [
+        "Làm việc từ xa chỉ có ưu điểm, không có mặt trái nào",
+        "Làm việc từ xa gây cô lập nhân viên trẻ nên cần bãi bỏ",
+        "Làm việc từ xa có hạn chế nhưng vẫn nên duy trì",
+        "Đa số nhân viên muốn quay lại làm ở văn phòng"
+      ],
+      "answer": 2
+    },
+    {
+      "level": "b2",
+      "prompt": "Complétez : « ___ ses efforts, il n'a pas obtenu le poste qu'il visait. »",
+      "options": ["Malgré", "Bien que", "Grâce à", "Puisque"],
+      "answer": 0
     }
   ]
 }

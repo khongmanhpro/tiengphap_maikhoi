@@ -1,0 +1,376 @@
+{
+  "level": "a2",
+  "title": "Kiểm tra cuối cấp A2",
+  "description": "24 câu trắc nghiệm nghe, ngữ pháp và đọc ôn lại toàn bộ chương trình A2 (khoảng 30 phút). Đạt từ 70% số câu đúng trở lên để nhận chứng nhận hoàn thành cấp A2.",
+  "minutes": 30,
+  "passPct": 70,
+  "parts": [
+    {
+      "title": "Compréhension orale",
+      "kind": "listening",
+      "instructions": "Bạn sẽ nghe 8 đoạn ghi âm ngắn (thông báo, tin nhắn thoại, hội thoại). Mỗi đoạn có một câu hỏi và chỉ được nghe tối đa 2 lần — hãy đọc câu hỏi và các đáp án trước khi bấm nghe. Chọn đáp án đúng duy nhất. Transcript sẽ hiện sau khi bạn nộp bài.",
+      "items": [
+        {
+          "stimulus": "Mesdames et messieurs, votre attention, s'il vous plaît. Le train TER à destination de Marseille, départ prévu à quatorze heures dix, va partir avec vingt minutes de retard. Attention : il va partir de la voie cinq, et non de la voie trois. Nous vous prions de nous excuser.",
+          "questions": [
+            {
+              "prompt": "À quelle heure le train pour Marseille va-t-il partir ?",
+              "options": [
+                "À 14 h 30.",
+                "À 14 h 10.",
+                "À 14 h 20.",
+                "À 15 h 10."
+              ],
+              "answer": 0,
+              "explain": "Giờ dự kiến là « quatorze heures dix » (14 h 10), nhưng tàu « va partir avec vingt minutes de retard » (trễ 20 phút) → 14 h 30. « va partir » là futur proche."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Bonjour, madame. Qu'est-ce qui ne va pas ?\n— Bonjour, docteur. J'ai mal à la gorge et je tousse depuis trois jours.\n— Vous avez de la fièvre ?\n— Non, mais je suis très fatiguée.\n— Bon. Il faut boire beaucoup d'eau chaude et vous reposer. Et vous ne devez pas sortir ce week-end.",
+          "questions": [
+            {
+              "prompt": "Quel est le problème de la patiente ?",
+              "options": [
+                "Elle a de la fièvre.",
+                "Elle a mal à la tête et au dos.",
+                "Elle a mal à la gorge.",
+                "Elle a mal au ventre."
+              ],
+              "answer": 2,
+              "explain": "« J'ai mal à la gorge et je tousse depuis trois jours » = đau họng và ho đã ba ngày. Khi bác sĩ hỏi « Vous avez de la fièvre ? », bệnh nhân trả lời « Non »."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Hôtel du Lac, bonjour !\n— Bonjour, madame. Je voudrais réserver une chambre pour deux personnes, du vendredi douze au dimanche quatorze mars.\n— Pour deux nuits, alors. Avec douche ou avec baignoire ?\n— Avec douche, s'il vous plaît. Le petit-déjeuner est compris ?\n— Non, il coûte neuf euros par personne. Nous le servons de sept heures à dix heures.",
+          "questions": [
+            {
+              "prompt": "Que dit l'hôtel sur le petit-déjeuner ?",
+              "options": [
+                "Il coûte neuf euros par personne.",
+                "Il est compris dans le prix.",
+                "Il coûte dix-neuf euros pour deux.",
+                "Il n'est pas servi le dimanche."
+              ],
+              "answer": 0,
+              "explain": "Khách hỏi « Le petit-déjeuner est compris ? » và lễ tân trả lời « Non, il coûte neuf euros par personne » = bữa sáng không bao gồm, giá 9 euro một người."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Salut, Thao ! Tu as passé un bon week-end ?\n— Oui ! Samedi, je suis allée à Annecy avec des amis. On a fait une randonnée et on a pique-niqué au bord du lac. Dimanche, je suis restée chez moi : j'ai fait mes devoirs.\n— Et il a fait beau ?\n— Samedi, oui, mais dimanche, il a plu toute la journée.",
+          "questions": [
+            {
+              "prompt": "Qu'est-ce que Thao a fait dimanche ?",
+              "options": [
+                "Elle a fait une randonnée.",
+                "Elle est allée à Annecy.",
+                "Elle a pique-niqué au bord du lac.",
+                "Elle a travaillé à la maison."
+              ],
+              "answer": 3,
+              "explain": "« Dimanche, je suis restée chez moi : j'ai fait mes devoirs » = Chủ nhật Thao ở nhà làm bài tập, tức là học/làm việc ở nhà. Đi Annecy, leo núi và picnic là việc của thứ Bảy."
+            }
+          ]
+        },
+        {
+          "stimulus": "Quand j'étais petit, j'habitais à Huế avec mes grands-parents. Tous les matins, ma grand-mère m'accompagnait à l'école à vélo. Le dimanche, nous allions au marché et elle m'achetait des gâteaux. Maintenant, j'habite à Paris et je prends le métro tous les jours.",
+          "questions": [
+            {
+              "prompt": "Quand il était petit, comment est-ce qu'il allait à l'école ?",
+              "options": [
+                "À pied.",
+                "En métro.",
+                "À vélo.",
+                "En bus."
+              ],
+              "answer": 2,
+              "explain": "« Tous les matins, ma grand-mère m'accompagnait à l'école à vélo » — imparfait chỉ thói quen trong quá khứ. « Je prends le métro » là thói quen hiện tại ở Paris."
+            }
+          ]
+        },
+        {
+          "stimulus": "Salut Minh, c'est Antoine. Demain, je commence le travail à sept heures, alors je vais me lever à six heures. Je vais prendre ma douche en premier, d'accord ? Toi, tu peux te laver après six heures et demie. Et ce soir, je vais me coucher tôt, donc pas de musique après dix heures, s'il te plaît ! Merci !",
+          "questions": [
+            {
+              "prompt": "Que demande Antoine à Minh ?",
+              "options": [
+                "De se lever à six heures en même temps que lui.",
+                "De le laisser prendre sa douche en premier.",
+                "D'écouter de la musique ce soir.",
+                "De commencer à travailler tôt."
+              ],
+              "answer": 1,
+              "explain": "« Je vais prendre ma douche en premier, d'accord ? Toi, tu peux te laver après six heures et demie » = Antoine muốn dùng phòng tắm trước. Anh ấy còn xin « pas de musique après dix heures »."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Pardon, monsieur. Pour aller au musée d'Orsay, s'il vous plaît ?\n— Prenez la ligne douze, direction Mairie d'Issy, et descendez à Solférino. Après, c'est à cinq minutes à pied.\n— Il faut changer ?\n— Non, c'est direct.",
+          "questions": [
+            {
+              "prompt": "Qu'est-ce que la touriste doit faire pour aller au musée d'Orsay ?",
+              "options": [
+                "Changer à Solférino.",
+                "Prendre le bus jusqu'à la station Solférino.",
+                "Marcher pendant quinze minutes.",
+                "Prendre la ligne 12 sans changer."
+              ],
+              "answer": 3,
+              "explain": "« Prenez la ligne douze… et descendez à Solférino » + « Il faut changer ? — Non, c'est direct. » = đi thẳng tuyến 12, không phải đổi tàu. Từ ga đến bảo tàng chỉ « cinq minutes à pied »."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Qu'est-ce que tu vas faire pendant les vacances ?\n— Je ne vais pas rentrer au Vietnam cette année, c'est trop cher. Je vais travailler dans un restaurant en juillet, et en août, je vais partir en Bretagne avec ma cousine.\n— Super ! Vous allez prendre le train ?\n— Non, nous allons louer une voiture.",
+          "questions": [
+            {
+              "prompt": "Que va faire la jeune femme en juillet ?",
+              "options": [
+                "Rentrer au Vietnam.",
+                "Travailler dans un restaurant.",
+                "Partir en Bretagne avec sa cousine.",
+                "Louer une voiture."
+              ],
+              "answer": 1,
+              "explain": "« Je vais travailler dans un restaurant en juillet » (futur proche). Bretagne là kế hoạch tháng Tám (« en août »), còn « Je ne vais pas rentrer au Vietnam » là phủ định."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Structures de la langue",
+      "kind": "grammar",
+      "instructions": "8 câu trắc nghiệm ngữ pháp và từ vựng. Chọn từ hoặc cụm từ đúng để điền vào chỗ trống « ___ ». Mẹo: đọc hết cả câu trước khi chọn — chủ ngữ, giống và số của danh từ hay các mốc thời gian thường là dấu hiệu quyết định.",
+      "items": [
+        {
+          "questions": [
+            {
+              "prompt": "Samedi dernier, Marie et sa sœur ___ au cinéma.",
+              "options": [
+                "ont allé",
+                "sont allé",
+                "sont allés",
+                "sont allées"
+              ],
+              "answer": 3,
+              "explain": "« aller » chia passé composé với être, nên phân từ hoà hợp với chủ ngữ. « Marie et sa sœur » là hai người nữ (giống cái số nhiều) → thêm -es: « sont allées »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Je regardais un film quand, soudain, mon téléphone ___.",
+              "options": [
+                "sonnait",
+                "a sonné",
+                "sonne",
+                "va sonner"
+              ],
+              "answer": 1,
+              "explain": "Imparfait « je regardais » vẽ bối cảnh đang diễn ra; sự việc xen vào, xảy ra một lần (« soudain ») dùng passé composé: « a sonné »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Demain, j'ai un examen à huit heures, alors je vais ___ tôt.",
+              "options": [
+                "me lever",
+                "se lever",
+                "lever",
+                "me lève"
+              ],
+              "answer": 0,
+              "explain": "Futur proche với động từ phản thân: đại từ phản thân đứng trước nguyên mẫu và đổi theo chủ ngữ. Chủ ngữ « je » → « je vais me lever ». « se » chỉ dùng cho il/elle/ils."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "— Vous avez votre passeport, madame ? — Oui, je ___ ai ici.",
+              "options": [
+                "le",
+                "la",
+                "l'",
+                "lui"
+              ],
+              "answer": 2,
+              "explain": "« le passeport » là COD giống đực → « le », nhưng trước nguyên âm (« ai ») phải rút gọn thành « l' »: « je l'ai ». « lui » là đại từ gián tiếp (à + người)."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Mon propriétaire ne répond pas. Je ___ ai écrit trois e-mails !",
+              "options": [
+                "l'",
+                "le",
+                "lui",
+                "leur"
+              ],
+              "answer": 2,
+              "explain": "« écrire à quelqu'un » → bổ ngữ gián tiếp (COI). Một người (« mon propriétaire ») → « lui »: « je lui ai écrit ». « leur » dùng cho nhiều người."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Je tousse ___ une semaine, je vais aller chez le médecin.",
+              "options": [
+                "depuis",
+                "pendant",
+                "il y a",
+                "dans"
+              ],
+              "answer": 0,
+              "explain": "Tình trạng bắt đầu trong quá khứ và vẫn đang tiếp diễn → thì hiện tại + « depuis »: « je tousse depuis une semaine » (tôi ho đã một tuần nay)."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Ma colocataire joue ___ guitare tous les soirs.",
+              "options": [
+                "à la",
+                "la",
+                "du",
+                "de la"
+              ],
+              "answer": 3,
+              "explain": "« jouer de » + nhạc cụ; « la guitare » giống cái → « de la guitare ». « jouer à » dùng cho môn thể thao, trò chơi (jouer au tennis)."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Quand j'étais petite, je ___ chez ma grand-mère tous les étés.",
+              "options": [
+                "suis allée",
+                "allais",
+                "vais",
+                "vais aller"
+              ],
+              "answer": 1,
+              "explain": "« Quand j'étais petite » + « tous les étés » = thói quen lặp lại trong quá khứ → imparfait: « j'allais »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compréhension écrite",
+      "kind": "reading",
+      "instructions": "Đọc 2 văn bản (một email trang trọng và một bài blog). Mỗi văn bản có 4 câu hỏi, mỗi câu chỉ có một đáp án đúng. Mẹo: đọc câu hỏi trước rồi tìm thông tin; chú ý thì của động từ (imparfait, passé composé, futur proche) và câu phủ định — đáp án lặp lại đúng từ trong bài chưa chắc đã đúng ý.",
+      "items": [
+        {
+          "stimulus": "Objet : absence au cours de jeudi\n\nMadame Dubois,\n\nJe suis étudiante dans votre cours de littérature, groupe B. Je vous écris parce que je ne vais pas pouvoir venir au cours de jeudi prochain. Mardi soir, je suis tombée dans l'escalier de ma résidence et je me suis fait mal au pied. Le médecin m'a dit de rester à la maison pendant une semaine.\n\nEst-ce que vous pouvez m'envoyer les documents du cours par e-mail, s'il vous plaît ? Ma camarade Sophie va me prêter ses notes, mais je voudrais aussi lire le texte pour le prochain devoir.\n\nJe vous remercie par avance.\n\nCordialement,\nNguyen Thi Mai",
+          "questions": [
+            {
+              "prompt": "À qui Mai écrit-elle ?",
+              "options": [
+                "À sa professeure.",
+                "À une camarade de classe.",
+                "À son médecin.",
+                "À la directrice de sa résidence."
+              ],
+              "answer": 0,
+              "explain": "« Je suis étudiante dans votre cours de littérature » = Mai viết cho cô giáo dạy môn văn học, Madame Dubois. Email trang trọng (« Madame », « Cordialement »)."
+            },
+            {
+              "prompt": "Qu'est-ce qui est arrivé à Mai ?",
+              "options": [
+                "Elle a de la fièvre depuis mardi.",
+                "Elle a eu un accident de vélo.",
+                "Elle s'est fait mal à la main.",
+                "Elle est tombée dans l'escalier."
+              ],
+              "answer": 3,
+              "explain": "« Mardi soir, je suis tombée dans l'escalier de ma résidence et je me suis fait mal au pied » = Mai ngã cầu thang và đau chân (« pied »), không phải tay (« main »)."
+            },
+            {
+              "prompt": "Combien de temps Mai doit-elle rester chez elle ?",
+              "options": [
+                "Une semaine.",
+                "Deux jours.",
+                "Jusqu'à mardi.",
+                "Jusqu'à la fin du mois."
+              ],
+              "answer": 0,
+              "explain": "« Le médecin m'a dit de rester à la maison pendant une semaine » = bác sĩ bảo ở nhà một tuần."
+            },
+            {
+              "prompt": "Qu'est-ce que Mai demande à Mme Dubois ?",
+              "options": [
+                "De lui prêter ses notes.",
+                "De changer la date du devoir.",
+                "De lui envoyer les documents du cours.",
+                "De lui donner un rendez-vous jeudi après le cours."
+              ],
+              "answer": 2,
+              "explain": "« Est-ce que vous pouvez m'envoyer les documents du cours par e-mail ? » = Mai xin cô gửi tài liệu qua email. Người cho mượn vở ghi là Sophie (« Sophie va me prêter ses notes »)."
+            }
+          ]
+        },
+        {
+          "stimulus": "Mon premier hiver à Strasbourg\n\nAvant, j'habitais à Da Nang. Là-bas, il faisait chaud toute l'année et je n'avais pas de manteau ! Quand je suis arrivé à Strasbourg en septembre, il faisait encore beau. Mais en décembre, il a neigé pour la première fois. J'étais très content : j'ai pris beaucoup de photos et j'ai envoyé les plus belles à ma famille.\n\nMaintenant, j'aime bien l'hiver. Le matin, je me lève à sept heures, je prends le tram et je vais à la fac. Le soir, je joue au badminton avec des amis de ma classe.\n\nPendant les vacances de Noël, je ne vais pas rentrer au Vietnam. Je vais visiter le marché de Noël et je vais faire du ski dans les Vosges avec mon colocataire. Je vais tout vous raconter bientôt !\n\nDuc",
+          "questions": [
+            {
+              "prompt": "Comment était la vie de Duc à Da Nang ?",
+              "options": [
+                "Il faisait froid en hiver.",
+                "Il n'avait pas de manteau.",
+                "Il prenait le tram tous les jours.",
+                "Il faisait souvent du ski."
+              ],
+              "answer": 1,
+              "explain": "« il faisait chaud toute l'année et je n'avais pas de manteau » — imparfait miêu tả cuộc sống trước đây. Đi tram là thói quen hiện tại ở Strasbourg."
+            },
+            {
+              "prompt": "Qu'est-ce qui s'est passé en décembre ?",
+              "options": [
+                "Duc est rentré au Vietnam.",
+                "Duc a acheté son premier manteau d'hiver.",
+                "Il a neigé pour la première fois.",
+                "Duc est arrivé à Strasbourg."
+              ],
+              "answer": 2,
+              "explain": "« Mais en décembre, il a neigé pour la première fois » — passé composé kể một sự việc. Duc đến Strasbourg « en septembre », không phải tháng Mười hai."
+            },
+            {
+              "prompt": "Que fait Duc le soir ?",
+              "options": [
+                "Il fait ses devoirs à la bibliothèque.",
+                "Il prend des photos de la ville.",
+                "Il va au marché de Noël.",
+                "Il joue au badminton."
+              ],
+              "answer": 3,
+              "explain": "« Le soir, je joue au badminton avec des amis de ma classe » = buổi tối Duc chơi cầu lông với bạn cùng lớp."
+            },
+            {
+              "prompt": "Que va faire Duc pendant les vacances de Noël ?",
+              "options": [
+                "Rentrer voir sa famille au Vietnam.",
+                "Faire du ski avec son colocataire.",
+                "Travailler dans un restaurant.",
+                "Envoyer des photos à sa famille."
+              ],
+              "answer": 1,
+              "explain": "« je vais faire du ski dans les Vosges avec mon colocataire » (futur proche). Câu « je ne vais pas rentrer au Vietnam » là phủ định nên đáp án đầu sai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

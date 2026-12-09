@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowRight, Compass } from "lucide-react";
 import type { Placement } from "@/lib/content/schema";
 import { AudioButton } from "@/components/ui/AudioButton";
-import { progress } from "@/lib/progress/store";
+import { progress, useProgress } from "@/lib/progress/store";
 import { LEVEL_LABEL } from "@/lib/utils";
 
 type Q = Placement["questions"][number];
@@ -34,7 +34,37 @@ function computeLevel(questions: Q[], answers: number[]) {
   return { reached, recommend };
 }
 
-export function PlacementTest({ questions }: { questions: Q[] }) {
+const GOALS = [
+  { xp: 20, label: "Nhẹ nhàng", note: "~10 phút/ngày" },
+  { xp: 50, label: "Đều đặn", note: "~20 phút/ngày" },
+  { xp: 100, label: "Tăng tốc", note: "~40 phút/ngày" },
+];
+
+function GoalPicker() {
+  const p = useProgress();
+  return (
+    <div className="mx-auto mt-6 max-w-md rounded-2xl border-2 border-ink bg-paper-2 p-4 text-left">
+      <p className="text-sm font-semibold">Chọn mục tiêu mỗi ngày (đổi lại được ở trang cá nhân):</p>
+      <div className="mt-3 grid grid-cols-3 gap-2">
+        {GOALS.map((g) => (
+          <button
+            key={g.xp}
+            type="button"
+            onClick={() => progress.setDailyGoal(g.xp)}
+            aria-pressed={p.dailyGoal === g.xp}
+            className={`rounded-xl border-2 border-ink p-2 text-center text-sm transition ${p.dailyGoal === g.xp ? "bg-menthe text-white" : "bg-card hover:bg-bleu-soft"}`}
+          >
+            <span className="block font-bold">{g.label}</span>
+            <span className="block">{g.xp} XP</span>
+            <span className={`block text-xs ${p.dailyGoal === g.xp ? "text-white/85" : "text-ink-soft"}`}>{g.note}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export function PlacementTest({ questions, firstLessons }: { questions: Q[]; firstLessons: Record<string, { href: string; title: string }> }) {
   const [phase, setPhase] = useState<"intro" | "quiz" | "result">("intro");
   const [i, setI] = useState(0);
   const [answers, setAnswers] = useState<number[]>([]);
@@ -56,7 +86,7 @@ export function PlacementTest({ questions }: { questions: Q[] }) {
         <Compass size={48} className="mx-auto text-bleu" />
         <h1 className="font-display mt-3 text-3xl font-extrabold sm:text-4xl">Kiểm tra trình độ</h1>
         <p className="mx-auto mt-3 max-w-md text-ink-soft">
-          {questions.length} câu hỏi từ dễ (A1) đến khó (B2), khoảng 5 phút. Không biết thì cứ chọn « Je ne sais pas » hoặc đoán — đừng tra từ điển nhé!
+          {questions.length} câu hỏi từ dễ (A1) đến khó (B2), khoảng 8–10 phút. Không biết thì cứ chọn « Je ne sais pas » hoặc đoán — đừng tra từ điển nhé!
         </p>
         <button type="button" onClick={() => setPhase("quiz")} className="btn btn-primary mt-7">
           Bắt đầu <ArrowRight size={18} />
@@ -75,6 +105,7 @@ export function PlacementTest({ questions }: { questions: Q[] }) {
     const { reached, recommend } = computeLevel(questions, answers);
     const score = answers.filter((a, k) => a === questions[k].answer).length;
     const rec = START[recommend];
+    const first = recommend === "zero" ? undefined : firstLessons[recommend];
     return (
       <div className="sticker animate-pop bg-card p-6 text-center sm:p-10">
         <div className="text-sm font-bold uppercase tracking-wider text-ink-soft">Kết quả của bạn</div>
@@ -86,9 +117,14 @@ export function PlacementTest({ questions }: { questions: Q[] }) {
         </p>
         <p className="mx-auto mt-2 max-w-md text-ink-soft">{rec.text}</p>
         <div className="mt-7 flex flex-wrap justify-center gap-3">
-          <Link href={rec.href} className="btn btn-primary">
-            Học ngay <ArrowRight size={18} />
+          <Link href={first?.href ?? rec.href} className="btn btn-primary">
+            {first ? `Học ngay: ${first.title}` : "Học ngay"} <ArrowRight size={18} />
           </Link>
+          {first && (
+            <Link href={rec.href} className="btn btn-ghost">
+              Xem lộ trình {LEVEL_LABEL[recommend]}
+            </Link>
+          )}
           <button
             type="button"
             className="btn btn-ghost"
@@ -101,6 +137,7 @@ export function PlacementTest({ questions }: { questions: Q[] }) {
             Làm lại
           </button>
         </div>
+        <GoalPicker />
         <p className="mt-6 text-xs text-ink-soft">Kết quả chỉ mang tính tham khảo, không thay thế kỳ thi chính thức.</p>
       </div>
     );

@@ -316,3 +316,20 @@ body {
   .animate-wiggle, .animate-pop, .animate-rise { animation: none; }
   html { scroll-behavior: auto; }
 }
+
+/* In chứng nhận: chỉ in khung chứng nhận */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .cert-print,
+  .cert-print * {
+    visibility: visible;
+  }
+  .cert-print {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    border: 0;
+  }
+}

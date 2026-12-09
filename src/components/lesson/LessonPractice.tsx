@@ -67,6 +67,13 @@ export function LessonPractice({ lessonKey, title, exercises, vocab, nextHref, n
       const score = counted > 0 ? Math.round((right / counted) * 100) : 0;
       const fullXp = right * 10 + (score >= 80 ? 20 : 0);
       const xp = progress.completeLesson(lessonKey, score, fullXp);
+      // câu sai ở lần đầu → sổ lỗi sai để làm lại sau (luyện nói không tính: phụ thuộc micro)
+      progress.recordMistakes(
+        lessonKey,
+        Object.entries(nextFirst)
+          .filter(([i, ok]) => !ok && exercises[Number(i)].type !== "speak")
+          .map(([i]) => Number(i)),
+      );
       const added = progress.addCards(vocab.map((v) => ({ ...v, source: lessonKey })));
       setSummary({ score, xp, added, repeat: xp < fullXp });
       setPhase("done");

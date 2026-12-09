@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { SearchButton } from "@/components/search/SearchDialog";
 import { usePathname } from "next/navigation";
 import { Flame, Star, Map, Layers, Mic, ClipboardCheck, BookOpen, User } from "lucide-react";
 import { Logo } from "./Logo";
@@ -48,6 +49,7 @@ export function Header() {
             })}
           </nav>
           <div className="flex items-center gap-2">
+            <SearchButton />
             <Link href="/ca-nhan" className="chip bg-beurre-soft" title="Chuỗi ngày học">
               <Flame size={15} className={p.streak.current > 0 ? "text-rouge" : "text-ink-soft"} fill={p.streak.current > 0 ? "currentColor" : "none"} />
               {p.streak.current}

@@ -87,3 +87,20 @@ export const LEVEL_COLOR: Record<string, string> = {
 export function countWords(s: string) {
   return s.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
 }
+
+/** Bỏ dấu tiếng Việt / tiếng Pháp và thường hoá — để tìm kiếm không cần gõ dấu */
+export function fold(s: string) {
+  return s
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/đ/g, "d")
+    .replace(/[’‘`´]/g, "'");
+}
+
+/** Đường dẫn cho động từ: "s'appeler" → "s-appeler", "être" → "etre" */
+export function verbSlug(inf: string) {
+  return fold(inf)
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}

@@ -1,0 +1,376 @@
+{
+  "level": "a1",
+  "title": "Kiểm tra cuối cấp A1",
+  "description": "24 câu trắc nghiệm nghe, ngữ pháp và đọc ôn lại toàn bộ chương trình A1 (khoảng 25 phút). Đạt từ 70% số câu đúng trở lên để nhận chứng nhận hoàn thành cấp A1.",
+  "minutes": 25,
+  "passPct": 70,
+  "parts": [
+    {
+      "title": "Compréhension orale",
+      "kind": "listening",
+      "instructions": "Bạn sẽ nghe 8 đoạn ghi âm ngắn (thông báo, tin nhắn thoại, hội thoại). Mỗi đoạn có một câu hỏi và chỉ được nghe tối đa 2 lần — hãy đọc câu hỏi và các đáp án trước khi bấm nghe. Chọn đáp án đúng duy nhất. Transcript sẽ hiện sau khi bạn nộp bài.",
+      "items": [
+        {
+          "stimulus": "— Bonjour, monsieur. Qu'est-ce que vous prenez ?\n— Bonjour. Je voudrais un thé, s'il vous plaît.\n— Avec du lait ?\n— Non, merci. Avec du sucre.\n— Très bien. Et avec ça ?\n— Un croissant, s'il vous plaît.",
+          "questions": [
+            {
+              "prompt": "Qu'est-ce que le client commande ?",
+              "options": [
+                "Un café et un croissant.",
+                "Un thé au lait.",
+                "Un thé et un croissant.",
+                "Un thé et une baguette."
+              ],
+              "answer": 2,
+              "explain": "Khách gọi « un thé » rồi thêm « un croissant ». Khi được hỏi « Avec du lait ? », khách trả lời « Non, merci. Avec du sucre. » nên không phải trà sữa."
+            }
+          ]
+        },
+        {
+          "stimulus": "Bonjour, c'est Lucas ! J'ai un nouveau numéro de téléphone. Je te le donne : zéro six, soixante-quinze, quatre-vingt-deux, quatre-vingt-onze, quatorze. Je répète : zéro six, soixante-quinze, quatre-vingt-deux, quatre-vingt-onze, quatorze. À bientôt !",
+          "questions": [
+            {
+              "prompt": "Quel est le nouveau numéro de Lucas ?",
+              "options": [
+                "06 75 82 91 14",
+                "06 65 82 91 14",
+                "06 75 62 91 14",
+                "06 75 82 81 14"
+              ],
+              "answer": 0,
+              "explain": "« soixante-quinze » = 75 (60 + 15), « quatre-vingt-deux » = 82 (4 × 20 + 2), « quatre-vingt-onze » = 91 (80 + 11). Đừng nhầm 75 với 65 (« soixante-cinq ») hay 91 với 81 (« quatre-vingt-un »)."
+            }
+          ]
+        },
+        {
+          "stimulus": "Attention, s'il vous plaît. Aujourd'hui, le cours de français de madame Leroy ne commence pas à neuf heures. Il commence à dix heures et demie, dans la salle douze. Merci.",
+          "questions": [
+            {
+              "prompt": "À quelle heure commence le cours de français aujourd'hui ?",
+              "options": [
+                "9 h",
+                "10 h 30",
+                "10 h 15",
+                "12 h"
+              ],
+              "answer": 1,
+              "explain": "« Il ne commence pas à neuf heures… Il commence à dix heures et demie » = 10 giờ rưỡi. « et demie » = 30 phút, còn « et quart » mới là 15 phút. « douze » là số phòng học (« la salle douze »), không phải giờ."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Excusez-moi, madame. Où est la pharmacie, s'il vous plaît ?\n— La pharmacie ? Allez tout droit, puis tournez à gauche. Elle est en face de la banque.\n— Merci beaucoup, madame !\n— Je vous en prie.",
+          "questions": [
+            {
+              "prompt": "Où est la pharmacie ?",
+              "options": [
+                "À côté de la banque.",
+                "Près de la gare.",
+                "Loin de la banque.",
+                "En face de la banque."
+              ],
+              "answer": 3,
+              "explain": "« Elle est en face de la banque » = hiệu thuốc nằm đối diện ngân hàng. « À côté de » mới là « bên cạnh »."
+            }
+          ]
+        },
+        {
+          "stimulus": "— C'est qui, sur la photo ?\n— C'est ma sœur, Linh. Elle a vingt-trois ans. Elle est étudiante à Lyon.\n— Elle est grande !\n— Oui, et elle a les cheveux longs. Moi, je suis petite, comme ma mère.",
+          "questions": [
+            {
+              "prompt": "Comment est Linh ?",
+              "options": [
+                "Petite, avec les cheveux courts.",
+                "Grande, avec les cheveux longs.",
+                "Grande, avec les cheveux courts.",
+                "Petite, avec les cheveux longs."
+              ],
+              "answer": 1,
+              "explain": "« Elle est grande ! — Oui, et elle a les cheveux longs. » = cô ấy cao và có tóc dài. Người thấp là chính người nói (« Moi, je suis petite »)."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Bonjour, madame. Je voudrais un kilo de tomates, s'il vous plaît.\n— Voilà. Et avec ça ?\n— Une bouteille d'eau aussi.\n— Alors, ça fait quatre euros quatre-vingts.\n— Voilà cinq euros.\n— Merci. Et voilà votre monnaie. Bonne journée !",
+          "questions": [
+            {
+              "prompt": "Combien coûtent les achats de la cliente ?",
+              "options": [
+                "4,20 €",
+                "8,40 €",
+                "4,80 €",
+                "5 €"
+              ],
+              "answer": 2,
+              "explain": "« Ça fait quatre euros quatre-vingts » = 4,80 €. « Voilà cinq euros » là số tiền khách đưa (5 €), không phải giá."
+            }
+          ]
+        },
+        {
+          "stimulus": "Salut Minh, c'est Camille. Tu es libre samedi soir ? Il y a un bon film au cinéma. On se retrouve devant le cinéma à huit heures moins le quart ? Appelle-moi ! Bisous.",
+          "questions": [
+            {
+              "prompt": "À quelle heure est le rendez-vous de Minh et Camille ?",
+              "options": [
+                "8 h 15",
+                "7 h 45",
+                "8 h 45",
+                "7 h 15"
+              ],
+              "answer": 1,
+              "explain": "« huit heures moins le quart » = 8 giờ kém 15 = 7 h 45. Người Pháp tính từ giờ sau trừ đi: « moins le quart » = trừ 15 phút."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Bonjour ! Je m'appelle Paul. Je suis canadien, j'habite à Montréal. Et toi ?\n— Moi, c'est Hoa. Je suis vietnamienne, mais j'habite en France, à Lille. Je suis infirmière.\n— Enchanté, Hoa !",
+          "questions": [
+            {
+              "prompt": "Où habite Hoa ?",
+              "options": [
+                "Au Vietnam.",
+                "Au Canada.",
+                "À Montréal.",
+                "À Lille."
+              ],
+              "answer": 3,
+              "explain": "« Je suis vietnamienne, mais j'habite en France, à Lille. » Hoa là người Việt nhưng sống ở Lille. Canada và Montréal là thông tin về Paul."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Structures de la langue",
+      "kind": "grammar",
+      "instructions": "8 câu trắc nghiệm ngữ pháp và từ vựng. Chọn từ hoặc cụm từ đúng để điền vào chỗ trống « ___ ». Mẹo: đọc hết cả câu trước khi chọn — chủ ngữ, giống và số của danh từ hay các mốc thời gian thường là dấu hiệu quyết định.",
+      "items": [
+        {
+          "questions": [
+            {
+              "prompt": "Je m'appelle Lan. Je ___ vietnamienne et j'habite à Lyon.",
+              "options": [
+                "suis",
+                "es",
+                "ai",
+                "est"
+              ],
+              "answer": 0,
+              "explain": "Quốc tịch đi với động từ être, ngôi je: « je suis ». « es » là ngôi tu, « est » là ngôi il/elle; « ai » là động từ avoir."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "— Tu ___ quel âge ? — J'ai dix-neuf ans.",
+              "options": [
+                "es",
+                "a",
+                "as",
+                "ai"
+              ],
+              "answer": 2,
+              "explain": "Tiếng Pháp nói tuổi bằng avoir (« có » bao nhiêu tuổi), ngôi tu: « tu as ». Không dùng être như tiếng Anh; « a » là ngôi il/elle, « ai » là ngôi je."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Je n'ai pas ___ voiture, je prends le bus.",
+              "options": [
+                "une",
+                "des",
+                "la",
+                "de"
+              ],
+              "answer": 3,
+              "explain": "Sau phủ định « ne… pas », un / une / des đổi thành « de » (« d' » trước nguyên âm): « je n'ai pas de voiture »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Je te présente ___ amie Clara. Nous sommes dans la même classe.",
+              "options": [
+                "ma",
+                "mes",
+                "mon",
+                "sa"
+              ],
+              "answer": 2,
+              "explain": "« amie » là giống cái nhưng bắt đầu bằng nguyên âm, nên dùng « mon » thay cho « ma » để dễ đọc: « mon amie ». « mes » là số nhiều; « sa » cũng không đứng trước nguyên âm."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Ma colocataire est très ___ : elle fait du jogging tous les matins.",
+              "options": [
+                "sportif",
+                "sportive",
+                "sportifs",
+                "sportives"
+              ],
+              "answer": 1,
+              "explain": "Tính từ hoà hợp với « ma colocataire » (giống cái, số ít). Đuôi -if → -ive: « sportive »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Mes parents habitent ___ Vietnam, à Hô Chi Minh-Ville.",
+              "options": [
+                "à",
+                "en",
+                "aux",
+                "au"
+              ],
+              "answer": 3,
+              "explain": "« le Vietnam » là nước giống đực nên dùng « au » (à + le): « au Vietnam ». « en » dùng cho nước giống cái (en France), « aux » cho nước số nhiều (aux États-Unis), « à » cho thành phố."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "La boulangerie est à côté ___ musée.",
+              "options": [
+                "du",
+                "de le",
+                "de la",
+                "des"
+              ],
+              "answer": 0,
+              "explain": "« à côté de » + « le musée » (giống đực): de + le gộp thành « du » → « à côté du musée ». Không bao giờ viết « de le »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Au marché, j'achète un kilo ___ tomates.",
+              "options": [
+                "de",
+                "des",
+                "du",
+                "les"
+              ],
+              "answer": 0,
+              "explain": "Sau từ chỉ số lượng (« un kilo », « une bouteille »…) chỉ dùng « de », bỏ mạo từ: « un kilo de tomates » (không nói « un kilo des tomates »)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compréhension écrite",
+      "kind": "reading",
+      "instructions": "Đọc 2 văn bản ngắn (một tin nhắn và một thông báo của tiệm bánh). Mỗi văn bản có 4 câu hỏi, mỗi câu chỉ có một đáp án đúng. Mẹo: đọc câu hỏi trước rồi tìm thông tin trong bài — chú ý số, giờ và ngày trong tuần.",
+      "items": [
+        {
+          "stimulus": "Salut Nam !\nSamedi, c'est l'anniversaire de ma sœur Chloé. Elle a vingt ans ! On fait une petite fête chez moi, 14 rue Victor-Hugo, à sept heures et demie du soir. Le bus 12 s'arrête en face de chez moi. Tu peux apporter une bouteille de jus de fruits, s'il te plaît ? Moi, j'achète le gâteau au marché. Ma sœur ne mange pas de viande, alors on prépare des pizzas aux légumes.\nÀ samedi !\nJulie",
+          "questions": [
+            {
+              "prompt": "Pourquoi Julie écrit-elle à Nam ?",
+              "options": [
+                "Pour l'inviter à une fête.",
+                "Pour lui demander un gâteau.",
+                "Pour lui présenter sa sœur.",
+                "Pour organiser un dîner au restaurant."
+              ],
+              "answer": 0,
+              "explain": "« C'est l'anniversaire de ma sœur… On fait une petite fête chez moi » + « À samedi ! » = Julie mời Nam đến dự tiệc sinh nhật. Bánh kem thì Julie tự mua."
+            },
+            {
+              "prompt": "À quelle heure commence la fête ?",
+              "options": [
+                "17 h 30",
+                "19 h 30",
+                "19 h 15",
+                "20 h 30"
+              ],
+              "answer": 1,
+              "explain": "« à sept heures et demie du soir » = 7 giờ rưỡi tối = 19 h 30. Đừng nhầm « sept » (7) với « dix-sept » (17)."
+            },
+            {
+              "prompt": "Qu'est-ce que Nam doit apporter ?",
+              "options": [
+                "Un gâteau.",
+                "Des pizzas.",
+                "Une bouteille d'eau.",
+                "Une bouteille de jus de fruits."
+              ],
+              "answer": 3,
+              "explain": "« Tu peux apporter une bouteille de jus de fruits ? » = Nam mang một chai nước hoa quả. Bánh kem do Julie mua, pizza thì cả nhà Julie chuẩn bị."
+            },
+            {
+              "prompt": "Qu'est-ce qui est vrai pour Chloé ?",
+              "options": [
+                "Elle a vingt-deux ans.",
+                "Elle achète le gâteau au marché.",
+                "Elle ne mange pas de viande.",
+                "Elle prend le bus 12."
+              ],
+              "answer": 2,
+              "explain": "« Ma sœur ne mange pas de viande » = Chloé không ăn thịt. Chloé « a vingt ans » (20 tuổi), còn người mua bánh là Julie (« Moi, j'achète le gâteau »)."
+            }
+          ]
+        },
+        {
+          "stimulus": "BOULANGERIE DU PARC\nOuverte du mardi au dimanche, de 7 h à 19 h 30. Fermée le lundi.\nPetit-déjeuner étudiant : un café ou un thé + un croissant + un jus d'orange = 4,50 €.\nLe dimanche, offre spéciale : pour deux baguettes achetées, un pain au chocolat gratuit !\nPaiement par carte bancaire à partir de 5 €.\nAdresse : 3, place de la Mairie, à côté de la poste.",
+          "questions": [
+            {
+              "prompt": "Quel jour la boulangerie est-elle fermée ?",
+              "options": [
+                "Le dimanche.",
+                "Le lundi.",
+                "Le mardi.",
+                "Le samedi."
+              ],
+              "answer": 1,
+              "explain": "« Fermée le lundi » = đóng cửa vào thứ Hai. Tiệm mở « du mardi au dimanche » (từ thứ Ba đến Chủ nhật)."
+            },
+            {
+              "prompt": "Combien coûte le petit-déjeuner étudiant ?",
+              "options": [
+                "5 €",
+                "4,05 €",
+                "5,40 €",
+                "4,50 €"
+              ],
+              "answer": 3,
+              "explain": "« Petit-déjeuner étudiant : … = 4,50 € » (quatre euros cinquante). « 5 € » là mức tối thiểu để trả bằng thẻ."
+            },
+            {
+              "prompt": "Le dimanche, qu'est-ce qu'on reçoit gratuitement avec deux baguettes ?",
+              "options": [
+                "Un pain au chocolat.",
+                "Un croissant.",
+                "Un café.",
+                "Une baguette."
+              ],
+              "answer": 0,
+              "explain": "« pour deux baguettes achetées, un pain au chocolat gratuit » = mua hai ổ bánh mì được tặng một bánh sừng sô-cô-la (« gratuit » = miễn phí)."
+            },
+            {
+              "prompt": "Où est la boulangerie ?",
+              "options": [
+                "En face de la poste.",
+                "Près de la gare.",
+                "À côté de la poste.",
+                "Loin de la mairie."
+              ],
+              "answer": 2,
+              "explain": "« 3, place de la Mairie, à côté de la poste » = ở quảng trường Tòa thị chính, bên cạnh bưu điện. « En face de » là « đối diện », không đúng."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

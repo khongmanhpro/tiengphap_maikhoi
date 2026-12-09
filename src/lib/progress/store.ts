@@ -4,7 +4,7 @@ import { useSyncExternalStore } from "react";
 import { createEmptyCard, fsrs, type Card, type Grade } from "ts-fsrs";
 import { todayKey } from "@/lib/utils";
 import { BADGES } from "./badges";
-import { EMPTY_PROGRESS, type ProductionScore, type ProgressState, type SrsItem, type StoredCard } from "./types";
+import { EMPTY_PROGRESS, type MistakeEntry, type ProductionScore, type ProgressState, type SrsItem, type StoredCard } from "./types";
 
 const KEY = "bonjour-ban-progress-v1";
 const DEVICE_KEY = "bonjour-ban-device";
@@ -150,6 +150,22 @@ export function srsId(fr: string) {
   return fr.trim().toLowerCase();
 }
 
+/** Giữ sổ lỗi sai gọn: tối đa 200 câu đang chờ, 300 mục tổng cộng (bỏ dấu "đã xong" cũ nhất trước) */
+function pruneMistakes(m: Record<string, MistakeEntry>): Record<string, MistakeEntry> {
+  const entries = Object.entries(m).sort((a, b) => b[1].at.localeCompare(a[1].at));
+  const open = entries.filter(([, v]) => !v.done).slice(0, 200);
+  const done = entries.filter(([, v]) => v.done).slice(0, Math.max(0, 300 - open.length));
+  return Object.fromEntries([...open, ...done]);
+}
+
+/** Các câu còn trong sổ lỗi sai, mới nhất trước */
+export function openMistakes(s: ProgressState) {
+  return Object.entries(s.mistakes ?? {})
+    .filter(([, v]) => !v.done)
+    .sort((a, b) => b[1].at.localeCompare(a[1].at))
+    .map(([key, v]) => ({ key, ...v }));
+}
+
 /* ===== API công khai ===== */
 export const progress = {
   get: () => {
@@ -265,6 +281,39 @@ export const progress = {
     };
     commit({ ...next, productions: { ...(next.productions ?? {}), [id]: entry } });
   },
+  /** Ghi các câu làm sai lần đầu trong một bài luyện tập vào sổ lỗi sai */
+  recordMistakes(lessonKey: string, indexes: number[]) {
+    load();
+    if (!indexes.length) return;
+    const now = new Date().toISOString();
+    const mistakes = { ...(state.mistakes ?? {}) };
+    for (const i of indexes) mistakes[`${lessonKey}#${i}`] = { at: now, wins: 0 };
+    commit({ ...state, mistakes: pruneMistakes(mistakes) });
+  },
+  /** Làm lại một câu trong sổ lỗi sai: đúng 2 lần liên tiếp thì xoá khỏi sổ */
+  resolveMistake(key: string, correct: boolean) {
+    load();
+    const prev = state.mistakes?.[key];
+    if (!prev || prev.done) return;
+    const wins = correct ? prev.wins + 1 : 0;
+    const entry: MistakeEntry = { at: new Date().toISOString(), wins, ...(wins >= 2 ? { done: true } : {}) };
+    const next = withXp(state, correct ? 2 : 0);
+    commit({ ...next, mistakes: { ...next.mistakes, [key]: entry } });
+  },
+  /** Kết quả kiểm tra cuối cấp; lần đầu đạt được thưởng 50 XP */
+  recordLevelTest(level: string, pct: number, passed: boolean) {
+    load();
+    const prev = state.levelTests?.[level];
+    const xp = passed && !prev?.passed ? 50 : 5;
+    const next = withXp(state, xp);
+    commit({
+      ...next,
+      levelTests: {
+        ...(next.levelTests ?? {}),
+        [level]: { best: Math.max(prev?.best ?? 0, pct), passed: Boolean(prev?.passed || passed), at: new Date().toISOString() },
+      },
+    });
+  },
   setPlacement(level: string, score: number) {
     load();
     // XP kiểm tra đầu vào chỉ nhận một lần
@@ -327,6 +376,13 @@ export function mergeProgress(a: ProgressState, b: ProgressState): ProgressState
           at: x.at > v.at ? x.at : v.at,
         };
   }
+  const mistakes: Record<string, MistakeEntry> = { ...(a.mistakes ?? {}) };
+  for (const [k, v] of Object.entries(b.mistakes ?? {})) if (!mistakes[k] || v.at > mistakes[k].at) mistakes[k] = v;
+  const levelTests = { ...(a.levelTests ?? {}) };
+  for (const [k, v] of Object.entries(b.levelTests ?? {})) {
+    const x = levelTests[k];
+    levelTests[k] = !x ? v : { best: Math.max(x.best, v.best), passed: x.passed || v.passed, at: x.at > v.at ? x.at : v.at };
+  }
   const newer = a.updatedAt > b.updatedAt ? a : b;
   return derive({
     version: 1,
@@ -344,6 +400,8 @@ export function mergeProgress(a: ProgressState, b: ProgressState): ProgressState
     pronunciation,
     placement: (a.placement?.at ?? "") > (b.placement?.at ?? "") ? a.placement : b.placement ?? a.placement,
     productions,
+    mistakes: pruneMistakes(mistakes),
+    levelTests,
     updatedAt: newer.updatedAt,
   });
 }

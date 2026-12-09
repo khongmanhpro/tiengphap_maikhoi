@@ -1,0 +1,348 @@
+{
+  "level": "b1",
+  "title": "Kiểm tra cuối cấp B1",
+  "description": "Bài kiểm tra tổng hợp cấp B1 gồm 24 câu: nghe, ngữ pháp và đọc hiểu về thuê nhà, thủ tục hành chính, đại học Pháp và bày tỏ ý kiến. Đạt từ 70% số câu đúng để nhận chứng nhận hoàn thành cấp B1.",
+  "minutes": 35,
+  "passPct": 70,
+  "parts": [
+    {
+      "title": "Compréhension orale",
+      "kind": "listening",
+      "instructions": "Bạn sẽ nghe 3 tài liệu: một cuộc gọi hỏi thuê nhà, một thông báo của phòng giáo vụ (scolarité) và một cuộc trao đổi giữa hai sinh viên về việc đi làm thêm. Mỗi tài liệu được nghe tối đa 2 lần — hãy đọc câu hỏi trước khi bấm nghe, lần 1 nắm ý chính, lần 2 kiểm tra chi tiết (số tiền, ngày, điều kiện, ý kiến của từng người). Chọn một đáp án đúng duy nhất. Transcript sẽ hiện sau khi bạn nộp bài.",
+      "items": [
+        {
+          "stimulus": "— Allô, bonjour ! J'appelle pour le studio meublé que vous avez mis en ligne. Il est toujours disponible ?\n— Oui, toujours. C'est un studio de vingt mètres carrés, au troisième étage, près de la gare.\n— Et le loyer, c'est combien exactement ?\n— Quatre cent cinquante euros, plus trente euros de charges. L'eau est comprise dans les charges, mais pas l'électricité ni Internet.\n— D'accord. Vous demandez un garant ?\n— Oui, c'est obligatoire. Mais si vos parents vivent à l'étranger, ne vous inquiétez pas : il existe des organismes qui se portent garants pour les étudiants, c'est très courant.\n— Très bien. Est-ce que je pourrais le visiter cette semaine ?\n— Jeudi à dix-huit heures, ça vous va ? Apportez votre dossier complet, parce que plusieurs personnes sont déjà intéressées.\n— Parfait, à jeudi alors !",
+          "questions": [
+            {
+              "prompt": "Qu'est-ce qui est compris dans les charges ?",
+              "options": [
+                "L'électricité",
+                "L'eau",
+                "Internet",
+                "L'eau et l'électricité"
+              ],
+              "answer": 1,
+              "explain": "Chủ nhà nói « L'eau est comprise dans les charges, mais pas l'électricité ni Internet » — chỉ có tiền nước nằm trong phí dịch vụ (charges); điện và Internet thì không."
+            },
+            {
+              "prompt": "Que dit le propriétaire à propos du garant ?",
+              "options": [
+                "Il n'est pas nécessaire pour les étudiants qui viennent de l'étranger.",
+                "Il doit obligatoirement habiter dans la même ville.",
+                "Il doit être un membre de la famille de l'étudiant.",
+                "Il est obligatoire, mais des organismes peuvent jouer ce rôle."
+              ],
+              "answer": 3,
+              "explain": "« Oui, c'est obligatoire » (bắt buộc có người bảo lãnh), nhưng « si vos parents vivent à l'étranger… il existe des organismes qui se portent garants pour les étudiants » — có tổ chức đứng ra bảo lãnh cho sinh viên. Chủ nhà không hề nói người bảo lãnh phải là người nhà hay sống cùng thành phố."
+            },
+            {
+              "prompt": "Pourquoi le propriétaire conseille-t-il d'apporter un dossier complet ?",
+              "options": [
+                "Parce que d'autres personnes s'intéressent au studio.",
+                "Parce qu'il part en vacances vendredi.",
+                "Parce que le studio sera loué jeudi soir.",
+                "Parce que l'agence l'exige pour chaque visite de logement."
+              ],
+              "answer": 0,
+              "explain": "« Apportez votre dossier complet, parce que plusieurs personnes sont déjà intéressées » — nhiều người đã quan tâm, nên phải mang hồ sơ để có cơ hội được chọn. Không có chi tiết nào về kỳ nghỉ hay agence."
+            }
+          ]
+        },
+        {
+          "stimulus": "Information importante pour les étudiants de première année de licence. Les résultats des partiels du premier semestre seront publiés sur votre espace numérique le trois février. Si vous n'avez pas validé certaines matières, vous pourrez passer les examens de rattrapage en juin. Attention : l'inscription au rattrapage n'est pas automatique. Vous devez vous inscrire en ligne avant le quinze mars ; après cette date, aucune inscription ne sera acceptée. Par ailleurs, les étudiants qui souhaitent changer de groupe de travaux dirigés doivent déposer une demande écrite au secrétariat, accompagnée d'un justificatif, par exemple un contrat de travail. Nous vous rappelons que le secrétariat est ouvert du lundi au jeudi, de neuf heures à midi. Merci de votre attention.",
+          "questions": [
+            {
+              "prompt": "Que doivent faire les étudiants qui veulent passer le rattrapage ?",
+              "options": [
+                "Attendre une convocation automatique.",
+                "Se présenter au secrétariat le 3 février.",
+                "S'inscrire en ligne avant le 15 mars.",
+                "Envoyer un justificatif au secrétariat."
+              ],
+              "answer": 2,
+              "explain": "« l'inscription au rattrapage n'est pas automatique. Vous devez vous inscrire en ligne avant le quinze mars » — phải tự đăng ký thi lại trên mạng trước 15/3. Ngày 3/2 là ngày công bố kết quả, còn giấy tờ chứng minh (justificatif) là dành cho việc đổi nhóm TD."
+            },
+            {
+              "prompt": "Pour changer de groupe de travaux dirigés, il faut…",
+              "options": [
+                "déposer une demande écrite avec un justificatif.",
+                "s'inscrire sur l'espace numérique avant juin.",
+                "obtenir l'accord oral du professeur de travaux dirigés.",
+                "téléphoner au secrétariat un matin."
+              ],
+              "answer": 0,
+              "explain": "« doivent déposer une demande écrite au secrétariat, accompagnée d'un justificatif » — nộp đơn viết tay/văn bản kèm giấy tờ chứng minh (ví dụ hợp đồng lao động). Thông báo không nói gọi điện hay xin ý kiến giảng viên."
+            },
+            {
+              "prompt": "Quand les étudiants peuvent-ils aller au secrétariat ?",
+              "options": [
+                "Tous les jours de la semaine, le matin.",
+                "Du lundi au jeudi, l'après-midi.",
+                "Uniquement le vendredi.",
+                "Du lundi au jeudi, le matin."
+              ],
+              "answer": 3,
+              "explain": "« le secrétariat est ouvert du lundi au jeudi, de neuf heures à midi » — từ thứ Hai đến thứ Năm, 9 giờ đến 12 giờ trưa, tức là buổi sáng."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Moi, je trouve que travailler pendant ses études, c'est une bonne chose. On gagne un peu d'argent et on apprend à s'organiser.\n— Je ne suis pas tout à fait d'accord. Certes, l'argent aide, mais quand je travaillais vingt heures par semaine dans un restaurant, mes notes ont baissé. J'étais toujours fatigué en cours.\n— Vingt heures, c'est beaucoup ! Il faut que le travail reste limité : dix ou douze heures maximum.\n— Là, tu as raison. Et puis, il vaudrait mieux que ce soit un emploi lié à nos études, comme du tutorat à la bibliothèque universitaire.\n— Pas forcément. Moi, je suis serveuse le week-end et j'adore ça : je parle français toute la journée !\n— Bon… En tout cas, si j'avais une bourse plus importante, je ne travaillerais pas du tout, c'est sûr.",
+          "questions": [
+            {
+              "prompt": "Au début, quelle est l'attitude de la deuxième personne face au travail étudiant ?",
+              "options": [
+                "Elle est totalement contre toute forme de travail pendant les études.",
+                "Elle est réservée : trop d'heures ont fait baisser ses notes.",
+                "Elle est enthousiaste, car on gagne de l'argent et on s'organise.",
+                "Elle n'a pas d'avis, car elle n'a jamais travaillé."
+              ],
+              "answer": 1,
+              "explain": "« Je ne suis pas tout à fait d'accord » = không hoàn toàn đồng ý (phản đối nhẹ, chứ không phải phản đối hẳn). Lý do: « quand je travaillais vingt heures par semaine… mes notes ont baissé ». Người này có thừa nhận « Certes, l'argent aide » và đã từng đi làm, nên các đáp án còn lại sai."
+            },
+            {
+              "prompt": "Sur quel point les deux personnes sont-elles d'accord ?",
+              "options": [
+                "Le travail doit être lié aux études.",
+                "Être serveur est idéal pour pratiquer le français.",
+                "Il faut limiter le nombre d'heures de travail.",
+                "Les bourses devraient être plus importantes."
+              ],
+              "answer": 2,
+              "explain": "Người thứ nhất nói « Il faut que le travail reste limité », người thứ hai đáp « Là, tu as raison » (chỗ này thì bạn nói đúng). Ngược lại, về việc làm phải liên quan đến ngành học, người thứ nhất trả lời « Pas forcément » (chưa chắc) — tức là hai người không đồng ý."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Structures de la langue",
+      "kind": "grammar",
+      "instructions": "8 câu điền vào chỗ trống « ___ » về ngữ pháp trọng tâm của B1: subjonctif sau các cụm chỉ sự cần thiết và ý kiến, đại từ quan hệ qui/que/où/dont, câu điều kiện với si, nhượng bộ và đại từ en. Đọc hết cả câu trước khi chọn: động từ ở mệnh đề chính, giới từ đi kèm động từ hay liên từ thường là dấu hiệu quyết định.",
+      "items": [
+        {
+          "questions": [
+            {
+              "prompt": "Il faut que tu ___ ton dossier de location avant vendredi.",
+              "options": [
+                "envoies",
+                "enverras",
+                "envoyais",
+                "envoyer"
+              ],
+              "answer": 0,
+              "explain": "« Il faut que » (cần phải) luôn đi với subjonctif. Subjonctif của envoyer ở ngôi tu: « que tu envoies » (gốc ils envoient → envoi- + -es)."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Je crois que la colocation ___ une bonne solution pour les étudiants étrangers.",
+              "options": [
+                "soit",
+                "sois",
+                "est",
+                "être"
+              ],
+              "answer": 2,
+              "explain": "« Je crois que » ở thể khẳng định diễn tả điều người nói tin là thật → dùng indicatif: « la colocation est ». Chỉ khi phủ định hoặc nghi vấn (« Je ne crois pas que… ») mới thường dùng subjonctif « soit »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "C'est le quartier ___ j'ai habité pendant ma première année à Lyon.",
+              "options": [
+                "que",
+                "dont",
+                "qui",
+                "où"
+              ],
+              "answer": 3,
+              "explain": "« habiter dans un quartier » chỉ nơi chốn → đại từ quan hệ « où ». « que » cần một bổ ngữ trực tiếp, « qui » cần làm chủ ngữ (nhưng chủ ngữ ở đây đã là « j' »), « dont » thay cho « de + danh từ »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Voici le formulaire ___ vous avez besoin pour votre demande d'aide au logement.",
+              "options": [
+                "que",
+                "dont",
+                "où",
+                "qui"
+              ],
+              "answer": 1,
+              "explain": "Ta nói « avoir besoin de quelque chose » → bổ ngữ có giới từ « de » được thay bằng « dont »: « le formulaire dont vous avez besoin »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Si j'avais une bourse, je ___ moins d'heures au restaurant.",
+              "options": [
+                "travaille",
+                "travaillerai",
+                "travaillerais",
+                "travaillais"
+              ],
+              "answer": 2,
+              "explain": "Giả định không có thật ở hiện tại: « si + imparfait » (si j'avais) → mệnh đề chính ở conditionnel présent: « je travaillerais ». « travaillerai » là futur simple, dùng với « si + présent »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Si tu ___ ta lettre de motivation ce soir, je pourrai la relire demain.",
+              "options": [
+                "finis",
+                "finirais",
+                "finiras",
+                "finissais"
+              ],
+              "answer": 0,
+              "explain": "Mệnh đề chính ở futur (« je pourrai ») → đây là điều kiện có thể xảy ra: « si + présent »: « si tu finis ». Sau « si » (nếu) không bao giờ dùng futur hay conditionnel."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "___ le loyer soit un peu cher, j'ai décidé de prendre cet appartement.",
+              "options": [
+                "Même si",
+                "Malgré",
+                "Pourtant",
+                "Bien que"
+              ],
+              "answer": 3,
+              "explain": "Động từ « soit » ở subjonctif → cần « Bien que » (mặc dù) + subjonctif. « Même si » đi với indicatif (même si le loyer est cher), « Malgré » đi với danh từ (malgré le prix), « Pourtant » là trạng từ, không mở đầu mệnh đề phụ."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "— Vous avez déjà un compte bancaire en France ?\n— Oui, j'___ ai ouvert un la semaine dernière.",
+              "options": [
+                "y",
+                "en",
+                "l'",
+                "le"
+              ],
+              "answer": 1,
+              "explain": "« un compte bancaire » có mạo từ không xác định « un » → thay bằng « en » và giữ lại số lượng « un » ở cuối: « j'en ai ouvert un ». « l' / le » thay cho danh từ xác định (le compte), « y » thay cho nơi chốn hoặc « à + chose »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compréhension écrite",
+      "kind": "reading",
+      "instructions": "Đọc 2 tài liệu: một email của phòng quan hệ quốc tế gửi sinh viên mới và lời kể của một sinh viên Việt Nam sau học kỳ đầu ở Pháp. Với câu « Vrai / Faux / On ne sait pas »: chọn « Faux » khi văn bản nói điều ngược lại, chọn « On ne sait pas » khi văn bản không hề nhắc tới thông tin đó — đừng suy đoán. Mỗi câu chỉ có một đáp án đúng.",
+      "items": [
+        {
+          "stimulus": "Objet : Bienvenue ! Vos premières démarches\n\nChères étudiantes, chers étudiants,\n\nBienvenue dans notre université ! Pour que votre installation se passe bien, voici les démarches que nous vous conseillons de faire pendant vos premières semaines en France.\n\nD'abord, ouvrez un compte bancaire. Vous aurez besoin d'un RIB pour presque tout : payer votre loyer, recevoir votre bourse ou demander une aide au logement. La plupart des banques vous demanderont votre passeport, votre certificat de scolarité et un justificatif de domicile.\n\nEnsuite, n'oubliez pas de valider votre visa en ligne. C'est une démarche obligatoire, et il ne faut surtout pas attendre la dernière minute.\n\nEnfin, si vous louez un logement, vous pouvez faire une demande d'aide au logement auprès de la CAF. Le dossier se remplit sur Internet, mais il faut fournir de nombreuses pièces justificatives, et la réponse peut prendre plusieurs semaines. Ne comptez donc pas sur cette aide pour payer votre premier mois de loyer.\n\nNotre équipe organise une permanence tous les mardis après-midi, au bâtiment B, pour vous aider à remplir vos formulaires. Pensez à apporter tous vos documents : sans eux, nous ne pourrons pas avancer sur votre dossier.\n\nNous vous souhaitons une excellente année universitaire !\n\nLe service des relations internationales",
+          "questions": [
+            {
+              "prompt": "Quel est l'objectif principal de ce message ?",
+              "options": [
+                "Présenter les cours du premier semestre.",
+                "Annoncer un changement dans le règlement.",
+                "Proposer des logements aux nouveaux étudiants internationaux.",
+                "Expliquer les démarches importantes après l'arrivée."
+              ],
+              "answer": 3,
+              "explain": "Ngay đoạn đầu: « voici les démarches que nous vous conseillons de faire pendant vos premières semaines » — email liệt kê các thủ tục (mở tài khoản, xác nhận visa, xin trợ cấp nhà ở). Email không nói về môn học, quy chế mới hay cho thuê nhà."
+            },
+            {
+              "prompt": "Selon le message, pourquoi faut-il ouvrir un compte bancaire rapidement ?",
+              "options": [
+                "Parce que le RIB sert pour de nombreuses démarches.",
+                "Parce que c'est nécessaire pour valider son visa.",
+                "Parce que la banque verse une aide spéciale aux étudiants.",
+                "Parce que l'université l'exige avant les cours."
+              ],
+              "answer": 0,
+              "explain": "« Vous aurez besoin d'un RIB pour presque tout : payer votre loyer, recevoir votre bourse ou demander une aide au logement ». Email không liên hệ tài khoản ngân hàng với việc xác nhận visa."
+            },
+            {
+              "prompt": "L'aide au logement de la CAF permet de payer le premier mois de loyer.",
+              "options": [
+                "Vrai",
+                "Faux",
+                "On ne sait pas"
+              ],
+              "answer": 1,
+              "explain": "Văn bản nói ngược lại: « la réponse peut prendre plusieurs semaines. Ne comptez donc pas sur cette aide pour payer votre premier mois de loyer » — đừng trông vào khoản trợ cấp này để trả tiền nhà tháng đầu."
+            },
+            {
+              "prompt": "Il faut prendre rendez-vous pour aller à la permanence du mardi.",
+              "options": [
+                "Vrai",
+                "Faux",
+                "On ne sait pas"
+              ],
+              "answer": 2,
+              "explain": "Email chỉ nói « une permanence tous les mardis après-midi, au bâtiment B » và nhắc mang đủ giấy tờ; hoàn toàn không nhắc đến việc có cần đặt lịch hẹn (rendez-vous) hay không → « On ne sait pas »."
+            }
+          ]
+        },
+        {
+          "stimulus": "Mon premier semestre en France : ce que personne ne m'avait dit\n\nQuand je suis arrivée à Lyon pour faire une licence d'économie, je pensais être bien préparée. J'avais réussi mon entretien Campus France, j'avais le niveau B2 et je connaissais déjà le système LMD. Pourtant, les premières semaines ont été difficiles.\n\nLe plus surprenant, ce sont les cours magistraux. Dans un amphithéâtre de trois cents étudiants, le professeur parle pendant deux heures, en regardant à peine ses diapositives. Personne ne vous dit ce qu'il faut noter : c'est à vous de choisir. Au Vietnam, nos enseignants nous donnaient un plan très précis ; ici, on attend de nous que nous soyons autonomes.\n\nHeureusement, il y a les travaux dirigés. En petits groupes, on fait des exercices et on peut poser des questions. C'est là que j'ai rencontré Camille, une étudiante dont l'aide a été précieuse : elle me prêtait ses notes de cours et, en échange, je l'aidais en mathématiques.\n\nAujourd'hui, je pense qu'il est essentiel que les futurs étudiants se préparent à cette autonomie avant de partir. Lire la presse en français, écouter des podcasts, s'entraîner à prendre des notes sans support écrit : tout cela m'aurait beaucoup aidée.\n\nMalgré ces difficultés, si c'était à refaire, je partirais sans hésiter. J'ai énormément appris, sur mes études comme sur moi-même.\n\nLinh, 20 ans, étudiante en première année de licence",
+          "questions": [
+            {
+              "prompt": "Qu'est-ce qui a le plus surpris Linh à son arrivée ?",
+              "options": [
+                "Le niveau de français exigé en TD.",
+                "Le nombre d'examens du semestre.",
+                "Le déroulement des cours magistraux.",
+                "La difficulté de l'entretien Campus France."
+              ],
+              "answer": 2,
+              "explain": "« Le plus surprenant, ce sont les cours magistraux » — giảng viên nói liền hai tiếng, không ai bảo phải ghi gì. Linh nói đã « réussi mon entretien Campus France », và bài không nhắc tới số lượng bài thi."
+            },
+            {
+              "prompt": "D'après Linh, qu'attend-on des étudiants à l'université française ?",
+              "options": [
+                "Qu'ils suivent le plan précis donné par l'enseignant.",
+                "Qu'ils choisissent eux-mêmes ce qu'il faut noter.",
+                "Qu'ils posent beaucoup de questions en amphithéâtre.",
+                "Qu'ils apprennent les diapositives par cœur."
+              ],
+              "answer": 1,
+              "explain": "« Personne ne vous dit ce qu'il faut noter : c'est à vous de choisir » và « on attend de nous que nous soyons autonomes ». Kế hoạch chi tiết (« un plan très précis ») là cách dạy ở Việt Nam, còn đặt câu hỏi là việc làm trong giờ TD."
+            },
+            {
+              "prompt": "Linh et Camille s'aidaient mutuellement.",
+              "options": [
+                "Vrai",
+                "Faux",
+                "On ne sait pas"
+              ],
+              "answer": 0,
+              "explain": "« elle me prêtait ses notes de cours et, en échange, je l'aidais en mathématiques » — Camille cho Linh mượn vở ghi, đổi lại Linh giúp Camille môn toán: hai bên giúp đỡ lẫn nhau."
+            },
+            {
+              "prompt": "Quel conseil Linh donne-t-elle aux futurs étudiants ?",
+              "options": [
+                "Choisir une université où les cours se font en petits groupes.",
+                "Éviter les cours magistraux au premier semestre.",
+                "Trouver un camarade français pour faire ses exercices.",
+                "S'habituer à travailler de façon autonome avant le départ."
+              ],
+              "answer": 3,
+              "explain": "« il est essentiel que les futurs étudiants se préparent à cette autonomie avant de partir » (lưu ý: « il est essentiel que » + subjonctif « se préparent »). Các việc cụ thể: đọc báo, nghe podcast, luyện ghi chép."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
