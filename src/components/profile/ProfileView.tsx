@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Flame, LogOut, Star, Trophy } from "lucide-react";
 import { progress, useProgress } from "@/lib/progress/store";
@@ -14,7 +15,12 @@ const GOALS = [
   { xp: 200, label: "Chiến binh du học", note: "~1 giờ/ngày" },
 ];
 
-export function ProfileView() {
+export type ProfileCourse = {
+  levels: { level: string; lessons: string[]; hasTest: boolean }[];
+  exams: { slug: string; title: string; tasks: string[] }[];
+};
+
+export function ProfileView({ course }: { course: ProfileCourse }) {
   const p = useProgress();
   const auth = useAuth();
   const params = useSearchParams();
@@ -85,6 +91,8 @@ export function ProfileView() {
           ))}
         </div>
       </section>
+
+      <LevelProgress course={course} />
 
       <section className="mt-10">
         <h2 className="font-display text-xl font-extrabold">
@@ -167,5 +175,89 @@ function GoogleIcon() {
       <path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z" />
       <path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z" />
     </svg>
+  );
+}
+
+const LV_BAR: Record<string, string> = { a1: "bg-menthe", a2: "bg-bleu", b1: "bg-beurre", b2: "bg-rouge" };
+
+function LevelProgress({ course }: { course: ProfileCourse }) {
+  const p = useProgress();
+  const tried = course.exams.filter((e) => p.exams[e.slug] || e.tasks.some((t) => p.productions[t]));
+  return (
+    <section className="mt-10">
+      <h2 className="font-display text-xl font-extrabold">Tiến độ theo cấp</h2>
+      <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+        {course.levels.map((lv) => {
+          const done = lv.lessons.filter((k) => p.lessons[k]).length;
+          const pct = lv.lessons.length ? Math.round((done / lv.lessons.length) * 100) : 0;
+          const test = p.levelTests[lv.level];
+          return (
+            <li key={lv.level} className="sticker-sm bg-card p-4">
+              <div className="flex items-baseline justify-between gap-2">
+                <span className="font-display text-2xl font-extrabold">{LEVEL_LABEL[lv.level as keyof typeof LEVEL_LABEL]}</span>
+                <span className="text-sm font-semibold text-ink-soft">
+                  {done}/{lv.lessons.length} bài
+                </span>
+              </div>
+              <div className="mt-2 h-3 overflow-hidden rounded-full border-2 border-ink bg-paper-2" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label={`Tiến độ ${lv.level.toUpperCase()}`}>
+                <div className={cn("h-full", LV_BAR[lv.level])} style={{ width: `${pct}%` }} />
+              </div>
+              {lv.hasTest && (
+                <div className="mt-3 flex flex-wrap items-center gap-2 text-sm">
+                  {test?.passed ? (
+                    <Link href={`/kiem-tra/${lv.level}/chung-nhan`} className="chip bg-menthe-soft hover:bg-menthe hover:text-white">
+                      🎓 Đạt kiểm tra cuối cấp · {test.best}%
+                    </Link>
+                  ) : test ? (
+                    <Link href={`/kiem-tra/${lv.level}`} className="chip bg-beurre-soft hover:bg-beurre">
+                      Kiểm tra cuối cấp: {test.best}% — thử lại
+                    </Link>
+                  ) : (
+                    <Link href={`/kiem-tra/${lv.level}`} className="chip bg-paper-2 hover:bg-bleu-soft">
+                      Chưa làm kiểm tra cuối cấp
+                    </Link>
+                  )}
+                </div>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+
+      <h3 className="font-display mt-8 text-lg font-extrabold">Đề luyện thi</h3>
+      {tried.length === 0 ? (
+        <p className="mt-2 text-ink-soft">
+          Chưa làm đề nào. <Link href="/luyen-thi" className="font-semibold text-bleu underline underline-offset-4">Thử một đề TCF / DELF</Link>
+        </p>
+      ) : (
+        <ul className="mt-3 divide-y-2 divide-ink/10 rounded-2xl border-2 border-ink bg-card">
+          {tried.map((e) => {
+            const best = p.exams[e.slug];
+            const graded = e.tasks.map((t) => p.productions[t]).filter(Boolean);
+            const avg = graded.length
+              ? Math.round((graded.reduce((n, g) => n + (g!.ai ?? g!.self ?? 0) / g!.total, 0) / graded.length) * 100)
+              : null;
+            return (
+              <li key={e.slug}>
+                <Link href={`/luyen-thi/${e.slug}`} className="flex flex-wrap items-center gap-x-4 gap-y-1 px-4 py-3 hover:bg-paper-2">
+                  <span className="min-w-0 flex-1 font-semibold">{e.title}</span>
+                  {best && (
+                    <span className="text-sm text-ink-soft">
+                      Trắc nghiệm <b className="text-ink">{best.best}/{best.total}</b>
+                    </span>
+                  )}
+                  {e.tasks.length > 0 && (
+                    <span className="text-sm text-ink-soft">
+                      Viết/nói {graded.length}/{e.tasks.length}
+                      {avg !== null && <> · TB <b className="text-ink">{avg}%</b></>}
+                    </span>
+                  )}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </section>
   );
 }

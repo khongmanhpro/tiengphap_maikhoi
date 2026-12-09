@@ -17,8 +17,13 @@ export type SrsItem = {
   vi: string;
   ipa?: string;
   source?: string;
+  /** Chiều Pháp → Việt (nhận diện) */
   card: StoredCard;
+  /** Chiều Việt → Pháp (gõ lại từ) — lịch riêng, chỉ mở khi chiều Pháp → Việt đã thuộc */
+  rev?: StoredCard;
 };
+
+export type SrsDir = "fr" | "vi";
 
 export type ProgressState = {
   version: 1;

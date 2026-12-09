@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { ArrowRight, Flame, Layers, Play, RotateCcw, Target } from "lucide-react";
-import { dueCards, openMistakes, useProgress } from "@/lib/progress/store";
+import { dueCards, dueReverse, openMistakes, useProgress } from "@/lib/progress/store";
 import type { ProgressState } from "@/lib/progress/types";
 import { todayKey } from "@/lib/utils";
 
@@ -24,7 +24,7 @@ export function TodayPanel({ course }: { course: CourseLesson[] }) {
   if (!started) return null;
   const today = p.xpByDay[todayKey()] ?? 0;
   const pct = Math.min(100, Math.round((today / p.dailyGoal) * 100));
-  const due = dueCards(p).length;
+  const due = dueCards(p).length + dueReverse(p).length;
   const mistakes = openMistakes(p).length;
   const next = nextLesson(p, course);
   const done = course.filter((l) => p.lessons[l.key]).length;

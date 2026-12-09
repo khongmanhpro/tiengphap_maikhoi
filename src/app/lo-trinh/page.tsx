@@ -4,6 +4,8 @@ import { Lock, Play } from "lucide-react";
 import { LEVELS } from "@/lib/content/schema";
 import { getLevelOutline, getLevelTest } from "@/lib/content";
 import { MetroLine } from "@/components/home/MetroLine";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { SITE } from "@/lib/site";
 import { LessonStatus, LevelProgress, LevelTestCard } from "@/components/lesson/LessonStatus";
 
 export const metadata: Metadata = {
@@ -17,8 +19,31 @@ const TEXT_ON: Record<string, string> = { a1: "text-white", a2: "text-white", b1
 
 export default function RoadmapPage() {
   const levels = LEVELS.map(getLevelOutline);
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Lộ trình học tiếng Pháp A1 → B2",
+    itemListElement: levels.map((lv, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      item: {
+        "@type": "Course",
+        name: `Tiếng Pháp ${lv.level.toUpperCase()} — ${lv.title}`,
+        description: lv.description,
+        url: `${SITE.url}/lo-trinh#${lv.level}`,
+        inLanguage: "vi",
+        educationalLevel: `CEFR ${lv.level.toUpperCase()}`,
+        teaches: lv.canDo,
+        isAccessibleForFree: true,
+        provider: { "@type": "Organization", name: SITE.name, url: SITE.url },
+        offers: { "@type": "Offer", price: 0, priceCurrency: "VND", category: "Free" },
+        hasCourseInstance: { "@type": "CourseInstance", courseMode: "Online", courseWorkload: `PT${Math.max(1, Math.round(lv.units.flatMap((u) => u.lessons).length * 0.25))}H` },
+      },
+    })),
+  };
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
+      <JsonLd data={jsonLd} />
       <h1 className="font-display text-4xl font-extrabold sm:text-5xl">Lộ trình A1 → B2</h1>
       <p className="mt-2 max-w-2xl text-lg text-ink-soft">
         Đi lần lượt từng ga. Bài có nút ▶ đã sẵn sàng; bài có ổ khoá đang được biên soạn.

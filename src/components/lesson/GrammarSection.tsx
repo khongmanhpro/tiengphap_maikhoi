@@ -1,5 +1,6 @@
 import { Lightbulb } from "lucide-react";
 import type { GrammarSection as GrammarSectionData, Vocab } from "@/lib/content/schema";
+import { AddPhrase } from "@/components/reference/AddPhrase";
 import { AudioButton } from "@/components/ui/AudioButton";
 import { Rich } from "@/components/lesson/Rich";
 import { tableCellSpeech } from "@/lib/audio/hash";
@@ -60,10 +61,11 @@ export function GrammarSection({ s, id }: { s: GrammarSectionData; id?: string }
           {s.examples.map((e) => (
             <li key={e.fr} className="flex items-start gap-3 rounded-xl bg-card/70 p-3">
               <AudioButton text={e.fr} size="sm" />
-              <div>
+              <div className="flex-1">
                 <div className="font-semibold italic">{e.fr}</div>
                 <div className="text-sm text-ink-soft">{e.vi}</div>
               </div>
+              <AddPhrase fr={e.fr} vi={e.vi} source="cau-mau" />
             </li>
           ))}
         </ul>

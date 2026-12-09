@@ -5,7 +5,7 @@ import { SearchButton } from "@/components/search/SearchDialog";
 import { usePathname } from "next/navigation";
 import { Flame, Star, Map, Layers, Mic, ClipboardCheck, BookOpen, User } from "lucide-react";
 import { Logo } from "./Logo";
-import { dueCards, useProgress } from "@/lib/progress/store";
+import { dueCards, dueReverse, useProgress } from "@/lib/progress/store";
 import { cn } from "@/lib/utils";
 
 export const NAV = [
@@ -19,7 +19,7 @@ export const NAV = [
 export function Header() {
   const path = usePathname();
   const p = useProgress();
-  const due = dueCards(p).length;
+  const due = dueCards(p).length + dueReverse(p).length;
 
   return (
     <>

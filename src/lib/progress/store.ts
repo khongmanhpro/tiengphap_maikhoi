@@ -4,7 +4,7 @@ import { useSyncExternalStore } from "react";
 import { createEmptyCard, fsrs, type Card, type Grade } from "ts-fsrs";
 import { todayKey } from "@/lib/utils";
 import { BADGES } from "./badges";
-import { EMPTY_PROGRESS, type MistakeEntry, type ProductionScore, type ProgressState, type SrsItem, type StoredCard } from "./types";
+import { EMPTY_PROGRESS, type MistakeEntry, type ProductionScore, type ProgressState, type SrsDir, type SrsItem, type StoredCard } from "./types";
 
 const KEY = "bonjour-ban-progress-v1";
 const DEVICE_KEY = "bonjour-ban-device";
@@ -146,6 +146,11 @@ function fromStored(c: StoredCard): Card {
   } as Card;
 }
 
+/** Thẻ chiều Việt → Pháp; chưa ôn lần nào thì là thẻ mới */
+function revCard(item: SrsItem): Card {
+  return item.rev ? fromStored(item.rev) : createEmptyCard(new Date());
+}
+
 export function srsId(fr: string) {
   return fr.trim().toLowerCase();
 }
@@ -227,8 +232,8 @@ export const progress = {
     commit({ ...state, srs });
   },
   /** Xem trước khoảng thời gian tiếp theo cho mỗi mức đánh giá */
-  previewCard(item: SrsItem) {
-    const rec = scheduler.repeat(fromStored(item.card), new Date());
+  previewCard(item: SrsItem, dir: SrsDir = "fr") {
+    const rec = scheduler.repeat(dir === "vi" ? revCard(item) : fromStored(item.card), new Date());
     return {
       1: rec[1].card.due,
       2: rec[2].card.due,
@@ -236,15 +241,17 @@ export const progress = {
       4: rec[4].card.due,
     } as Record<1 | 2 | 3 | 4, Date>;
   },
-  reviewCard(id: string, grade: Grade) {
+  reviewCard(id: string, grade: Grade, dir: SrsDir = "fr") {
     load();
     const item = state.srs[id];
     if (!item) return;
-    const { card } = scheduler.next(fromStored(item.card), new Date(), grade);
+    const { card } = scheduler.next(dir === "vi" ? revCard(item) : fromStored(item.card), new Date(), grade);
     const dev = device();
     const counted = derive({ ...state, deviceReviews: { ...state.deviceReviews, [dev]: (state.deviceReviews[dev] ?? 0) + 1 } });
-    const next = withXp(counted, grade >= 3 ? 2 : 1);
-    commit({ ...next, srs: { ...next.srs, [id]: { ...item, card: toStored(card) } } });
+    // gõ đúng chiều Việt → Pháp khó hơn nên thưởng nhiều hơn
+    const next = withXp(counted, grade >= 3 ? (dir === "vi" ? 3 : 2) : 1);
+    const updated = dir === "vi" ? { ...item, rev: toStored(card) } : { ...item, card: toStored(card) };
+    commit({ ...next, srs: { ...next.srs, [id]: updated } });
   },
   recordExam(slug: string, score: number, total: number) {
     load();
@@ -355,9 +362,17 @@ export function mergeProgress(a: ProgressState, b: ProgressState): ProgressState
   const deviceReviews: Record<string, number> = { ...da.deviceReviews };
   for (const [dev, v] of Object.entries(db.deviceReviews)) deviceReviews[dev] = Math.max(deviceReviews[dev] ?? 0, v);
   const srs = { ...a.srs };
+  const later = (p?: StoredCard, q?: StoredCard) => (!p ? q : !q ? p : (q.last_review ?? "") > (p.last_review ?? "") ? q : p);
   for (const [k, v] of Object.entries(b.srs)) {
     const x = srs[k];
-    srs[k] = !x || (v.card.last_review ?? "") > (x.card.last_review ?? "") ? v : x;
+    if (!x) {
+      srs[k] = v;
+      continue;
+    }
+    // hai chiều được ôn độc lập nên gộp riêng từng chiều
+    const base = (v.card.last_review ?? "") > (x.card.last_review ?? "") ? v : x;
+    const rev = later(x.rev, v.rev);
+    srs[k] = rev ? { ...base, rev } : base;
   }
   const exams = { ...a.exams };
   for (const [k, v] of Object.entries(b.exams)) exams[k] = !exams[k] || v.best > exams[k].best ? v : exams[k];
@@ -412,9 +427,21 @@ export function useProgress() {
   return useSyncExternalStore(progress.subscribe, progress.get, getServerSnapshot);
 }
 
-/** Số thẻ đến hạn ôn */
+/** Thẻ chiều Pháp → Việt đến hạn ôn */
 export function dueCards(s: ProgressState, now = new Date()) {
   return Object.values(s.srs)
     .filter((i) => new Date(i.card.due) <= now)
     .sort((a, b) => a.card.due.localeCompare(b.card.due));
+}
+
+/** Đã thuộc chiều Pháp → Việt (FSRS state Review) thì mở chiều Việt → Pháp */
+export function reverseUnlocked(i: SrsItem) {
+  return i.card.state === 2 || Boolean(i.rev);
+}
+
+/** Thẻ chiều Việt → Pháp đến hạn; thẻ chưa ôn chiều này xếp sau thẻ đã có lịch */
+export function dueReverse(s: ProgressState, now = new Date()) {
+  return Object.values(s.srs)
+    .filter((i) => reverseUnlocked(i) && (!i.rev || new Date(i.rev.due) <= now))
+    .sort((a, b) => (a.rev?.due ?? "~").localeCompare(b.rev?.due ?? "~"));
 }

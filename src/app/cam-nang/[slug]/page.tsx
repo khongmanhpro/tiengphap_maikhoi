@@ -6,6 +6,7 @@ import remarkGfm from "remark-gfm";
 import { ArrowLeft } from "lucide-react";
 import { getGuide, getGuides } from "@/lib/content";
 import { SITE } from "@/lib/site";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 type Params = { slug: string };
 
@@ -40,7 +41,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <JsonLd data={jsonLd} />
       <Link href="/cam-nang" className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink-soft hover:text-ink">
         <ArrowLeft size={16} /> Cẩm nang du học
       </Link>

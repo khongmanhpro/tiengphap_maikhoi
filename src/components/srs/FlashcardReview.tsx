@@ -2,12 +2,12 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowLeftRight, Trash2 } from "lucide-react";
-import { dueCards, progress, useProgress } from "@/lib/progress/store";
-import type { SrsItem } from "@/lib/progress/types";
+import { Keyboard, Trash2 } from "lucide-react";
+import { dueCards, dueReverse, progress, reverseUnlocked, useProgress } from "@/lib/progress/store";
+import type { SrsDir, SrsItem } from "@/lib/progress/types";
 import { AudioButton } from "@/components/ui/AudioButton";
 import { playFrench } from "@/lib/audio/player";
-import { cn } from "@/lib/utils";
+import { cn, gradeText } from "@/lib/utils";
 
 const SESSION_SIZE = 20;
 
@@ -17,6 +17,19 @@ const RATINGS = [
   { grade: 3 as const, label: "Nhớ", cls: "bg-menthe text-white" },
   { grade: 4 as const, label: "Dễ", cls: "bg-bleu text-white" },
 ];
+
+/** Bỏ mạo từ đầu từ để "maison" và "la maison" đều được chấp nhận */
+function stripArticle(s: string) {
+  return s.trim().replace(/^(le|la|les|un|une|des|du)\s+/i, "").replace(/^l['’]\s*/i, "");
+}
+
+function checkTyped(input: string, fr: string) {
+  const answers = fr.split(/\s*[/;]\s*/).flatMap((a) => [a, stripArticle(a)]);
+  const r = gradeText(input, answers);
+  return r === "wrong" ? gradeText(stripArticle(input), answers) : r;
+}
+
+const SUGGEST = { correct: 3, accent: 2, wrong: 1 } as const;
 
 function fmtInterval(d: Date) {
   const mins = Math.max(1, Math.round((d.getTime() - Date.now()) / 60000));
@@ -32,15 +45,19 @@ function fmtInterval(d: Date) {
 export function FlashcardReview() {
   const p = useProgress();
   const all = Object.values(p.srs);
-  const due = dueCards(p);
+  const dueFr = dueCards(p);
+  const dueVi = dueReverse(p);
+  const unlocked = all.filter(reverseUnlocked).length;
   const [session, setSession] = useState<string[] | null>(null);
+  const [dir, setDir] = useState<SrsDir>("fr");
   const [flipped, setFlipped] = useState(false);
-  const [reverse, setReverse] = useState(false);
+  const [typed, setTyped] = useState("");
+  const [verdict, setVerdict] = useState<"correct" | "accent" | "wrong" | null>(null);
   const [reviewed, setReviewed] = useState(0);
   const [showAll, setShowAll] = useState(false);
 
   const current: SrsItem | undefined = session ? p.srs[session[0]] : undefined;
-  const preview = useMemo(() => (current ? progress.previewCard(current) : null), [current]);
+  const preview = useMemo(() => (current ? progress.previewCard(current, dir) : null), [current, dir]);
 
   if (!all.length) {
     return (
@@ -55,28 +72,41 @@ export function FlashcardReview() {
     );
   }
 
-  const start = () => {
-    setSession(due.slice(0, SESSION_SIZE).map((c) => c.id));
-    setReviewed(0);
+  const reset = () => {
     setFlipped(false);
+    setTyped("");
+    setVerdict(null);
+  };
+
+  const start = (d: SrsDir) => {
+    setDir(d);
+    setSession((d === "fr" ? dueFr : dueVi).slice(0, SESSION_SIZE).map((c) => c.id));
+    setReviewed(0);
+    reset();
   };
 
   const flip = () => {
+    if (!current) return;
+    if (dir === "vi") {
+      if (!typed.trim()) return;
+      setVerdict(checkTyped(typed, current.fr));
+      playFrench(current.fr);
+    }
     setFlipped(true);
-    if (current && reverse) playFrench(current.fr);
   };
 
   const rate = (grade: 1 | 2 | 3 | 4) => {
     if (!current || !session) return;
-    progress.reviewCard(current.id, grade);
+    progress.reviewCard(current.id, grade, dir);
     setReviewed((r) => r + 1);
     // "Quên" → đưa thẻ về cuối phiên để gặp lại
     const rest = session.slice(1);
     setSession(grade === 1 ? [...rest, current.id] : rest);
-    setFlipped(false);
+    reset();
   };
 
   if (session && session.length && current) {
+    const suggested = verdict ? SUGGEST[verdict] : null;
     return (
       <div>
         <div className="mb-4 flex items-center justify-between text-sm font-semibold text-ink-soft">
@@ -85,9 +115,9 @@ export function FlashcardReview() {
             Dừng
           </button>
         </div>
-        <div className="sticker relative flex min-h-[300px] flex-col items-center justify-center bg-card p-8 text-center" style={{ perspective: 800 }}>
-          <span className="chip absolute left-4 top-4 bg-paper-2">{reverse ? "Việt → Pháp" : "Pháp → Việt"}</span>
-          {!reverse || flipped ? (
+        <div className="sticker relative flex min-h-[300px] flex-col items-center justify-center bg-card p-8 text-center">
+          <span className="chip absolute left-4 top-4 bg-paper-2">{dir === "vi" ? "Việt → Pháp · gõ từ" : "Pháp → Việt"}</span>
+          {dir === "fr" ? (
             <div key={`fr-${current.id}`} className="animate-pop">
               <div className="font-display text-4xl font-extrabold sm:text-5xl">{current.fr}</div>
               {current.ipa && <div className="mt-1 text-ink-soft">{current.ipa}</div>}
@@ -96,29 +126,75 @@ export function FlashcardReview() {
               </div>
             </div>
           ) : (
-            <div className="font-display animate-pop text-3xl font-extrabold">{current.vi}</div>
+            <div key={`vi-${current.id}`} className="animate-pop w-full">
+              <div className="font-display text-3xl font-extrabold">{current.vi}</div>
+              <form
+                className="mx-auto mt-6 max-w-sm"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  if (!flipped) flip();
+                }}
+              >
+                <input
+                  autoFocus
+                  value={typed}
+                  onChange={(e) => setTyped(e.target.value)}
+                  disabled={flipped}
+                  placeholder="Gõ từ tiếng Pháp…"
+                  aria-label="Đáp án tiếng Pháp"
+                  autoComplete="off"
+                  autoCapitalize="off"
+                  spellCheck={false}
+                  lang="fr"
+                  className={cn(
+                    "w-full rounded-2xl border-[2.5px] border-ink bg-paper px-4 py-3 text-center text-xl font-semibold outline-none focus:ring-4 focus:ring-bleu/30",
+                    verdict === "correct" && "bg-menthe-soft",
+                    verdict === "accent" && "bg-beurre-soft",
+                    verdict === "wrong" && "bg-rouge-soft",
+                  )}
+                />
+              </form>
+            </div>
           )}
           {flipped && (
-            <div className="animate-rise mt-6 w-full border-t-[2.5px] border-dashed border-ink/25 pt-5 text-2xl font-semibold">
-              {reverse ? <span className="text-base text-ink-soft">{current.vi}</span> : current.vi}
+            <div className="animate-rise mt-6 w-full border-t-[2.5px] border-dashed border-ink/25 pt-5">
+              {dir === "fr" ? (
+                <div className="text-2xl font-semibold">{current.vi}</div>
+              ) : (
+                <>
+                  <div className="text-sm font-bold">
+                    {verdict === "correct" ? "✓ Chính xác!" : verdict === "accent" ? "Gần đúng — để ý dấu" : "Chưa đúng — đáp án:"}
+                  </div>
+                  <div className="font-display mt-1 flex items-center justify-center gap-2 text-3xl font-extrabold">
+                    {current.fr} <AudioButton text={current.fr} size="sm" />
+                  </div>
+                  {current.ipa && <div className="text-ink-soft">{current.ipa}</div>}
+                </>
+              )}
             </div>
           )}
         </div>
 
         {!flipped ? (
-          <button type="button" onClick={flip} className="btn btn-primary mt-6 w-full">
-            Xem đáp án
+          <button type="button" onClick={flip} disabled={dir === "vi" && !typed.trim()} className="btn btn-primary mt-6 w-full">
+            {dir === "vi" ? "Kiểm tra" : "Xem đáp án"}
           </button>
         ) : (
           <div className="mt-6 grid grid-cols-4 gap-2">
             {RATINGS.map((r) => (
-              <button key={r.grade} type="button" onClick={() => rate(r.grade)} className={cn("btn !flex-col !gap-1 !px-2 !py-3", r.cls)}>
+              <button
+                key={r.grade}
+                type="button"
+                onClick={() => rate(r.grade)}
+                className={cn("btn !flex-col !gap-1 !px-2 !py-3", r.cls, suggested === r.grade && "ring-4 ring-ink/40")}
+              >
                 <span>{r.label}</span>
                 {preview && <span className="text-xs font-semibold opacity-80">{fmtInterval(preview[r.grade])}</span>}
               </button>
             ))}
           </div>
         )}
+        {flipped && suggested && <p className="mt-2 text-center text-xs text-ink-soft">Gợi ý theo câu bạn gõ — bạn vẫn có thể chọn mức khác.</p>}
       </div>
     );
   }
@@ -135,18 +211,22 @@ export function FlashcardReview() {
         </div>
       )}
       <div className="grid grid-cols-3 gap-3">
-        <Stat value={due.length} label="đến hạn" cls="bg-rouge-soft" />
+        <Stat value={dueFr.length + dueVi.length} label="đến hạn" cls="bg-rouge-soft" />
         <Stat value={all.length} label="tổng số thẻ" cls="bg-bleu-soft" />
         <Stat value={learned} label="đã thuộc" cls="bg-menthe-soft" />
       </div>
-      <div className="mt-6 flex flex-wrap items-center gap-3">
-        <button type="button" onClick={start} disabled={!due.length} className="btn btn-primary flex-1">
-          {due.length ? `Ôn ${Math.min(due.length, SESSION_SIZE)} thẻ ngay` : "Hôm nay hết thẻ cần ôn 🎉"}
+      <div className="mt-6 grid gap-3 sm:grid-cols-2">
+        <button type="button" onClick={() => start("fr")} disabled={!dueFr.length} className="btn btn-primary">
+          {dueFr.length ? `Ôn ${Math.min(dueFr.length, SESSION_SIZE)} thẻ Pháp → Việt` : "Hết thẻ Pháp → Việt hôm nay 🎉"}
         </button>
-        <button type="button" onClick={() => setReverse((r) => !r)} className="btn btn-ghost" title="Đổi chiều thẻ">
-          <ArrowLeftRight size={17} /> {reverse ? "Việt → Pháp" : "Pháp → Việt"}
+        <button type="button" onClick={() => start("vi")} disabled={!dueVi.length} className="btn btn-ghost">
+          <Keyboard size={17} />
+          {dueVi.length ? `Gõ ${Math.min(dueVi.length, SESSION_SIZE)} thẻ Việt → Pháp` : unlocked ? "Hết thẻ Việt → Pháp" : "Việt → Pháp: chưa mở"}
         </button>
       </div>
+      <p className="mt-2 text-sm text-ink-soft">
+        Chiều Việt → Pháp (tự gõ lại từ) mở cho từng thẻ khi bạn đã thuộc chiều Pháp → Việt{unlocked ? ` — đã mở ${unlocked} thẻ` : ""}.
+      </p>
 
       <button type="button" onClick={() => setShowAll((s) => !s)} className="mt-8 text-sm font-semibold text-ink-soft underline underline-offset-4">
         {showAll ? "Ẩn" : "Xem"} danh sách {all.length} thẻ

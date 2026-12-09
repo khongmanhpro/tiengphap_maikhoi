@@ -13,6 +13,8 @@ import { LessonPractice } from "@/components/lesson/LessonPractice";
 import { voiceMap } from "@/lib/audio/voices";
 import { LEVEL_LABEL } from "@/lib/utils";
 import { SITE } from "@/lib/site";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { AddPhrase } from "@/components/reference/AddPhrase";
 
 type Params = { level: string; slug: string };
 
@@ -72,7 +74,7 @@ export default async function LessonPage({ params }: { params: Promise<Params> }
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <JsonLd data={jsonLd} />
       <Link href={`/lo-trinh#${level}`} className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink-soft hover:text-ink">
         <ArrowLeft size={16} /> Lộ trình {LEVEL_LABEL[level]}
         {unit && <span className="text-ink-soft/70"> · {unit.title}</span>}
@@ -127,7 +129,7 @@ export default async function LessonPage({ params }: { params: Promise<Params> }
               <MessagesSquare /> {s.title}
             </h2>
             {s.context && <p className="mt-2 text-ink-soft">{s.context}</p>}
-            <Dialogue lines={s.lines} />
+            <Dialogue lines={s.lines} source={`${level}/${lesson.slug}`} />
           </section>
         ) : s.type === "reading" || s.type === "listening" ? (
           <section key={i} className="mt-12">
@@ -175,7 +177,7 @@ export default async function LessonPage({ params }: { params: Promise<Params> }
   );
 }
 
-function Dialogue({ lines }: { lines: { speaker: string; fr: string; vi: string }[] }) {
+function Dialogue({ lines, source }: { lines: { speaker: string; fr: string; vi: string }[]; source: string }) {
   const voices = voiceMap(lines.map((l) => l.speaker));
   const speakers = [...new Set(lines.map((l) => l.speaker))];
   return (
@@ -195,6 +197,7 @@ function Dialogue({ lines }: { lines: { speaker: string; fr: string; vi: string 
               <div className="flex items-start gap-2">
                 <span className="font-semibold">{l.fr}</span>
                 <AudioButton text={l.fr} voice={voices[l.speaker]} size="sm" className="-mt-0.5" />
+                <AddPhrase fr={l.fr} vi={l.vi} source={source} className="-mt-0.5" />
               </div>
               <div className="text-sm text-ink-soft">{l.vi}</div>
             </div>
