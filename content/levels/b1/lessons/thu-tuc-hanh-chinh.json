@@ -95,6 +95,63 @@
         { "speaker": "Le conseiller", "fr": "En général, vous n'avez pas besoin d'y aller : la demande d'aide au logement se fait en ligne, sur le site de la CAF.", "vi": "Thường thì chị không cần đến đó đâu: đơn xin trợ cấp nhà ở được nộp trực tuyến, trên trang web của CAF." },
         { "speaker": "Thảo", "fr": "Ah, très bien ! Merci beaucoup pour votre aide, monsieur.", "vi": "À, hay quá! Cảm ơn anh rất nhiều vì đã giúp đỡ." }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "thu-tuc-hanh-chinh-viet",
+        "title": "Lettre de réclamation — Ma carte bancaire n'arrive pas",
+        "prompt": "Il y a un mois, vous avez ouvert un compte dans une agence bancaire près de votre université. Le conseiller vous avait promis votre carte bancaire dans un délai de dix jours, mais vous ne l'avez toujours pas reçue. Vous êtes allé(e) deux fois à l'agence, sans résultat. Sans carte, votre vie quotidienne est devenue très compliquée.\n\nVous écrivez un courriel au directeur de l'agence pour vous plaindre. Vous racontez ce qui s'est passé, vous expliquez les conséquences de ce problème pour vous et vous demandez une solution rapide.\n(160 à 180 mots)",
+        "promptVi": "Cách đây một tháng, bạn mở tài khoản ở một chi nhánh ngân hàng gần trường. Nhân viên tư vấn đã hứa bạn sẽ có thẻ ngân hàng trong vòng mười ngày, nhưng đến giờ bạn vẫn chưa nhận được. Bạn đã đến chi nhánh hai lần mà không có kết quả. Không có thẻ, cuộc sống hằng ngày của bạn trở nên rất khó khăn.\n\nBạn viết email cho giám đốc chi nhánh để khiếu nại. Bạn kể lại sự việc, giải thích hậu quả của vấn đề này đối với bạn và yêu cầu một giải pháp nhanh chóng. (160–180 từ)",
+        "level": "B1",
+        "rubric": "delf-b1-pe",
+        "minWords": 160,
+        "maxWords": 200,
+        "minutes": 45,
+        "checklist": [
+          "Đúng thể loại thư khiếu nại trang trọng: có dòng Objet, Monsieur le Directeur / Madame, Monsieur, lời kết trang trọng và ký tên",
+          "Kể lại sự việc theo trình tự thời gian (mở tài khoản, lời hứa, hai lần đến chi nhánh) bằng các thì quá khứ",
+          "Giải thích hậu quả cụ thể đối với cuộc sống của bạn",
+          "Bày tỏ sự không hài lòng một cách lịch sự",
+          "Đưa ra yêu cầu rõ ràng bằng conditionnel lịch sự (je souhaiterais, pourriez-vous…)",
+          "Dùng y / en để tránh lặp từ; độ dài 160–180 từ"
+        ],
+        "tips": [
+          "Thư khiếu nại: không hài lòng nhưng luôn lịch sự. Dùng je suis très surpris(e) que…, je regrette de…, không dùng từ ngữ gay gắt.",
+          "Dùng đại từ y và en cho câu gọn: je suis allé(e) à l'agence → j'y suis retourné(e); une carte → je n'en ai toujours pas.",
+          "Mẫu câu yêu cầu: Je souhaiterais recevoir… / Pourriez-vous vérifier… / Je vous serais reconnaissant(e) de bien vouloir…",
+          "Kết thư trang trọng: Dans l'attente de votre réponse, je vous prie d'agréer, Monsieur le Directeur, mes salutations distinguées."
+        ],
+        "model": "Objet : carte bancaire non reçue\n\nMonsieur le Directeur,\n\nJe suis étudiante vietnamienne à l'université de Rennes et cliente de votre agence depuis le 3 octobre. Ce jour-là, j'ai ouvert un compte et votre conseiller m'a promis ma carte bancaire dans un délai de dix jours. Un mois plus tard, je n'en ai toujours pas.\n\nJe suis allée à l'agence le 15 octobre : on m'a répondu que la carte était en préparation. J'y suis retournée la semaine dernière, mais personne n'a pu me donner d'explication.\n\nCette situation me pose de gros problèmes. Je ne peux pas payer mes courses par carte, ni acheter un billet de train en ligne. De plus, je dois retirer de l'argent au guichet pendant les heures d'ouverture, ce qui me fait perdre beaucoup de temps entre mes cours.\n\nJe souhaiterais donc recevoir ma carte le plus rapidement possible. Pourriez-vous vérifier mon dossier et m'indiquer à quelle date je l'aurai ?\n\nDans l'attente de votre réponse, je vous prie d'agréer, Monsieur le Directeur, mes salutations distinguées.\n\nNguyễn Thu Hà"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "thu-tuc-hanh-chinh-noi",
+        "title": "Exercice en interaction — Un dossier incomplet à la CAF",
+        "prompt": "Vous avez demandé une aide au logement il y a deux mois. Aujourd'hui, vous recevez un message : votre dossier est incomplet et votre aide est bloquée. Vous ne comprenez pas, car vous pensez avoir envoyé tous les documents. Vous allez à l'accueil de la CAF. Vous expliquez votre situation, vous posez des questions pour savoir ce qui manque et ce que vous devez faire, et vous essayez d'obtenir une solution rapide.\nL'examinateur joue le rôle de l'agent de la CAF.",
+        "promptVi": "Bạn đã nộp đơn xin trợ cấp nhà ở cách đây hai tháng. Hôm nay bạn nhận được tin nhắn: hồ sơ của bạn chưa đầy đủ và khoản trợ cấp bị tạm dừng. Bạn không hiểu vì sao, vì bạn nghĩ mình đã gửi đủ giấy tờ. Bạn đến quầy tiếp đón của CAF. Bạn trình bày tình huống, hỏi xem còn thiếu gì và cần làm gì, và cố gắng tìm được giải pháp nhanh. Giám khảo đóng vai nhân viên CAF. (Khi luyện một mình: nói các lượt lời của bạn và tự tưởng tượng câu trả lời của giám khảo để phản hồi.)",
+        "level": "B1",
+        "rubric": "delf-b1-po",
+        "prepSeconds": 120,
+        "speakSeconds": 240,
+        "checklist": [
+          "Chào hỏi lịch sự và nói lý do đến",
+          "Trình bày tình huống rõ ràng (thời điểm nộp hồ sơ, tin nhắn nhận được)",
+          "Hỏi giấy tờ còn thiếu và cách bổ sung (Qu'est-ce qui manque ? Quels documents faut-il fournir ?)",
+          "Dùng y / en để trả lời ngắn gọn khi nhân viên hỏi",
+          "Hỏi về thời hạn xử lý và đề xuất giải pháp (gửi qua e-mail, nộp ngay hôm nay…)",
+          "Cảm ơn và kết thúc lịch sự"
+        ],
+        "tips": [
+          "Ở quầy hành chính, luôn bắt đầu bằng « Bonjour, madame / monsieur » rồi mới nói việc của mình.",
+          "Dùng conditionnel de politesse: Je voudrais savoir…, Pourriez-vous m'expliquer…, Est-ce que je pourrais…",
+          "Trả lời nhanh với en / y: Vous avez l'attestation ? — Oui, j'en ai une copie. Vous êtes déjà venu(e) ici ? — Oui, j'y suis venu(e) en septembre.",
+          "Nếu nhân viên nói nhanh, hãy nhờ nhắc lại hoặc ghi ra: Pourriez-vous répéter, s'il vous plaît ? / Pourriez-vous me l'écrire ?"
+        ],
+        "model": "Bonjour, madame. Je viens parce que j'ai un problème avec ma demande d'aide au logement.\nJ'ai envoyé mon dossier il y a deux mois, en septembre. Hier, j'ai reçu un message : on me dit que mon dossier est incomplet et que mon aide est bloquée. Je ne comprends pas, parce que j'ai envoyé tous les documents demandés.\nVoici mon numéro de dossier. Pourriez-vous vérifier ce qui manque, s'il vous plaît ?\nAh, l'attestation de loyer ? Je pensais que mon propriétaire l'avait envoyée. Je ne l'ai pas sur moi, mais j'en ai une copie sur mon téléphone. Est-ce que je pourrais vous l'envoyer par e-mail ?\nD'accord, je la dépose dans mon espace en ligne ce soir. Il faut fournir autre chose ? Un RIB ? Oui, j'en ai un, le voici.\nEt une fois que mon dossier sera complet, quel est le délai pour recevoir l'aide ? Est-ce que je recevrai aussi l'argent des mois précédents ?\nD'accord. Et si j'ai encore un problème, je dois revenir ici ou je peux téléphoner ?\nTrès bien. Merci beaucoup pour votre aide, madame. Bonne journée !"
+      }
     }
   ],
   "exercises": [

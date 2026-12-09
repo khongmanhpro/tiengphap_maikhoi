@@ -93,6 +93,63 @@
         { "speaker": "Hugo", "fr": "Et si tu rates un examen, pas de panique : il y a une session de rattrapage.", "vi": "Mà nếu cậu trượt môn nào thì đừng hoảng: còn có kỳ thi lại." },
         { "speaker": "Ngọc", "fr": "Merci beaucoup, Hugo ! J'apprends le français depuis trois ans, mais la vie universitaire, c'est tout un nouveau vocabulaire !", "vi": "Cảm ơn Hugo nhiều! Tớ học tiếng Pháp được ba năm rồi, nhưng đời sống đại học đúng là cả một kho từ vựng mới!" }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "he-thong-dai-hoc-viet",
+        "title": "Courriel amical — Mon premier semestre dans une université française",
+        "prompt": "Votre amie française Clara, qui vous a donné des cours de conversation au Vietnam, vous écrit :\n« Alors, ce premier semestre en France ? Raconte-moi ! Est-ce que les études sont très différentes de celles du Vietnam ? Tu préfères quel système ? »\n\nVous lui répondez par courriel. Vous lui expliquez ce que vous étudiez et comment se passent les cours (cours magistraux, TD, examens, notes…). Vous racontez une expérience qui vous a marqué(e) pendant ce semestre et vous donnez votre opinion sur les différences entre les deux systèmes.\n(160 à 180 mots)",
+        "promptVi": "Clara, cô bạn người Pháp từng dạy bạn giờ luyện nói ở Việt Nam, viết cho bạn: « Học kỳ đầu ở Pháp thế nào rồi? Kể mình nghe với! Việc học có khác nhiều so với ở Việt Nam không? Bạn thích hệ thống nào hơn? »\n\nBạn trả lời Clara bằng email. Bạn giải thích mình đang học gì và các giờ học diễn ra thế nào (bài giảng lý thuyết, giờ bài tập TD, thi cử, điểm số…). Bạn kể một trải nghiệm đáng nhớ trong học kỳ này và nêu ý kiến về sự khác nhau giữa hai hệ thống. (160–180 từ)",
+        "level": "B1",
+        "rubric": "delf-b1-pe",
+        "minWords": 160,
+        "maxWords": 200,
+        "minutes": 45,
+        "checklist": [
+          "Đúng thể loại email thân mật: chào Clara, xưng « tu », có lời chào kết và ký tên",
+          "Giới thiệu ngành, năm học (être en, faire des études de, s'inscrire à)",
+          "Giải thích cách học ở Pháp: cours magistral, TD, partiels, điểm trên 20…",
+          "Kể một trải nghiệm đáng nhớ trong học kỳ bằng các thì quá khứ",
+          "So sánh với Việt Nam và nêu quan điểm có lý do",
+          "Dùng đúng depuis / il y a / pendant / dans; độ dài 160–180 từ"
+        ],
+        "tips": [
+          "Phân biệt: J'habite à Lille depuis septembre (vẫn đang ở → présent) / Je suis arrivé(e) il y a quatre mois (passé composé) / J'ai révisé pendant trois semaines / Le semestre commence dans une semaine.",
+          "Dùng đúng giới từ: je suis en master 1, je fais des études de gestion, je me suis inscrit(e) à l'université de…",
+          "Đừng chỉ liệt kê thông tin về hệ thống LMD — giám khảo chấm cả khả năng « kể sự việc » và « nêu suy nghĩ »: hãy kể một chuyện cụ thể và nói cảm nhận của bạn.",
+          "Email cho bạn thân: mở bằng Chère Clara, / Coucou Clara !, kết bằng Je t'embrasse, / Bises, / À bientôt !"
+        ],
+        "model": "Chère Clara,\n\nMerci pour ton message ! Je suis à Lille depuis quatre mois et tout se passe bien.\n\nComme tu le sais, je suis en master 1 de gestion. Ici, il y a deux types de cours : les cours magistraux, en amphi, où le professeur parle pendant deux heures, et les TD, en petits groupes, où on fait des exercices et des exposés. Au Vietnam, on écoutait surtout le professeur ; ici, il faut participer et donner son avis.\n\nLe moment le plus difficile a été la période des partiels, en décembre. J'ai révisé pendant trois semaines, mais j'avais très peur. Finalement, j'ai eu 12 de moyenne. Au début, j'étais déçue, puis mes camarades m'ont expliqué qu'en France, 12 sur 20, c'est une bonne note !\n\nÀ mon avis, le système français est plus exigeant, car on doit travailler seul et organiser son temps. Pourtant, je préfère cette méthode : j'apprends à réfléchir, pas seulement à mémoriser.\n\nLe deuxième semestre commence dans une semaine. Je t'écrirai bientôt !\n\nJe t'embrasse,\nNgọc"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "he-thong-dai-hoc-noi",
+        "title": "Expression d'un point de vue — Contrôle continu ou partiels ?",
+        "prompt": "Document :\n« La fin des partiels ? »\nDans plusieurs universités, les grands examens de fin de semestre disparaissent peu à peu. Ils sont remplacés par le contrôle continu : des petits devoirs, des exposés et des tests pendant tout le semestre. Pour les défenseurs de ce système, les étudiants travaillent plus régulièrement et sont moins stressés. Mais d'autres étudiants se plaignent : avec le contrôle continu, on est évalué toutes les semaines et on n'a jamais de pause.\n\nDégagez le thème soulevé par ce document. Présentez ensuite votre opinion sur ce thème de manière argumentée et avec des exemples. L'examinateur pourra vous poser quelques questions.",
+        "promptVi": "Tài liệu: « Hết thời thi cuối kỳ? ». Ở nhiều trường đại học, các kỳ thi lớn cuối học kỳ dần biến mất. Thay vào đó là đánh giá thường xuyên (contrôle continu): các bài tập nhỏ, bài thuyết trình và bài kiểm tra trong suốt học kỳ. Theo những người ủng hộ, sinh viên học đều đặn hơn và ít căng thẳng hơn. Nhưng một số sinh viên khác phàn nàn: với cách này, tuần nào cũng bị kiểm tra và không bao giờ được nghỉ.\n\nHãy nêu chủ đề mà tài liệu đặt ra, sau đó trình bày quan điểm của bạn về chủ đề này, có lập luận và ví dụ. Giám khảo có thể hỏi thêm vài câu.",
+        "level": "B1",
+        "rubric": "delf-b1-po",
+        "prepSeconds": 600,
+        "speakSeconds": 300,
+        "checklist": [
+          "Giới thiệu ngắn nội dung tài liệu và đặt vấn đề",
+          "Nêu rõ quan điểm của bạn",
+          "Đưa ra ít nhất 2 lập luận, dùng đúng từ vựng đại học (partiel, contrôle continu, TD, moyenne, rattrapage…)",
+          "Có ví dụ từ trải nghiệm học tập ở Việt Nam hoặc ở Pháp, dùng đúng depuis / il y a / pendant",
+          "Nhắc tới ý kiến trái chiều và phản hồi",
+          "Có kết luận rõ ràng"
+        ],
+        "tips": [
+          "Trong 10 phút chuẩn bị, đừng viết cả bài ra giấy — chỉ ghi dàn ý bằng từ khoá: vấn đề → quan điểm → 2–3 lập luận + ví dụ → ý kiến trái chiều → kết luận. Đọc nguyên văn sẽ bị đánh giá thấp.",
+          "Ôn từ vựng của bài: cours magistral, TD, partiel, rattrapage, moyenne, semestre — dùng chính xác sẽ ghi điểm « lexique ».",
+          "Kể trải nghiệm thật với các từ chỉ thời gian: Il y a trois ans, au Vietnam, je… / Depuis septembre, j'ai un test chaque semaine… / J'ai révisé pendant…",
+          "Khi giám khảo hỏi thêm (Et pour les étudiants étrangers ?), hãy trả lời có lý do, không chỉ « oui / non »."
+        ],
+        "model": "Ce document parle de l'évaluation à l'université. Dans certaines universités, les partiels de fin de semestre sont remplacés par le contrôle continu, c'est-à-dire des devoirs, des exposés et des tests pendant tout le semestre. La question est donc : quel système est le meilleur pour les étudiants ?\n\nPour moi, le contrôle continu est plus juste, mais il ne faut pas exagérer.\n\nD'abord, avec le contrôle continu, on travaille régulièrement. Au Vietnam, il y a trois ans, je révisais seulement une semaine avant les examens, et j'oubliais tout après. Depuis que je suis en France, j'ai des petits tests en TD presque chaque semaine, et je retiens beaucoup mieux les cours.\n\nEnsuite, une seule mauvaise journée ne détruit pas tout le semestre. Avec un partiel, si on est malade ou très stressé ce jour-là, on doit passer le rattrapage. Avec plusieurs notes, la moyenne montre mieux le vrai niveau de l'étudiant.\n\nCependant, je comprends les étudiants qui se plaignent. Le mois dernier, j'ai eu deux exposés et trois devoirs pendant la même semaine, et j'étais épuisé ! Pour les étudiants étrangers, qui ont besoin de plus de temps pour lire en français, c'est encore plus difficile.\n\nEn conclusion, je pense que la meilleure solution, c'est un mélange : quelques évaluations bien organisées pendant le semestre, et un examen final moins important. Voilà mon avis."
+      }
     }
   ],
   "exercises": [

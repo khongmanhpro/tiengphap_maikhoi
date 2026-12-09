@@ -103,6 +103,54 @@
         { "speaker": "Mai", "fr": "Parfait ! Une grande fille blonde avec des lunettes rouges. À demain !", "vi": "Tuyệt! Một cô gái cao, tóc vàng, đeo kính đỏ. Mai gặp nhé!" },
         { "speaker": "Lucas", "fr": "Merci, Mai ! Tu es super !", "vi": "Cảm ơn Mai! Cậu tuyệt lắm!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Anh họ của Léa trông thế nào?",
+      "intro": "Ở quán cà phê, Léa tả anh họ Hugo cho Nam vì Nam chưa gặp Hugo bao giờ. Nghe đoạn hội thoại rồi trả lời câu hỏi.",
+      "script": "— Nam, tu connais Hugo, mon cousin ?\n— Non. Il est comment ?\n— Il est grand et mince. Il a vingt ans.\n— Il a les cheveux longs ?\n— Non, il a les cheveux courts et bruns. Et il a les yeux verts.\n— Il porte des lunettes ?\n— Non, mais il a une petite barbe.\n— Et de caractère, il est comment ?\n— Il est très drôle et sympa. Et il est sportif : il adore le foot.\n— Ah ! C'est le grand garçon brun, là, devant la porte ?\n— Oui, c'est lui ! Salut, Hugo !",
+      "questions": [
+        {
+          "prompt": "Hugo est…",
+          "options": [
+            "petit et mince.",
+            "grand et mince.",
+            "de taille moyenne."
+          ],
+          "answer": 1,
+          "explain": "« Il est grand et mince. » — cao và mảnh khảnh."
+        },
+        {
+          "prompt": "Il a les cheveux…",
+          "options": [
+            "courts et bruns.",
+            "longs et bruns.",
+            "courts et blonds."
+          ],
+          "answer": 0,
+          "explain": "« il a les cheveux courts et bruns » — tóc ngắn, màu nâu sẫm."
+        },
+        {
+          "prompt": "Il a les yeux de quelle couleur ?",
+          "options": [
+            "Bleus.",
+            "Marron.",
+            "Verts."
+          ],
+          "answer": 2,
+          "explain": "« il a les yeux verts » — mắt màu xanh lá."
+        },
+        {
+          "prompt": "De caractère, Hugo est…",
+          "options": [
+            "timide et sérieux.",
+            "drôle et sympa.",
+            "sérieux et gentil."
+          ],
+          "answer": 1,
+          "explain": "« Il est très drôle et sympa. »"
+        }
+      ]
     }
   ],
   "exercises": [

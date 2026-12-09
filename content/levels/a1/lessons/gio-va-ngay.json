@@ -106,6 +106,54 @@
         { "speaker": "Linh", "fr": "Oh là là ! J'ai un cours à midi. À samedi, Lucas !", "vi": "Chết rồi! Mình có tiết học lúc 12 giờ. Hẹn thứ Bảy nhé, Lucas!" },
         { "speaker": "Lucas", "fr": "À samedi, Linh !", "vi": "Hẹn thứ Bảy, Linh!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Hẹn học nhóm và mời sinh nhật",
+      "intro": "Minh gọi điện cho Julie, bạn cùng lớp, để hẹn học ở thư viện và mời cô đến dự sinh nhật. Nghe kỹ ngày giờ rồi trả lời câu hỏi.",
+      "script": "— Allô, Julie ? C'est Minh. Tu es libre demain ?\n— Demain, c'est mardi ? Non, le mardi, j'ai des cours toute la journée.\n— Et mercredi ?\n— Mercredi, oui ! Le matin, je travaille, mais l'après-midi, je suis libre.\n— Super ! Rendez-vous à la bibliothèque à deux heures et demie ?\n— Deux heures et demie… quatorze heures trente ? D'accord !\n— Et samedi, c'est mon anniversaire. Le dîner est chez moi, à sept heures et quart du soir.\n— Samedi, le vingt et un mars ? Génial ! À mercredi, Minh !",
+      "questions": [
+        {
+          "prompt": "Le rendez-vous à la bibliothèque, c'est quel jour ?",
+          "options": [
+            "Mardi.",
+            "Mercredi.",
+            "Samedi."
+          ],
+          "answer": 1,
+          "explain": "Mardi Julie có giờ học cả ngày; họ hẹn « Mercredi, oui ! … l'après-midi, je suis libre »."
+        },
+        {
+          "prompt": "Le rendez-vous est à quelle heure ?",
+          "options": [
+            "14 h 30.",
+            "12 h 30.",
+            "14 h 15."
+          ],
+          "answer": 0,
+          "explain": "« deux heures et demie… quatorze heures trente » = 2 giờ rưỡi chiều, tức 14 h 30."
+        },
+        {
+          "prompt": "L'anniversaire de Minh, c'est quand ?",
+          "options": [
+            "Le 1er mars.",
+            "Le 21 mai.",
+            "Le 21 mars."
+          ],
+          "answer": 2,
+          "explain": "« Samedi, le vingt et un mars ? » — thứ Bảy, ngày 21 tháng 3."
+        },
+        {
+          "prompt": "Le dîner est à quelle heure ?",
+          "options": [
+            "19 h 45.",
+            "19 h 15.",
+            "17 h 15."
+          ],
+          "answer": 1,
+          "explain": "« à sept heures et quart du soir » — 7 giờ 15 tối = 19 h 15. (19 h 45 là « huit heures moins le quart ».)"
+        }
+      ]
     }
   ],
   "exercises": [

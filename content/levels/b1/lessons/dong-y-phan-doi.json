@@ -96,6 +96,63 @@
         { "speaker": "Khoa", "fr": "Oui, là, je suis tout à fait d'accord. Un petit boulot le week-end, pourquoi pas !", "vi": "Ừ, cái này thì tớ hoàn toàn đồng ý. Làm thêm cuối tuần thì sao lại không!" },
         { "speaker": "Camille", "fr": "Alors, on est d'accord : travailler un peu, oui, mais pas au détriment des études.", "vi": "Vậy là mình thống nhất nhé: làm thêm một chút thì được, nhưng không được ảnh hưởng đến việc học." }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "dong-y-phan-doi-viet",
+        "title": "Courrier des lecteurs — Faut-il supprimer les notes à l'université ?",
+        "prompt": "Dans le magazine « Vie étudiante », vous lisez cet extrait d'article :\n« Les notes sur 20 stressent les étudiants et créent de la compétition entre eux. Il faudrait les supprimer et les remplacer par des commentaires écrits. » — Paul R., professeur\n\nVous écrivez au courrier des lecteurs du magazine pour réagir à cet article. Vous dites si vous êtes d'accord ou non avec Paul R., vous reconnaissez les points positifs de son idée, puis vous présentez vos propres arguments avec des exemples tirés de votre expérience d'étudiant(e).\n(160 à 180 mots)",
+        "promptVi": "Trên tạp chí « Vie étudiante », bạn đọc được đoạn trích sau: « Điểm số trên thang 20 khiến sinh viên căng thẳng và tạo ra cạnh tranh giữa họ. Nên bỏ điểm số và thay bằng nhận xét bằng văn bản. » — Paul R., giáo sư\n\nBạn viết thư gửi mục « Thư bạn đọc » của tạp chí để phản hồi bài báo. Bạn nói mình có đồng ý với Paul R. hay không, thừa nhận những điểm hợp lý trong ý kiến của ông, rồi trình bày lập luận của chính mình kèm ví dụ từ trải nghiệm học tập. (160–180 từ)",
+        "level": "B1",
+        "rubric": "delf-b1-pe",
+        "minWords": 160,
+        "maxWords": 200,
+        "minutes": 45,
+        "checklist": [
+          "Đúng thể loại thư bạn đọc: chào trang trọng (Madame, Monsieur,), nhắc tới bài báo, có lời chào kết và ký tên",
+          "Nêu rõ mức độ đồng ý / phản đối với ý kiến của Paul R.",
+          "Thừa nhận điểm hợp lý của ý kiến kia bằng ít nhất 2 cấu trúc nhượng bộ (certes… mais, même si, bien que, malgré, pourtant)",
+          "Đưa ra ít nhất 2 lập luận của mình, có ví dụ từ trải nghiệm học tập",
+          "Có kết luận hoặc đề xuất rõ ràng",
+          "Độ dài 160–180 từ, chia đoạn"
+        ],
+        "tips": [
+          "Thư gửi tạp chí cần văn phong trang trọng: Madame, Monsieur, / Je vous écris au sujet de l'article… / Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+          "Nhớ thức đi sau từ nối: même si + indicatif (même si les notes sont stressantes), bien que + subjonctif (bien que les notes soient stressantes), malgré + danh từ (malgré le stress).",
+          "Nêu mức độ chính xác: je suis plutôt d'accord / je ne suis pas tout à fait d'accord / je ne suis pas du tout d'accord — giám khảo đánh giá cao sắc thái.",
+          "So sánh cách chấm điểm ở Việt Nam và ở Pháp giúp bài thuyết phục và mang dấu ấn cá nhân hơn."
+        ],
+        "model": "Madame, Monsieur,\n\nJe vous écris au sujet de l'article de Paul R. sur la suppression des notes à l'université. Je suis étudiant vietnamien en master à Toulouse, et je ne suis pas tout à fait d'accord avec lui.\n\nCertes, les notes peuvent être stressantes. Au Vietnam, j'avais toujours peur d'avoir une mauvaise note, et je comparais sans cesse mes résultats avec ceux de mes camarades. Je comprends donc qu'on veuille changer ce système.\n\nPourtant, je pense que les notes sont utiles. Bien qu'elles soient parfois sévères, elles montrent clairement notre niveau. L'année dernière, quand j'ai eu 8 sur 20 en statistiques, j'ai compris que je devais travailler davantage, et j'ai réussi le rattrapage. De plus, même si les commentaires sont intéressants, les professeurs n'ont pas toujours le temps d'en écrire pour cent étudiants.\n\nÀ mon avis, il ne faut donc pas supprimer les notes, mais les accompagner d'un court commentaire. Malgré le travail supplémentaire, ce serait plus juste pour tout le monde.\n\nVeuillez agréer, Madame, Monsieur, mes salutations distinguées.\n\nMinh Trần"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "dong-y-phan-doi-noi",
+        "title": "Expression d'un point de vue — L'année de césure",
+        "prompt": "Document :\n« L'année de césure : une pause utile ? »\nDe plus en plus de jeunes Français décident de faire une pause d'un an pendant leurs études. Ils partent travailler, voyager ou faire du bénévolat avant de reprendre leur formation. Pour eux, c'est une expérience qui aide à mieux se connaître et à choisir son futur métier. Mais certains parents s'inquiètent : selon eux, c'est une année perdue, et il est difficile de se remettre à étudier après.\n\nDégagez le thème soulevé par ce document. Présentez ensuite votre opinion sur ce thème de manière argumentée et avec des exemples. L'examinateur pourra vous poser quelques questions.",
+        "promptVi": "Tài liệu: « Năm nghỉ giữa chừng (gap year): một khoảng nghỉ có ích? ». Ngày càng nhiều bạn trẻ Pháp quyết định tạm nghỉ một năm trong quá trình học. Họ đi làm, đi du lịch hoặc làm tình nguyện trước khi quay lại học tiếp. Với họ, đó là trải nghiệm giúp hiểu bản thân hơn và chọn nghề nghiệp tương lai. Nhưng một số phụ huynh lo lắng: theo họ, đó là một năm phí hoài, và sau đó rất khó quay lại việc học.\n\nHãy nêu chủ đề mà tài liệu đặt ra, sau đó trình bày quan điểm của bạn về chủ đề này, có lập luận và ví dụ. Giám khảo có thể hỏi thêm vài câu.",
+        "level": "B1",
+        "rubric": "delf-b1-po",
+        "prepSeconds": 600,
+        "speakSeconds": 300,
+        "checklist": [
+          "Giới thiệu ngắn nội dung tài liệu và nêu vấn đề tranh luận",
+          "Nêu rõ quan điểm và mức độ đồng ý (tout à fait, plutôt, pas vraiment…)",
+          "Đưa ra ít nhất 2 lập luận có ví dụ (bản thân, bạn bè, so sánh với Việt Nam)",
+          "Nhắc tới ý kiến trái chiều (các phụ huynh lo lắng) và phản hồi bằng cấu trúc nhượng bộ",
+          "Dùng đúng thức: même si + indicatif, bien que + subjonctif, malgré + danh từ",
+          "Có kết luận rõ ràng"
+        ],
+        "tips": [
+          "Trong 10 phút chuẩn bị, đừng viết cả bài ra giấy — chỉ ghi dàn ý bằng từ khoá: vấn đề → quan điểm → 2–3 lập luận + ví dụ → ý kiến trái chiều → kết luận. Đọc nguyên văn sẽ bị đánh giá thấp.",
+          "Cấu trúc nhượng bộ là « vũ khí » của phần này: C'est vrai que…, mais… / Certes…, pourtant… / Même si…, je pense que… / Bien que ce soit…, …",
+          "Ở Việt Nam, nghỉ học một năm còn ít phổ biến — hãy dùng sự khác biệt này làm ví dụ: Au Vietnam, beaucoup de parents pensent que…",
+          "Khi giám khảo phản bác: « Je ne vois pas les choses comme ça », « Vous avez raison sur ce point, mais… », « Je suis plutôt d'accord, pourtant… »"
+        ],
+        "model": "Ce document parle de l'année de césure, c'est-à-dire une pause d'un an pendant les études. Les jeunes qui la choisissent partent travailler, voyager ou faire du bénévolat. Pour eux, c'est une expérience enrichissante, mais certains parents pensent que c'est une année perdue. La question est donc : est-ce qu'une année de césure est vraiment utile ?\n\nPersonnellement, je suis plutôt d'accord avec les jeunes, mais à une condition : il faut avoir un vrai projet.\n\nD'abord, une année de césure permet de découvrir le monde du travail. Mon cousin, par exemple, a travaillé un an dans un hôtel en Australie. Il a amélioré son anglais et, surtout, il a compris qu'il voulait faire des études de tourisme. Il est revenu beaucoup plus motivé.\n\nEnsuite, on devient plus autonome. Quand on doit trouver un logement ou gérer son argent seul, on apprend des choses qu'on n'apprend pas à l'université.\n\nC'est vrai que les parents ont raison sur un point : si on n'a pas d'objectif, on risque de perdre son temps. Au Vietnam, beaucoup de parents pensent comme eux, parce qu'ils veulent que leurs enfants finissent vite leurs études. Pourtant, bien qu'une année de césure soit un risque, je pense que c'est un risque utile quand elle est bien préparée.\n\nDonc, à mon avis, malgré les inquiétudes des parents, l'année de césure est une bonne idée pour les jeunes qui savent ce qu'ils veulent faire. Voilà ce que je pense."
+      }
     }
   ],
   "exercises": [

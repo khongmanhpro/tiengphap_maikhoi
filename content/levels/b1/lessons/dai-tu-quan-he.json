@@ -93,6 +93,63 @@
         { "speaker": "Thomas", "fr": "Et maintenant, tu es l'étudiante qui participe le plus en cours !", "vi": "Thế mà bây giờ cậu là sinh viên phát biểu nhiều nhất lớp!" },
         { "speaker": "Mai", "fr": "Tu exagères ! Mais c'est grâce à la professeure dont je t'ai parlé : elle est géniale.", "vi": "Cậu nói quá rồi! Nhưng đó là nhờ cô giáo mà tớ đã kể với cậu: cô ấy tuyệt lắm." }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "dai-tu-quan-he-viet",
+        "title": "Article de blog — Un lieu qui compte pour moi en France",
+        "prompt": "Le service des relations internationales de votre université organise un concours sur son blog : « Racontez-nous un lieu qui a compté pendant vos premiers mois en France. »\n\nVous écrivez un article pour ce blog. Vous décrivez ce lieu (où il se trouve, comment il est), vous racontez le jour où vous l'avez découvert et les personnes que vous y avez rencontrées. Vous expliquez pourquoi ce lieu est important pour vous et ce qu'il vous rappelle de votre pays.\n(160 à 180 mots)",
+        "promptVi": "Phòng quan hệ quốc tế của trường bạn tổ chức một cuộc thi trên blog: « Hãy kể cho chúng tôi về một nơi có ý nghĩa với bạn trong những tháng đầu tiên ở Pháp. »\n\nBạn viết một bài cho blog này. Bạn miêu tả nơi đó (ở đâu, trông như thế nào), kể lại ngày bạn khám phá ra nó và những người bạn đã gặp ở đó. Bạn giải thích vì sao nơi đó quan trọng với bạn và nó gợi cho bạn nhớ điều gì về quê hương. (160–180 từ)",
+        "level": "B1",
+        "rubric": "delf-b1-pe",
+        "minWords": 160,
+        "maxWords": 200,
+        "minutes": 45,
+        "checklist": [
+          "Đúng thể loại bài blog: có tiêu đề, xưng « je », giọng văn tự nhiên, gần gũi",
+          "Miêu tả nơi chốn: ở đâu, trông như thế nào",
+          "Kể lại ngày khám phá ra nơi đó bằng passé composé và imparfait",
+          "Nói về những người bạn đã gặp ở đó",
+          "Giải thích vì sao nơi đó quan trọng và liên hệ với quê nhà Việt Nam",
+          "Có ít nhất 4 mệnh đề quan hệ với qui, que, où, dont; độ dài 160–180 từ"
+        ],
+        "tips": [
+          "Mệnh đề quan hệ giúp câu miêu tả giàu thông tin: un café qui se trouve…, une serveuse que tout le monde connaît, le quartier où j'habite, un endroit dont je me souviens…",
+          "Dùng où cho cả thời gian: le jour où je suis arrivé(e), le soir où j'ai découvert… — không nói « le jour quand » ✗.",
+          "Nhớ hoà hợp quá khứ phân từ khi que đứng trước: les amis que j'ai rencontrés, l'épicerie que j'ai découverte.",
+          "Phân vai các thì: imparfait để tả khung cảnh, cảm xúc (il pleuvait, j'étais seul) và passé composé cho các sự việc chính (je suis entré, j'ai trouvé)."
+        ],
+        "model": "La petite épicerie de mon quartier\n\nQuand je pense à mes premiers mois à Lyon, je pense tout de suite à une petite épicerie asiatique qui se trouve dans le quartier où j'habite.\n\nJe me souviens très bien du jour où je l'ai découverte. C'était en octobre, il pleuvait et je me sentais un peu seul. En passant dans la rue, j'ai senti une odeur que je connaissais bien : la citronnelle ! Je suis entré et j'ai trouvé tous les produits dont j'avais besoin pour cuisiner comme chez moi : du nước mắm, des herbes fraîches, des nouilles de riz.\n\nLa propriétaire, Mme Lan, est une Vietnamienne qui vit en France depuis trente ans. Elle m'a donné beaucoup de conseils et m'a présenté d'autres étudiants qu'elle connaissait. Aujourd'hui, ce sont les amis que je retrouve chaque dimanche pour cuisiner ensemble.\n\nPour moi, cette épicerie est bien plus qu'un magasin. C'est un endroit où je retrouve un peu de mon pays, et dont je me souviendrai toute ma vie."
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "dai-tu-quan-he-noi",
+        "title": "Exercice en interaction — Convaincre un ami de visiter votre région",
+        "prompt": "Votre ami français Thomas a quelques semaines de vacances cet été. Il voudrait voyager en Asie, mais il hésite à aller au Vietnam : il ne connaît pas le pays et il pense que c'est trop loin et trop compliqué. Vous lui montrez des photos de votre ville natale et vous essayez de le convaincre d'y aller. Vous décrivez les lieux, les plats et les personnes que vous aimez, et vous répondez à ses inquiétudes.\nL'examinateur joue le rôle de Thomas.",
+        "promptVi": "Bạn người Pháp của bạn là Thomas có vài tuần nghỉ hè. Cậu ấy muốn đi du lịch châu Á nhưng còn ngần ngại đến Việt Nam: cậu ấy không biết gì về đất nước này và nghĩ rằng quá xa, quá phức tạp. Bạn cho Thomas xem ảnh quê mình và tìm cách thuyết phục cậu ấy đến đó. Bạn miêu tả những nơi chốn, món ăn và con người mà bạn yêu quý, và trả lời các lo ngại của cậu ấy. Giám khảo đóng vai Thomas. (Khi luyện một mình: nói các lượt lời của bạn và tự tưởng tượng câu trả lời của giám khảo để phản hồi.)",
+        "level": "B1",
+        "rubric": "delf-b1-po",
+        "prepSeconds": 120,
+        "speakSeconds": 240,
+        "checklist": [
+          "Mở đầu tự nhiên: hỏi chuyện kỳ nghỉ của Thomas và đưa ra ý tưởng",
+          "Miêu tả quê nhà (nơi chốn, món ăn, con người) bằng các mệnh đề quan hệ qui, que, où, dont",
+          "Kể ít nhất một kỷ niệm cá nhân gắn với nơi đó",
+          "Trả lời các lo ngại của Thomas (xa, khó đi lại, bất đồng ngôn ngữ…)",
+          "Đưa ra đề xuất cụ thể (lịch trình, người có thể giúp…)",
+          "Hỏi lại ý kiến của Thomas và kết thúc hội thoại tự nhiên"
+        ],
+        "tips": [
+          "Đây là hội thoại « tu » giữa hai người bạn: giọng thân mật, nhiệt tình, nhưng vẫn nói câu hoàn chỉnh.",
+          "Chuẩn bị sẵn vài câu mô tả có mệnh đề quan hệ: C'est la ville où j'ai grandi. C'est un plat que ma mère prépare souvent. Il y a un marché dont tout le monde parle.",
+          "Thuyết phục không chỉ là khen: lắng nghe lo ngại của Thomas, thừa nhận rồi đưa giải pháp (C'est vrai, mais…, Ne t'inquiète pas, …).",
+          "Phản hồi câu trả lời của giám khảo (Ah bon ?, Je comprends.) rồi mới nói tiếp — đây là hội thoại, không phải độc thoại."
+        ],
+        "model": "Salut Thomas ! Alors, tu as décidé où tu pars cet été ?\nTu hésites encore ? Regarde ces photos : c'est Huế, la ville où j'ai grandi. Tu vois ce bâtiment ? C'est la citadelle, un endroit qui est très célèbre au Vietnam.\nEt ça, c'est le bún bò Huế, un plat que tout le monde adore chez moi. Il est un peu épicé, mais tu vas aimer, j'en suis sûr !\nC'est vrai que le voyage est long. Mais une fois là-bas, c'est assez simple : il y a des trains et des bus qui relient les grandes villes.\nTu as peur de ne pas comprendre les gens ? Ne t'inquiète pas. Ma sœur, dont je t'ai déjà parlé, habite toujours à Huế et elle parle bien anglais. Elle pourrait te faire visiter la ville.\nMoi, je me souviens encore du jour où j'ai fait une promenade en bateau sur la rivière des Parfums avec mes amis. C'est un moment que je n'oublierai jamais.\nAlors, qu'est-ce que tu en penses ? Si tu veux, on prépare ton itinéraire ensemble ce week-end.\nSuper ! Je suis sûr que tu ne vas pas le regretter."
+      }
     }
   ],
   "exercises": [

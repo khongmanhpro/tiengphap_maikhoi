@@ -112,6 +112,54 @@
         { "speaker": "Sophie", "fr": "Un peu ? Vous parlez très bien français !", "vi": "Một chút thôi ư? Anh nói tiếng Pháp rất giỏi mà!" },
         { "speaker": "Minh", "fr": "Merci, vous êtes gentille !", "vi": "Cảm ơn chị, chị khen quá lời rồi!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Giao lưu ngôn ngữ ở Lyon",
+      "intro": "Ở một buổi giao lưu ngôn ngữ tại Lyon, Lan làm quen với Kenji. Nghe đoạn hội thoại rồi trả lời câu hỏi.",
+      "script": "— Bonsoir ! Je m'appelle Kenji. Et vous ?\n— Bonsoir, Kenji. Moi, c'est Lan. Vous êtes japonais ?\n— Oui, je suis japonais, de Tokyo. Et vous, vous êtes chinoise ?\n— Non, je suis vietnamienne. Qu'est-ce que vous faites dans la vie ?\n— Je suis cuisinier. Je travaille dans un restaurant à Lyon. Et vous ?\n— Moi, je suis pharmacienne. Je travaille dans une pharmacie, près de l'hôpital.\n— Vous parlez anglais ?\n— Oui, et un peu allemand. Mon mari est allemand !\n— Moi, je parle japonais, anglais et un peu français.",
+      "questions": [
+        {
+          "prompt": "Kenji est…",
+          "options": [
+            "chinois.",
+            "vietnamien.",
+            "japonais."
+          ],
+          "answer": 2,
+          "explain": "« Oui, je suis japonais, de Tokyo. »"
+        },
+        {
+          "prompt": "Quel est le métier de Kenji ?",
+          "options": [
+            "Il est serveur.",
+            "Il est cuisinier.",
+            "Il est médecin."
+          ],
+          "answer": 1,
+          "explain": "« Je suis cuisinier. Je travaille dans un restaurant » — Kenji là đầu bếp."
+        },
+        {
+          "prompt": "Où travaille Lan ?",
+          "options": [
+            "Dans une pharmacie.",
+            "À l'hôpital.",
+            "Dans un restaurant."
+          ],
+          "answer": 0,
+          "explain": "« je suis pharmacienne. Je travaille dans une pharmacie, près de l'hôpital » — hiệu thuốc ở gần bệnh viện, nhưng Lan làm ở hiệu thuốc."
+        },
+        {
+          "prompt": "Le mari de Lan est…",
+          "options": [
+            "anglais.",
+            "allemand.",
+            "vietnamien."
+          ],
+          "answer": 1,
+          "explain": "« Mon mari est allemand ! » — vì vậy Lan nói được « un peu allemand »."
+        }
+      ]
     }
   ],
   "exercises": [

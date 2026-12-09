@@ -94,6 +94,63 @@
         { "speaker": "Linh", "fr": "Tu as raison. Si j'étais lui, je commencerais aussi à apprendre le français tout de suite !", "vi": "Cậu nói đúng. Nếu tớ là nó, tớ cũng sẽ bắt đầu học tiếng Pháp ngay!" },
         { "speaker": "Lucas", "fr": "Alors dis-lui : s'il a besoin d'aide pour son dossier, je suis là !", "vi": "Vậy cậu nói với em ấy nhé: nếu cần giúp làm hồ sơ thì có tớ đây!" }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "neu-thi-viet",
+        "title": "Article — Si j'étais président(e) de l'université…",
+        "prompt": "Le magazine des étudiants de votre université lance un concours d'écriture sur le thème : « Si vous étiez président(e) de l'université pendant un an, que changeriez-vous ? »\n\nVous écrivez un article pour participer au concours. Vous présentez rapidement votre situation d'étudiant(e) et ce qui ne vous plaît pas aujourd'hui dans votre université. Vous imaginez au moins deux changements que vous feriez et vous expliquez quelles seraient leurs conséquences pour les étudiants, en particulier pour les étudiants étrangers.\n(160 à 180 mots)",
+        "promptVi": "Tạp chí sinh viên của trường bạn mở cuộc thi viết với chủ đề: « Nếu được làm hiệu trưởng trong một năm, bạn sẽ thay đổi điều gì? »\n\nBạn viết một bài báo để dự thi. Bạn giới thiệu ngắn về bản thân và những điều bạn chưa hài lòng ở trường hiện nay. Bạn tưởng tượng ít nhất hai thay đổi mà bạn sẽ thực hiện và giải thích hệ quả của chúng đối với sinh viên, nhất là sinh viên nước ngoài. (160–180 từ)",
+        "level": "B1",
+        "rubric": "delf-b1-pe",
+        "minWords": 160,
+        "maxWords": 200,
+        "minutes": 45,
+        "checklist": [
+          "Đúng thể loại bài báo: có tiêu đề, mở bài giới thiệu bản thân, chia đoạn",
+          "Nêu tình hình hiện tại và điều bạn chưa hài lòng (dùng présent)",
+          "Tưởng tượng ít nhất 2 thay đổi với si + imparfait → conditionnel présent",
+          "Giải thích hệ quả của từng thay đổi cho sinh viên, đặc biệt là sinh viên nước ngoài",
+          "Có kết luận (si seulement…, ce serait…)",
+          "Không có futur / conditionnel ngay sau si; độ dài 160–180 từ"
+        ],
+        "tips": [
+          "Quy tắc vàng: si + imparfait, vế chính dùng conditionnel — Si j'étais président, je créerais… (không viết « si je serais » ✗).",
+          "Đa dạng hoá cấu trúc: s'il y avait…, si l'université avait plus d'argent…, si seulement…, chacun pourrait…",
+          "Ôn các gốc conditionnel bất quy tắc: ser-, aur-, fer-, ir-, pourr-, voudr-, devr-, faudr-.",
+          "Ý tưởng nên cụ thể, gắn với đời sống du học sinh: giờ mở cửa thư viện, chương trình kết đôi (tandem) với sinh viên Pháp, bếp chung trong ký túc xá, hỗ trợ thủ tục hành chính…"
+        ],
+        "model": "Si j'étais président de l'université…\n\nJe suis étudiant vietnamien en deuxième année de licence d'informatique à Grenoble. J'aime beaucoup mon université, mais certaines choses pourraient être meilleures.\n\nD'abord, si j'étais président, j'ouvrirais la bibliothèque le soir jusqu'à minuit et le dimanche. Aujourd'hui, elle ferme tôt, et beaucoup d'étudiants n'ont pas d'endroit calme pour travailler, surtout ceux qui habitent dans de petites chambres.\n\nEnsuite, je créerais un programme de parrainage pour les nouveaux étudiants étrangers. Chacun aurait un « parrain » français qui l'aiderait pendant le premier semestre. Si nous avions quelqu'un pour nous expliquer les démarches et le fonctionnement des cours, nous perdrions moins de temps et nous serions moins seuls.\n\nEnfin, s'il y avait assez d'argent, je ferais construire une grande cuisine commune dans chaque résidence. Les étudiants pourraient cuisiner ensemble et faire découvrir les plats de leur pays.\n\nBien sûr, ce n'est qu'un rêve. Mais si seulement l'université écoutait un peu plus ses étudiants, la vie sur le campus serait plus agréable pour tout le monde !"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "neu-thi-noi",
+        "title": "Expression d'un point de vue — Un salaire pour les étudiants ?",
+        "prompt": "Document :\n« Et si on payait les étudiants pour étudier ? »\nDes associations proposent de verser chaque mois une somme d'argent à tous les étudiants, qu'ils soient riches ou non. Selon elles, si les étudiants n'avaient plus besoin de travailler à côté de leurs études, ils réussiraient mieux leurs examens. Mais pour d'autres, ce serait beaucoup trop cher pour l'État, et les jeunes seraient moins motivés pour chercher un emploi.\n\nDégagez le thème soulevé par ce document. Présentez ensuite votre opinion sur ce thème de manière argumentée et avec des exemples. L'examinateur pourra vous poser quelques questions.",
+        "promptVi": "Tài liệu: « Nếu trả lương cho sinh viên để họ đi học thì sao? ». Một số hiệp hội đề xuất mỗi tháng trả một khoản tiền cho tất cả sinh viên, dù giàu hay không. Theo họ, nếu sinh viên không còn phải đi làm thêm, họ sẽ thi tốt hơn. Nhưng những người khác cho rằng như vậy sẽ quá tốn kém cho nhà nước, và người trẻ sẽ kém động lực tìm việc làm hơn.\n\nHãy nêu chủ đề mà tài liệu đặt ra, sau đó trình bày quan điểm của bạn về chủ đề này, có lập luận và ví dụ. Giám khảo có thể hỏi thêm vài câu.",
+        "level": "B1",
+        "rubric": "delf-b1-po",
+        "prepSeconds": 600,
+        "speakSeconds": 300,
+        "checklist": [
+          "Giới thiệu ngắn nội dung tài liệu và đặt vấn đề",
+          "Nêu rõ quan điểm của bạn",
+          "Đưa ra ít nhất 2 lập luận dạng giả định: si + imparfait → conditionnel présent",
+          "Có ví dụ cụ thể (bản thân, bạn bè đi làm thêm, so sánh với Việt Nam)",
+          "Phản hồi ý kiến trái chiều (quá tốn kém, sinh viên kém động lực)",
+          "Có kết luận, có thể đề xuất giải pháp khác (À la place du gouvernement, je…)"
+        ],
+        "tips": [
+          "Trong 10 phút chuẩn bị, đừng viết cả bài ra giấy — chỉ ghi dàn ý bằng từ khoá: vấn đề → quan điểm → 2–3 lập luận + ví dụ → ý kiến trái chiều → kết luận. Đọc nguyên văn sẽ bị đánh giá thấp.",
+          "Đề bài là một giả định → cơ hội vàng để dùng si + imparfait + conditionnel: Si chaque étudiant recevait…, il pourrait… / Ce serait… / Les étudiants n'auraient plus besoin de…",
+          "Phân biệt với giả định có thể xảy ra (si + présent): Si l'État ne peut pas payer pour tout le monde, il doit au moins aider…",
+          "Khi giám khảo hỏi « Et vous, que feriez-vous avec cet argent ? », hãy trả lời bằng conditionnel: J'arrêterais…, je pourrais…, j'aurais plus de temps pour…"
+        ],
+        "model": "Ce document parle d'une idée assez originale : donner un salaire à tous les étudiants. Selon les associations qui la défendent, les étudiants n'auraient plus besoin de travailler à côté et ils réussiraient mieux. Mais d'autres pensent que ce serait trop cher et que les jeunes seraient moins motivés. La question est donc : faut-il payer les étudiants pour étudier ?\n\nÀ mon avis, l'idée est intéressante, mais je ne suis pas sûr qu'elle soit réaliste.\n\nD'abord, c'est vrai que beaucoup d'étudiants travaillent trop. Mon colocataire, par exemple, travaille vingt heures par semaine dans un restaurant. Il est toujours fatigué et il a raté deux partiels. S'il recevait de l'argent chaque mois, il pourrait se concentrer sur ses études et il dormirait enfin normalement !\n\nEnsuite, ce serait plus juste. Aujourd'hui, les étudiants dont les parents ont de l'argent ont plus de temps pour étudier. Avec un salaire, tout le monde aurait les mêmes chances.\n\nPar contre, si on donnait la même somme à tous, même aux étudiants riches, ce serait vraiment très cher. À la place du gouvernement, je choisirais plutôt d'aider seulement les étudiants qui en ont besoin, par exemple avec plus de bourses.\n\nPour conclure, si j'avais le choix, je dirais oui à une aide pour les étudiants, mais pas à un salaire pour tous. Voilà mon point de vue."
+      }
     }
   ],
   "exercises": [

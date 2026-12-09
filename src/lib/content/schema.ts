@@ -120,10 +120,50 @@ export const RubricSchema = z.object({
 export type Rubric = z.infer<typeof RubricSchema>;
 export const RubricsSchema = z.object({ rubrics: z.array(RubricSchema).min(1) });
 
+/** Câu hỏi trắc nghiệm đọc / nghe hiểu (dùng chung bài học và đề thi) */
+export const ComprehensionQuestionSchema = z
+  .object({
+    prompt: z.string(),
+    options: z.array(z.string()).min(2).max(4),
+    answer: z.number().int().nonnegative(),
+    explain: z.string().optional(),
+  })
+  .refine((q) => q.answer < q.options.length, { message: "answer vượt quá số lựa chọn" });
+
+export const ReadingSectionSchema = z.object({
+  type: z.literal("reading"),
+  title: z.string(),
+  /** Giới thiệu ngắn bằng tiếng Việt: đây là loại văn bản gì, đọc để làm gì */
+  intro: z.string().optional(),
+  /** Văn bản tiếng Pháp (xuống dòng bằng \n) */
+  text: z.string(),
+  /** Từ khó trong bài */
+  glossary: z.array(PhraseSchema).optional(),
+  questions: z.array(ComprehensionQuestionSchema).min(2),
+});
+export type ReadingSection = z.infer<typeof ReadingSectionSchema>;
+
+export const ListeningSectionSchema = z.object({
+  type: z.literal("listening"),
+  title: z.string(),
+  intro: z.string().optional(),
+  /** Kịch bản nghe; hội thoại: mỗi lượt một dòng bắt đầu bằng "— " */
+  script: z.string(),
+  questions: z.array(ComprehensionQuestionSchema).min(2),
+});
+export type ListeningSection = z.infer<typeof ListeningSectionSchema>;
+
 export const WritingSectionSchema = z.object({ type: z.literal("writing"), task: WritingTaskSchema });
 export const SpeakingSectionSchema = z.object({ type: z.literal("speaking"), task: SpeakingTaskSchema });
 
-export const SectionSchema = z.discriminatedUnion("type", [GrammarSectionSchema, DialogueSectionSchema, WritingSectionSchema, SpeakingSectionSchema]);
+export const SectionSchema = z.discriminatedUnion("type", [
+  GrammarSectionSchema,
+  DialogueSectionSchema,
+  ReadingSectionSchema,
+  ListeningSectionSchema,
+  WritingSectionSchema,
+  SpeakingSectionSchema,
+]);
 export type Section = z.infer<typeof SectionSchema>;
 
 /* ===== Bài tập ===== */
@@ -251,12 +291,14 @@ export const PlacementSchema = z.object({
 export type Placement = z.infer<typeof PlacementSchema>;
 
 /* ===== Đề luyện thi ===== */
-export const ExamQuestionSchema = z.object({
-  prompt: z.string(),
-  options: z.array(z.string()).min(2).max(4),
-  answer: z.number().int().nonnegative(),
-  explain: z.string().optional(),
-});
+export const ExamQuestionSchema = z
+  .object({
+    prompt: z.string(),
+    options: z.array(z.string()).min(2).max(4),
+    answer: z.number().int().nonnegative(),
+    explain: z.string().optional(),
+  })
+  .refine((q) => q.answer < q.options.length, { message: "answer vượt quá số lựa chọn" });
 
 export const ExamQuestionItemSchema = z.object({
   /** Đoạn nghe (sẽ phát audio) hoặc đoạn đọc. Phần ngữ pháp có thể bỏ trống. */
@@ -323,3 +365,42 @@ export const PronunciationSchema = z.object({
     .min(1),
 });
 export type Pronunciation = z.infer<typeof PronunciationSchema>;
+
+/* ===== Kiểm tra cuối cấp (content/levels/<lv>/test.json) ===== */
+export const LevelTestSchema = z.object({
+  level: LevelSchema,
+  title: z.string(),
+  description: z.string(),
+  minutes: z.number().int().positive(),
+  /** Phần trăm câu đúng tối thiểu để nhận chứng nhận */
+  passPct: z.number().int().min(1).max(100),
+  parts: z.array(ExamQuestionPartSchema).min(1),
+});
+export type LevelTest = z.infer<typeof LevelTestSchema>;
+
+/* ===== Bảng chia động từ (content/verbs.json) ===== */
+const Six = z.array(z.string().min(1)).length(6);
+export const VERB_TENSES = ["present", "passeCompose", "imparfait", "futur", "conditionnel", "subjonctif"] as const;
+export const VerbSchema = z.object({
+  /** Động từ nguyên mẫu, vd. "aller", "se lever" */
+  inf: z.string(),
+  vi: z.string(),
+  group: z.enum(["1", "2", "3"]),
+  aux: z.enum(["avoir", "être"]),
+  ppart: z.string(),
+  /** Cấp độ bắt đầu gặp động từ này */
+  level: LevelSchema,
+  /** Ghi chú ngắn bằng tiếng Việt (bất quy tắc, lưu ý chính tả…) */
+  note: z.string().optional(),
+  /** Mỗi thì 6 ngôi đầy đủ chủ ngữ: je/j', tu, il/elle/on, nous, vous, ils/elles; subjonctif có "que" */
+  tenses: z.object({
+    present: Six,
+    passeCompose: Six,
+    imparfait: Six,
+    futur: Six,
+    conditionnel: Six,
+    subjonctif: Six,
+  }),
+});
+export type Verb = z.infer<typeof VerbSchema>;
+export const VerbsSchema = z.object({ verbs: z.array(VerbSchema).min(1) });

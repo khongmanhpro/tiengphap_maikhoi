@@ -106,6 +106,138 @@
         { "speaker": "Le médecin", "fr": "Oui. Voici une ordonnance. Prenez du paracétamol trois fois par jour, pas plus.", "vi": "Có. Đây là đơn thuốc. Chị uống paracetamol ba lần mỗi ngày, không hơn." },
         { "speaker": "Thảo", "fr": "Merci, docteur. Je passe à la pharmacie tout de suite.", "vi": "Cảm ơn bác sĩ. Tôi ra hiệu thuốc ngay đây." }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Gọi điện đặt lịch khám",
+      "intro": "Một bệnh nhân gọi đến phòng khám của bác sĩ Morel để xin lịch khám gấp. Nghe cuộc gọi với cô thư ký rồi trả lời câu hỏi.",
+      "script": "— Cabinet du docteur Morel, bonjour.\n— Bonjour, madame. Je voudrais prendre rendez-vous avec le docteur, s'il vous plaît. C'est assez urgent.\n— Qu'est-ce qui ne va pas ?\n— J'ai mal au ventre depuis hier soir et j'ai de la fièvre : trente-huit cinq.\n— Vous avez mal à la tête aussi ?\n— Non, mais je suis très fatigué et je ne mange rien.\n— D'accord. Le docteur n'a pas de place ce matin. Est-ce que vous pouvez venir cet après-midi, à seize heures quinze ?\n— Oui, c'est parfait. Il faut apporter quelque chose ?\n— Oui, vous devez apporter votre carte Vitale. En attendant, il faut boire beaucoup d'eau. Vous pouvez prendre du paracétamol, mais pas d'aspirine.\n— Merci beaucoup, madame. À cet après-midi !",
+      "questions": [
+        {
+          "prompt": "Depuis quand est-ce que le patient a mal au ventre ?",
+          "options": [
+            "Depuis ce matin.",
+            "Depuis hier soir.",
+            "Depuis trois jours."
+          ],
+          "answer": 1,
+          "explain": "« J'ai mal au ventre depuis hier soir » — depuis + thì hiện tại: đau từ tối qua đến giờ."
+        },
+        {
+          "prompt": "Quel problème est-ce que le patient n'a PAS ?",
+          "options": [
+            "La fièvre.",
+            "La fatigue.",
+            "Le mal de tête."
+          ],
+          "answer": 2,
+          "explain": "« Vous avez mal à la tête aussi ? — Non » — anh ấy không đau đầu, nhưng có sốt (« trente-huit cinq ») và rất mệt (« très fatigué »)."
+        },
+        {
+          "prompt": "Le rendez-vous est…",
+          "options": [
+            "demain matin.",
+            "ce soir à dix-huit heures.",
+            "cet après-midi à seize heures quinze."
+          ],
+          "answer": 2,
+          "explain": "« Est-ce que vous pouvez venir cet après-midi, à seize heures quinze ? — Oui, c'est parfait. »"
+        },
+        {
+          "prompt": "Qu'est-ce que le patient doit apporter ?",
+          "options": [
+            "Sa carte Vitale.",
+            "Une ordonnance.",
+            "Du paracétamol."
+          ],
+          "answer": 0,
+          "explain": "« vous devez apporter votre carte Vitale ». Paracétamol là thuốc anh ấy được phép uống trong lúc chờ."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Đọc hiểu: Hỏi đáp trên diễn đàn sinh viên",
+      "intro": "Linh bị ốm và hỏi trên diễn đàn của sinh viên Việt Nam ở Pháp nên đi khám ở đâu. Đây là kiểu thông tin rất thực tế khi mới sang Pháp: phòng y tế trường, giá khám, đơn thuốc.",
+      "text": "Forum « Étudiants vietnamiens en France » – Sujet : Malade, je fais quoi ?\nLinh_Rennes : Bonjour à tous ! J'ai mal à la gorge depuis cinq jours et je tousse beaucoup, surtout la nuit. Je n'ai pas de médecin traitant ici. Je dois aller aux urgences ?\nQuang_Lyon : Salut Linh ! Non, les urgences, c'est pour les cas graves. D'abord, tu peux aller au service de santé de ton université : pour les étudiants, c'est souvent gratuit. Il faut prendre rendez-vous sur leur site. Sinon, tu peux trouver un médecin sur Internet. Le rendez-vous coûte 30 euros, mais la Sécurité sociale rembourse une grande partie. N'oublie pas ta carte Vitale !\nMai_Paris : Après la consultation, le médecin te donne une ordonnance. Tu dois la montrer à la pharmacie pour avoir tes médicaments. Et si tu as de la fièvre, il faut rester au lit et boire beaucoup d'eau. Bon courage, Linh !",
+      "glossary": [
+        {
+          "fr": "le médecin traitant",
+          "vi": "bác sĩ gia đình (bác sĩ đăng ký theo dõi mình)"
+        },
+        {
+          "fr": "les urgences",
+          "vi": "phòng cấp cứu"
+        },
+        {
+          "fr": "grave",
+          "vi": "nặng, nghiêm trọng"
+        },
+        {
+          "fr": "rembourser",
+          "vi": "hoàn lại tiền"
+        },
+        {
+          "fr": "la Sécurité sociale",
+          "vi": "bảo hiểm xã hội / y tế nhà nước Pháp"
+        },
+        {
+          "fr": "la consultation",
+          "vi": "buổi khám bệnh"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Qu'est-ce qui ne va pas pour Linh ?",
+          "options": [
+            "Linh a mal à la gorge et tousse.",
+            "Linh a de la fièvre et mal au ventre.",
+            "Linh a mal à la tête depuis cinq jours."
+          ],
+          "answer": 0,
+          "explain": "« J'ai mal à la gorge depuis cinq jours et je tousse beaucoup »."
+        },
+        {
+          "prompt": "« Quang conseille à Linh d'aller aux urgences. »",
+          "options": [
+            "Vrai",
+            "Faux",
+            "On ne sait pas"
+          ],
+          "answer": 1,
+          "explain": "Sai: Quang trả lời « Non, les urgences, c'est pour les cas graves » — cấp cứu chỉ dành cho ca nặng."
+        },
+        {
+          "prompt": "Pour un étudiant, où est-ce que la consultation est souvent gratuite ?",
+          "options": [
+            "Chez un médecin trouvé sur Internet.",
+            "À la pharmacie.",
+            "Au service de santé de l'université."
+          ],
+          "answer": 2,
+          "explain": "« tu peux aller au service de santé de ton université : pour les étudiants, c'est souvent gratuit ». Bác sĩ tìm trên mạng thì « coûte 30 euros »."
+        },
+        {
+          "prompt": "Selon Mai, qu'est-ce que Linh doit montrer à la pharmacie ?",
+          "options": [
+            "Le rendez-vous sur Internet.",
+            "L'ordonnance du médecin.",
+            "Sa carte d'étudiant."
+          ],
+          "answer": 1,
+          "explain": "« le médecin te donne une ordonnance. Tu dois la montrer à la pharmacie » — « la » thay cho « une ordonnance »."
+        },
+        {
+          "prompt": "Combien coûte un rendez-vous chez un médecin trouvé sur Internet ?",
+          "options": [
+            "Trente euros.",
+            "C'est gratuit.",
+            "Cinq euros."
+          ],
+          "answer": 0,
+          "explain": "« Le rendez-vous coûte 30 euros, mais la Sécurité sociale rembourse une grande partie. »"
+        }
+      ]
     }
   ],
   "exercises": [

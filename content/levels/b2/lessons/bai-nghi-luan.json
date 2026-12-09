@@ -99,6 +99,64 @@
         { "speaker": "Minh", "fr": "Pour l'ouverture, je pourrais demander : « Ne faudrait-il pas mieux aider financièrement les étudiants ? »", "vi": "Về phần mở rộng, em có thể đặt câu hỏi: « Chẳng phải nên hỗ trợ tài chính cho sinh viên tốt hơn sao? »" },
         { "speaker": "Mme Garnier", "fr": "Excellent. Force est de constater que vous progressez !", "vi": "Xuất sắc. Phải thừa nhận là em đang tiến bộ đấy!" }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "bai-nghi-luan-viet",
+        "title": "Essai argumenté — Un séjour à l'étranger obligatoire ?",
+        "prompt": "Le journal de votre université prépare un dossier sur la question suivante : « Faut-il rendre obligatoire un séjour d'études à l'étranger pour tous les étudiants ? » Vous rédigez un essai argumenté pour ce dossier. Vous présentez de manière organisée les arguments pour et contre, puis vous prenez clairement position en vous appuyant sur des exemples précis. Votre texte comportera une introduction (avec une problématique et l'annonce du plan), un développement et une conclusion.\n(250 mots minimum)",
+        "promptVi": "Tờ báo của trường đại học bạn đang chuẩn bị một chuyên đề về câu hỏi: « Có nên bắt buộc mọi sinh viên phải đi học một thời gian ở nước ngoài không? » Bạn viết một bài nghị luận cho chuyên đề này. Hãy trình bày có tổ chức các lập luận ủng hộ và phản đối, rồi nêu rõ lập trường của mình dựa trên các ví dụ cụ thể. Bài viết gồm mở bài (có problématique và giới thiệu dàn ý), thân bài và kết bài. (Tối thiểu 250 từ)",
+        "level": "B2",
+        "rubric": "delf-b2-pe",
+        "minWords": 250,
+        "maxWords": 320,
+        "minutes": 60,
+        "checklist": [
+          "Có nhan đề và đúng thể loại bài nghị luận (essai argumenté), giọng văn khách quan, trang trọng",
+          "Mở bài đủ 4 bước: accroche – giới thiệu chủ đề – problématique – annonce du plan",
+          "Thân bài theo dàn ý biện chứng: lợi ích rồi giới hạn (hoặc ngược lại), mỗi phần một đoạn riêng",
+          "Mỗi luận điểm có giải thích và ví dụ cụ thể (có thể lấy từ trải nghiệm của sinh viên Việt Nam)",
+          "Có câu chuyển phần rõ ràng giữa hai phần thân bài (Cependant, …)",
+          "Kết bài có bilan trả lời problématique và một ouverture",
+          "Tối thiểu 250 từ, dùng ít nhất 2 cấu trúc vô nhân xưng (il est indéniable que, il est essentiel que + subjonctif…)"
+        ],
+        "tips": [
+          "Đừng nêu ý kiến ngay câu đầu: hãy dẫn dắt bằng một hiện tượng chung (« Aujourd'hui, de plus en plus d'étudiants… »), rồi đặt problématique bằng câu hỏi gián tiếp « On peut dès lors se demander si… » (sau si dùng indicatif).",
+          "Dàn ý biện chứng rất hợp với đề « Faut-il… ? »: phần I nêu lợi ích, phần II nêu giới hạn, kết bài đưa ra lập trường cân bằng. Báo trước dàn ý: « Nous verrons dans un premier temps…, puis nous examinerons… ».",
+          "Hạn chế lặp « je pense que »: thay bằng il est indéniable que / force est de constater que (+ indicatif) và il est essentiel que / il est souhaitable que (+ subjonctif).",
+          "Kết bài gồm bilan (« En définitive, … ») và ouverture dưới dạng câu hỏi mở rộng vấn đề — không đưa luận điểm mới vào kết bài."
+        ],
+        "model": "Un séjour à l'étranger pour tous : une obligation souhaitable ?\n\nAujourd'hui, de plus en plus d'étudiants partent étudier un semestre ou une année hors de leur pays, et certaines écoles ont même fait de cette expérience une condition pour obtenir le diplôme. On peut dès lors se demander s'il faudrait rendre la mobilité internationale obligatoire dans toutes les formations. Nous verrons dans un premier temps les bénéfices d'une telle mesure, puis nous en examinerons les limites.\n\nIl est indéniable qu'un séjour à l'étranger constitue une expérience très formatrice. En effet, l'étudiant doit se débrouiller seul dans un environnement inconnu, ce qui développe son autonomie et sa capacité d'adaptation. De plus, il progresse rapidement dans une langue étrangère : beaucoup d'étudiants vietnamiens partis en France affirment avoir appris davantage en un an que pendant toutes leurs années de cours au Vietnam. Enfin, cette expérience est très appréciée des recruteurs, qui recherchent des profils ouverts sur le monde.\n\nCependant, rendre cette mobilité obligatoire poserait de sérieux problèmes. Force est de constater qu'un séjour à l'étranger coûte cher : billet d'avion, logement, assurance… Or, tous les étudiants n'ont pas les moyens d'assumer ces dépenses, même avec une bourse. Une telle obligation risquerait donc de pénaliser les plus modestes, ainsi que ceux qui travaillent pour financer leurs études. Par ailleurs, certains jeunes ont des contraintes familiales ou de santé qui les empêchent de partir loin de chez eux.\n\nEn définitive, la mobilité internationale est une chance qu'il faut encourager, mais non imposer. Il est essentiel que les universités développent les bourses et les partenariats afin que chacun puisse partir s'il le souhaite. Ne faudrait-il pas, dès lors, proposer aussi des formes de mobilité plus accessibles, comme les stages courts ou les échanges en ligne ?"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "bai-nghi-luan-noi",
+        "title": "Monologue suivi — Faut-il supprimer les notes ?",
+        "prompt": "Document : « Dans certains établissements, des enseignants remplacent les notes chiffrées par des appréciations écrites ou par une liste de compétences acquises. Selon eux, la note décourage les élèves les plus fragiles et transforme la classe en compétition permanente. D'autres estiment au contraire qu'elle reste le moyen le plus simple et le plus juste d'évaluer le travail de chacun. »\nDégagez le problème soulevé par ce document, puis présentez votre point de vue de manière argumentée et organisée (introduction, plan annoncé, arguments illustrés d'exemples, conclusion). Vous défendrez ensuite votre position au cours d'un débat avec l'examinateur.",
+        "promptVi": "Tài liệu: « Ở một số trường, giáo viên thay điểm số bằng lời nhận xét hoặc bằng danh sách các năng lực đã đạt được. Theo họ, điểm số làm nản lòng những học sinh yếu nhất và biến lớp học thành một cuộc cạnh tranh không ngừng. Ngược lại, những người khác cho rằng điểm số vẫn là cách đơn giản và công bằng nhất để đánh giá bài làm của mỗi người. » Hãy nêu vấn đề mà tài liệu đặt ra, rồi trình bày quan điểm của bạn một cách có lập luận và có tổ chức (mở đầu, báo dàn ý, các lập luận có ví dụ, kết luận). Sau đó bạn sẽ bảo vệ lập trường của mình khi tranh luận với giám khảo.",
+        "level": "B2",
+        "rubric": "delf-b2-po",
+        "prepSeconds": 1800,
+        "speakSeconds": 600,
+        "checklist": [
+          "Giới thiệu chủ đề của tài liệu bằng lời của mình, không đọc lại nguyên văn",
+          "Nêu problématique dưới dạng câu hỏi (On peut donc se demander si…)",
+          "Báo trước dàn ý cho giám khảo (d'abord…, ensuite…, enfin…)",
+          "2–3 lập luận rõ ràng, mỗi lập luận có ví dụ (ít nhất một ví dụ từ Việt Nam)",
+          "Nhắc tới quan điểm trái chiều rồi phản hồi lại, dùng từ nối đa dạng (cela dit, en revanche, alors…)",
+          "Kết luận trả lời problématique và mở sang phần tranh luận"
+        ],
+        "tips": [
+          "Bài nói DELF B2 chính là « bài nghị luận nói »: áp dụng bố cục mở bài – thân bài – kết bài vừa học, nhưng câu ngắn hơn và nói rõ từng bước chuyển ý.",
+          "Trong 30 phút chuẩn bị, chỉ ghi dàn ý và từ khoá ra giấy nháp; nếu viết cả bài để đọc, bạn sẽ mất sự tự nhiên khi nói.",
+          "Ví dụ từ Việt Nam rất có giá trị: áp lực điểm số, học thêm buổi tối, kỳ thi tốt nghiệp… và so sánh với thang điểm 20 ở Pháp.",
+          "Khi giám khảo phản bác, hãy sắc thái hoá thay vì đổi ý: « Il est vrai que…, il n'empêche que… », « Je comprends votre point de vue, mais… »."
+        ],
+        "model": "Le document que j'ai choisi évoque une pratique qui se développe dans certains établissements : remplacer les notes chiffrées par des appréciations ou par des listes de compétences. Les partisans de ce changement pensent que la note décourage les élèves en difficulté et crée une compétition permanente ; ses adversaires, eux, la considèrent comme le moyen d'évaluation le plus clair et le plus juste.\n\nOn peut donc se demander si la note est encore un bon outil pour faire progresser les élèves. À mon avis, il ne faut pas la supprimer, mais il faut changer la manière dont on l'utilise.\n\nPour répondre à cette question, je montrerai d'abord les défauts de la note, ensuite je défendrai son utilité, et enfin je proposerai une solution intermédiaire.\n\nD'abord, il est vrai que la note peut faire beaucoup de mal. Au Vietnam, d'où je viens, la pression des résultats est énorme : beaucoup d'élèves suivent des cours supplémentaires le soir, et une mauvaise note à un examen important peut être vécue comme un drame familial. Dans ces conditions, l'élève ne travaille plus pour apprendre, mais pour obtenir un chiffre.\n\nCela dit, la note présente aussi de vrais avantages. Elle est simple à comprendre, pour l'élève comme pour les parents. De plus, elle permet de comparer des résultats de façon assez objective, ce qui compte pour l'accès à certaines formations. Une appréciation comme « des progrès à faire », en revanche, reste souvent vague et dépend beaucoup de l'enseignant. Quand je suis arrivé en France, par exemple, j'ai été surpris par la notation sur vingt, mais grâce à elle, j'ai vite compris où j'en étais.\n\nAlors, que faire ? Je pense que la meilleure solution est de combiner les deux. On pourrait garder la note, mais l'accompagner systématiquement d'un commentaire précis qui explique ce qui est réussi et ce qu'il faut améliorer. Il serait aussi souhaitable que certains exercices ne soient pas notés, pour que les élèves aient le droit de se tromper sans être sanctionnés.\n\nPour conclure, je dirais que la note n'est pas l'ennemie des élèves : le problème, c'est l'importance excessive qu'on lui accorde. Bien utilisée, elle peut au contraire devenir un outil de progrès. Voilà, je suis prêt à en discuter avec vous."
+      }
     }
   ],
   "exercises": [

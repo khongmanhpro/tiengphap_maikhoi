@@ -100,6 +100,138 @@
         { "speaker": "Hương", "fr": "Ha ha ! Moi, j'étais très timide. Je ne parlais presque jamais en classe.", "vi": "Ha ha! Tớ thì rất nhút nhát. Ở lớp tớ gần như chẳng bao giờ nói gì." },
         { "speaker": "Julien", "fr": "Toi, timide ? Je ne te crois pas !", "vi": "Cậu mà nhút nhát á? Tớ không tin đâu!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Ông kể chuyện hồi nhỏ",
+      "intro": "Một cô bé hỏi ông nội (« Papi ») về tuổi thơ của ông ở vùng quê nước Pháp. Chú ý: ông dùng imparfait để tả thói quen, và passé composé cho sự việc xảy ra một lần.",
+      "script": "— Papi, quand tu étais petit, tu habitais où ?\n— J'habitais à la campagne, en Bretagne, dans une petite ferme. Il y avait des vaches et des poules.\n— Et tu allais à l'école comment ? En bus ?\n— Non, il n'y avait pas de bus ! J'allais à l'école à pied, tous les jours. C'était à trois kilomètres.\n— Trois kilomètres ! Et tu aimais l'école ?\n— Oui, beaucoup. Mon maître était sévère, mais très gentil. Moi, j'étais un enfant timide : je ne parlais pas beaucoup en classe.\n— Et le soir, tu regardais la télé ?\n— Non, nous n'avions pas de télé ! Le soir, j'aidais mes parents à la ferme et après, je lisais.\n— Et un jour, tu es parti à Paris…\n— Oui, à dix-huit ans, je suis parti à Paris pour travailler. Et là, j'ai rencontré ta grand-mère !",
+      "questions": [
+        {
+          "prompt": "Quand il était petit, le grand-père habitait…",
+          "options": [
+            "dans une ferme en Bretagne.",
+            "à Paris.",
+            "dans un village au bord de la mer."
+          ],
+          "answer": 0,
+          "explain": "« J'habitais à la campagne, en Bretagne, dans une petite ferme. » Ông chỉ lên Paris năm 18 tuổi."
+        },
+        {
+          "prompt": "Comment est-ce qu'il allait à l'école ?",
+          "options": [
+            "À pied.",
+            "En bus.",
+            "À vélo."
+          ],
+          "answer": 0,
+          "explain": "« J'allais à l'école à pied, tous les jours » — « il n'y avait pas de bus »."
+        },
+        {
+          "prompt": "Quand il était enfant, le grand-père était…",
+          "options": [
+            "sévère.",
+            "très bavard.",
+            "timide."
+          ],
+          "answer": 2,
+          "explain": "« j'étais un enfant timide ». « Sévère » là nói về thầy giáo của ông (« Mon maître était sévère »)."
+        },
+        {
+          "prompt": "Qu'est-ce qui s'est passé quand il avait dix-huit ans ?",
+          "options": [
+            "Il a acheté une ferme.",
+            "Il est parti travailler à Paris.",
+            "Il a commencé l'école."
+          ],
+          "answer": 1,
+          "explain": "« à dix-huit ans, je suis parti à Paris pour travailler » — sự việc xảy ra một lần nên dùng passé composé."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Đọc hiểu: Tết của tuổi thơ",
+      "intro": "Hương viết bài cho tạp chí của câu lạc bộ sinh viên quốc tế, kể về Tết hồi nhỏ ở Huế. Bài viết pha trộn imparfait (thói quen, miêu tả) và passé composé (một sự việc đặc biệt).",
+      "text": "Le Têt de mon enfance\nQuand j'étais petite, j'habitais à Huế avec mes parents et mes grands-parents. Pour moi, le Têt était le plus beau moment de l'année.\nUne semaine avant, toute la famille nettoyait la maison. Ma mère achetait des fleurs d'abricotier jaunes et mon grand-père préparait l'autel des ancêtres. Moi, j'aidais ma grand-mère à faire les bánh tét : c'était long, mais j'adorais ça.\nLe premier jour de l'année, nous mettions des vêtements neufs. Les adultes nous donnaient des enveloppes rouges avec un peu d'argent. Avec mes cousins, nous jouions dans la cour et nous mangions beaucoup trop de bonbons !\nUne année, pendant le Têt, il a beaucoup plu et nous sommes restés à la maison pendant trois jours. Mon grand-père nous a raconté des histoires de son enfance. C'est mon plus beau souvenir.\nAujourd'hui, j'habite à Toulouse et je fête le Têt avec des amis. C'est sympa, mais ce n'est pas pareil.\nHương, étudiante en master",
+      "glossary": [
+        {
+          "fr": "nettoyer",
+          "vi": "lau dọn, dọn dẹp"
+        },
+        {
+          "fr": "l'autel des ancêtres",
+          "vi": "bàn thờ tổ tiên"
+        },
+        {
+          "fr": "neuf, neuve",
+          "vi": "mới (chưa dùng)"
+        },
+        {
+          "fr": "la cour",
+          "vi": "cái sân"
+        },
+        {
+          "fr": "raconter",
+          "vi": "kể (chuyện)"
+        },
+        {
+          "fr": "pareil, pareille",
+          "vi": "giống như vậy, như nhau"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Quand elle était petite, Hương habitait avec qui ?",
+          "options": [
+            "Avec ses parents seulement.",
+            "Avec ses cousins.",
+            "Avec ses parents et ses grands-parents."
+          ],
+          "answer": 2,
+          "explain": "« j'habitais à Huế avec mes parents et mes grands-parents »."
+        },
+        {
+          "prompt": "Avant le Têt, qu'est-ce que Hương faisait ?",
+          "options": [
+            "Elle achetait des fleurs.",
+            "Elle aidait sa grand-mère à faire les bánh tét.",
+            "Elle préparait l'autel des ancêtres."
+          ],
+          "answer": 1,
+          "explain": "« Moi, j'aidais ma grand-mère à faire les bánh tét ». Mua hoa là việc của mẹ, chuẩn bị bàn thờ là việc của ông."
+        },
+        {
+          "prompt": "Le premier jour de l'année, les enfants…",
+          "options": [
+            "recevaient des enveloppes rouges.",
+            "nettoyaient la maison.",
+            "racontaient des histoires."
+          ],
+          "answer": 0,
+          "explain": "« Les adultes nous donnaient des enveloppes rouges avec un peu d'argent » = người lớn lì xì."
+        },
+        {
+          "prompt": "Une année, pourquoi est-ce que la famille est restée trois jours à la maison ?",
+          "options": [
+            "Parce que la grand-mère faisait des bánh tét.",
+            "Parce que le grand-père était malade.",
+            "Parce qu'il a beaucoup plu."
+          ],
+          "answer": 2,
+          "explain": "« Une année, pendant le Têt, il a beaucoup plu et nous sommes restés à la maison » — sự việc một lần nên dùng passé composé."
+        },
+        {
+          "prompt": "« Aujourd'hui, Hương ne fête plus le Têt. »",
+          "options": [
+            "Vrai",
+            "Faux",
+            "On ne sait pas"
+          ],
+          "answer": 1,
+          "explain": "Sai: « Aujourd'hui, j'habite à Toulouse et je fête le Têt avec des amis. »"
+        }
+      ]
     }
   ],
   "exercises": [

@@ -86,6 +86,63 @@
         { "speaker": "Mme Durand", "fr": "Le 1er septembre. Nous ferons l'état des lieux ce jour-là, à la remise des clés.", "vi": "Ngày 1 tháng 9. Hôm đó chúng ta sẽ lập biên bản hiện trạng khi giao chìa khoá." },
         { "speaker": "Huy", "fr": "Parfait. Puis-je vous envoyer mon dossier de location par e-mail ce soir ?", "vi": "Tuyệt quá. Tối nay cháu gửi hồ sơ thuê nhà cho bà qua email được không ạ?" }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "tim-nha-o-viet",
+        "title": "Message de forum — Colocation ou studio ?",
+        "prompt": "Sur le forum d'une association d'étudiants étrangers, vous lisez ce message :\n« J'arrive en France en septembre pour mon master. Je ne sais pas si je dois chercher un studio ou une colocation. Qu'est-ce que vous me conseillez ? Et comment trouver un logement quand on n'a pas de garant ? » — Hương, 22 ans\n\nVous répondez à Hương sur le forum. Vous racontez comment vous avez trouvé votre propre logement en France, vous donnez votre opinion sur les avantages et les inconvénients du studio et de la colocation, et vous lui donnez des conseils pratiques.\n(160 à 180 mots)",
+        "promptVi": "Trên diễn đàn của một hội sinh viên nước ngoài, bạn đọc được tin nhắn của Hương (22 tuổi): « Tháng chín mình sang Pháp học thạc sĩ. Mình không biết nên tìm studio hay ở ghép. Mọi người khuyên mình thế nào? Và làm sao tìm được nhà khi không có người bảo lãnh? »\n\nBạn trả lời Hương trên diễn đàn: kể lại cách bạn tìm được chỗ ở tại Pháp, nêu ý kiến về ưu và nhược điểm của studio và ở ghép, và cho Hương những lời khuyên thiết thực. (160–180 từ)",
+        "level": "B1",
+        "rubric": "delf-b1-pe",
+        "minWords": 160,
+        "maxWords": 200,
+        "minutes": 45,
+        "checklist": [
+          "Đúng thể loại trả lời diễn đàn: chào Hương, xưng « tu », có lời chúc và ký tên",
+          "Kể lại cách bạn tìm được chỗ ở tại Pháp bằng các thì quá khứ",
+          "So sánh ưu – nhược điểm của studio và ở ghép, nêu rõ ý kiến của bạn",
+          "Đưa ra ít nhất 2 lời khuyên thiết thực (hồ sơ thuê nhà, người bảo lãnh, đi xem phòng…)",
+          "Dùng đúng từ vựng nhà ở: loyer, charges, caution, garant, bail, colocataire…",
+          "Độ dài 160–180 từ, chia đoạn rõ ràng"
+        ],
+        "tips": [
+          "Bố cục gợi ý 4 đoạn: (1) chào và phản hồi tin nhắn, (2) kể trải nghiệm của bạn, (3) so sánh và nêu ý kiến, (4) lời khuyên và lời chúc.",
+          "Gợi ý cho Hương những câu nên hỏi khi đi xem phòng, viết ở dạng đảo ngữ: Les charges sont-elles comprises ? Y a-t-il une machine à laver ? — vừa hữu ích vừa thể hiện ngữ pháp của bài.",
+          "Dùng từ nối để so sánh: par contre, en revanche, mais, même si, plus… que, moins… que.",
+          "Thủ tục và giá cả thay đổi theo thời gian và thành phố: khuyên Hương kiểm tra trên trang chính thức thay vì đưa con số cụ thể."
+        ],
+        "model": "Bonjour Hương,\n\nJe me souviens bien de ce problème ! Quand je suis arrivé à Toulouse l'année dernière, j'ai cherché un studio pendant un mois. Les agences immobilières demandaient toujours un garant en France, et je n'en avais pas. Finalement, j'ai trouvé une chambre dans une colocation grâce à une annonce en ligne.\n\nÀ mon avis, la colocation est un bon choix pour une première année. Le loyer est moins cher, les charges sont partagées et on n'est pas seul. En plus, mes colocataires sont français, donc je parle français tous les jours ! Par contre, il faut accepter quelques règles pour le ménage et le bruit. Un studio est plus calme, mais il coûte plus cher et on peut s'y sentir isolé.\n\nMes conseils : prépare ton dossier de location avant de partir et renseigne-toi sur la garantie Visale si tu n'as pas de garant. Pendant les visites, pose beaucoup de questions : « Les charges sont-elles comprises ? Le bail est-il d'un an ? » Et surtout, ne paie jamais rien avant d'avoir visité !\n\nBon courage et bienvenue en France !\nTuấn"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "tim-nha-o-noi",
+        "title": "Exercice en interaction — La visite d'un studio",
+        "prompt": "Vous visitez un studio meublé avec un agent immobilier. L'annonce vous plaît, mais pendant la visite, vous remarquez quelques problèmes : la fenêtre de la salle d'eau ferme mal, le chauffage a l'air très vieux et il y a une tache d'humidité au plafond. Vous posez des questions sur le logement et sur les conditions de location (loyer, charges, caution, date d'entrée…), vous signalez les problèmes et vous essayez d'obtenir des réparations avant de signer le bail.\nL'examinateur joue le rôle de l'agent immobilier.",
+        "promptVi": "Bạn đi xem một căn studio có sẵn nội thất cùng nhân viên môi giới nhà đất. Bạn thích tin đăng, nhưng khi xem phòng bạn nhận ra vài vấn đề: cửa sổ phòng tắm đóng không kín, máy sưởi trông rất cũ và trần nhà có vết ẩm. Bạn hỏi về căn phòng và điều kiện thuê (tiền thuê, phí dịch vụ, tiền đặt cọc, ngày vào ở…), chỉ ra các vấn đề và cố gắng đề nghị sửa chữa trước khi ký hợp đồng. Giám khảo đóng vai nhân viên môi giới. (Khi luyện một mình: nói các lượt lời của bạn và tự tưởng tượng câu trả lời của giám khảo để phản hồi.)",
+        "level": "B1",
+        "rubric": "delf-b1-po",
+        "prepSeconds": 120,
+        "speakSeconds": 240,
+        "checklist": [
+          "Chào hỏi, giới thiệu bản thân và lý do đến xem phòng",
+          "Hỏi về điều kiện thuê: tiền thuê, phí dịch vụ, tiền đặt cọc, ngày vào ở…",
+          "Dùng ít nhất 3 câu hỏi đảo ngữ (Les charges sont-elles comprises ? Y a-t-il… ?)",
+          "Chỉ ra các vấn đề đã thấy một cách lịch sự, rõ ràng",
+          "Thương lượng: đề nghị sửa chữa trước khi ký hợp đồng hoặc ghi vào biên bản état des lieux",
+          "Kết thúc: nói bước tiếp theo (gửi hồ sơ, hẹn gặp lại) và cảm ơn"
+        ],
+        "tips": [
+          "Với nhân viên môi giới, dùng « vous » và câu hỏi đảo ngữ hoặc est-ce que — tạo ấn tượng nghiêm túc.",
+          "Nhớ thêm -t- khi động từ tận cùng bằng nguyên âm: Y a-t-il… ? Le chauffage marche-t-il bien ? Le propriétaire accepte-t-il… ?",
+          "Thương lượng lịch sự bằng conditionnel: Serait-il possible de… ? Le propriétaire pourrait-il… ? Je voudrais que ce soit noté dans l'état des lieux.",
+          "Phản hồi câu trả lời của giám khảo (Ah bon ? / D'accord, c'est rassurant.) trước khi chuyển sang câu hỏi mới."
+        ],
+        "model": "Bonjour, monsieur. Je suis Huy, l'étudiant qui vous a appelé pour le studio de la rue des Lilas. Merci de me le faire visiter.\nIl est très lumineux ! Quelle est sa surface exactement ? Et le loyer est-il bien de 480 euros, charges comprises ?\nD'accord. Que comprennent les charges ? L'eau et le chauffage sont-ils inclus ? Et quel est le montant de la caution ?\nExcusez-moi, mais j'ai remarqué quelques problèmes. La fenêtre de la salle d'eau ferme mal, et il y a une tache d'humidité au plafond. Le chauffage fonctionne-t-il bien ? Il a l'air assez vieux.\nJe comprends, mais l'hiver est froid ici, et je ne voudrais pas avoir des factures d'électricité trop élevées. Le propriétaire pourrait-il réparer la fenêtre et faire vérifier le chauffage avant mon arrivée ?\nTrès bien. Dans ce cas, je voudrais que ces problèmes soient notés dans l'état des lieux, s'il vous plaît.\nQuand le studio sera-t-il disponible ? J'aimerais entrer dans les lieux le 1er septembre, si c'est possible.\nParfait. Je vous envoie mon dossier de location ce soir. Merci beaucoup et bonne journée !"
+      }
     }
   ],
   "exercises": [

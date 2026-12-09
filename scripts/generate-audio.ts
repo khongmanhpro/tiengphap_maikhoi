@@ -64,6 +64,7 @@ for (const level of fs.readdirSync(path.join(CONTENT, "levels"))) {
             for (const ci of t.speak) add(tableCellSpeech(t, ri, ci));
           });
       }
+      if (s.type === "listening") add(s.script);
       if (s.type === "dialogue") {
         const vm = voiceMap(s.lines.map((x: { speaker: string }) => x.speaker));
         for (const line of s.lines) add(line.fr, vm[line.speaker]);

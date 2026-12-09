@@ -9,10 +9,12 @@ import {
   LEVELS,
   ExamSchema,
   LessonSchema,
+  LevelTestSchema,
   PlacementSchema,
   PronunciationSchema,
   RubricsSchema,
   SyllabusSchema,
+  VerbsSchema,
 } from "../src/lib/content/schema";
 
 const ROOT = path.join(process.cwd(), "content");
@@ -41,6 +43,11 @@ function check(file: string, schema: { safeParse: (v: unknown) => { success: boo
 for (const level of LEVELS) {
   const syl = check(path.join(ROOT, "levels", level, "syllabus.json"), SyllabusSchema);
   const planned = new Set<string>(syl?.units?.flatMap((u: { lessons: { slug: string }[] }) => u.lessons.map((l) => l.slug)) ?? []);
+  const testFile = path.join(ROOT, "levels", level, "test.json");
+  if (fs.existsSync(testFile)) {
+    const t = check(testFile, LevelTestSchema);
+    if (t && t.level !== level) { errors++; console.error(`✗ ${level}/test.json: level sai`); }
+  }
   const dir = path.join(ROOT, "levels", level, "lessons");
   if (!fs.existsSync(dir)) continue;
   for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".json"))) {
@@ -57,6 +64,7 @@ for (const level of LEVELS) {
 for (const [file, schema] of [
   ["placement.json", PlacementSchema],
   ["pronunciation.json", PronunciationSchema],
+  ...(fs.existsSync(path.join(ROOT, "verbs.json")) ? ([["verbs.json", VerbsSchema]] as const) : []),
 ] as const) {
   const p = path.join(ROOT, file);
   if (fs.existsSync(p)) check(p, schema);

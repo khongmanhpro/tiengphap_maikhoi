@@ -95,6 +95,63 @@
         { "speaker": "Minh", "fr": "Je compte rentrer au Vietnam. Je travaillerai dans le secteur des énergies renouvelables, qui se développe beaucoup là-bas, et j'aimerais un jour diriger des projets solaires.", "vi": "Em dự định về Việt Nam. Em sẽ làm việc trong lĩnh vực năng lượng tái tạo, một ngành đang phát triển mạnh ở đó, và em mong một ngày nào đó sẽ được điều hành các dự án điện mặt trời." },
         { "speaker": "La conseillère", "fr": "Votre projet est clair et cohérent. Merci, monsieur, et bonne chance pour la suite !", "vi": "Kế hoạch của bạn rõ ràng và nhất quán. Cảm ơn bạn, chúc bạn may mắn ở các bước tiếp theo!" }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "phong-van-campus-france-viet",
+        "title": "Courriel — Après mon entretien Campus France",
+        "prompt": "Vous venez de passer votre entretien Campus France. Vous écrivez un courriel à Mme Leroy, votre ancienne professeure de français, qui vous a aidé(e) à préparer votre dossier.\n\nVous la remerciez, vous lui racontez comment s'est passé l'entretien (les questions qu'on vous a posées, vos réponses, vos difficultés) et vous lui présentez votre projet : ce que vous ferez en France et après vos études. Vous lui donnez aussi votre avis sur cet entretien : était-il utile ? difficile ?\n(160 à 180 mots)",
+        "promptVi": "Bạn vừa phỏng vấn Campus France xong. Bạn viết email cho cô Leroy, giáo viên tiếng Pháp cũ, người đã giúp bạn chuẩn bị hồ sơ.\n\nBạn cảm ơn cô, kể lại buổi phỏng vấn diễn ra thế nào (những câu được hỏi, câu trả lời của bạn, những chỗ khó) và trình bày dự định: bạn sẽ làm gì ở Pháp và sau khi học xong. Bạn cũng nêu ý kiến về buổi phỏng vấn: có ích không? có khó không? (160–180 từ)",
+        "level": "B1",
+        "rubric": "delf-b1-pe",
+        "minWords": 160,
+        "maxWords": 200,
+        "minutes": 45,
+        "checklist": [
+          "Đúng thể loại email bán trang trọng: Chère Madame Leroy, xưng « vous », có lời kết lịch sự và ký tên",
+          "Cảm ơn cô và nói rõ lý do viết thư",
+          "Kể diễn biến buổi phỏng vấn bằng passé composé và imparfait (câu hỏi, câu trả lời, khó khăn)",
+          "Trình bày dự định học tập và nghề nghiệp bằng futur simple / je compte, j'ai l'intention de",
+          "Nêu ý kiến về buổi phỏng vấn, có lý do (parce que, car, grâce à, c'est pourquoi)",
+          "Độ dài 160–180 từ"
+        ],
+        "tips": [
+          "Với giáo viên cũ, dùng « vous » và lời kết lịch sự: Je vous remercie encore. / Bien cordialement, / Avec toute ma reconnaissance,",
+          "Phân vai các thì: passé composé cho sự việc (elle m'a demandé…, j'ai répondu…), imparfait cho cảm xúc, bối cảnh (j'étais stressé(e), la conseillère était souriante), futur simple cho kế hoạch (je partirai, je ferai un stage).",
+          "Dùng grâce à để cảm ơn tự nhiên: Grâce à vos conseils, j'ai pu… — và c'est pourquoi để nêu hệ quả.",
+          "Tập trung vào trải nghiệm và dự định của bạn; không cần nêu chi tiết thủ tục (lệ phí, thời hạn) mà bạn không chắc chắn."
+        ],
+        "model": "Chère Madame Leroy,\n\nJe vous écris pour vous remercier : grâce à vos conseils, mon entretien Campus France s'est très bien passé hier !\n\nAu début, j'étais très stressé, mais la conseillère était souriante et elle parlait lentement. Elle m'a d'abord demandé de présenter mon parcours, puis elle m'a posé la question que nous avions préparée : « Pourquoi la France ? » J'ai répondu que je voulais étudier l'agronomie dans un pays où la recherche dans ce domaine est reconnue. Les questions sur le financement ont été les plus difficiles, car je ne connaissais pas tous les mots. Heureusement, je suis resté calme.\n\nSi j'obtiens mon visa, je partirai à Montpellier en septembre. Je compte faire un stage dans un laboratoire pendant mon master, puis je rentrerai au Vietnam pour travailler dans une entreprise agricole.\n\nÀ mon avis, cet entretien est très utile, parce qu'il oblige à réfléchir sérieusement à son projet. C'est pourquoi je conseillerai à mes amis de bien le préparer.\n\nJe vous remercie encore pour votre aide.\n\nBien cordialement,\nBảo"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "phong-van-campus-france-noi",
+        "title": "Simulation — L'entretien Campus France",
+        "prompt": "Vous passez votre entretien Campus France. L'examinateur joue le rôle du conseiller ou de la conseillère et vous pose les questions suivantes :\n1. Pouvez-vous vous présenter et parler de votre parcours ?\n2. Pourquoi avez-vous choisi la France et cette formation ?\n3. Comment allez-vous financer vos études ?\n4. Que ferez-vous après vos études ?\n5. Avez-vous des questions ?\nRépondez de façon claire et précise, en justifiant vos choix.",
+        "promptVi": "Bạn đang phỏng vấn Campus France. Giám khảo đóng vai nhân viên tư vấn và lần lượt hỏi: 1. Bạn hãy tự giới thiệu và kể về quá trình học tập, làm việc. 2. Vì sao bạn chọn Pháp và chương trình này? 3. Bạn sẽ chi trả chi phí học tập như thế nào? 4. Sau khi học xong bạn sẽ làm gì? 5. Bạn có câu hỏi nào không? Hãy trả lời rõ ràng, chính xác và giải thích lựa chọn của mình. (Khi luyện một mình: tự đọc to từng câu hỏi rồi trả lời, mỗi câu khoảng 40–60 giây.)",
+        "level": "B1",
+        "rubric": "delf-b1-po",
+        "prepSeconds": 120,
+        "speakSeconds": 300,
+        "checklist": [
+          "Tự giới thiệu và tóm tắt quá trình học tập / làm việc (il y a, depuis)",
+          "Giải thích lý do chọn Pháp và chọn chương trình bằng lý do cụ thể, cá nhân (parce que, car, comme, grâce à)",
+          "Trình bày kế hoạch tài chính rõ ràng, nhất quán",
+          "Nói dự định sau khi học bằng futur simple / je compte, j'ai l'intention de, mon objectif est de",
+          "Cho thấy sự liên kết logic giữa quá trình học, chương trình đăng ký và dự định nghề nghiệp",
+          "Đặt ít nhất một câu hỏi phù hợp ở cuối và chào kết lịch sự"
+        ],
+        "tips": [
+          "Đây là phỏng vấn: dùng « vous », mỗi câu trả lời 3–5 câu, đi thẳng vào ý.",
+          "Tránh câu trả lời sáo rỗng (« La France est un beau pays »): nêu tên ngành, lý do học thuật, kinh nghiệm của bạn.",
+          "Câu trả lời phải khớp với hồ sơ (lettre de motivation, giấy tờ tài chính) — người phỏng vấn để ý tính nhất quán.",
+          "Nếu không hiểu câu hỏi: « Excusez-moi, pourriez-vous répéter la question, s'il vous plaît ? » — tốt hơn nhiều so với im lặng."
+        ],
+        "model": "Bonjour, madame. Je m'appelle Lan, j'ai vingt-deux ans et je viens de Hà Nội. J'ai obtenu ma licence de commerce international il y a un an. Depuis, je travaille comme assistante dans une entreprise qui exporte du café vers l'Europe.\nJ'ai choisi la France parce que ses écoles de commerce sont reconnues dans le monde entier. Ce master m'intéresse particulièrement, car il propose un stage de six mois en entreprise. Comme j'apprends le français depuis trois ans, je pourrai suivre les cours en français.\nMes parents prendront en charge mes frais de scolarité et mon loyer. J'ai aussi des économies grâce à mon travail actuel. Tous les justificatifs sont dans mon dossier.\nAprès mon master, je compte faire un stage dans une entreprise française qui travaille avec l'Asie. Ensuite, je rentrerai au Vietnam. Mon objectif est de devenir responsable export dans une entreprise vietnamienne, car nos produits agricoles ont beaucoup de potentiel en Europe.\nOui, j'ai une question : est-ce que vous avez des conseils pour trouver un logement avant mon arrivée ?\nMerci beaucoup, madame. Bonne journée !"
+      }
     }
   ],
   "exercises": [

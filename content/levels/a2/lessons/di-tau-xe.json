@@ -101,6 +101,138 @@
         { "speaker": "Mai", "fr": "Donc il faut changer à Montparnasse. Merci beaucoup !", "vi": "Vậy là phải đổi tàu ở Montparnasse. Cảm ơn anh nhiều!" },
         { "speaker": "L'agent", "fr": "Je vous en prie. Bon voyage, madame !", "vi": "Không có gì. Chúc chị đi vui vẻ!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Tàu trễ, đi tram thế nào?",
+      "intro": "Một bạn gọi điện cho Mai vì tàu bị trễ, và Mai chỉ đường bằng tram (tàu điện mặt đất) ở Bordeaux. Nghe rồi trả lời câu hỏi.",
+      "script": "— Allô, Mai ? C'est moi. Je suis à la gare, mais mon train est en retard.\n— Oh non ! Il a combien de retard ?\n— Quarante minutes. Je vais arriver à Bordeaux à 18 h 30, pas à 17 h 50.\n— Ce n'est pas grave. Tu sais comment venir chez moi ?\n— Non, pas vraiment. Je prends un taxi ?\n— Non, c'est trop cher ! Prends le tram, c'est facile. À la sortie de la gare, il y a un arrêt de tram. Tu prends la ligne C, direction Les Aubiers.\n— D'accord, la ligne C. Il faut changer ?\n— Oui, il faut changer à Quinconces et prendre la ligne B. Tu descends à l'arrêt Victoire. Après, c'est à cinq minutes à pied.\n— Et le ticket, je l'achète où ?\n— Au distributeur, à l'arrêt. N'oublie pas de le valider dans le tram !\n— Merci, Mai. À tout à l'heure !",
+      "questions": [
+        {
+          "prompt": "Pourquoi est-ce que la personne téléphone à Mai ?",
+          "options": [
+            "Parce qu'elle a perdu son ticket.",
+            "Parce que son train est en retard.",
+            "Parce qu'elle ne trouve pas la gare."
+          ],
+          "answer": 1,
+          "explain": "Câu đầu: « mon train est en retard » = tàu của mình bị trễ."
+        },
+        {
+          "prompt": "À quelle heure est-ce que le train va arriver à Bordeaux ?",
+          "options": [
+            "À 18 h 30.",
+            "À 17 h 50.",
+            "À 18 h 10."
+          ],
+          "answer": 0,
+          "explain": "« Je vais arriver à Bordeaux à 18 h 30, pas à 17 h 50. » — 17 h 50 là giờ dự kiến ban đầu."
+        },
+        {
+          "prompt": "Mai dit non au taxi. Pourquoi ?",
+          "options": [
+            "Le tram est plus rapide.",
+            "Il n'y a pas de taxi à la gare.",
+            "C'est trop cher."
+          ],
+          "answer": 2,
+          "explain": "« Non, c'est trop cher ! Prends le tram » — taxi đắt quá."
+        },
+        {
+          "prompt": "Où est-ce qu'il faut changer de tram ?",
+          "options": [
+            "À Victoire.",
+            "À Quinconces.",
+            "Aux Aubiers."
+          ],
+          "answer": 1,
+          "explain": "« il faut changer à Quinconces et prendre la ligne B ». Victoire là trạm xuống, Les Aubiers chỉ là hướng (direction) của tuyến C."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Đọc hiểu: Thông báo thi công trên tuyến xe buýt",
+      "intro": "Ở Pháp, khi đường phố thi công, công ty xe buýt dán thông báo ở các trạm. Đây là loại văn bản rất hay gặp: đọc để biết tuyến nào đổi, trạm nào đóng và phải đón xe ở đâu.",
+      "text": "INFO TRAVAUX – LIGNE 5\nDu lundi 4 au vendredi 15 mars, il y a des travaux rue Victor-Hugo.\nPendant cette période, les bus de la ligne 5 ne passent pas par le centre-ville. Les arrêts « Victor-Hugo » et « Place du Marché » sont fermés. Il faut prendre le bus à l'arrêt provisoire « Jardin des Plantes », rue Pasteur, à 300 mètres.\nVous allez à l'université ? La ligne 5 dessert toujours l'arrêt « Campus », mais le trajet est plus long : comptez dix minutes de plus. Le matin, entre 7 h et 9 h, il y a un bus toutes les huit minutes.\nVous avez une correspondance avec le métro ? Descendez à l'arrêt « Gare » et prenez la ligne A.\nAttention : le week-end, les travaux s'arrêtent et la ligne 5 circule normalement.\nLes tickets s'achètent au distributeur, sur l'application ou à bord, auprès du conducteur. N'oubliez pas de valider votre ticket à chaque montée !",
+      "glossary": [
+        {
+          "fr": "les travaux",
+          "vi": "công trình thi công, sửa chữa"
+        },
+        {
+          "fr": "provisoire",
+          "vi": "tạm thời"
+        },
+        {
+          "fr": "desservir",
+          "vi": "(xe, tàu) chạy qua và dừng ở"
+        },
+        {
+          "fr": "le trajet",
+          "vi": "quãng đường, chuyến đi"
+        },
+        {
+          "fr": "à bord",
+          "vi": "trên xe, trên tàu"
+        },
+        {
+          "fr": "la montée",
+          "vi": "lần lên xe"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Quels arrêts sont fermés pendant les travaux ?",
+          "options": [
+            "« Victor-Hugo » et « Place du Marché ».",
+            "« Jardin des Plantes » et « Campus ».",
+            "« Gare » et « Campus »."
+          ],
+          "answer": 0,
+          "explain": "« Les arrêts « Victor-Hugo » et « Place du Marché » sont fermés. » « Jardin des Plantes » là trạm tạm thời mới mở."
+        },
+        {
+          "prompt": "Un étudiant prend la ligne 5 pour aller à l'université. Qu'est-ce qui change pour lui ?",
+          "options": [
+            "Il doit changer à la gare.",
+            "L'arrêt « Campus » est fermé.",
+            "Le trajet dure dix minutes de plus."
+          ],
+          "answer": 2,
+          "explain": "« le trajet est plus long : comptez dix minutes de plus » — trạm « Campus » vẫn hoạt động (« dessert toujours »)."
+        },
+        {
+          "prompt": "Pour prendre le métro, il faut descendre…",
+          "options": [
+            "à l'arrêt « Jardin des Plantes ».",
+            "à l'arrêt « Gare ».",
+            "à l'arrêt « Campus »."
+          ],
+          "answer": 1,
+          "explain": "« Vous avez une correspondance avec le métro ? Descendez à l'arrêt « Gare » »."
+        },
+        {
+          "prompt": "« On peut acheter son ticket dans le bus. »",
+          "options": [
+            "Vrai",
+            "Faux",
+            "On ne sait pas"
+          ],
+          "answer": 0,
+          "explain": "Đúng: vé bán « à bord, auprès du conducteur » = ngay trên xe, mua với tài xế."
+        },
+        {
+          "prompt": "Le matin, entre 7 h et 9 h, il y a un bus…",
+          "options": [
+            "toutes les dix minutes.",
+            "toutes les trois minutes.",
+            "toutes les huit minutes."
+          ],
+          "answer": 2,
+          "explain": "« il y a un bus toutes les huit minutes ». « dix minutes » là thời gian đi thêm, không phải tần suất xe."
+        }
+      ]
     }
   ],
   "exercises": [

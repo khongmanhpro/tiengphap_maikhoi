@@ -102,6 +102,54 @@
         { "speaker": "La boulangère", "fr": "Avec plaisir. Bonne journée, monsieur !", "vi": "Không có gì. Chúc anh một ngày tốt lành!" },
         { "speaker": "Minh", "fr": "Bonne journée, madame. Au revoir !", "vi": "Chúc chị một ngày tốt lành. Tạm biệt!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Gặp hàng xóm buổi sáng",
+      "intro": "Minh gặp bà Martin, hàng xóm của anh, trước nhà. Nghe kỹ các âm mũi và chỗ nối âm rồi trả lời câu hỏi.",
+      "script": "— Bonjour, madame Martin ! Le temps est beau aujourd'hui !\n— Bonjour, Minh ! Oui, et mes enfants sont dans le jardin.\n— Vous avez trois enfants, c'est ça ?\n— Non, deux : un garçon et une fille.\n— Ah, d'accord ! Moi, je vais au marché.\n— Qu'est-ce que vous prenez ?\n— Un pain et un bon vin blanc pour ce soir.\n— Bonne idée ! Et voilà un bonbon pour vous, Minh !\n— Oh, merci, madame, vous êtes très gentille !",
+      "questions": [
+        {
+          "prompt": "Madame Martin a combien d'enfants ?",
+          "options": [
+            "Un enfant.",
+            "Deux enfants.",
+            "Trois enfants."
+          ],
+          "answer": 1,
+          "explain": "« Non, deux : un garçon et une fille. » — bà có hai con, một trai một gái (không nối âm sau « et »)."
+        },
+        {
+          "prompt": "Où sont les enfants ?",
+          "options": [
+            "Dans la chambre.",
+            "Au marché.",
+            "Dans le jardin."
+          ],
+          "answer": 2,
+          "explain": "« mes enfants sont dans le jardin » — chú ý nối âm « mes‿enfants » /me.zɑ̃.fɑ̃/ và âm mũi /ɛ̃/ trong « jardin »."
+        },
+        {
+          "prompt": "Qu'est-ce que Minh prend pour ce soir ?",
+          "options": [
+            "Un pain et du vin blanc.",
+            "Un pain et des bonbons.",
+            "Du vin blanc et un parfum."
+          ],
+          "answer": 0,
+          "explain": "« Un pain et un bon vin blanc pour ce soir » — « pain », « vin » đọc /ɛ̃/, « blanc » đọc /ɑ̃/."
+        },
+        {
+          "prompt": "Qu'est-ce que madame Martin donne à Minh ?",
+          "options": [
+            "Un pain.",
+            "Un bonbon.",
+            "Un parfum."
+          ],
+          "answer": 1,
+          "explain": "« Et voilà un bonbon pour vous, Minh ! » — « bonbon » có hai âm mũi /ɔ̃/."
+        }
+      ]
     }
   ],
   "exercises": [

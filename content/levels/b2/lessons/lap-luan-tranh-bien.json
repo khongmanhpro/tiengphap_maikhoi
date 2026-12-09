@@ -95,6 +95,63 @@
         { "speaker": "Sophie", "fr": "Là, je suis d'accord : un modèle hybride me paraît la meilleure solution.", "vi": "Chỗ này thì mình đồng ý: mô hình kết hợp có vẻ là giải pháp tốt nhất." },
         { "speaker": "Mme Leroy", "fr": "Excellent. Remarquez que vous avez utilisé « en effet », « néanmoins », « pourtant » et « afin que » : c'est exactement ce que les examinateurs du DELF attendent.", "vi": "Xuất sắc. Các em để ý là mình đã dùng « en effet », « néanmoins », « pourtant » và « afin que »: đó chính là điều giám khảo DELF mong đợi." }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "lap-luan-tranh-bien-viet",
+        "title": "Article — Le bénévolat doit-il être obligatoire pour les étudiants ?",
+        "prompt": "Le journal des étudiants de votre université consacre sa rubrique « Débat » à la proposition suivante : « Chaque étudiant devrait consacrer quelques heures par semaine à une activité bénévole pour obtenir son diplôme. » Vous rédigez un article dans lequel vous donnez votre opinion sur cette proposition. Vous développerez au moins deux arguments illustrés d'exemples précis, en utilisant des connecteurs logiques variés.\n(250 mots minimum)",
+        "promptVi": "Tờ báo sinh viên của trường dành mục « Tranh luận » cho đề xuất sau: « Mỗi sinh viên nên dành vài giờ mỗi tuần cho một hoạt động tình nguyện thì mới được cấp bằng. » Bạn viết một bài báo nêu ý kiến của mình về đề xuất này. Hãy phát triển ít nhất hai lập luận có ví dụ cụ thể và dùng các từ nối lập luận đa dạng. (Tối thiểu 250 từ)",
+        "level": "B2",
+        "rubric": "delf-b2-pe",
+        "minWords": 250,
+        "maxWords": 320,
+        "minutes": 60,
+        "checklist": [
+          "Đúng thể loại bài báo: có nhan đề và đoạn mở đầu dẫn dắt người đọc",
+          "Mở bài nêu đề xuất đang được tranh luận, problématique và lập trường của bạn",
+          "Ít nhất 2 luận điểm, mỗi đoạn theo khung 4 bước: câu chủ đề – giải thích – ví dụ – kết đoạn",
+          "Có đoạn xem xét ý kiến trái chiều (néanmoins, en revanche…)",
+          "Dùng đúng cấu trúc sau từ nối: afin que / bien que + subjonctif, afin de + nguyên mẫu, grâce à + danh từ",
+          "Kết luận tổng kết lập trường; tối thiểu 250 từ"
+        ],
+        "tips": [
+          "Giám khảo chấm « cohérence et cohésion » dựa nhiều vào từ nối: mở mỗi đoạn bằng một connecteur (Tout d'abord, Néanmoins, Par conséquent, En définitive) để bố cục hiện ra rõ ràng.",
+          "Phân biệt en effet (chứng minh ý vừa nói) và en fait (đính chính); car không bao giờ đứng đầu câu.",
+          "Đa dạng quan hệ logic: nguyên nhân (étant donné que), hệ quả (par conséquent, si bien que), mục đích (afin que + subjonctif), bổ sung (d'ailleurs, en outre).",
+          "Bài báo cần nhan đề ngắn, gợi tò mò — có thể là một câu hỏi — để thu hút người đọc."
+        ],
+        "model": "Bénévolat obligatoire : une fausse bonne idée ?\n\nAider les autres pour obtenir son diplôme : la proposition a de quoi séduire. Étant donné que beaucoup de jeunes souhaitent s'engager sans savoir par où commencer, certains suggèrent d'imposer à chaque étudiant quelques heures de bénévolat par semaine. Une telle obligation serait-elle vraiment efficace ? À mon avis, il faut encourager l'engagement, mais pas le rendre obligatoire.\n\nTout d'abord, je reconnais que le bénévolat est très formateur. En effet, il permet de développer des compétences que l'on n'acquiert pas en amphithéâtre : travailler en équipe, gérer un projet, communiquer avec des publics variés. Par exemple, une amie qui donne des cours de français à des enfants de familles immigrées m'a confié qu'elle avait ainsi découvert sa vocation d'enseignante. D'ailleurs, ces expériences sont valorisées par les employeurs.\n\nNéanmoins, rendre cet engagement obligatoire en changerait profondément le sens. Le bénévolat repose sur un choix libre ; s'il est imposé, il risque de devenir une simple formalité accomplie sans conviction. De plus, de nombreux étudiants travaillent déjà pour payer leur loyer, si bien qu'ils n'auraient tout simplement pas le temps d'ajouter ces heures à leur emploi du temps. C'est le cas de beaucoup d'étudiants étrangers, qui doivent en outre s'adapter à une nouvelle langue.\n\nPar conséquent, plutôt que d'obliger, les universités devraient faciliter. Elles pourraient par exemple reconnaître l'engagement dans le diplôme ou organiser des forums d'associations, afin que chacun trouve une cause qui lui corresponde.\n\nEn définitive, l'engagement est une richesse, à condition qu'il reste un choix. Bien que l'intention de cette proposition soit généreuse, l'obligation me paraît être une fausse bonne idée."
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "lap-luan-tranh-bien-noi",
+        "title": "Monologue suivi — Le téléphone portable à l'école",
+        "prompt": "Document : « De plus en plus d'établissements scolaires interdisent l'usage du téléphone portable, parfois même pendant les pauses. Les partisans de cette mesure affirment qu'elle améliore la concentration des élèves et les relations entre eux. Ses opposants estiment qu'il vaudrait mieux apprendre aux jeunes à utiliser leur téléphone de façon raisonnable. »\nDégagez le problème soulevé par ce document, puis présentez votre point de vue de manière argumentée et organisée (introduction, plan annoncé, arguments illustrés d'exemples, conclusion). Vous défendrez ensuite votre position au cours d'un débat avec l'examinateur.",
+        "promptVi": "Tài liệu: « Ngày càng nhiều trường học cấm dùng điện thoại di động, đôi khi cả trong giờ ra chơi. Những người ủng hộ biện pháp này khẳng định nó giúp học sinh tập trung hơn và gắn kết với nhau hơn. Những người phản đối cho rằng nên dạy giới trẻ cách dùng điện thoại một cách hợp lý thì tốt hơn. » Hãy nêu vấn đề mà tài liệu đặt ra, rồi trình bày quan điểm của bạn một cách có lập luận và có tổ chức (mở đầu, báo dàn ý, các lập luận có ví dụ, kết luận). Sau đó bạn sẽ bảo vệ lập trường của mình khi tranh luận với giám khảo.",
+        "level": "B2",
+        "rubric": "delf-b2-po",
+        "prepSeconds": 1800,
+        "speakSeconds": 600,
+        "checklist": [
+          "Nêu chủ đề của tài liệu và problématique (On peut donc se demander si…)",
+          "Báo trước dàn ý (Dans un premier temps…, ensuite…, enfin…)",
+          "Mỗi luận điểm theo khung: ý chính – giải thích (en effet) – ví dụ (par exemple) – kết ý (par conséquent)",
+          "Có ít nhất một ví dụ từ Việt Nam hoặc trải nghiệm cá nhân",
+          "Xem xét ý kiến trái chiều (néanmoins, en revanche) và đề xuất giải pháp",
+          "Kết luận rõ ràng và mở sang phần tranh luận"
+        ],
+        "tips": [
+          "Khi nói, từ nối còn quan trọng hơn khi viết vì giám khảo không nhìn thấy đoạn văn: nhấn rõ « Tout d'abord… », « Néanmoins… », « C'est pourquoi… » để báo hiệu từng bước.",
+          "Áp dụng khung đoạn lập luận 4 bước của bài học cho mỗi ý: câu chủ đề – en effet – par exemple – par conséquent.",
+          "Tránh lặp « mais » và « donc »: thay bằng néanmoins, en revanche, par conséquent, si bien que, c'est pourquoi.",
+          "Lập trường trung dung (cấm trong giờ học nhưng không cấm hoàn toàn) giúp bạn dễ ứng phó khi giám khảo phản bác."
+        ],
+        "model": "Ce document traite d'une question qui fait débat chez les parents comme chez les enseignants : le téléphone portable à l'école. De plus en plus d'établissements l'interdisent, parfois même pendant les pauses. Les partisans de cette mesure pensent qu'elle améliore la concentration et les relations entre élèves, alors que ses opposants préféreraient qu'on apprenne aux jeunes à s'en servir raisonnablement.\n\nOn peut donc se demander s'il vaut mieux interdire le téléphone ou éduquer à son usage. Pour ma part, je suis favorable à une interdiction pendant les cours, mais pas à une interdiction totale.\n\nDans un premier temps, j'expliquerai pourquoi une limitation me paraît nécessaire. Ensuite, je montrerai les limites d'une interdiction stricte. Enfin, je proposerai une solution équilibrée.\n\nTout d'abord, le téléphone est une source permanente de distraction. En effet, chaque notification interrompt l'attention, et il faut ensuite du temps pour se reconcentrer. Moi-même, quand je révise avec mon téléphone posé sur la table, je travaille beaucoup moins efficacement. De plus, pendant les pauses, les élèves qui regardent leur écran ne se parlent plus. Par conséquent, limiter le téléphone favorise aussi la vie sociale.\n\nNéanmoins, une interdiction totale pose problème. D'une part, le téléphone peut être un outil pédagogique : un dictionnaire, une calculatrice, une application pour apprendre les langues. Au Vietnam, par exemple, beaucoup d'élèves révisent l'anglais grâce à des applications sur leur téléphone. D'autre part, interdire n'apprend rien. Si les jeunes ne découvrent jamais à l'école comment gérer leur temps d'écran, ils ne sauront pas le faire une fois adultes.\n\nC'est pourquoi je propose une solution intermédiaire. Les téléphones seraient rangés pendant les cours, sauf quand l'enseignant les utilise pour une activité précise. En revanche, ils seraient autorisés pendant certaines pauses. Et surtout, l'école devrait organiser des ateliers afin que les élèves comprennent comment les applications captent leur attention. Ils pourraient, par exemple, apprendre à désactiver les notifications pendant leurs devoirs. Ce serait, à mon avis, bien plus efficace qu'une simple interdiction.\n\nEn conclusion, je pense qu'il ne faut ni diaboliser le téléphone ni le laisser envahir la classe. Le véritable objectif, c'est d'apprendre aux jeunes à le maîtriser plutôt qu'à le subir. Voilà, je serais ravie d'en discuter avec vous."
+      }
     }
   ],
   "exercises": [

@@ -102,6 +102,64 @@
         { "speaker": "M. Lefèvre", "fr": "Exactement. Et n'oubliez pas de joindre un justificatif et d'indiquer « Pièce jointe » sous l'objet.", "vi": "Chính xác. Và đừng quên đính kèm giấy tờ chứng minh, ghi « Pièce jointe » ngay dưới tiêu đề." },
         { "speaker": "Hoa", "fr": "Merci beaucoup, je vous envoie la nouvelle version ce soir.", "vi": "Em cảm ơn thầy nhiều, tối nay em gửi thầy bản mới ạ." }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "viet-thu-trang-trong-viet",
+        "title": "Lettre formelle — Réclamation au directeur de la résidence",
+        "prompt": "Vous logez dans une résidence universitaire. Depuis trois semaines, le chauffage de votre bâtiment fonctionne mal et la connexion internet est régulièrement coupée. Vous avez déjà signalé ces problèmes à l'accueil à plusieurs reprises, sans résultat. Vous écrivez au directeur de la résidence pour vous plaindre. Vous exposez la situation et ses conséquences sur vos études, vous justifiez votre réclamation et vous formulez des demandes précises (travaux, dédommagement…).\n(250 mots minimum)",
+        "promptVi": "Bạn đang ở trong một ký túc xá sinh viên. Đã ba tuần nay, hệ thống sưởi của toà nhà hoạt động kém và mạng internet thường xuyên bị ngắt. Bạn đã báo những sự cố này cho quầy lễ tân nhiều lần nhưng không có kết quả. Bạn viết thư gửi ông giám đốc ký túc xá để khiếu nại. Hãy trình bày tình hình và hậu quả đối với việc học của bạn, lập luận cho lời khiếu nại và đưa ra các yêu cầu cụ thể (sửa chữa, bồi thường…). (Tối thiểu 250 từ)",
+        "level": "B2",
+        "rubric": "delf-b2-pe",
+        "minWords": 250,
+        "maxWords": 320,
+        "minutes": 60,
+        "checklist": [
+          "Đủ bố cục lettre formelle: người gửi, nơi và ngày, objet, formule d'appel, thân thư, formule de politesse, chữ ký",
+          "« Monsieur le Directeur, » ở đầu thư được lặp lại y hệt trong formule de politesse",
+          "Đoạn mở: bạn là ai và lý do viết thư",
+          "Trình bày sự việc chính xác (thời điểm bắt đầu, các lần đã báo) và hậu quả đối với việc học, có ví dụ",
+          "Lập luận vì sao yêu cầu của bạn chính đáng (đã trả tiền thuê đầy đủ, dịch vụ ghi trong hợp đồng…)",
+          "Yêu cầu cụ thể (sửa chữa, giảm tiền thuê) bằng conditionnel de politesse, kèm lời cảm ơn",
+          "Giọng văn kiên quyết nhưng lịch sự, không dùng từ ngữ thân mật; tối thiểu 250 từ"
+        ],
+        "tips": [
+          "Thư khiếu nại DELF B2 vẫn là bài nghị luận: ngoài kể sự việc, bạn phải lập luận vì sao mình có quyền yêu cầu (đã trả tiền thuê đầy đủ, đã báo nhiều lần, ảnh hưởng tới kỳ thi…).",
+          "Làm mềm yêu cầu bằng conditionnel de politesse: « Je vous serais reconnaissant(e) de bien vouloir… », « Je souhaiterais… », « Pourriez-vous… ? » — kiên quyết nhưng không gay gắt.",
+          "Nêu sự việc thật chính xác: ngày bắt đầu, số lần đã báo, nhiệt độ trong phòng… Chi tiết cụ thể giúp ghi điểm ở tiêu chí « présenter des faits ».",
+          "Kết thư bằng « Dans l'attente de votre réponse, je vous prie d'agréer, Monsieur le Directeur, l'expression de mes salutations distinguées. » — lặp đúng formule d'appel."
+        ],
+        "model": "Hoang Minh Duc\nRésidence Les Érables, bâtiment C, chambre 214\n\nTalence, le 9 décembre 2026\n\nObjet : chauffage défaillant et coupures d'internet\n\nMonsieur le Directeur,\n\nÉtudiant en master de chimie, je loue depuis septembre la chambre 214 du bâtiment C. Je me permets de vous écrire afin de vous signaler deux problèmes qui n'ont toujours pas été résolus.\n\nDepuis le 18 novembre, le chauffage de notre bâtiment fonctionne très mal : le soir, la température de ma chambre ne dépasse pas quinze degrés. De plus, la connexion internet est coupée plusieurs fois par jour, parfois pendant des heures. J'ai signalé ces pannes à l'accueil à trois reprises, les 20 et 27 novembre puis le 3 décembre, mais aucune intervention n'a eu lieu.\n\nCes difficultés ont des conséquences directes sur mes études. Je travaille le soir dans ma chambre ; or, il est difficile de se concentrer quand on a froid. Par ailleurs, la plupart de nos cours et de nos devoirs se trouvent sur la plateforme en ligne de l'université : la semaine dernière, j'ai failli ne pas pouvoir rendre un dossier à temps à cause d'une coupure. Mes partiels commençant en janvier, cette situation m'inquiète beaucoup.\n\nJe tiens à rappeler que je règle mon loyer chaque mois sans retard et que le chauffage comme l'accès à internet font partie des services prévus par mon contrat. Il me semble donc légitime que ces problèmes soient réglés rapidement.\n\nC'est pourquoi je vous serais reconnaissant de bien vouloir faire intervenir un technicien dans les plus brefs délais. Je souhaiterais également que vous examiniez la possibilité d'une réduction de loyer pour le mois de décembre, à titre de dédommagement.\n\nJe vous remercie par avance de l'attention que vous porterez à ma demande. Dans l'attente de votre réponse, je vous prie d'agréer, Monsieur le Directeur, l'expression de mes salutations distinguées.\n\nHoang Minh Duc"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "viet-thu-trang-trong-noi",
+        "title": "Monologue suivi — La politesse dans les courriels est-elle dépassée ?",
+        "prompt": "Document : « Pour contacter un professeur ou une administration, de nombreux jeunes envoient désormais des messages très courts, sans formule d'appel ni formule de politesse, parfois directement depuis leur téléphone. Certains enseignants y voient un manque de respect. D'autres estiment que ces codes appartiennent au passé et qu'il vaut mieux aller droit à l'essentiel. »\nDégagez le problème soulevé par ce document, puis présentez votre point de vue de manière argumentée et organisée (introduction, plan annoncé, arguments illustrés d'exemples, conclusion). Vous défendrez ensuite votre position au cours d'un débat avec l'examinateur.",
+        "promptVi": "Tài liệu: « Để liên hệ với giảng viên hay một cơ quan hành chính, ngày nay nhiều bạn trẻ gửi những tin nhắn rất ngắn, không có lời gọi đầu thư cũng chẳng có công thức lịch sự cuối thư, đôi khi gửi thẳng từ điện thoại. Một số giảng viên coi đó là thiếu tôn trọng. Những người khác cho rằng các quy ước này đã lỗi thời và nên đi thẳng vào vấn đề thì hơn. » Hãy nêu vấn đề mà tài liệu đặt ra, rồi trình bày quan điểm của bạn một cách có lập luận và có tổ chức (mở đầu, báo dàn ý, các lập luận có ví dụ, kết luận). Sau đó bạn sẽ bảo vệ lập trường của mình khi tranh luận với giám khảo.",
+        "level": "B2",
+        "rubric": "delf-b2-po",
+        "prepSeconds": 1800,
+        "speakSeconds": 600,
+        "checklist": [
+          "Giới thiệu chủ đề tài liệu và nêu problématique dưới dạng câu hỏi",
+          "Báo trước dàn ý (Je vais d'abord…, puis…, enfin…)",
+          "2–3 lập luận có ví dụ cụ thể (thư xin thư giới thiệu, email cho giảng viên, so sánh với Việt Nam…)",
+          "Thừa nhận ý kiến trái chiều (Cependant, il faut reconnaître que…) rồi phản hồi",
+          "Đề xuất cách ứng xử phù hợp theo từng tình huống, dùng từ nối mạch lạc",
+          "Kết luận rõ ràng và mở sang phần tranh luận"
+        ],
+        "tips": [
+          "Tận dụng kiến thức của bài: phân biệt lettre formelle (Veuillez agréer…) với email gửi giảng viên (Bien cordialement) là một ví dụ cụ thể rất thuyết phục.",
+          "So sánh văn hoá: cách xưng hô kính trọng với thầy cô ở Việt Nam và các quy ước lịch sự trong văn viết ở Pháp.",
+          "Có thể trích một công thức lịch sự ngay trong bài nói để minh hoạ — giám khảo sẽ thấy bạn nắm vững từ vựng chủ đề.",
+          "Khi giám khảo phản bác (« Les jeunes n'ont pas le temps ! »), giữ lập trường nhưng nhượng bộ: « C'est vrai, mais quelques mots suffisent… »."
+        ],
+        "model": "Le document que j'ai choisi traite d'un sujet qui peut sembler banal, mais qui est en réalité très révélateur : la manière dont les jeunes écrivent à leurs professeurs ou à l'administration. Aujourd'hui, beaucoup envoient des messages très courts, sans « Madame » ni « Monsieur », et sans formule de politesse. Certains enseignants trouvent cela irrespectueux ; d'autres pensent que ces codes sont dépassés.\n\nOn peut donc se demander si les règles de politesse de l'écrit formel ont encore un sens à l'époque des messageries instantanées. Pour moi, la réponse est oui, même si ces règles peuvent être simplifiées.\n\nJe vais d'abord expliquer pourquoi ces codes me paraissent toujours utiles, puis je reconnaîtrai qu'ils peuvent être trop lourds, et enfin je proposerai un juste milieu.\n\nPremièrement, les formules de politesse ne sont pas de simples décorations. Elles montrent que l'on respecte son interlocuteur et que l'on fait la différence entre un ami et un directeur de master. Au Vietnam, d'ailleurs, le respect envers les enseignants est très important : on ne s'adresse jamais à un professeur comme à un camarade. En France, à l'écrit, c'est un peu la même chose. Un courriel bien rédigé donne une image sérieuse, et cela peut compter, par exemple quand on demande une lettre de recommandation ou un délai pour rendre un devoir.\n\nCependant, il faut reconnaître que certaines formules sont très longues et un peu artificielles. « Je vous prie d'agréer l'expression de mes salutations distinguées » à la fin d'un courriel de trois lignes, c'est peut-être excessif. Et les jeunes qui écrivent depuis leur téléphone ont l'habitude d'aller vite.\n\nÀ mon avis, la solution est de s'adapter à la situation. Pour une lettre officielle, comme une candidature ou une réclamation, les formules complètes restent indispensables. En revanche, pour un courriel à un enseignant, il suffit de commencer par « Madame » ou « Monsieur », d'indiquer un objet clair et de terminer par « Bien cordialement ». C'est simple, rapide et poli. Quand je suis arrivée en France, une professeure m'a expliqué ces règles, et cela m'a beaucoup aidée.\n\nPour conclure, je dirais que la politesse n'est pas une question de génération, mais de respect. On peut écrire vite, à condition d'écrire correctement. Voilà, je suis prête à en discuter avec vous."
+      }
     }
   ],
   "exercises": [

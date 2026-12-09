@@ -104,6 +104,138 @@
         { "speaker": "Camille", "fr": "Oui, je vais déménager à Lyon. On va se voir moins souvent…", "vi": "Ừ, tớ sẽ chuyển đến Lyon. Chúng mình sẽ ít gặp nhau hơn…" },
         { "speaker": "Nam", "fr": "Ne t'inquiète pas, Lyon n'est pas loin. Je vais venir te voir !", "vi": "Đừng lo, Lyon có xa đâu. Tớ sẽ đến thăm cậu!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Camille sắp chuyển nhà",
+      "intro": "Camille gọi điện cho Lan để báo một tin vui và nhờ giúp đỡ. Chú ý các câu với aller + nguyên mẫu. Nghe rồi trả lời câu hỏi.",
+      "script": "— Allô, Lan ? C'est Camille ! J'ai une grande nouvelle : je vais déménager !\n— C'est vrai ? Tu vas habiter où ?\n— Dans un appartement près de la fac. Je vais m'installer là-bas samedi prochain.\n— Génial ! Tu as besoin d'aide ?\n— Oui, justement ! Mon frère va venir avec sa voiture, mais nous allons avoir besoin d'aide pour porter les cartons. Tu vas être libre samedi matin ?\n— Oui, je ne vais pas travailler ce samedi. Je vais venir avec plaisir !\n— Merci ! Et dimanche soir, je vais fêter mon anniversaire dans le nouvel appartement. Je vais inviter Hugo et Sarah aussi.\n— Super ! Je vais apporter un gâteau.\n— Ah, et attention : je ne vais pas garder mon numéro de téléphone. Je vais t'envoyer mon nouveau numéro par SMS ce soir.\n— D'accord. À samedi, alors !",
+      "questions": [
+        {
+          "prompt": "Quelle est la grande nouvelle de Camille ?",
+          "options": [
+            "Elle va fêter son anniversaire.",
+            "Elle va déménager.",
+            "Elle va changer de travail."
+          ],
+          "answer": 1,
+          "explain": "« J'ai une grande nouvelle : je vais déménager ! » Sinh nhật cũng được nhắc đến, nhưng không phải là « grande nouvelle »."
+        },
+        {
+          "prompt": "Quand est-ce que Camille va déménager ?",
+          "options": [
+            "Samedi prochain.",
+            "Dimanche soir.",
+            "Ce soir."
+          ],
+          "answer": 0,
+          "explain": "« Je vais m'installer là-bas samedi prochain. » Tối Chủ nhật là tiệc sinh nhật."
+        },
+        {
+          "prompt": "Qu'est-ce que Lan va apporter à la fête ?",
+          "options": [
+            "Des cartons.",
+            "Des fleurs.",
+            "Un gâteau."
+          ],
+          "answer": 2,
+          "explain": "« Super ! Je vais apporter un gâteau. » — Lan sẽ giúp khiêng thùng (cartons) hôm thứ Bảy, không phải mang đến tiệc."
+        },
+        {
+          "prompt": "Comment est-ce que Lan va recevoir le nouveau numéro de Camille ?",
+          "options": [
+            "Par SMS, ce soir.",
+            "Par e-mail, demain.",
+            "Par téléphone, samedi."
+          ],
+          "answer": 0,
+          "explain": "« Je vais t'envoyer mon nouveau numéro par SMS ce soir. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Đọc hiểu: Email về chuyến đi Việt Nam",
+      "intro": "Julie, một người bạn Pháp, viết email cho Nam kể kế hoạch đi Việt Nam năm sau. Email thân mật toàn futur proche — đọc để hiểu lịch trình của Julie.",
+      "text": "Objet : Mon voyage au Vietnam !\nSalut Nam,\nTu vas bien ? J'ai une grande nouvelle : l'année prochaine, je vais voyager au Vietnam pendant un mois ! Mais d'abord, je vais passer mes examens en juin. Si je réussis, mes parents vont me payer le billet d'avion.\nVoici mon projet : je vais arriver à Hô Chi Minh-Ville le 2 juillet. Je vais rester une semaine dans le Sud, puis je vais prendre le train pour Huế et Hội An. Enfin, je vais finir mon voyage à Hanoï. Je ne vais pas aller dans les montagnes, à Sa Pa : en juillet, il pleut beaucoup là-bas.\nEt toi, tu vas être au Vietnam cet été ? On va peut-être pouvoir se voir à Hanoï ! J'ai aussi une question : est-ce qu'il faut réserver les trains à l'avance ?\nDans deux semaines, je vais commencer des cours de vietnamien. Bientôt, je vais pouvoir te parler dans ta langue !\nBises,\nJulie",
+      "glossary": [
+        {
+          "fr": "le billet d'avion",
+          "vi": "vé máy bay"
+        },
+        {
+          "fr": "payer",
+          "vi": "trả tiền"
+        },
+        {
+          "fr": "finir",
+          "vi": "kết thúc"
+        },
+        {
+          "fr": "peut-être",
+          "vi": "có lẽ"
+        },
+        {
+          "fr": "se voir",
+          "vi": "gặp nhau"
+        },
+        {
+          "fr": "à l'avance",
+          "vi": "trước (thời hạn)"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Qu'est-ce que Julie va faire avant son voyage ?",
+          "options": [
+            "Elle va passer ses examens.",
+            "Elle va aller à Sa Pa.",
+            "Elle va réserver un hôtel à Hanoï."
+          ],
+          "answer": 0,
+          "explain": "« Mais d'abord, je vais passer mes examens en juin. »"
+        },
+        {
+          "prompt": "Qui va payer le billet d'avion ?",
+          "options": [
+            "Nam.",
+            "Julie.",
+            "Les parents de Julie."
+          ],
+          "answer": 2,
+          "explain": "« Si je réussis, mes parents vont me payer le billet d'avion. »"
+        },
+        {
+          "prompt": "Où est-ce que Julie va finir son voyage ?",
+          "options": [
+            "À Hội An.",
+            "À Hanoï.",
+            "À Hô Chi Minh-Ville."
+          ],
+          "answer": 1,
+          "explain": "« Enfin, je vais finir mon voyage à Hanoï. » Hô Chi Minh-Ville là điểm đến đầu tiên."
+        },
+        {
+          "prompt": "Pourquoi est-ce que Julie ne va pas aller à Sa Pa ?",
+          "options": [
+            "Parce que le train est trop cher.",
+            "Parce qu'elle n'a pas assez de temps.",
+            "Parce qu'il pleut beaucoup en juillet."
+          ],
+          "answer": 2,
+          "explain": "« Je ne vais pas aller dans les montagnes, à Sa Pa : en juillet, il pleut beaucoup là-bas. »"
+        },
+        {
+          "prompt": "« Julie parle déjà bien vietnamien. »",
+          "options": [
+            "Vrai",
+            "Faux",
+            "On ne sait pas"
+          ],
+          "answer": 1,
+          "explain": "Sai: « Dans deux semaines, je vais commencer des cours de vietnamien » — Julie còn chưa bắt đầu học."
+        }
+      ]
     }
   ],
   "exercises": [

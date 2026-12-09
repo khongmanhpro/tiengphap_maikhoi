@@ -99,6 +99,63 @@
         { "speaker": "Minh", "fr": "Je pourrais présenter la situation au Vietnam, si tu veux. Ce serait une façon de compenser un peu mon voyage !", "vi": "Nếu cậu muốn, mình có thể trình bày về tình hình ở Việt Nam. Coi như là một cách để bù lại phần nào chuyến bay của mình!" },
         { "speaker": "Claire", "fr": "Excellente idée ! La sensibilisation, c'est aussi une forme d'action.", "vi": "Ý hay đấy! Nâng cao nhận thức cũng là một hình thức hành động." }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "moi-truong-viet",
+        "title": "Lettre au maire — Sauver le jardin du quartier",
+        "prompt": "La mairie de la ville où vous faites vos études a annoncé un projet : remplacer le jardin public situé près de votre résidence universitaire par un parking de plusieurs étages. Vous écrivez au maire pour vous opposer à ce projet. Vous expliquez les conséquences qu'il aurait sur l'environnement et sur la vie du quartier, et vous proposez d'autres solutions.\n(250 mots minimum)",
+        "promptVi": "Toà thị chính của thành phố nơi bạn đang học vừa công bố một dự án: thay khu vườn công cộng gần ký túc xá của bạn bằng một bãi đỗ xe nhiều tầng. Bạn viết thư gửi thị trưởng để phản đối dự án này. Hãy giải thích những hệ quả của dự án đối với môi trường và đời sống khu phố, và đề xuất các giải pháp khác. (Tối thiểu 250 từ)",
+        "level": "B2",
+        "rubric": "delf-b2-pe",
+        "minWords": 250,
+        "maxWords": 320,
+        "minutes": 60,
+        "checklist": [
+          "Đúng hình thức thư trang trọng: objet, « Monsieur le Maire, », formule de politesse lặp lại đúng lời gọi, chữ ký",
+          "Giới thiệu bản thân và lý do viết thư (dự án bãi đỗ xe)",
+          "Ít nhất 2 hệ quả của dự án đối với môi trường và đời sống khu phố, mỗi ý có ví dụ cụ thể",
+          "Diễn đạt nguyên nhân – hệ quả bằng động từ (entraîner, provoquer, être dû à…) và danh từ hoá, không chỉ bằng từ nối",
+          "Thừa nhận nhu cầu chỗ đỗ xe rồi đề xuất giải pháp thay thế",
+          "Giọng văn lịch sự nhưng kiên quyết; tối thiểu 250 từ"
+        ],
+        "tips": [
+          "Thư gửi thị trưởng mở đầu bằng « Monsieur le Maire, » (hoặc « Madame la Maire, ») và lặp lại y hệt trong câu kết thư.",
+          "Thay vì chỉ dùng donc / car, hãy dùng động từ nhân quả: ce projet entraînerait…, la chaleur est en partie due à…, ces mesures contribueraient à… Chú ý hoà hợp dû / due / dus / dues.",
+          "Danh từ hoá giúp văn phong trang trọng, cô đọng: « la disparition des arbres », « la réduction de la circulation », « la hausse de la température ».",
+          "Đừng chỉ phản đối: thừa nhận lý lẽ của toà thị chính (Certes, le stationnement est difficile…) rồi đề xuất giải pháp sẽ thuyết phục hơn nhiều."
+        ],
+        "model": "Objet : projet de parking à la place du jardin des Tilleuls\n\nMonsieur le Maire,\n\nÉtudiant vietnamien en master d'urbanisme, je loge depuis deux ans dans la résidence universitaire voisine du jardin des Tilleuls. C'est avec une vive inquiétude que j'ai appris votre projet de remplacer ce jardin par un parking de quatre étages, et je me permets de vous faire part de mon désaccord.\n\nTout d'abord, la disparition de ce jardin aurait de lourdes conséquences pour l'environnement. Les grands arbres qui s'y trouvent rafraîchissent l'air pendant les canicules ; leur abattage entraînerait une hausse sensible de la température dans tout le quartier. En outre, ce lieu abrite de nombreux oiseaux et insectes : sa destruction provoquerait une perte de biodiversité difficilement réparable.\n\nEnsuite, ce jardin joue un rôle essentiel dans la vie du quartier. On y croise chaque jour des familles, des personnes âgées et des étudiants qui viennent y réviser. Un parking, au contraire, attirerait davantage de voitures et engendrerait plus de bruit et de pollution.\n\nCertes, je comprends que le stationnement soit difficile dans le centre et que les commerçants s'en plaignent. Il me semble pourtant que ce problème est surtout dû à la place excessive accordée à la voiture. Plutôt que de construire un nouveau parking, la ville pourrait renforcer les transports en commun, créer un parking relais à l'entrée de l'agglomération et développer les pistes cyclables. Ces mesures contribueraient à la réduction de la circulation tout en préservant ce poumon vert.\n\nJe vous serais donc reconnaissant de bien vouloir réexaminer ce projet et d'organiser une consultation des habitants avant toute décision.\n\nJe vous prie d'agréer, Monsieur le Maire, l'expression de ma haute considération.\n\nNguyen Van Hai"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "moi-truong-noi",
+        "title": "Monologue suivi — Faut-il renoncer à l'avion ?",
+        "prompt": "Document : « Partir en vacances à l'autre bout du monde n'a jamais été aussi facile. Pourtant, l'avion fait partie des moyens de transport qui émettent le plus de gaz à effet de serre par passager. Certains militants écologistes appellent donc à limiter fortement les voyages aériens ; d'autres jugent cette demande irréaliste, voire injuste pour ceux dont la famille vit loin. »\nDégagez le problème soulevé par ce document, puis présentez votre point de vue de manière argumentée et organisée (introduction, plan annoncé, arguments illustrés d'exemples, conclusion). Vous défendrez ensuite votre position au cours d'un débat avec l'examinateur.",
+        "promptVi": "Tài liệu: « Chưa bao giờ đi nghỉ ở bên kia trái đất lại dễ dàng như bây giờ. Thế nhưng máy bay thuộc nhóm phương tiện phát thải nhiều khí nhà kính nhất tính trên mỗi hành khách. Vì vậy, một số nhà hoạt động môi trường kêu gọi hạn chế mạnh các chuyến bay; những người khác cho rằng yêu cầu này phi thực tế, thậm chí bất công với những người có gia đình ở xa. » Hãy nêu vấn đề mà tài liệu đặt ra, rồi trình bày quan điểm của bạn một cách có lập luận và có tổ chức (mở đầu, báo dàn ý, các lập luận có ví dụ, kết luận). Sau đó bạn sẽ bảo vệ lập trường của mình khi tranh luận với giám khảo.",
+        "level": "B2",
+        "rubric": "delf-b2-po",
+        "prepSeconds": 1800,
+        "speakSeconds": 600,
+        "checklist": [
+          "Nêu chủ đề của tài liệu và problématique dưới dạng câu hỏi",
+          "Báo trước dàn ý (Je commencerai par…, ensuite…, enfin…)",
+          "2–3 lập luận có ví dụ, trong đó có ví dụ từ Việt Nam hoặc trải nghiệm du học",
+          "Diễn đạt nguyên nhân – hệ quả đa dạng (entraîner, être dû à, favoriser…) và dùng từ nối mạch lạc",
+          "Đề xuất giải pháp cụ thể cho vấn đề",
+          "Kết luận trả lời problématique và mở sang phần tranh luận"
+        ],
+        "tips": [
+          "Đây là đề tài bạn có trải nghiệm thật (bay về Việt Nam ăn Tết): một ví dụ cá nhân chân thực thuyết phục hơn nhiều so với số liệu bạn không chắc chắn.",
+          "Lập trường có sắc thái thường an toàn hơn: phân biệt chuyến bay « cần thiết » (thăm gia đình) với chuyến bay có thể thay bằng tàu hoả.",
+          "Dùng từ vựng bài học: empreinte carbone, gaz à effet de serre, sobriété, transition écologique, réchauffement climatique.",
+          "Dự đoán câu hỏi của giám khảo: « Mais vous-même, vous prenez l'avion ! » — chuẩn bị câu trả lời thẳng thắn: « C'est vrai, et c'est justement pourquoi… »."
+        ],
+        "model": "Le document que j'ai choisi soulève une question à laquelle je suis personnellement confrontée : faut-il renoncer à l'avion pour protéger le climat ? Voyager loin n'a jamais été aussi simple, mais l'avion émet énormément de gaz à effet de serre. Certains écologistes demandent donc de limiter fortement les vols ; d'autres trouvent cette exigence irréaliste, et même injuste.\n\nLa problématique est donc la suivante : peut-on demander à chacun de moins prendre l'avion sans pénaliser ceux qui en ont réellement besoin ? Je pense qu'il faut réduire les vols, mais de façon juste et intelligente.\n\nJe commencerai par expliquer pourquoi l'avion pose un vrai problème écologique. Ensuite, je montrerai qu'une interdiction générale serait injuste. Enfin, je proposerai quelques solutions.\n\nD'abord, l'impact de l'avion sur le climat est indéniable. Un seul aller-retour entre Paris et Hanoï représente une part importante de l'empreinte carbone annuelle d'une personne. Et le problème s'aggrave, car le nombre de passagers augmente rapidement, notamment en Asie. Au Vietnam, par exemple, de plus en plus de familles prennent l'avion pour les vacances, alors qu'il y a vingt ans, c'était un luxe.\n\nCependant, on ne peut pas mettre tous les voyages sur le même plan. Moi, je suis étudiante à Grenoble et ma famille vit à Hô Chi Minh-Ville. Si je renonçais à l'avion, je ne pourrais plus jamais rentrer pour le Têt. Il n'existe pas de train qui traverse la moitié de la planète ! En revanche, prendre l'avion pour un week-end dans une ville située à deux heures de train, c'est très différent.\n\nAlors, quelles solutions ? D'abord, il faudrait favoriser le train pour les trajets courts, en le rendant moins cher. Ensuite, chacun peut voyager moins souvent, mais plus longtemps : par exemple, je ne rentre plus au Vietnam qu'une fois par an, mais j'y reste plus longtemps. Enfin, on pourrait taxer davantage les personnes qui prennent l'avion très souvent, plutôt que de pénaliser celles qui voyagent rarement.\n\nEn conclusion, je ne pense pas qu'il faille renoncer complètement à l'avion, mais il est urgent d'en faire un usage plus raisonnable. La transition écologique ne réussira que si elle est perçue comme juste. Voilà, je suis prête à en discuter avec vous."
+      }
     }
   ],
   "exercises": [

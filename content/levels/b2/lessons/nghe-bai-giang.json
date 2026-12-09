@@ -100,6 +100,63 @@
         { "speaker": "Le professeur", "fr": "J'y viens. La principale conséquence, c'est le départ des familles modestes, qui ne peuvent plus payer leur loyer. C'est ce qu'on appelle un phénomène d'éviction.", "vi": "Tôi đang đến phần đó. Hệ quả chính là sự ra đi của các gia đình thu nhập khiêm tốn, những người không còn trả nổi tiền thuê nhà. Đó là cái mà người ta gọi là hiện tượng « éviction » — cư dân cũ bị đẩy ra khỏi khu phố." },
         { "speaker": "Le professeur", "fr": "Pour résumer : la gentrification transforme un quartier, mais elle peut aussi en exclure les habitants. Vous trouverez la bibliographie dans le polycopié.", "vi": "Tóm lại: gentrification làm thay đổi một khu phố, nhưng nó cũng có thể đẩy cư dân của khu phố đó ra ngoài. Các em sẽ tìm thấy danh mục tài liệu tham khảo trong polycopié." }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "nghe-bai-giang-viet",
+        "title": "Lettre à la direction — Enregistrer les cours magistraux",
+        "prompt": "Vous êtes délégué(e) des étudiants de première année de votre département. Beaucoup d'étudiants, notamment étrangers ou salariés, ont du mal à suivre les cours magistraux en amphithéâtre. Vous écrivez à la directrice du département pour lui proposer que ces cours soient enregistrés et mis en ligne. Vous présentez les difficultés rencontrées, vous argumentez en faveur de votre proposition et vous répondez aux objections possibles.\n(250 mots minimum)",
+        "promptVi": "Bạn là đại diện sinh viên năm thứ nhất của khoa. Nhiều sinh viên, nhất là sinh viên nước ngoài hoặc sinh viên vừa học vừa làm, gặp khó khăn khi theo dõi các bài giảng lớn ở giảng đường. Bạn viết thư cho bà trưởng khoa để đề xuất ghi âm/ghi hình các bài giảng này và đưa lên mạng. Hãy trình bày những khó khăn sinh viên gặp phải, lập luận ủng hộ đề xuất của mình và trả lời trước những phản bác có thể có. (Tối thiểu 250 từ)",
+        "level": "B2",
+        "rubric": "delf-b2-pe",
+        "minWords": 250,
+        "maxWords": 320,
+        "minutes": 60,
+        "checklist": [
+          "Đúng hình thức thư trang trọng: objet, « Madame la Directrice, », formule de politesse lặp lại đúng lời gọi, chữ ký kèm vai trò đại diện",
+          "Giới thiệu vai trò của bạn và lý do viết thư",
+          "Mô tả cụ thể khó khăn khi nghe cours magistral (tốc độ nói, thuật ngữ mới, không kịp ghi chép…)",
+          "Ít nhất 2 lập luận ủng hộ đề xuất, có ví dụ",
+          "Trả lời trước một phản bác có thể có (sinh viên bỏ lên giảng đường, quyền của giảng viên…)",
+          "Đưa ra yêu cầu rõ ràng bằng conditionnel de politesse; tối thiểu 250 từ"
+        ],
+        "tips": [
+          "Đây là thư nghị luận chứ không chỉ là thư xin: mỗi đoạn một lập luận, có ví dụ từ trải nghiệm nghe giảng thực tế.",
+          "Dùng từ vựng của bài: cours magistral, amphithéâtre, prise de notes, notion, polycopié, partiel, synthétiser.",
+          "Dự đoán phản bác của người nhận và trả lời trước: « On pourrait craindre que… (+ subjonctif). Il me semble pourtant que… (+ indicatif) ».",
+          "Kết thư bằng yêu cầu lịch sự « Je vous serais reconnaissant(e) de bien vouloir… » và lặp lại đúng « Madame la Directrice » trong formule de politesse."
+        ],
+        "model": "Objet : proposition d'enregistrement des cours magistraux de première année\n\nMadame la Directrice,\n\nEn tant que déléguée des étudiants de première année de licence de sociologie, je me permets de vous écrire au nom de nombreux camarades qui rencontrent des difficultés pour suivre les cours magistraux.\n\nDans un amphithéâtre de trois cents places, il n'est pas toujours facile de tout comprendre. Les enseignants parlent vite, introduisent beaucoup de notions nouvelles et écrivent peu au tableau. Les étudiants étrangers, comme moi, passent parfois plus de temps à déchiffrer un terme qu'à saisir le raisonnement. Quant aux étudiants salariés, il leur arrive de manquer un cours parce que leurs horaires de travail ne leur laissent pas le choix.\n\nC'est pourquoi nous souhaiterions que les cours magistraux soient enregistrés et mis à disposition sur la plateforme de l'université. D'une part, chacun pourrait réécouter un passage mal compris et compléter sa prise de notes. D'autre part, ces enregistrements seraient très utiles pour réviser les partiels, en complément des polycopiés.\n\nOn pourrait craindre que les étudiants ne viennent plus en amphithéâtre. Il me semble pourtant que l'enregistrement ne remplace pas la présence : il permet surtout de mieux travailler après le cours. Par ailleurs, les enregistrements pourraient être réservés aux étudiants inscrits et supprimés à la fin du semestre, afin de respecter les droits des enseignants.\n\nJe vous serais donc très reconnaissante de bien vouloir étudier cette proposition, et je me tiens à votre disposition pour en discuter lors du prochain conseil de département.\n\nJe vous prie d'agréer, Madame la Directrice, l'expression de mes salutations respectueuses.\n\nTran Thi Mai\nDéléguée des étudiants de L1 sociologie"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "nghe-bai-giang-noi",
+        "title": "Monologue suivi — Prendre des notes : à la main ou sur ordinateur ?",
+        "prompt": "Document : « Dans les amphithéâtres, les ordinateurs portables ont presque remplacé les cahiers. Pourtant, certains enseignants interdisent désormais les écrans pendant leurs cours. Selon eux, les étudiants qui tapent tout ce qu'ils entendent comprennent moins bien que ceux qui prennent des notes à la main, car ils ne prennent pas le temps de reformuler. »\nDégagez le problème soulevé par ce document, puis présentez votre point de vue de manière argumentée et organisée (introduction, plan annoncé, arguments illustrés d'exemples, conclusion). Vous défendrez ensuite votre position au cours d'un débat avec l'examinateur.",
+        "promptVi": "Tài liệu: « Trong các giảng đường, máy tính xách tay gần như đã thay thế vở ghi. Thế nhưng, hiện nay một số giảng viên cấm dùng màn hình trong giờ học. Theo họ, sinh viên gõ lại mọi thứ nghe được thì hiểu bài kém hơn những người ghi chép bằng tay, vì họ không dành thời gian để diễn đạt lại. » Hãy nêu vấn đề mà tài liệu đặt ra, rồi trình bày quan điểm của bạn một cách có lập luận và có tổ chức (mở đầu, báo dàn ý, các lập luận có ví dụ, kết luận). Sau đó bạn sẽ bảo vệ lập trường của mình khi tranh luận với giám khảo.",
+        "level": "B2",
+        "rubric": "delf-b2-po",
+        "prepSeconds": 1800,
+        "speakSeconds": 600,
+        "checklist": [
+          "Giới thiệu chủ đề tài liệu bằng lời của mình và nêu problématique dưới dạng câu hỏi",
+          "Báo trước dàn ý rõ ràng (d'abord…, ensuite…, enfin…)",
+          "Trình bày ưu điểm của cả hai cách ghi chép, mỗi ý có ví dụ",
+          "Có ví dụ từ trải nghiệm cá nhân (học ở Việt Nam / nghe giảng ở Pháp)",
+          "Dùng từ nối và cụm diễn giải lại (autrement dit, cela dit, au contraire…)",
+          "Kết luận nêu lập trường rõ ràng và mở sang phần tranh luận"
+        ],
+        "tips": [
+          "Hãy dùng chính các « mots signaux » của giảng viên cho bài nói của bạn: báo dàn ý, chuyển ý (J'en viens à…), diễn giải lại (autrement dit…), kết luận (Pour résumer…).",
+          "Kỹ năng ghi chép vừa học (viết tắt, ký hiệu, danh từ hoá) chính là một ví dụ cụ thể rất tốt cho lập luận « ghi tay buộc phải chọn lọc ».",
+          "So sánh cách học ở Việt Nam (chép lại bài trên bảng) với cours magistral ở Pháp giúp bài nói có cá tính.",
+          "Đừng chọn phe quá cực đoan: lập trường « vấn đề là phương pháp, không phải công cụ » dễ bảo vệ khi giám khảo phản bác."
+        ],
+        "model": "Le document que j'ai choisi évoque un changement que tout étudiant a pu observer : dans les amphithéâtres, l'ordinateur portable a presque remplacé le cahier. Pourtant, certains enseignants interdisent les écrans pendant leurs cours, car, selon eux, ceux qui tapent tout ce qu'ils entendent comprennent moins bien que ceux qui écrivent à la main.\n\nOn peut donc se demander si l'ordinateur est un bon outil pour prendre des notes en cours magistral. Mon avis est nuancé : l'outil compte moins que la méthode, et je pense qu'interdire les écrans n'est pas la bonne solution.\n\nJe vais d'abord présenter les avantages de la prise de notes à la main, ensuite ceux de l'ordinateur, et enfin je vous dirai ce que je retiens de ma propre expérience.\n\nPremièrement, écrire à la main oblige à sélectionner. Comme on écrit moins vite que le professeur ne parle, on est forcé de reformuler, d'abréger, de garder l'essentiel. Autrement dit, on comprend pendant qu'on écrit. Au contraire, avec un clavier, on peut presque tout recopier sans réfléchir. Et puis, il y a les distractions : un message, un réseau social… Il suffit de regarder les écrans dans un amphi pour s'en rendre compte !\n\nCela dit, l'ordinateur a aussi de vrais avantages. Il permet de réorganiser ses notes, de les compléter avec le polycopié et de les retrouver facilement avant les partiels. Pour certains étudiants, par exemple ceux qui ont des difficultés à écrire, il est même indispensable. Interdire les écrans à tout le monde serait donc injuste.\n\nPersonnellement, à mon arrivée à Lyon, je tapais tout sur mon ordinateur, et j'avais l'impression de ne rien retenir. Au Vietnam, au lycée, on recopiait surtout ce que le professeur écrivait au tableau ; je n'avais donc jamais appris à trier l'information. Aujourd'hui, je prends mes notes à la main pendant le cours, avec des abréviations et des flèches, puis je les tape le soir pour les synthétiser. C'est une double révision.\n\nPour conclure, je dirais que le vrai problème n'est pas l'ordinateur, mais le fait de recopier sans comprendre. Plutôt que d'interdire les écrans, les universités devraient enseigner les techniques de prise de notes dès la première année. Voilà, je suis prêt à en discuter avec vous."
+      }
     }
   ],
   "exercises": [

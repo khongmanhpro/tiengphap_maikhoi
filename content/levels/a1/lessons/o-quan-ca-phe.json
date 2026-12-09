@@ -89,6 +89,54 @@
         { "speaker": "Le serveur", "fr": "Ça fait huit euros vingt, s'il vous plaît.", "vi": "Của bạn hết 8,20 euro." },
         { "speaker": "Quang", "fr": "Voilà, je paie par carte. Merci, bonne journée !", "vi": "Đây, tôi trả bằng thẻ. Cảm ơn anh, chúc anh một ngày tốt lành!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Gọi đồ uống sau giờ học",
+      "intro": "Một anh sinh viên và một cô bạn vào quán cà phê gần trường. Nghe họ gọi món và thanh toán rồi trả lời câu hỏi.",
+      "script": "— Bonjour, messieurs-dames ! Qu'est-ce que je vous sers ?\n— Bonjour ! Pour moi, un chocolat chaud et un croissant, s'il vous plaît.\n— Et pour vous, mademoiselle ?\n— Un thé avec du citron, s'il vous plaît. Et une carafe d'eau.\n— Très bien, merci.\n— Excusez-moi ! L'addition, s'il vous plaît. C'est combien ?\n— Alors, un chocolat chaud, un croissant et un thé : ça fait neuf euros quarante.\n— Je paie par carte, c'est possible ?\n— Bien sûr, monsieur. Merci et bonne journée !",
+      "questions": [
+        {
+          "prompt": "Qu'est-ce que le jeune homme prend ?",
+          "options": [
+            "Un café et un croissant.",
+            "Un chocolat chaud et un croissant.",
+            "Un thé et un sandwich."
+          ],
+          "answer": 1,
+          "explain": "« Pour moi, un chocolat chaud et un croissant » — anh gọi sô-cô-la nóng và bánh sừng bò."
+        },
+        {
+          "prompt": "La jeune femme prend son thé avec…",
+          "options": [
+            "du lait.",
+            "du sucre.",
+            "du citron."
+          ],
+          "answer": 2,
+          "explain": "« Un thé avec du citron, s'il vous plaît. »"
+        },
+        {
+          "prompt": "L'addition, c'est combien ?",
+          "options": [
+            "9,40 €.",
+            "8,40 €.",
+            "9,14 €."
+          ],
+          "answer": 0,
+          "explain": "« ça fait neuf euros quarante » = 9,40 €."
+        },
+        {
+          "prompt": "Ils demandent aussi…",
+          "options": [
+            "du sucre.",
+            "une carafe d'eau.",
+            "un sandwich."
+          ],
+          "answer": 1,
+          "explain": "« Et une carafe d'eau. » — một bình nước lọc (miễn phí ở quán Pháp)."
+        }
+      ]
     }
   ],
   "exercises": [

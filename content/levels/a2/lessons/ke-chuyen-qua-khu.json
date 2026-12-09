@@ -98,6 +98,138 @@
         { "speaker": "Thomas", "fr": "Moi, je ne suis pas sorti. J'ai fait les courses et j'ai révisé pour l'examen.", "vi": "Tớ thì không ra ngoài. Tớ đi chợ và ôn thi." },
         { "speaker": "Lan", "fr": "Courage ! Moi, je n'ai pas encore commencé à réviser…", "vi": "Cố lên! Tớ thì vẫn chưa bắt đầu ôn gì cả…" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Vì sao Hoa không đến buổi tiệc?",
+      "intro": "Thứ Hai, Thomas hỏi Hoa vì sao cô không đến buổi tiệc tối thứ Bảy. Nghe Hoa kể lại cuối tuần của mình rồi trả lời câu hỏi.",
+      "script": "— Salut Hoa ! Tu n'es pas venue à la fête de Julien samedi soir. Qu'est-ce que tu as fait ?\n— Salut Thomas ! Samedi matin, je suis partie à Lyon. J'ai rendu visite à ma tante.\n— Ah, sympa ! Tu as pris le train ?\n— Non, j'ai pris le bus, c'est moins cher. Je suis arrivée à midi et nous avons déjeuné ensemble.\n— Et l'après-midi ?\n— D'abord, nous nous sommes promenées dans le vieux Lyon. Ensuite, nous avons fait les courses pour le dîner. Le soir, ma tante a cuisiné des nems. C'était délicieux !\n— Tu es rentrée quand ?\n— Dimanche soir. Je n'ai pas beaucoup dormi, je suis fatiguée ! Et toi, la fête ?\n— Super ! Nous avons dansé jusqu'à deux heures du matin.",
+      "questions": [
+        {
+          "prompt": "Pourquoi est-ce que Hoa n'est pas allée à la fête ?",
+          "options": [
+            "Elle était fatiguée.",
+            "Elle est partie chez sa tante, à Lyon.",
+            "Elle a fait les courses."
+          ],
+          "answer": 1,
+          "explain": "« Samedi matin, je suis partie à Lyon. J'ai rendu visite à ma tante. » Hoa mệt là vì về muộn hôm Chủ nhật."
+        },
+        {
+          "prompt": "Comment est-ce que Hoa a voyagé ?",
+          "options": [
+            "En bus.",
+            "En train.",
+            "En voiture."
+          ],
+          "answer": 0,
+          "explain": "« Non, j'ai pris le bus, c'est moins cher. »"
+        },
+        {
+          "prompt": "L'après-midi, qu'est-ce que Hoa et sa tante ont fait d'abord ?",
+          "options": [
+            "Elles ont fait les courses.",
+            "Elles ont cuisiné des nems.",
+            "Elles se sont promenées dans le vieux Lyon."
+          ],
+          "answer": 2,
+          "explain": "« D'abord, nous nous sommes promenées dans le vieux Lyon. Ensuite, nous avons fait les courses… »"
+        },
+        {
+          "prompt": "Quand est-ce que Hoa est rentrée ?",
+          "options": [
+            "Samedi soir.",
+            "Dimanche soir.",
+            "Lundi matin."
+          ],
+          "answer": 1,
+          "explain": "« Tu es rentrée quand ? — Dimanche soir. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Đọc hiểu: Bài blog « Cuối tuần ở Strasbourg »",
+      "intro": "Duy, một sinh viên Việt Nam ở Nancy, viết blog kể chuyến đi Strasbourg. Bài viết dùng rất nhiều passé composé với cả avoir và être — chú ý cách hoà hợp phân từ (nous sommes partis, nous sommes montés…).",
+      "text": "Mon week-end à Strasbourg\nSamedi dernier, je suis allé à Strasbourg avec mon colocataire Hugo. Nous sommes partis de Nancy à 8 heures et nous sommes arrivés à 9 h 30. D'abord, nous avons visité la cathédrale. Nous sommes montés en haut de la tour : 332 marches ! La vue sur la ville était magnifique.\nEnsuite, nous avons déjeuné dans un petit restaurant alsacien. J'ai goûté la choucroute pour la première fois. Hugo, lui, n'a pas aimé la tarte flambée : trop grasse pour lui !\nL'après-midi, il a commencé à pleuvoir. Alors, nous n'avons pas fait la promenade en bateau prévue. Nous sommes entrés dans un musée et nous avons acheté des cartes postales pour nos familles.\nEnfin, nous avons pris le train de 19 heures et nous sommes rentrés à Nancy, très fatigués mais contents.\nEt vous, qu'est-ce que vous avez fait ce week-end ? Racontez-moi en commentaire !\nDuy",
+      "glossary": [
+        {
+          "fr": "le colocataire",
+          "vi": "bạn cùng thuê nhà"
+        },
+        {
+          "fr": "une marche",
+          "vi": "bậc cầu thang"
+        },
+        {
+          "fr": "goûter",
+          "vi": "nếm thử"
+        },
+        {
+          "fr": "gras, grasse",
+          "vi": "nhiều dầu mỡ, ngấy"
+        },
+        {
+          "fr": "prévu, prévue",
+          "vi": "đã dự định"
+        },
+        {
+          "fr": "une carte postale",
+          "vi": "bưu thiếp"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Avec qui est-ce que Duy est allé à Strasbourg ?",
+          "options": [
+            "Avec son colocataire.",
+            "Avec sa famille.",
+            "Avec des amis vietnamiens."
+          ],
+          "answer": 0,
+          "explain": "« je suis allé à Strasbourg avec mon colocataire Hugo »."
+        },
+        {
+          "prompt": "Qu'est-ce qu'ils ont fait en premier à Strasbourg ?",
+          "options": [
+            "Ils ont déjeuné dans un restaurant.",
+            "Ils ont visité la cathédrale.",
+            "Ils sont entrés dans un musée."
+          ],
+          "answer": 1,
+          "explain": "« D'abord, nous avons visité la cathédrale. » — d'abord = trước tiên."
+        },
+        {
+          "prompt": "Pourquoi est-ce qu'ils n'ont pas fait la promenade en bateau ?",
+          "options": [
+            "Parce qu'ils étaient fatigués.",
+            "Parce que c'était trop cher.",
+            "Parce qu'il a plu."
+          ],
+          "answer": 2,
+          "explain": "« il a commencé à pleuvoir. Alors, nous n'avons pas fait la promenade en bateau prévue. »"
+        },
+        {
+          "prompt": "Qu'est-ce que Hugo n'a pas aimé ?",
+          "options": [
+            "La tarte flambée.",
+            "La choucroute.",
+            "La vue sur la ville."
+          ],
+          "answer": 0,
+          "explain": "« Hugo, lui, n'a pas aimé la tarte flambée ». Choucroute là món Duy nếm thử lần đầu."
+        },
+        {
+          "prompt": "« Le musée était gratuit. »",
+          "options": [
+            "Vrai",
+            "Faux",
+            "On ne sait pas"
+          ],
+          "answer": 2,
+          "explain": "Không biết: bài chỉ nói « Nous sommes entrés dans un musée », không nói gì về giá vé."
+        }
+      ]
     }
   ],
   "exercises": [

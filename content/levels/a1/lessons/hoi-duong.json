@@ -104,6 +104,54 @@
         { "speaker": "Minh", "fr": "Parfait. Merci, madame. Bonne journée !", "vi": "Tuyệt quá. Cảm ơn chị. Chúc chị một ngày tốt lành!" },
         { "speaker": "La passante", "fr": "Je vous en prie. Bonne journée !", "vi": "Không có gì. Chúc anh một ngày tốt lành!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Đường đến nhà ga",
+      "intro": "Một cô gái hỏi đường một ông đi đường để đến nhà ga. Nghe kỹ lời chỉ đường rồi trả lời câu hỏi.",
+      "script": "— Excusez-moi, monsieur. La gare, c'est loin ?\n— Non, c'est à dix minutes à pied.\n— Je vais tout droit ?\n— Oui, allez tout droit jusqu'au feu. Au feu, tournez à droite.\n— À droite au feu… et après ?\n— Après, prenez la première rue à gauche. La gare est en face du musée.\n— En face du musée. Et il y a une banque près de la gare ?\n— Oui, la banque est à côté de la pharmacie, devant la gare.\n— Merci beaucoup, monsieur !\n— Je vous en prie. Bonne journée, mademoiselle !",
+      "questions": [
+        {
+          "prompt": "La gare est à combien de minutes à pied ?",
+          "options": [
+            "5 minutes.",
+            "10 minutes.",
+            "20 minutes."
+          ],
+          "answer": 1,
+          "explain": "« c'est à dix minutes à pied » — đi bộ 10 phút."
+        },
+        {
+          "prompt": "Au feu, qu'est-ce qu'on fait ?",
+          "options": [
+            "On tourne à gauche.",
+            "On continue tout droit.",
+            "On tourne à droite."
+          ],
+          "answer": 2,
+          "explain": "« Au feu, tournez à droite. » — đến đèn giao thông thì rẽ phải (rẽ trái là ở phố thứ nhất sau đó)."
+        },
+        {
+          "prompt": "Où est la gare ?",
+          "options": [
+            "En face du musée.",
+            "À côté du musée.",
+            "Derrière la banque."
+          ],
+          "answer": 0,
+          "explain": "« La gare est en face du musée » — nhà ga đối diện bảo tàng."
+        },
+        {
+          "prompt": "Où est la banque ?",
+          "options": [
+            "En face de la pharmacie.",
+            "À côté de la pharmacie.",
+            "Loin de la gare."
+          ],
+          "answer": 1,
+          "explain": "« la banque est à côté de la pharmacie, devant la gare » — ngân hàng ở cạnh hiệu thuốc."
+        }
+      ]
     }
   ],
   "exercises": [

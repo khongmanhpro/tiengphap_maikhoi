@@ -120,18 +120,52 @@ function pickVoice(voice: Voice): SpeechSynthesisVoice | undefined {
   return best;
 }
 
+/**
+ * Chia văn bản dài thành các đoạn ngắn theo dòng/câu (≤ ~180 ký tự).
+ * Chrome tự ngắt giọng đọc online sau khoảng 15 giây, nên đọc từng đoạn nối tiếp nhau.
+ */
+export function speechChunks(text: string, max = 180): string[] {
+  const lines = text
+    .split(/\n+/)
+    .map((l) => l.replace(/^\s*[—–-]\s*/, "").trim())
+    .filter(Boolean);
+  const out: string[] = [];
+  for (const line of lines) {
+    const sentences = line.match(/[^.!?…]+(?:[.!?…]+["»”)]*|$)/g)?.map((x) => x.trim()).filter(Boolean) ?? [line];
+    let cur = "";
+    for (const sen of sentences) {
+      if (cur && (cur + " " + sen).length > max) {
+        out.push(cur);
+        cur = sen;
+      } else cur = cur ? `${cur} ${sen}` : sen;
+    }
+    if (cur) out.push(cur);
+  }
+  return out.length ? out : [text];
+}
+
 function speakWithBrowser(text: string, voice: Voice, rate: number, resolve: () => void) {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return resolve();
-  const u = new SpeechSynthesisUtterance(cleanForSpeech(text));
-  u.lang = "fr-FR";
-  // giọng máy đọc quá chậm nghe méo, nên chế độ chậm không xuống dưới 0.75
-  u.rate = rate < 1 ? 0.75 : 0.95;
   const v = pickVoice(voice);
-  if (v) {
-    u.voice = v;
-    u.lang = v.lang;
-  }
-  u.onend = () => resolve();
-  u.onerror = () => resolve();
-  window.speechSynthesis.speak(u);
+  const parts = speechChunks(text);
+  let finished = false;
+  const done = () => {
+    if (!finished) {
+      finished = true;
+      resolve();
+    }
+  };
+  parts.forEach((part, i) => {
+    const u = new SpeechSynthesisUtterance(cleanForSpeech(part));
+    u.lang = "fr-FR";
+    // giọng máy đọc quá chậm nghe méo, nên chế độ chậm không xuống dưới 0.75
+    u.rate = rate < 1 ? 0.75 : 0.95;
+    if (v) {
+      u.voice = v;
+      u.lang = v.lang;
+    }
+    if (i === parts.length - 1) u.onend = done;
+    u.onerror = done;
+    window.speechSynthesis.speak(u);
+  });
 }

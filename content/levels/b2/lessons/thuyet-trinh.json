@@ -100,6 +100,63 @@
         { "speaker": "Minh", "fr": "Si j'ai bien compris votre question, vous voulez savoir quelles mesures je propose. Je pense par exemple à des bourses plus nombreuses et à une meilleure préparation linguistique avant le départ.", "vi": "Nếu tôi hiểu đúng câu hỏi của cô, cô muốn biết tôi đề xuất những biện pháp nào. Tôi nghĩ chẳng hạn đến việc tăng số học bổng và chuẩn bị ngoại ngữ tốt hơn trước khi đi." },
         { "speaker": "Mme Duval", "fr": "Merci, c'est convaincant. Vous avez su reconnaître les limites de votre travail tout en défendant votre point de vue.", "vi": "Cảm ơn em, câu trả lời thuyết phục. Em đã biết thừa nhận giới hạn trong công trình của mình mà vẫn bảo vệ được quan điểm." }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "thuyet-trinh-viet",
+        "title": "Article — Faut-il apprendre à parler en public dès le lycée ?",
+        "prompt": "L'association des étudiants vietnamiens de votre ville publie sur son site une série d'articles sur les études en France. On vous demande d'écrire un article sur la question suivante : « L'art de prendre la parole en public devrait-il être enseigné dès le lycée ? » Vous vous appuyez sur votre expérience des exposés à l'université française et vous défendez votre point de vue avec des arguments et des exemples précis.\n(250 mots minimum)",
+        "promptVi": "Hội sinh viên Việt Nam ở thành phố bạn sống đăng trên trang web của hội một loạt bài viết về việc học tập ở Pháp. Bạn được đề nghị viết một bài báo về câu hỏi: « Có nên dạy kỹ năng nói trước công chúng ngay từ bậc trung học phổ thông không? » Hãy dựa vào trải nghiệm thuyết trình ở đại học Pháp của bạn và bảo vệ quan điểm của mình bằng các lập luận và ví dụ cụ thể. (Tối thiểu 250 từ)",
+        "level": "B2",
+        "rubric": "delf-b2-pe",
+        "minWords": 250,
+        "maxWords": 320,
+        "minutes": 60,
+        "checklist": [
+          "Đúng thể loại bài báo trên trang web của hội: có nhan đề, mở bài thu hút người đọc",
+          "Nêu rõ vấn đề và lập trường của bạn ngay ở mở bài",
+          "Ít nhất 2 lập luận có ví dụ từ trải nghiệm thuyết trình ở Pháp hoặc ở Việt Nam",
+          "Xét đến ý kiến trái chiều (chương trình quá tải, học sinh nhút nhát…) rồi phản hồi",
+          "Dùng thể bị động và gérondif để diễn đạt khách quan, đa dạng",
+          "Kết luận có đề xuất hoặc lời khuyên cụ thể; tối thiểu 250 từ"
+        ],
+        "tips": [
+          "Bài báo cho cộng đồng sinh viên có thể gần gũi hơn thư (đặt câu hỏi với người đọc, câu cảm thán), nhưng vẫn cần bố cục rõ ràng và lập luận chặt chẽ.",
+          "Dùng thể bị động để nhấn vào sự việc: « Les exposés sont très utilisés pour évaluer les étudiants », « Ces techniques doivent être enseignées »; nhớ hoà hợp participe passé với chủ ngữ.",
+          "Gérondif diễn tả cách thức hoặc điều kiện: « C'est en pratiquant régulièrement qu'on gagne en assurance », « En s'entraînant dès le lycée, les élèves… ».",
+          "Một kỷ niệm cụ thể (lần đầu thuyết trình trong TD, câu hỏi bất ngờ của hội đồng…) làm bài viết sinh động và thuyết phục hơn."
+        ],
+        "model": "Parler en public, ça s'apprend… et le plus tôt sera le mieux !\n\nVotre premier exposé en France vous a-t-il fait trembler ? Rassurez-vous, vous n'êtes pas les seuls. Dans les universités françaises, les exposés sont très utilisés pour évaluer les étudiants, alors qu'au Vietnam, nous sommes rarement préparés à cet exercice. C'est pourquoi je suis convaincue que la prise de parole en public devrait être enseignée dès le lycée.\n\nTout d'abord, c'est une compétence indispensable, à l'université comme dans la vie professionnelle. Exposés, soutenances, entretiens d'embauche, réunions : nous sommes constamment amenés à présenter nos idées devant un auditoire. Or, connaître son sujet ne suffit pas ; il faut aussi savoir structurer son propos, regarder son public, gérer son temps. Ces techniques ne sont pas innées : elles doivent être enseignées.\n\nEnsuite, c'est en pratiquant régulièrement qu'on gagne en assurance. Lors de mon premier exposé à Strasbourg, j'ai lu mes notes du début à la fin sans jamais lever les yeux, alors que je connaissais parfaitement mon sujet ! Si j'avais été formée au lycée, j'aurais sans doute été beaucoup plus à l'aise. En s'entraînant dès l'adolescence, les élèves apprendraient progressivement à maîtriser leur stress.\n\nCertains objecteront que les programmes sont déjà trop chargés, ou que les élèves timides seraient mis en difficulté. Ces craintes sont compréhensibles. Cependant, il ne s'agit pas d'ajouter une matière, mais d'intégrer de courtes présentations dans les cours existants, dans un climat bienveillant. C'est justement en étant accompagnés que les plus timides peuvent progresser.\n\nEn conclusion, apprendre à parler en public, c'est apprendre à défendre ses idées. En attendant que les lycées s'y mettent, n'hésitez pas à participer aux ateliers d'éloquence souvent proposés par les universités : votre prochain exposé vous dira merci !\n\nLan Anh, étudiante en master à Strasbourg"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "thuyet-trinh-noi",
+        "title": "Exposé — Le travail de groupe est-il une évaluation juste ?",
+        "prompt": "Document : « À l'université, le travail en groupe est de plus en plus utilisé pour évaluer les étudiants : exposés, projets, dossiers collectifs. Les enseignants y voient une bonne préparation au monde professionnel. Mais beaucoup d'étudiants se plaignent : dans chaque groupe, certains travaillent beaucoup plus que d'autres, pour la même note. »\nComme lors d'un exposé en séminaire, présentez le problème soulevé par ce document et annoncez votre plan, puis défendez votre point de vue de manière argumentée et illustrée d'exemples. Terminez par une conclusion et invitez l'examinateur à vous poser des questions ; vous répondrez ensuite à ses objections.",
+        "promptVi": "Tài liệu: « Ở đại học, làm việc nhóm ngày càng được dùng để đánh giá sinh viên: thuyết trình, dự án, hồ sơ tập thể. Giảng viên coi đó là sự chuẩn bị tốt cho môi trường làm việc. Nhưng nhiều sinh viên phàn nàn: trong nhóm nào cũng có người làm nhiều hơn hẳn người khác, mà điểm thì như nhau. » Như khi thuyết trình trong seminar, hãy trình bày vấn đề mà tài liệu đặt ra và báo trước dàn ý, rồi bảo vệ quan điểm của bạn bằng lập luận và ví dụ. Kết thúc bằng phần kết luận và mời giám khảo đặt câu hỏi; sau đó bạn trả lời các phản bác của giám khảo.",
+        "level": "B2",
+        "rubric": "delf-b2-po",
+        "prepSeconds": 1800,
+        "speakSeconds": 600,
+        "checklist": [
+          "Mở đầu như một exposé: chào, giới thiệu chủ đề và problématique (Je me suis penché(e) sur la question suivante…)",
+          "Báo dàn ý rõ ràng (Mon exposé s'articulera autour de deux axes…)",
+          "Chuyển ý rõ giữa các phần (Commençons par…, J'en viens maintenant à…)",
+          "Mỗi lập luận có ví dụ (Pour illustrer ce point, prenons l'exemple de…), có ít nhất một trải nghiệm cá nhân",
+          "Dùng thể bị động và gérondif để trình bày khách quan",
+          "Kết luận (En guise de conclusion…) và mời đặt câu hỏi (Je suis prêt(e) à répondre à vos questions.)"
+        ],
+        "tips": [
+          "Bài thi nói DELF B2 chính là một exposé thu nhỏ: dùng đúng các cụm then chốt của bài học cho từng bước — mở đầu, báo dàn ý, chuyển ý, minh hoạ, kết luận, mời đặt câu hỏi.",
+          "Thể bị động giúp đặt trọng tâm vào sự việc: « des évaluations sont réalisées en groupe », « chaque membre serait interrogé »; gérondif diễn tả cách thức: « En confrontant nos points de vue, nous avons… ».",
+          "Khi trả lời câu hỏi, dùng các mẫu của bài: « C'est une excellente question. », « Si j'ai bien compris votre question, … », « Je n'ai pas d'information précise sur ce point, mais… ».",
+          "Đề xuất giải pháp cụ thể (chấm điểm cá nhân một phần, phân công rõ ràng, đánh giá chéo) giúp phần kết luận có sức thuyết phục."
+        ],
+        "model": "Bonjour à tous. Je vais vous présenter un sujet que tous les étudiants connaissent bien : le travail de groupe. Le document dont je suis partie rappelle qu'à l'université, de plus en plus d'évaluations sont réalisées en groupe : exposés, projets, dossiers. Les enseignants y voient une préparation au monde professionnel, mais beaucoup d'étudiants se plaignent que, dans chaque groupe, certains travaillent beaucoup plus que d'autres, pour la même note.\n\nJe me suis donc penchée sur la question suivante : le travail de groupe est-il une manière juste d'évaluer les étudiants ? Mon exposé s'articulera autour de deux axes. J'aborderai d'abord les atouts du travail collectif, puis ses limites, avant de proposer quelques pistes pour le rendre plus équitable.\n\nCommençons par les atouts. Le travail de groupe développe des compétences très recherchées par les employeurs : s'organiser, négocier, respecter des délais. En travaillant avec d'autres, on apprend aussi beaucoup de ses camarades. Pour illustrer ce point, prenons mon exemple : en première année de master, j'ai préparé un dossier avec une étudiante française et un étudiant allemand. En confrontant nos points de vue, nous avons produit un travail bien plus riche que ce que chacun aurait fait seul.\n\nJ'en viens maintenant aux limites. Le principal problème, c'est l'inégalité. Dans presque chaque groupe, un ou deux étudiants font l'essentiel du travail, tandis que d'autres se contentent d'ajouter leur nom. Au Vietnam comme en France, tout le monde connaît ce camarade qui disparaît pendant trois semaines et réapparaît le jour de l'exposé ! Résultat : ceux qui se sont investis sont pénalisés, et ceux qui n'ont presque rien fait sont récompensés. Ce n'est pas juste.\n\nAlors, comment améliorer ce système ? D'abord, la note pourrait être en partie individuelle : chaque membre serait interrogé à l'oral sur l'ensemble du travail. Ensuite, les tâches de chacun devraient être définies dès le départ et suivies par l'enseignant. Enfin, une évaluation entre pairs pourrait être mise en place, afin que les membres du groupe donnent leur avis sur la participation de chacun.\n\nEn guise de conclusion, je dirais que le travail de groupe est un excellent outil d'apprentissage, mais qu'il ne doit pas être le seul mode d'évaluation. Bien encadré, il peut être à la fois formateur et équitable. Je vous remercie de votre attention, et je suis prête à répondre à vos questions."
+      }
     }
   ],
   "exercises": [

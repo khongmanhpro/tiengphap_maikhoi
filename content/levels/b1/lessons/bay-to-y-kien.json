@@ -94,6 +94,63 @@
         { "speaker": "Julien", "fr": "Alors je voudrais que le prof fasse une exception pour les dictionnaires.", "vi": "Vậy tớ muốn thầy cho ngoại lệ với từ điển." },
         { "speaker": "Mai", "fr": "Bonne idée. Il faut qu'on aille lui en parler après le cours.", "vi": "Ý hay đấy. Mình phải đi nói chuyện với thầy sau giờ học." }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "bay-to-y-kien-viet",
+        "title": "Article — Cours en ligne ou cours en amphi ?",
+        "prompt": "Le journal des étudiants de votre université prépare un dossier sur ce sujet :\n« De plus en plus de cours magistraux sont proposés en ligne : les étudiants regardent les vidéos chez eux, quand ils veulent. Faut-il continuer dans cette direction ? »\n\nVous écrivez un article pour ce journal. Vous racontez votre expérience des cours en ligne et des cours en amphi, puis vous donnez votre opinion : les cours en ligne sont-ils une bonne solution pour les étudiants, en particulier pour les étudiants étrangers ? Vous expliquez aussi ce que l'université devrait faire, selon vous.\n(160 à 180 mots)",
+        "promptVi": "Báo sinh viên của trường bạn đang làm một chuyên đề: « Ngày càng nhiều bài giảng lý thuyết được đưa lên mạng: sinh viên xem video ở nhà, lúc nào cũng được. Có nên tiếp tục theo hướng này không? »\n\nBạn viết một bài báo cho tờ báo này. Bạn kể trải nghiệm của mình với việc học online và học trên giảng đường, sau đó nêu quan điểm: học online có phải là giải pháp tốt cho sinh viên, nhất là sinh viên nước ngoài, không? Bạn cũng nói theo bạn nhà trường nên làm gì. (160–180 từ)",
+        "level": "B1",
+        "rubric": "delf-b1-pe",
+        "minWords": 160,
+        "maxWords": 200,
+        "minutes": 45,
+        "checklist": [
+          "Đúng thể loại bài báo: có tiêu đề, viết cho độc giả là sinh viên, chia đoạn rõ ràng",
+          "Kể trải nghiệm của bản thân với cả học online và học trên giảng đường (passé composé / imparfait)",
+          "Nêu rõ quan điểm: học online có phải giải pháp tốt cho sinh viên, nhất là sinh viên nước ngoài, không",
+          "Đưa ra ít nhất 2 lý do, có ví dụ cụ thể",
+          "Đề xuất điều nhà trường nên làm, dùng il faut que / il est important que + subjonctif",
+          "Độ dài 160–180 từ"
+        ],
+        "tips": [
+          "Phân biệt rõ: je pense que / je trouve que + indicatif (Je pense que les vidéos sont utiles), nhưng je ne pense pas que / je ne crois pas que + subjonctif (Je ne crois pas que ce soit suffisant).",
+          "Phần đề xuất là chỗ lý tưởng để dùng subjonctif: il faut que l'université garde…, il est important que les étudiants puissent…, je voudrais que les professeurs fassent…",
+          "Bài báo cần một tiêu đề ngắn, gây chú ý và bố cục 3–4 đoạn: nêu vấn đề → trải nghiệm → quan điểm và lý do → đề xuất / kết luận.",
+          "Thay đổi cách nêu ý kiến để tránh lặp: à mon avis, selon moi, il me semble que, de mon point de vue."
+        ],
+        "model": "Cours en ligne : une solution, mais pas pour tout\n\nDepuis la rentrée, la moitié de nos cours magistraux sont en ligne. Est-ce une bonne nouvelle ? Je suis étudiante vietnamienne en licence d'économie, et mon avis est partagé.\n\nAu début, j'étais très contente. Je pouvais regarder les vidéos plusieurs fois, mettre des sous-titres et chercher les mots difficiles. Pour une étudiante étrangère, c'est un vrai avantage. Pourtant, après quelques semaines, je me sentais seule. Je ne parlais plus avec les autres étudiants et je ne posais jamais de questions aux professeurs.\n\nÀ mon avis, les vidéos sont utiles pour réviser, mais je ne pense pas qu'elles puissent remplacer les cours en amphi. Apprendre, ce n'est pas seulement écouter : il faut aussi échanger, discuter et se tromper devant les autres.\n\nSelon moi, il faut que l'université garde les deux. Il est important que les cours restent en amphi et que les vidéos soient disponibles après, pour ceux qui veulent revoir une explication. Comme ça, chacun pourra progresser à son rythme, sans perdre le contact avec les autres."
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "bay-to-y-kien-noi",
+        "title": "Expression d'un point de vue — L'intelligence artificielle à l'université",
+        "prompt": "Document :\n« Intelligence artificielle : les universités hésitent »\nDe plus en plus d'étudiants utilisent des outils d'intelligence artificielle pour traduire, résumer un cours ou même écrire leurs devoirs. Certains professeurs veulent les interdire complètement. D'autres pensent au contraire qu'il faut apprendre aux étudiants à bien les utiliser, car ces outils feront partie de leur vie professionnelle.\n\nDégagez le thème soulevé par ce document. Présentez ensuite votre opinion sur ce thème de manière argumentée et avec des exemples. L'examinateur pourra vous poser quelques questions.",
+        "promptVi": "Tài liệu: « Trí tuệ nhân tạo: các trường đại học còn lưỡng lự ». Ngày càng nhiều sinh viên dùng công cụ trí tuệ nhân tạo để dịch, tóm tắt bài giảng, thậm chí viết bài tập. Một số giáo sư muốn cấm hoàn toàn. Những người khác lại cho rằng cần dạy sinh viên cách dùng chúng cho đúng, vì các công cụ này sẽ là một phần trong công việc sau này của họ.\n\nHãy nêu chủ đề mà tài liệu đặt ra, sau đó trình bày quan điểm của bạn về chủ đề này, có lập luận và ví dụ. Giám khảo có thể hỏi thêm vài câu.",
+        "level": "B1",
+        "rubric": "delf-b1-po",
+        "prepSeconds": 600,
+        "speakSeconds": 300,
+        "checklist": [
+          "Giới thiệu ngắn nội dung tài liệu và đặt vấn đề thành câu hỏi (Faut-il interdire… ?)",
+          "Nêu rõ quan điểm của mình ngay sau phần giới thiệu",
+          "Đưa ra ít nhất 2 lập luận, có từ nối (d'abord, ensuite, de plus…)",
+          "Có ví dụ cụ thể từ trải nghiệm của bạn (dịch, làm bài, học tiếng Pháp…)",
+          "Dùng ít nhất 2 cấu trúc với subjonctif (il faut que, je ne pense pas que, je doute que…)",
+          "Nhắc tới ý kiến trái chiều và có kết luận rõ ràng"
+        ],
+        "tips": [
+          "Trong 10 phút chuẩn bị, đừng viết cả bài ra giấy — chỉ ghi dàn ý bằng từ khoá: vấn đề → quan điểm → 2–3 lập luận + ví dụ → ý kiến trái chiều → kết luận. Đọc nguyên văn sẽ bị đánh giá thấp.",
+          "Mở đầu bằng câu nêu chủ đề: « Ce document parle de… », « La question posée, c'est de savoir si… ». Giám khảo chấm riêng khả năng « dégager le thème ».",
+          "Thể hiện ngữ pháp của bài: Je ne pense pas que l'interdiction soit…, Je doute qu'elle puisse…, Il faut que les étudiants apprennent…, Il est important que les règles soient claires.",
+          "Khi giám khảo phản bác, giữ bình tĩnh và giữ quan điểm: « C'est un bon argument, mais… », « Je comprends, pourtant il me semble que… »"
+        ],
+        "model": "Ce document parle de l'intelligence artificielle à l'université. Beaucoup d'étudiants utilisent ces outils pour traduire, résumer ou même écrire leurs devoirs, et les professeurs ne sont pas d'accord entre eux : certains veulent les interdire, d'autres veulent apprendre aux étudiants à bien les utiliser. La question est donc : faut-il interdire l'intelligence artificielle à l'université ?\n\nPersonnellement, je ne pense pas que l'interdiction soit une bonne solution.\n\nD'abord, je doute qu'elle soit vraiment efficace. Ces outils sont sur tous les téléphones, et les professeurs ne peuvent pas contrôler ce que les étudiants font chez eux.\n\nEnsuite, ces outils peuvent beaucoup aider les étudiants étrangers. Moi, par exemple, quand je ne comprends pas une partie du cours, je demande une explication plus simple, puis je relis mes notes. Ça m'aide à progresser en français.\n\nMais je comprends aussi les professeurs qui ont peur. Si un étudiant copie un texte écrit par une machine, il n'apprend rien. C'est pourquoi il faut que les universités expliquent clairement les règles : on peut utiliser l'outil pour comprendre, mais pas pour faire le travail à sa place. Il est aussi important qu'une partie des examens se fasse à l'oral ou en classe.\n\nPour conclure, à mon avis, il ne faut pas interdire l'intelligence artificielle. Il faut que les étudiants apprennent à s'en servir de façon responsable. Voilà mon point de vue."
+      }
     }
   ],
   "exercises": [

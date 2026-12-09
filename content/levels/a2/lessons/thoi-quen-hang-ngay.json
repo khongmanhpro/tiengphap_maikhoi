@@ -97,6 +97,138 @@
         { "speaker": "Chloé", "fr": "Oui, le samedi, je ne me réveille jamais avant dix heures !", "vi": "Có, thứ bảy thì tớ không bao giờ dậy trước mười giờ!" },
         { "speaker": "Minh", "fr": "Moi aussi, le samedi, je me lève souvent vers dix heures.", "vi": "Tớ cũng vậy, thứ bảy tớ hay dậy khoảng mười giờ." }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Phỏng vấn trên đài phát thanh của trường",
+      "intro": "Đài phát thanh của trường đại học phỏng vấn Tuấn, một sinh viên vừa học vừa làm, về một ngày bình thường của cậu. Nghe rồi trả lời câu hỏi.",
+      "script": "— Bonjour ! C'est pour la radio de l'université. Vous pouvez nous raconter une journée typique ?\n— Bien sûr ! Je m'appelle Tuấn, je suis étudiant en informatique. Mon réveil sonne à six heures, mais d'habitude, je me lève à six heures et quart.\n— Pourquoi si tôt ?\n— Parce que je travaille dans une boulangerie le matin, de sept heures à dix heures. Je me douche, je m'habille et je pars à vélo.\n— Et vous prenez votre petit-déjeuner ?\n— Pas à la maison, non. Je ne prends jamais de petit-déjeuner chez moi : je mange un croissant à la boulangerie !\n— Et après le travail ?\n— Je vais à la fac. J'ai cours de onze heures à dix-sept heures. Le soir, je fais mes devoirs et parfois, je joue aux jeux vidéo.\n— Vous vous couchez à quelle heure ?\n— Toujours avant vingt-trois heures. Je suis fatigué !",
+      "questions": [
+        {
+          "prompt": "À quelle heure est-ce que Tuấn se lève d'habitude ?",
+          "options": [
+            "À six heures.",
+            "À six heures et quart.",
+            "À sept heures."
+          ],
+          "answer": 1,
+          "explain": "« Mon réveil sonne à six heures, mais d'habitude, je me lève à six heures et quart. » 7 giờ là giờ cậu bắt đầu làm."
+        },
+        {
+          "prompt": "Où est-ce que Tuấn prend son petit-déjeuner ?",
+          "options": [
+            "À la maison.",
+            "À la fac.",
+            "À la boulangerie."
+          ],
+          "answer": 2,
+          "explain": "« Je ne prends jamais de petit-déjeuner chez moi : je mange un croissant à la boulangerie ! »"
+        },
+        {
+          "prompt": "Comment est-ce que Tuấn va au travail ?",
+          "options": [
+            "À vélo.",
+            "En bus.",
+            "À pied."
+          ],
+          "answer": 0,
+          "explain": "« Je me douche, je m'habille et je pars à vélo. »"
+        },
+        {
+          "prompt": "Tuấn se couche…",
+          "options": [
+            "toujours avant vingt-trois heures.",
+            "parfois après minuit.",
+            "jamais avant vingt-trois heures."
+          ],
+          "answer": 0,
+          "explain": "« Vous vous couchez à quelle heure ? — Toujours avant vingt-trois heures. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Đọc hiểu: Lời nhắn của gia đình bản xứ",
+      "intro": "Nhi sắp ở cùng một gia đình người Pháp (famille d'accueil). Bà chủ nhà để lại một lời nhắn giải thích nếp sinh hoạt của cả nhà. Đọc để biết giờ nào được dùng phòng tắm, giờ ăn, giờ đi ngủ…",
+      "text": "Bienvenue chez nous, Nhi !\nVoici quelques informations sur la vie à la maison.\nLe matin, tout le monde se lève tôt. Pierre, mon mari, se réveille à six heures et il se douche le premier. Ensuite, c'est le tour des enfants : Léo et Emma se lavent et s'habillent entre sept heures et sept heures et demie. La salle de bains est libre pour toi à partir de sept heures et demie.\nNous prenons toujours le petit-déjeuner ensemble dans la cuisine, à huit heures moins le quart. Les enfants partent à l'école à huit heures et quart. Ils se dépêchent souvent et ils sont parfois en retard !\nLe soir, nous dînons vers dix-neuf heures trente. Le mercredi, je rentre tard du travail : c'est Pierre qui fait la cuisine.\nLes enfants se couchent à vingt et une heures. Après, la maison doit être calme : merci de ne jamais mettre la musique trop fort.\nLe week-end, on ne se lève jamais avant neuf heures. Tu peux dormir !\nÀ bientôt,\nSophie",
+      "glossary": [
+        {
+          "fr": "tout le monde",
+          "vi": "mọi người"
+        },
+        {
+          "fr": "le mari",
+          "vi": "người chồng"
+        },
+        {
+          "fr": "c'est le tour de…",
+          "vi": "đến lượt…"
+        },
+        {
+          "fr": "à partir de",
+          "vi": "kể từ (lúc)"
+        },
+        {
+          "fr": "calme",
+          "vi": "yên tĩnh"
+        },
+        {
+          "fr": "fort",
+          "vi": "(âm thanh) to, lớn"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Qui se douche en premier le matin ?",
+          "options": [
+            "Pierre.",
+            "Sophie.",
+            "Les enfants."
+          ],
+          "answer": 0,
+          "explain": "« Pierre, mon mari, se réveille à six heures et il se douche le premier. »"
+        },
+        {
+          "prompt": "À partir de quelle heure est-ce que Nhi peut utiliser la salle de bains ?",
+          "options": [
+            "À sept heures.",
+            "À sept heures et demie.",
+            "À huit heures moins le quart."
+          ],
+          "answer": 1,
+          "explain": "« La salle de bains est libre pour toi à partir de sept heures et demie. » 7 h – 7 h 30 là giờ của bọn trẻ."
+        },
+        {
+          "prompt": "Le mercredi soir, qui fait la cuisine ?",
+          "options": [
+            "Sophie.",
+            "Nhi.",
+            "Pierre."
+          ],
+          "answer": 2,
+          "explain": "« Le mercredi, je rentre tard du travail : c'est Pierre qui fait la cuisine. »"
+        },
+        {
+          "prompt": "Le samedi, à huit heures du matin, la famille…",
+          "options": [
+            "prend le petit-déjeuner ensemble.",
+            "dort encore.",
+            "part à l'école."
+          ],
+          "answer": 1,
+          "explain": "« Le week-end, on ne se lève jamais avant neuf heures » — 8 giờ sáng thứ Bảy cả nhà vẫn còn ngủ."
+        },
+        {
+          "prompt": "« Nhi doit préparer le petit-déjeuner pour la famille. »",
+          "options": [
+            "Vrai",
+            "Faux",
+            "On ne sait pas"
+          ],
+          "answer": 2,
+          "explain": "Không biết: lời nhắn chỉ nói « Nous prenons toujours le petit-déjeuner ensemble », không nói ai chuẩn bị."
+        }
+      ]
     }
   ],
   "exercises": [

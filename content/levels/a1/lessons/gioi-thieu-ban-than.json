@@ -100,6 +100,54 @@
         { "speaker": "Thomas", "fr": "Moi, j'ai vingt-deux ans. Je suis français, j'habite à Lyon.", "vi": "Mình 22 tuổi. Mình là người Pháp, mình sống ở Lyon." },
         { "speaker": "Hà", "fr": "Moi aussi, j'habite à Lyon, près de l'université !", "vi": "Mình cũng sống ở Lyon, gần trường đại học!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Làm quen ở trường đại học",
+      "intro": "Ngày đầu ở trường đại học tại Nice, Tuấn làm quen với Paul. Nghe đoạn hội thoại rồi trả lời câu hỏi.",
+      "script": "— Salut ! Je m'appelle Paul. Et toi, tu t'appelles comment ?\n— Salut, Paul ! Je m'appelle Tuan. Enchanté !\n— Enchanté ! Tu es chinois ?\n— Non, je suis vietnamien. Je suis de Da Nang.\n— Ah, super ! Tu as quel âge ?\n— J'ai vingt et un ans. Je suis étudiant en informatique. Et toi ?\n— Moi, j'ai dix-neuf ans. Je suis français, de Marseille. Tu habites où ?\n— J'habite à Nice, près de la gare.\n— Moi, j'habite près de l'université.",
+      "questions": [
+        {
+          "prompt": "Tuan est…",
+          "options": [
+            "chinois.",
+            "français.",
+            "vietnamien."
+          ],
+          "answer": 2,
+          "explain": "« Non, je suis vietnamien. Je suis de Da Nang. »"
+        },
+        {
+          "prompt": "Quel âge a Tuan ?",
+          "options": [
+            "19 ans.",
+            "21 ans.",
+            "20 ans."
+          ],
+          "answer": 1,
+          "explain": "« J'ai vingt et un ans » = 21 tuổi. (19 tuổi là Paul: « j'ai dix-neuf ans ».)"
+        },
+        {
+          "prompt": "Paul est de quelle ville ?",
+          "options": [
+            "De Marseille.",
+            "De Nice.",
+            "De Da Nang."
+          ],
+          "answer": 0,
+          "explain": "« Je suis français, de Marseille. »"
+        },
+        {
+          "prompt": "Où habite Tuan ?",
+          "options": [
+            "Près de l'université.",
+            "Près de la gare.",
+            "À Marseille."
+          ],
+          "answer": 1,
+          "explain": "« J'habite à Nice, près de la gare. » — Paul mới là người sống gần trường."
+        }
+      ]
     }
   ],
   "exercises": [

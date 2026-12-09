@@ -103,6 +103,54 @@
         { "speaker": "Le vendeur", "fr": "Ça fait onze euros cinquante. Vous avez un sac ?", "vi": "Hết 11,50 euro. Cô có mang túi không?" },
         { "speaker": "Linh", "fr": "Oui, j'ai un sac, merci. Voilà douze euros.", "vi": "Có, tôi có túi rồi, cảm ơn anh. Gửi anh 12 euro." }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Mua táo và phô mai ở chợ",
+      "intro": "Một bà khách mua hàng ở sạp rau quả ngoài chợ. Nghe kỹ giá tiền rồi trả lời câu hỏi.",
+      "script": "— Bonjour, monsieur ! Elles coûtent combien, ces pommes ?\n— Bonjour, madame ! Deux euros cinquante le kilo.\n— Alors, deux kilos de pommes, s'il vous plaît.\n— Voilà. Et avec ça ?\n— Et ces tomates ?\n— Quatre euros le kilo. Elles sont très bonnes !\n— Oh, c'est trop cher ! Je voudrais un morceau de fromage, s'il vous plaît.\n— Ce fromage-là ? Trois euros.\n— Parfait. C'est tout, merci. Ça fait combien ?\n— Cinq euros pour les pommes et trois euros pour le fromage : ça fait huit euros.\n— Voilà dix euros.\n— Et voilà deux euros. Merci, madame, bonne journée !",
+      "questions": [
+        {
+          "prompt": "Les pommes coûtent combien le kilo ?",
+          "options": [
+            "5 €.",
+            "2,50 €.",
+            "4 €."
+          ],
+          "answer": 1,
+          "explain": "« Deux euros cinquante le kilo » = 2,50 € một ký. (5 € là giá của hai ký.)"
+        },
+        {
+          "prompt": "Pourquoi la dame ne prend pas de tomates ?",
+          "options": [
+            "Elles ne sont pas bonnes.",
+            "Elle n'a pas de sac.",
+            "Elles sont trop chères."
+          ],
+          "answer": 2,
+          "explain": "Cà chua giá « Quatre euros le kilo » và bà nói « Oh, c'est trop cher ! » — trop cher = đắt quá, không mua."
+        },
+        {
+          "prompt": "Ça fait combien en tout ?",
+          "options": [
+            "8 €.",
+            "10 €.",
+            "5 €."
+          ],
+          "answer": 0,
+          "explain": "« ça fait huit euros » — 5 € tiền táo + 3 € tiền phô mai = 8 €."
+        },
+        {
+          "prompt": "La dame donne combien au vendeur ?",
+          "options": [
+            "8 €.",
+            "2 €.",
+            "10 €."
+          ],
+          "answer": 2,
+          "explain": "« Voilà dix euros. » — bà đưa 10 € và người bán trả lại 2 € (« Et voilà deux euros »)."
+        }
+      ]
     }
   ],
   "exercises": [

@@ -99,6 +99,63 @@
         { "speaker": "Linh", "fr": "Tu vois, toi aussi, tu nuances ta position !", "vi": "Thấy chưa, cậu cũng đang sắc thái hoá quan điểm của mình đấy!" },
         { "speaker": "Thomas", "fr": "Bien joué. Quelle que soit la question de l'examinateur, réponds de cette façon : d'abord une concession, puis ton argument.", "vi": "Giỏi lắm. Bất kể giám khảo hỏi gì, cứ trả lời theo cách này: trước tiên là nhượng bộ, sau đó mới đến lý lẽ của cậu." }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "nhuong-bo-doi-lap-viet",
+        "title": "Courrier des lecteurs — Apprendre les langues à l'heure de la traduction automatique",
+        "prompt": "Dans un magazine consacré aux nouvelles technologies, un chroniqueur affirme : « Grâce aux applications de traduction automatique, apprendre une langue étrangère ne sert plus à rien. D'ici quelques années, les cours de langues auront disparu des écoles. » Vous écrivez au courrier des lecteurs de ce magazine pour réagir à cette affirmation. Vous reconnaissez les progrès de ces outils, mais vous défendez une opinion nuancée et argumentée, illustrée d'exemples précis.\n(250 mots minimum)",
+        "promptVi": "Trong một tạp chí về công nghệ mới, một người phụ trách chuyên mục khẳng định: « Nhờ các ứng dụng dịch tự động, học ngoại ngữ không còn ích lợi gì nữa. Vài năm nữa, các giờ học ngoại ngữ sẽ biến mất khỏi trường học. » Bạn viết thư gửi mục thư bạn đọc của tạp chí để phản hồi ý kiến này. Bạn thừa nhận sự tiến bộ của các công cụ đó, nhưng bảo vệ một quan điểm có sắc thái và có lập luận, kèm ví dụ cụ thể. (Tối thiểu 250 từ)",
+        "level": "B2",
+        "rubric": "delf-b2-pe",
+        "minWords": 250,
+        "maxWords": 320,
+        "minutes": 60,
+        "checklist": [
+          "Đúng hình thức thư gửi toà soạn: « Madame, Monsieur, », công thức kết thư trang trọng, chữ ký",
+          "Mở bài nhắc lại ý kiến của tác giả bài báo và nêu rõ quan điểm của bạn",
+          "Có ít nhất một đoạn theo mô hình nhượng bộ – phản bác – củng cố (Certes… / Il n'empêche que… / En effet…)",
+          "Dùng ít nhất 3 cấu trúc nhượng bộ/đối lập khác nhau: bien que + subjonctif, même si + indicatif, malgré + danh từ, avoir beau, alors que…",
+          "Mỗi lập luận có ví dụ cụ thể (trải nghiệm du học, đời sống ở Pháp…)",
+          "Kết luận khẳng định lại quan điểm; tối thiểu 250 từ"
+        ],
+        "tips": [
+          "Đề yêu cầu « nuancer »: đừng phủ nhận hoàn toàn ý của tác giả. Thừa nhận trước (Il est vrai que…, Certes…), rồi phản bác (il n'empêche que…, pour autant…).",
+          "Chú ý thức: bien que / quoique + subjonctif; même si + indicatif (không bao giờ subjonctif hay conditionnel); avoir beau + nguyên mẫu (chỉ chia avoir); malgré + danh từ.",
+          "Phân biệt nhượng bộ và đối lập: dùng alors que / tandis que / contrairement à để so sánh hai sự việc trái ngược (cái máy làm được – người học làm được).",
+          "Trong văn viết DELF, dùng en revanche thay cho par contre."
+        ],
+        "model": "Madame, Monsieur,\n\nDans votre dernier numéro, un chroniqueur affirmait qu'avec la traduction automatique, apprendre une langue étrangère ne servait plus à rien. Étudiante vietnamienne en France depuis deux ans, je souhaite réagir, car cette affirmation me paraît bien trop catégorique.\n\nCertes, les progrès de ces applications sont impressionnants. Il m'arrive moi-même de les utiliser pour comprendre un courrier administratif ou un mot technique. Il n'empêche qu'elles ne remplacent pas une véritable maîtrise de la langue. En effet, elles ont beau être de plus en plus performantes, elles commettent encore des erreurs, notamment avec l'humour, les expressions familières ou les nuances de politesse. De plus, lors d'un entretien de stage, personne ne peut sortir son téléphone pour traduire chaque question.\n\nEnsuite, apprendre une langue, ce n'est pas seulement apprendre des mots : c'est aussi découvrir une culture et une manière de penser. Le jour où j'ai enfin compris les plaisanteries de mes camarades français, je me suis sentie réellement intégrée. Alors qu'une machine se contente de traduire des phrases, l'apprenant, lui, construit des relations humaines.\n\nEnfin, bien que les outils numériques soient très utiles, ils ne doivent pas devenir une excuse pour ne plus apprendre. Malgré leur efficacité, ils ne nous apprennent rien : on peut traduire cent fois la même phrase sans jamais la retenir. Même si l'école doit évoluer et intégrer ces technologies, il serait dangereux de supprimer les cours de langues.\n\nEn conclusion, la traduction automatique est un outil précieux, mais elle ne peut pas remplacer l'effort d'apprendre. Contrairement à ce que pense votre chroniqueur, les langues étrangères n'ont jamais été aussi utiles que dans un monde où l'on étudie et travaille de plus en plus à l'international.\n\nVeuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\nPham Thu Ha"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "nhuong-bo-doi-lap-noi",
+        "title": "Monologue suivi — Quitter ses parents pour faire ses études ?",
+        "prompt": "Document : « En France, beaucoup de jeunes quittent le domicile familial dès le début de leurs études supérieures, alors que dans d'autres pays, il est courant d'habiter chez ses parents jusqu'à la fin de ses études, voire au-delà. Pour les uns, partir tôt rend autonome et responsable ; pour les autres, rester en famille permet d'économiser et de mieux se concentrer sur ses études. »\nDégagez le problème soulevé par ce document, puis présentez votre point de vue de manière argumentée et organisée (introduction, plan annoncé, arguments illustrés d'exemples, conclusion). Vous défendrez ensuite votre position au cours d'un débat avec l'examinateur.",
+        "promptVi": "Tài liệu: « Ở Pháp, nhiều bạn trẻ rời nhà bố mẹ ngay khi bắt đầu học đại học, trong khi ở một số nước khác, việc sống cùng bố mẹ cho đến khi học xong, thậm chí lâu hơn nữa, là chuyện bình thường. Với người này, rời nhà sớm giúp tự lập và có trách nhiệm; với người khác, ở cùng gia đình giúp tiết kiệm và tập trung học tốt hơn. » Hãy nêu vấn đề mà tài liệu đặt ra, rồi trình bày quan điểm của bạn một cách có lập luận và có tổ chức (mở đầu, báo dàn ý, các lập luận có ví dụ, kết luận). Sau đó bạn sẽ bảo vệ lập trường của mình khi tranh luận với giám khảo.",
+        "level": "B2",
+        "rubric": "delf-b2-po",
+        "prepSeconds": 1800,
+        "speakSeconds": 600,
+        "checklist": [
+          "Nêu chủ đề của tài liệu và problématique dưới dạng câu hỏi",
+          "Báo trước dàn ý (Je présenterai d'abord…, puis…, et je terminerai par…)",
+          "Trình bày cả hai mô hình, mỗi bên có lập luận và ví dụ (ít nhất một ví dụ từ Việt Nam)",
+          "Dùng ít nhất 3 cấu trúc nhượng bộ/đối lập: bien que, même si, avoir beau, alors que, contrairement à, quel que soit…",
+          "Sắc thái hoá lập trường theo mô hình nhượng bộ – phản bác (il est vrai que… pourtant…)",
+          "Kết luận rõ ràng và mở sang phần tranh luận"
+        ],
+        "tips": [
+          "Đề tài so sánh hai mô hình là cơ hội để dùng cấu trúc đối lập: « En France…, alors qu'au Vietnam… », « Contrairement aux étudiants français, … ».",
+          "Đừng chỉ khen một bên: thừa nhận ưu điểm của bên kia trước (Il est vrai que…) rồi mới phản bác (Pourtant…, Il n'empêche que…) — đó chính là kỹ năng « nuancer » mà giám khảo chấm.",
+          "Câu chuyện cá nhân (năm đầu ở Pháp, nhớ nhà, tự nấu ăn, làm thủ tục…) là ví dụ rất tự nhiên cho cấu trúc avoir beau: « J'avais beau téléphoner à ma famille tous les soirs, je me sentais seul. »",
+          "Nếu giám khảo hỏi « Et la solidarité familiale ? », hãy giữ lập trường nhưng nhượng bộ: « Vous avez raison, même si… »."
+        ],
+        "model": "Le document que j'ai choisi compare deux modèles. En France, beaucoup de jeunes quittent le domicile familial dès le début de leurs études, alors que dans d'autres pays, il est courant de vivre chez ses parents beaucoup plus longtemps. Pour les uns, partir tôt rend autonome ; pour les autres, rester en famille permet d'économiser et de se concentrer sur ses études.\n\nOn peut donc se demander s'il est préférable, pour un étudiant, de quitter ses parents ou de rester chez eux. Je pense qu'il n'y a pas de modèle idéal, mais que l'expérience de l'indépendance est très précieuse.\n\nJe présenterai d'abord les avantages de la vie en famille, puis ceux du départ, et je terminerai par mon expérience personnelle.\n\nD'abord, il est vrai que rester chez ses parents présente de vrais avantages. Au Vietnam, c'est très courant : la plupart de mes amis de Hanoï ont fait leurs études en habitant chez leurs parents. Ils n'avaient ni loyer à payer ni repas à préparer, si bien qu'ils pouvaient consacrer tout leur temps à leurs cours. De plus, la famille apporte un soutien moral, ce qui n'est pas négligeable pendant les examens.\n\nPourtant, quitter le domicile familial apporte quelque chose d'irremplaçable : l'autonomie. Quand on vit seul, on apprend à gérer un budget, à faire des démarches administratives, à organiser son temps. Bien que ce soit difficile au début, on gagne énormément en maturité. Et contrairement à ce qu'on pourrait croire, cette indépendance ne coupe pas les liens familiaux : on apprend simplement à les vivre autrement.\n\nPersonnellement, j'ai connu les deux situations. J'ai d'abord étudié trois ans à Hanoï chez mes parents, puis je suis parti faire mon master à Lyon. Les premiers mois ont été durs : j'avais beau téléphoner à ma mère tous les soirs, je me sentais très seul. Même si cela a été difficile, je ne regrette absolument pas mon choix. J'ai appris à cuisiner, à discuter avec mon propriétaire, bref, à me débrouiller.\n\nCela dit, quel que soit le modèle choisi, il ne faut pas oublier la question financière. En France, le logement coûte cher, et tous les étudiants n'ont pas les moyens de partir. Il faudrait donc davantage de résidences universitaires à prix modéré.\n\nPour conclure, je dirais que partir n'est pas une obligation, mais une chance, à condition d'en avoir les moyens. Voilà, je suis prêt à en discuter avec vous."
+      }
     }
   ],
   "exercises": [

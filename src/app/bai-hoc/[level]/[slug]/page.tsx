@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, Clock, Lightbulb, MessagesSquare, Target } from "lucide-react";
+import { ArrowLeft, ArrowRight, Clock, MessagesSquare, Target } from "lucide-react";
 import { LEVELS, LevelSchema, type Level } from "@/lib/content/schema";
 import { getLesson, getLessons, getLevelOutline, getNextLesson, getRubric } from "@/lib/content";
 import { WritingTask } from "@/components/production/WritingTask";
+import { Comprehension } from "@/components/lesson/Comprehension";
 import { SpeakingTask } from "@/components/production/SpeakingTask";
 import { AudioButton } from "@/components/ui/AudioButton";
-import { Rich } from "@/components/lesson/Rich";
+import { GrammarSection, VocabCard } from "@/components/lesson/GrammarSection";
 import { LessonPractice } from "@/components/lesson/LessonPractice";
 import { voiceMap } from "@/lib/audio/voices";
-import { tableCellSpeech } from "@/lib/audio/hash";
 import { LEVEL_LABEL } from "@/lib/utils";
 import { SITE } from "@/lib/site";
 
@@ -43,8 +43,6 @@ function rubricFor(id: string) {
   if (!r) throw new Error(`Thiếu barème "${id}" trong content/rubrics.json`);
   return r;
 }
-
-const GENDER = { m: { label: "đực", cls: "bg-bleu-soft text-bleu" }, f: { label: "cái", cls: "bg-rouge-soft text-rouge" } };
 
 export default async function LessonPage({ params }: { params: Promise<Params> }) {
   const r = load(await params);
@@ -114,25 +112,7 @@ export default async function LessonPage({ params }: { params: Promise<Params> }
         </h2>
         <ul className="mt-5 grid gap-3 sm:grid-cols-2">
           {lesson.vocab.map((v) => (
-            <li key={v.fr} className="sticker-sm flex gap-3 bg-card p-4">
-              <AudioButton text={v.fr} size="sm" />
-              <div className="min-w-0 flex-1">
-                <div className="flex flex-wrap items-baseline gap-x-2">
-                  <span className="text-lg font-bold">{v.fr}</span>
-                  {v.ipa && <span className="text-sm text-ink-soft">{v.ipa}</span>}
-                  {v.gender && <span className={`rounded-full px-1.5 text-[11px] font-bold ${GENDER[v.gender].cls}`}>{GENDER[v.gender].label}</span>}
-                </div>
-                <div className="text-ink-soft">{v.vi}</div>
-                {v.example && (
-                  <div className="mt-2 border-t-2 border-dashed border-ink/15 pt-2 text-sm">
-                    <span className="flex items-center gap-1.5 font-semibold italic">
-                      {v.example.fr} <AudioButton text={v.example.fr} size="sm" className="scale-75" />
-                    </span>
-                    <span className="text-ink-soft">{v.example.vi}</span>
-                  </div>
-                )}
-              </div>
-            </li>
+            <VocabCard key={v.fr} v={v} />
           ))}
         </ul>
       </section>
@@ -140,77 +120,7 @@ export default async function LessonPage({ params }: { params: Promise<Params> }
       {/* Ngữ pháp & hội thoại */}
       {lesson.sections.map((s, i) =>
         s.type === "grammar" ? (
-          <section key={i} className="mt-12">
-            <h2 className="font-display text-2xl font-extrabold sm:text-3xl">✏️ {s.title}</h2>
-            <div className="mt-4 space-y-3 text-[17px] leading-relaxed">
-              {s.body.map((p, j) => (
-                <p key={j}>
-                  <Rich text={p} />
-                </p>
-              ))}
-            </div>
-            {s.table && (
-              <div className="sticker-sm mt-5 overflow-x-auto bg-card">
-                <table className="w-full min-w-[480px] text-left text-[15px]">
-                  <thead className="bg-bleu-soft">
-                    <tr>
-                      {s.table.headers.map((h, hi) => (
-                        <th key={hi} className="border-b-2 border-ink px-4 py-2.5 font-bold">
-                          {h}
-                        </th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {s.table.rows.map((row, ri) => (
-                      <tr key={ri} className="odd:bg-paper/60">
-                        {row.map((c, ci) => (
-                          <td key={ci} className="border-t border-ink/15 px-4 py-2.5">
-                            {s.table?.speak?.includes(ci) && tableCellSpeech(s.table, ri, ci) ? (
-                              <span className="flex items-start gap-2.5">
-                                <AudioButton
-                                  text={tableCellSpeech(s.table, ri, ci)}
-                                  size="sm"
-                                  label={`Nghe: ${c.replace(/\*\*/g, "")}`}
-                                />
-                                <span className={c.length <= 40 ? "pt-1 font-semibold" : "pt-1"}>
-                                  <Rich text={c} />
-                                </span>
-                              </span>
-                            ) : (
-                              <Rich text={c} />
-                            )}
-                          </td>
-                        ))}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            )}
-            {s.examples && (
-              <ul className="mt-5 space-y-2">
-                {s.examples.map((e) => (
-                  <li key={e.fr} className="flex items-start gap-3 rounded-xl bg-card/70 p-3">
-                    <AudioButton text={e.fr} size="sm" />
-                    <div>
-                      <div className="font-semibold italic">{e.fr}</div>
-                      <div className="text-sm text-ink-soft">{e.vi}</div>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            )}
-            {s.tip && (
-              <aside className="mt-5 flex gap-3 rounded-2xl border-2 border-ink bg-menthe-soft p-4">
-                <Lightbulb className="mt-0.5 shrink-0 text-menthe" />
-                <p>
-                  <strong className="font-bold">Mẹo cho người Việt: </strong>
-                  <Rich text={s.tip} />
-                </p>
-              </aside>
-            )}
-          </section>
+          <GrammarSection key={i} s={s} />
         ) : s.type === "dialogue" ? (
           <section key={i} className="mt-12">
             <h2 className="font-display flex items-center gap-2 text-2xl font-extrabold sm:text-3xl">
@@ -218,6 +128,13 @@ export default async function LessonPage({ params }: { params: Promise<Params> }
             </h2>
             {s.context && <p className="mt-2 text-ink-soft">{s.context}</p>}
             <Dialogue lines={s.lines} />
+          </section>
+        ) : s.type === "reading" || s.type === "listening" ? (
+          <section key={i} className="mt-12">
+            <h2 className="font-display flex items-center gap-2 text-2xl font-extrabold sm:text-3xl">
+              {s.type === "listening" ? "🎧" : "📖"} {s.title}
+            </h2>
+            <Comprehension section={s} />
           </section>
         ) : (
           <section key={i} className="mt-12">

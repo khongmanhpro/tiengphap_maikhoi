@@ -99,6 +99,138 @@
         { "speaker": "Lucas", "fr": "Alors, rendez-vous mardi soir au club de musique !", "vi": "Vậy hẹn gặp bạn tối thứ ba ở câu lạc bộ âm nhạc nhé!" },
         { "speaker": "Linh", "fr": "D'accord, à mardi !", "vi": "Được, hẹn thứ ba nhé!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Làm quen với bạn cùng nhà",
+      "intro": "Paul và Vy vừa thành bạn cùng thuê nhà. Họ nói chuyện về sở thích lúc rảnh. Nghe rồi trả lời câu hỏi.",
+      "script": "— Alors, Paul, qu'est-ce que tu fais pendant ton temps libre ?\n— Moi, je fais beaucoup de sport. Je fais du vélo le samedi et je joue au tennis deux fois par semaine. Et toi, Vy ?\n— Moi, je ne suis pas très sportive. Je préfère la lecture et la musique. Je joue du piano depuis dix ans.\n— Du piano ? Génial ! Tu aimes les jeux vidéo aussi ?\n— Non, je déteste ça ! Mais j'adore cuisiner. Le dimanche, je prépare souvent des plats vietnamiens pour mes amis.\n— Super ! Moi, je ne sais pas cuisiner du tout… Tu peux m'apprendre ?\n— D'accord ! Et toi, tu peux m'apprendre à jouer au tennis ? J'ai envie d'essayer.\n— Avec plaisir ! On commence samedi prochain ?\n— Samedi, je ne peux pas : je fais une randonnée avec le club de l'université. Dimanche ?\n— Parfait, dimanche matin !",
+      "questions": [
+        {
+          "prompt": "Paul joue au tennis…",
+          "options": [
+            "une fois par semaine.",
+            "deux fois par semaine.",
+            "le samedi."
+          ],
+          "answer": 1,
+          "explain": "« je joue au tennis deux fois par semaine ». Thứ Bảy là ngày Paul đạp xe (« Je fais du vélo le samedi »)."
+        },
+        {
+          "prompt": "Qu'est-ce que Vy déteste ?",
+          "options": [
+            "Les jeux vidéo.",
+            "La lecture.",
+            "Le sport."
+          ],
+          "answer": 0,
+          "explain": "« Tu aimes les jeux vidéo aussi ? — Non, je déteste ça ! »"
+        },
+        {
+          "prompt": "Qu'est-ce que Vy va apprendre à Paul ?",
+          "options": [
+            "À jouer du piano.",
+            "À faire du vélo.",
+            "À cuisiner."
+          ],
+          "answer": 2,
+          "explain": "Paul nói « je ne sais pas cuisiner du tout… Tu peux m'apprendre ? » và Vy đồng ý « D'accord ! »."
+        },
+        {
+          "prompt": "Pourquoi est-ce que Vy n'est pas libre samedi ?",
+          "options": [
+            "Elle fait une randonnée avec un club.",
+            "Elle a un cours de piano.",
+            "Elle prépare des plats vietnamiens."
+          ],
+          "answer": 0,
+          "explain": "« Samedi, je ne peux pas : je fais une randonnée avec le club de l'université. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Đọc hiểu: Tờ giới thiệu câu lạc bộ sinh viên",
+      "intro": "Đầu năm học, hội sinh viên phát tờ giới thiệu các hoạt động ngoại khoá. Đọc để chọn hoạt động hợp với sở thích và lịch của mình.",
+      "text": "ASSOCIATION « CAMPUS LOISIRS » – Inscriptions ouvertes !\nVous avez du temps libre et vous voulez rencontrer des gens ? Choisissez une activité !\n• Natation : le mardi et le jeudi, de 12 h à 13 h, à la piscine du campus. Pour tous les niveaux. 40 € par an.\n• Randonnée : une fois par mois, le dimanche. Nous partons en bus à 8 h et nous marchons environ 15 km dans la montagne. Apportez de bonnes chaussures ! 25 € par an, bus compris.\n• Atelier « Cuisine du monde » : le mercredi, de 18 h à 20 h. Chaque semaine, un étudiant présente un plat de son pays. On cuisine ensemble et, après, on mange ensemble ! 30 € par an.\n• Club de musique : le vendredi soir. Vous jouez de la guitare, du piano ou de la batterie ? Venez jouer avec nous ! Gratuit.\nPour vous inscrire, venez au bureau de l'association (bâtiment B, salle 12) avec votre carte d'étudiant. Attention : pour la natation, il faut aussi un certificat médical.",
+      "glossary": [
+        {
+          "fr": "s'inscrire, l'inscription",
+          "vi": "đăng ký, việc đăng ký"
+        },
+        {
+          "fr": "le niveau",
+          "vi": "trình độ"
+        },
+        {
+          "fr": "environ",
+          "vi": "khoảng chừng"
+        },
+        {
+          "fr": "un atelier",
+          "vi": "lớp thực hành, buổi workshop"
+        },
+        {
+          "fr": "la batterie",
+          "vi": "bộ trống (nhạc cụ)"
+        },
+        {
+          "fr": "un certificat médical",
+          "vi": "giấy chứng nhận sức khoẻ"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Minh adore cuisiner et il est libre le mercredi soir. Quelle activité est pour lui ?",
+          "options": [
+            "La randonnée.",
+            "L'atelier « Cuisine du monde ».",
+            "Le club de musique."
+          ],
+          "answer": 1,
+          "explain": "« Atelier « Cuisine du monde » : le mercredi, de 18 h à 20 h »."
+        },
+        {
+          "prompt": "Quelle activité est gratuite ?",
+          "options": [
+            "Le club de musique.",
+            "La natation.",
+            "La randonnée."
+          ],
+          "answer": 0,
+          "explain": "Club de musique: « Venez jouer avec nous ! Gratuit. »"
+        },
+        {
+          "prompt": "Pour la randonnée, le prix comprend…",
+          "options": [
+            "les chaussures.",
+            "le repas.",
+            "le bus."
+          ],
+          "answer": 2,
+          "explain": "« 25 € par an, bus compris ». Giày thì phải tự mang (« Apportez de bonnes chaussures ! »)."
+        },
+        {
+          "prompt": "Pour faire de la natation, qu'est-ce qu'il faut apporter en plus de la carte d'étudiant ?",
+          "options": [
+            "Une photo d'identité.",
+            "De bonnes chaussures.",
+            "Un certificat médical."
+          ],
+          "answer": 2,
+          "explain": "« pour la natation, il faut aussi un certificat médical »."
+        },
+        {
+          "prompt": "« On peut faire de la natation le week-end. »",
+          "options": [
+            "Vrai",
+            "Faux",
+            "On ne sait pas"
+          ],
+          "answer": 1,
+          "explain": "Sai: bơi chỉ có « le mardi et le jeudi » — không có cuối tuần."
+        }
+      ]
     }
   ],
   "exercises": [

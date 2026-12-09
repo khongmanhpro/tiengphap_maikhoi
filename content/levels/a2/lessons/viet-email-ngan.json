@@ -99,6 +99,138 @@
         { "speaker": "Bảo", "fr": "J'ai aussi écrit à Hoa : elle va m'expliquer la leçon mardi. Je vais mieux, donc je vais revenir en cours mercredi. Cordialement, Bảo", "vi": "Em cũng đã nhắn cho Hoa rồi: thứ ba bạn ấy sẽ giảng lại bài cho em. Em đã đỡ hơn, nên thứ tư em sẽ đi học lại. Trân trọng, Bảo" },
         { "speaker": "Mme Martin", "fr": "Parfait ! Bon rétablissement et à mercredi. Bien cordialement, Claire Martin", "vi": "Tốt quá! Chúc em mau khỏe, hẹn gặp em thứ tư. Thân mến, Claire Martin" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Nhờ bạn giúp viết email cho chủ nhà",
+      "intro": "Hà cần viết email cho bà chủ nhà vì lò sưởi bị hỏng, và nhờ Clément, một bạn người Pháp, góp ý. Nghe rồi trả lời câu hỏi.",
+      "script": "— Clément, tu peux m'aider ? Je dois écrire un e-mail à ma propriétaire.\n— Bien sûr, Hà. Quel est le problème ?\n— Le chauffage ne marche pas depuis lundi. J'ai froid dans mon studio !\n— Oh là là ! Tu lui as déjà téléphoné ?\n— Oui, deux fois, mais elle ne répond pas. Alors, je vais lui écrire.\n— D'accord. Pour l'objet, écris simplement : « Problème de chauffage ». Et commence par « Madame », pas par « Salut » !\n— Ah oui, c'est formel. Et à la fin, j'écris « Bises » ?\n— Non, surtout pas ! Écris « Cordialement ». Et envoie-lui une photo du radiateur en pièce jointe.\n— Bonne idée. Je lui demande de venir quand ?\n— Dis-lui que tu es disponible tous les soirs après dix-huit heures.\n— Super, merci ! Je t'invite à dîner ce soir pour te remercier.",
+      "questions": [
+        {
+          "prompt": "À qui est-ce que Hà va écrire ?",
+          "options": [
+            "À son professeur.",
+            "À sa propriétaire.",
+            "À Clément."
+          ],
+          "answer": 1,
+          "explain": "« Je dois écrire un e-mail à ma propriétaire » = bà chủ nhà."
+        },
+        {
+          "prompt": "Quel est le problème de Hà ?",
+          "options": [
+            "Le chauffage ne marche pas.",
+            "Elle n'a pas Internet.",
+            "Son studio est trop petit."
+          ],
+          "answer": 0,
+          "explain": "« Le chauffage ne marche pas depuis lundi. J'ai froid dans mon studio ! »"
+        },
+        {
+          "prompt": "Selon Clément, comment est-ce que Hà doit finir son e-mail ?",
+          "options": [
+            "Avec « Bises ».",
+            "Avec « Salut ».",
+            "Avec « Cordialement »."
+          ],
+          "answer": 2,
+          "explain": "« Non, surtout pas ! Écris « Cordialement ». » — « Bises » chỉ dùng với bạn bè, người thân."
+        },
+        {
+          "prompt": "Quand est-ce que Hà est disponible ?",
+          "options": [
+            "Tous les matins.",
+            "Tous les soirs après dix-huit heures.",
+            "Seulement le lundi."
+          ],
+          "answer": 1,
+          "explain": "« Dis-lui que tu es disponible tous les soirs après dix-huit heures. »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Đọc hiểu: Email cảm ơn gia đình bản xứ",
+      "intro": "Sau kỳ nghỉ ở Normandie, Thu viết email cảm ơn gia đình người Pháp đã cho cô ở nhờ. Đây là email thân mật nhưng vẫn lịch sự (xưng vous với hai bác). Chú ý các đại từ lui, leur, vous.",
+      "text": "Objet : Merci pour tout !\nPièce jointe : photos_Mont-Saint-Michel.zip\nChère Martine, cher Bernard,\nJe vous écris de Lyon. Je suis bien arrivée dimanche soir, mais le train avait une heure de retard !\nJe voudrais encore vous remercier pour ces deux semaines chez vous. J'ai passé des vacances magnifiques en Normandie. Je vous envoie les photos de notre journée au Mont-Saint-Michel : elles sont dans la pièce jointe.\nEst-ce que vous pouvez dire bonjour à Lucie de ma part ? Je lui ai écrit un message, mais elle ne m'a pas encore répondu. Elle a peut-être beaucoup de travail avec ses examens.\nJ'ai parlé de vous à mes parents. Je leur ai montré les photos et ils voudraient vous rencontrer ! Ils vont venir en France en avril. Est-ce que vous êtes disponibles le week-end du 12 avril ?\nRépondez-moi quand vous avez le temps.\nGrosses bises,\nThu",
+      "glossary": [
+        {
+          "fr": "magnifique",
+          "vi": "tuyệt đẹp"
+        },
+        {
+          "fr": "de ma part",
+          "vi": "thay cho tôi, (gửi lời) từ tôi"
+        },
+        {
+          "fr": "pas encore",
+          "vi": "chưa"
+        },
+        {
+          "fr": "montrer",
+          "vi": "cho xem"
+        },
+        {
+          "fr": "rencontrer",
+          "vi": "gặp (làm quen)"
+        },
+        {
+          "fr": "grosses bises",
+          "vi": "hôn thật nhiều (lời kết rất thân mật)"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Pourquoi est-ce que Thu écrit à Martine et Bernard ?",
+          "options": [
+            "Pour leur demander une chambre.",
+            "Pour les remercier de ses vacances chez eux.",
+            "Pour leur dire que son train avait du retard."
+          ],
+          "answer": 1,
+          "explain": "« Je voudrais encore vous remercier pour ces deux semaines chez vous. » Chuyện tàu trễ chỉ được kể thêm."
+        },
+        {
+          "prompt": "Qu'est-ce qu'il y a dans la pièce jointe ?",
+          "options": [
+            "Des photos du Mont-Saint-Michel.",
+            "Le billet de train de Thu.",
+            "Un message pour Lucie."
+          ],
+          "answer": 0,
+          "explain": "« Je vous envoie les photos de notre journée au Mont-Saint-Michel : elles sont dans la pièce jointe. »"
+        },
+        {
+          "prompt": "Dans la phrase « Je lui ai écrit un message », « lui » remplace…",
+          "options": [
+            "Martine.",
+            "Bernard.",
+            "Lucie."
+          ],
+          "answer": 2,
+          "explain": "Câu ngay trước: « dire bonjour à Lucie de ma part ? Je lui ai écrit un message » — « lui » = à Lucie."
+        },
+        {
+          "prompt": "Qui va venir en France en avril ?",
+          "options": [
+            "Les parents de Thu.",
+            "Lucie.",
+            "Martine et Bernard."
+          ],
+          "answer": 0,
+          "explain": "« Je leur ai montré les photos et ils voudraient vous rencontrer ! Ils vont venir en France en avril. » — « leur », « ils » = bố mẹ Thu."
+        },
+        {
+          "prompt": "« Lucie passe des examens en ce moment. »",
+          "options": [
+            "Vrai",
+            "Faux",
+            "On ne sait pas"
+          ],
+          "answer": 2,
+          "explain": "Không biết chắc: Thu chỉ đoán « Elle a peut-être beaucoup de travail avec ses examens » — « peut-être » = có lẽ."
+        }
+      ]
     }
   ],
   "exercises": [

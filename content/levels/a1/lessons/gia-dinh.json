@@ -94,6 +94,53 @@
         { "speaker": "Claire", "fr": "Moi, je n'ai pas de frères et sœurs. Je suis fille unique.", "vi": "Mình thì không có anh chị em nào. Mình là con một." },
         { "speaker": "Lan", "fr": "Ah bon ? Chez nous, au Vietnam, les familles sont souvent grandes !", "vi": "Thế à? Ở bên mình, ở Việt Nam, các gia đình thường đông người lắm!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Ảnh gia đình của Linh",
+      "intro": "Linh cho Paul, bạn cùng lớp người Pháp, xem ảnh gia đình mình. Nghe đoạn hội thoại rồi trả lời câu hỏi.",
+      "script": "— Linh, c'est qui, sur la photo ?\n— C'est ma famille, à Hanoï. Voilà mon père, ma mère et mon grand-père.\n— Et la fille, c'est ta sœur ?\n— Oui, c'est ma petite sœur, Mai. Elle a douze ans.\n— Tu as aussi des frères ?\n— Oui, j'ai un grand frère, Nam. Il est marié. Sa femme s'appelle Thu.\n— Ils ont des enfants ?\n— Oui, un fils. Il a deux ans ! Et toi, Paul ?\n— Moi, j'ai un frère, mais je n'ai pas de sœurs.",
+      "questions": [
+        {
+          "prompt": "Qui est Mai ?",
+          "options": [
+            "La mère de Linh.",
+            "La petite sœur de Linh.",
+            "La femme de Nam."
+          ],
+          "answer": 1,
+          "explain": "« c'est ma petite sœur, Mai » — Mai là em gái của Linh."
+        },
+        {
+          "prompt": "Quel âge a Mai ?",
+          "options": [
+            "Douze ans.",
+            "Deux ans.",
+            "Vingt ans."
+          ],
+          "answer": 0,
+          "explain": "« Elle a douze ans » — 12 tuổi. (« deux ans » là tuổi của con trai anh Nam.)"
+        },
+        {
+          "prompt": "Thu, c'est…",
+          "options": [
+            "la sœur de Linh.",
+            "la cousine de Linh.",
+            "la femme du frère de Linh."
+          ],
+          "answer": 2,
+          "explain": "« Il est marié. Sa femme s'appelle Thu. » — « sa femme » ở đây là vợ của Nam, anh trai Linh."
+        },
+        {
+          "prompt": "Paul a des sœurs ?",
+          "options": [
+            "Oui.",
+            "Non."
+          ],
+          "answer": 1,
+          "explain": "« j'ai un frère, mais je n'ai pas de sœurs » — Paul có một anh/em trai nhưng không có chị em gái."
+        }
+      ]
     }
   ],
   "exercises": [

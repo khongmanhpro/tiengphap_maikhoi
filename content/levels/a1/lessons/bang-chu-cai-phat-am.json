@@ -135,6 +135,53 @@
         { "speaker": "La secrétaire", "fr": "Parfait. Bienvenue à l'université, Minh !", "vi": "Tốt rồi. Chào mừng em đến trường, Minh!" },
         { "speaker": "Minh", "fr": "Merci beaucoup, madame. Au revoir !", "vi": "Em cảm ơn cô nhiều ạ. Em chào cô!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Đánh vần tên ở ngân hàng",
+      "intro": "Giang đến ngân hàng để mở tài khoản. Nhân viên hỏi họ, tên và nơi ở của cô. Nghe kỹ cách đánh vần rồi trả lời câu hỏi.",
+      "script": "— Bonjour, madame. Votre nom, s'il vous plaît ?\n— Bonjour, monsieur. Mon nom, c'est Do. D-O.\n— D-O… Merci. Et votre prénom ?\n— Giang. Ça s'écrit G-I-A-N-G.\n— Pardon ? J-I-A-N-G ?\n— Non, non ! G, pas J. G-I-A-N-G.\n— Ah, d'accord, excusez-moi. Vous habitez où ?\n— J'habite à Créteil. C-R-E accent aigu-T-E-I-L.\n— Merci, madame Do. Vous êtes étudiante ?\n— Oui, je suis étudiante à l'université.",
+      "questions": [
+        {
+          "prompt": "Le nom de famille de la dame s'écrit…",
+          "options": [
+            "DAU",
+            "DOS",
+            "DO"
+          ],
+          "answer": 2,
+          "explain": "Cô đánh vần « D-O » — họ Đỗ viết không dấu là « Do »."
+        },
+        {
+          "prompt": "Le prénom de la dame commence par quelle lettre ?",
+          "options": [
+            "J",
+            "G",
+            "I"
+          ],
+          "answer": 1,
+          "explain": "« G, pas J » — G đọc /ʒe/ (« giê »), còn J đọc /ʒi/ (« gi »); nhân viên nghe nhầm thành J."
+        },
+        {
+          "prompt": "Dans « Créteil », quelle lettre a un accent aigu ?",
+          "options": [
+            "Le premier E.",
+            "Le I.",
+            "Le deuxième E."
+          ],
+          "answer": 0,
+          "explain": "« C-R-E accent aigu-T-E-I-L » — dấu sắc nằm trên chữ e đầu tiên: Cré-teil (é đọc như « ê »)."
+        },
+        {
+          "prompt": "La dame est…",
+          "options": [
+            "professeure.",
+            "étudiante."
+          ],
+          "answer": 1,
+          "explain": "« Oui, je suis étudiante à l'université. »"
+        }
+      ]
     }
   ],
   "exercises": [

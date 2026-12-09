@@ -100,6 +100,138 @@
         { "speaker": "Huy", "fr": "Vers dix-huit heures. Est-ce que je peux payer par carte à l'arrivée ?", "vi": "Khoảng mười tám giờ. Lúc đến tôi trả bằng thẻ được không?" },
         { "speaker": "La réceptionniste", "fr": "Bien sûr, vous pouvez payer à la réception. À vendredi, monsieur !", "vi": "Tất nhiên, anh có thể thanh toán ở quầy lễ tân. Hẹn gặp anh thứ sáu!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Gọi điện đặt phòng cho hai mẹ con",
+      "intro": "Một chàng trai gọi điện cho khách sạn để đặt phòng cuối tuần cho mình và mẹ. Nghe đoạn hội thoại rồi trả lời câu hỏi.",
+      "script": "— Hôtel du Parc, bonjour !\n— Bonjour, monsieur. Je voudrais réserver une chambre pour le week-end du dix mai, s'il vous plaît.\n— Pour combien de personnes ?\n— Pour deux personnes. Je viens avec ma mère.\n— Alors, une chambre double… Je suis désolé, vendredi, l'hôtel est complet. Mais nous avons une chambre libre samedi et dimanche.\n— Ce n'est pas grave. Je la prends pour samedi et dimanche, alors. C'est combien, la nuit ?\n— Quatre-vingt-quinze euros. Le petit-déjeuner n'est pas compris : il coûte dix euros par personne.\n— D'accord. Est-ce que vous avez un ascenseur ? Ma mère a mal aux jambes.\n— Oui, bien sûr. La chambre est au troisième étage, et l'ascenseur est juste à côté.\n— Parfait. Est-ce que je peux arriver tard, vers vingt-deux heures ?\n— Pas de problème, la réception est ouverte jusqu'à minuit. Vous pouvez me donner votre nom ?\n— Nguyen. N-G-U-Y-E-N.",
+      "questions": [
+        {
+          "prompt": "Pourquoi est-ce que le client ne peut pas avoir de chambre vendredi ?",
+          "options": [
+            "La réception est fermée.",
+            "L'hôtel est complet.",
+            "La chambre est trop chère."
+          ],
+          "answer": 1,
+          "explain": "Nhân viên nói « vendredi, l'hôtel est complet » = thứ Sáu khách sạn hết phòng."
+        },
+        {
+          "prompt": "Le client vient à l'hôtel avec qui ?",
+          "options": [
+            "Avec sa mère.",
+            "Avec un ami.",
+            "Seul."
+          ],
+          "answer": 0,
+          "explain": "« Je viens avec ma mère » = tôi đi cùng mẹ."
+        },
+        {
+          "prompt": "Le petit-déjeuner…",
+          "options": [
+            "est compris dans le prix.",
+            "coûte quatre-vingt-quinze euros.",
+            "coûte dix euros par personne."
+          ],
+          "answer": 2,
+          "explain": "« Le petit-déjeuner n'est pas compris : il coûte dix euros par personne. » 95 euro là giá phòng một đêm."
+        },
+        {
+          "prompt": "Pourquoi est-ce que le client demande s'il y a un ascenseur ?",
+          "options": [
+            "Parce qu'il a beaucoup de bagages.",
+            "Parce que la chambre est au dixième étage.",
+            "Parce que sa mère a mal aux jambes."
+          ],
+          "answer": 2,
+          "explain": "« Ma mère a mal aux jambes » = mẹ tôi bị đau chân. Phòng ở « troisième étage », không phải « dixième étage »."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Đọc hiểu: Email xác nhận đặt phòng",
+      "intro": "Sau khi đặt phòng, khách sạn thường gửi email xác nhận kèm các thông tin thực tế: giờ nhận phòng, giờ ăn sáng, giờ trả phòng… Đọc kỹ để không bị bất ngờ khi đến nơi.",
+      "text": "Objet : Confirmation de votre réservation n° 4821\nBonjour Madame Tran,\nMerci pour votre réservation à l'Hôtel des Alpes. Voici les informations de votre séjour :\n– chambre simple avec salle de bains, au deuxième étage ;\n– du jeudi 3 au samedi 5 octobre (deux nuits) ;\n– prix : 74 € la nuit, petit-déjeuner compris.\nLa réception est ouverte de 7 h à 23 h. Vous arrivez après 23 h ? Pas de problème : téléphonez-nous et nous allons laisser votre clé dans une petite boîte à côté de la porte. Nous vous envoyons le code de la boîte par SMS le jour de votre arrivée.\nLe petit-déjeuner est servi de 7 h à 10 h dans la salle du rez-de-chaussée. Le wifi est gratuit dans tout l'hôtel.\nLe jour du départ, il faut quitter la chambre avant 11 h. Vous avez des bagages ? Vous pouvez les laisser à la réception jusqu'à 18 h.\nL'annulation est gratuite jusqu'à 48 heures avant votre arrivée.\nÀ bientôt !\nSophie Martin, réception",
+      "glossary": [
+        {
+          "fr": "séjour",
+          "vi": "kỳ lưu trú, thời gian ở"
+        },
+        {
+          "fr": "une boîte",
+          "vi": "cái hộp"
+        },
+        {
+          "fr": "le rez-de-chaussée",
+          "vi": "tầng trệt (tầng sát mặt đất)"
+        },
+        {
+          "fr": "les bagages",
+          "vi": "hành lý"
+        },
+        {
+          "fr": "gratuit, gratuite",
+          "vi": "miễn phí"
+        },
+        {
+          "fr": "l'annulation",
+          "vi": "việc huỷ (đặt phòng)"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Madame Tran va rester combien de nuits à l'hôtel ?",
+          "options": [
+            "Une nuit.",
+            "Deux nuits.",
+            "Trois nuits."
+          ],
+          "answer": 1,
+          "explain": "« du jeudi 3 au samedi 5 octobre (deux nuits) » — đêm thứ Năm và đêm thứ Sáu."
+        },
+        {
+          "prompt": "Si Madame Tran arrive à minuit, …",
+          "options": [
+            "elle trouve sa clé dans une boîte.",
+            "elle ne peut pas entrer dans l'hôtel.",
+            "elle doit attendre à la réception."
+          ],
+          "answer": 0,
+          "explain": "Lễ tân đóng cửa lúc 23 h, nhưng « nous allons laisser votre clé dans une petite boîte à côté de la porte »."
+        },
+        {
+          "prompt": "Le jour du départ, où est-ce qu'elle peut laisser ses bagages ?",
+          "options": [
+            "Dans sa chambre.",
+            "Dans la salle du rez-de-chaussée.",
+            "À la réception."
+          ],
+          "answer": 2,
+          "explain": "« Vous pouvez les laisser à la réception jusqu'à 18 h. » — « les » thay cho « des bagages »."
+        },
+        {
+          "prompt": "« Le petit-déjeuner coûte de l'argent en plus du prix de la chambre. »",
+          "options": [
+            "Vrai",
+            "Faux",
+            "On ne sait pas"
+          ],
+          "answer": 1,
+          "explain": "Sai: « 74 € la nuit, petit-déjeuner compris » — bữa sáng đã tính trong giá phòng."
+        },
+        {
+          "prompt": "Quand est-ce que Madame Tran va recevoir le code de la boîte ?",
+          "options": [
+            "Le jour de son arrivée.",
+            "48 heures avant son arrivée.",
+            "Le jour de son départ."
+          ],
+          "answer": 0,
+          "explain": "« Nous vous envoyons le code de la boîte par SMS le jour de votre arrivée. » Mốc 48 giờ là hạn huỷ phòng miễn phí."
+        }
+      ]
     }
   ],
   "exercises": [

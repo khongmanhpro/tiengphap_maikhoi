@@ -100,6 +100,64 @@
         { "speaker": "Linh", "fr": "Exactement. Pourvu que les règles soient claires, je n'y vois pas d'inconvénient.", "vi": "Chính xác. Miễn là quy định rõ ràng, mình không thấy có gì bất tiện." },
         { "speaker": "Lucas", "fr": "On a notre conclusion ! Il ne reste plus qu'à trouver des sources fiables.", "vi": "Vậy là có phần kết luận rồi! Giờ chỉ còn phải tìm các nguồn đáng tin cậy." }
       ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "cong-nghe-xa-hoi-viet",
+        "title": "Contribution à un forum — L'intelligence artificielle à l'université",
+        "prompt": "Sur le forum du site de votre université, un débat est ouvert : « L'intelligence artificielle à l'université : faut-il l'interdire ou l'encadrer ? » Plusieurs messages réclament son interdiction pure et simple dans tous les travaux notés. Étudiant(e) étranger(ère), vous publiez une contribution argumentée dans laquelle vous donnez votre point de vue. Vous examinerez les avantages et les risques de ces outils et vous proposerez des conditions précises pour leur usage.\n(250 mots minimum)",
+        "promptVi": "Trên diễn đàn của trang web trường đại học, một cuộc tranh luận được mở ra: « Trí tuệ nhân tạo ở đại học: nên cấm hay nên đặt khuôn khổ? » Nhiều bài viết đòi cấm hẳn trí tuệ nhân tạo trong mọi bài làm được chấm điểm. Là sinh viên nước ngoài, bạn đăng một bài đóng góp có lập luận để nêu quan điểm của mình. Hãy xem xét lợi ích và rủi ro của các công cụ này và đề xuất những điều kiện sử dụng cụ thể. (Tối thiểu 250 từ)",
+        "level": "B2",
+        "rubric": "delf-b2-pe",
+        "minWords": 250,
+        "maxWords": 320,
+        "minutes": 60,
+        "checklist": [
+          "Đúng thể loại bài đóng góp trên diễn đàn: có tiêu đề, lời chào, giới thiệu ngắn về bản thân và nhắc lại cuộc tranh luận",
+          "Nêu rõ lập trường: cấm hoàn toàn hay đặt khuôn khổ",
+          "Trình bày cả lợi ích lẫn rủi ro của trí tuệ nhân tạo, mỗi ý có ví dụ cụ thể",
+          "Đề xuất các điều kiện sử dụng cụ thể (à condition que + subjonctif, au cas où + conditionnel…)",
+          "Dùng ít nhất một câu giả định si + imparfait → conditionnel",
+          "Có kết luận rõ ràng, giọng văn lịch sự, tôn trọng ý kiến người khác",
+          "Tối thiểu 250 từ"
+        ],
+        "tips": [
+          "Bài trên diễn đàn có thể bớt trang trọng hơn thư, nhưng vẫn phải lịch sự và có lập luận: mở đầu bằng « Bonjour à tous, » và nhắc tới các ý kiến trước (« Je souhaite réagir aux messages qui… »).",
+          "Đa dạng hoá câu giả thuyết: si + imparfait → conditionnel (« Si on interdisait l'IA, … »), à condition que / pourvu que + subjonctif, au cas où + conditionnel. Không bao giờ dùng conditionnel ngay sau si.",
+          "Khi dẫn một thông tin chưa được kiểm chứng, dùng conditionnel journalistique kèm nguồn: « D'après plusieurs articles, certaines universités auraient déjà… ».",
+          "Tận dụng từ vựng của bài: encadrer, usager, dépendance, données personnelles, fracture numérique."
+        ],
+        "model": "L'IA à l'université : encadrer plutôt qu'interdire\n\nBonjour à tous,\n\nJe suis étudiante vietnamienne en master de sciences de l'éducation et je souhaite réagir aux messages qui réclament l'interdiction totale de l'intelligence artificielle dans nos travaux. Je comprends cette inquiétude, mais une interdiction me semble à la fois irréaliste et contre-productive.\n\nD'abord, ces outils peuvent être de précieux alliés, surtout pour les étudiants étrangers. Quand je ne comprends pas une notion vue en cours, je demande à un assistant de me l'expliquer avec des mots plus simples, puis je vérifie dans mon polycopié. Si on interdisait l'IA, ce sont les étudiants les plus fragiles qui perdraient cette aide.\n\nEnsuite, une interdiction serait difficile à faire respecter. D'après plusieurs articles, certaines universités auraient déjà renoncé à interdire ces outils, faute de moyens fiables pour détecter les textes produits par une machine. Il vaut donc mieux apprendre aux étudiants à s'en servir intelligemment.\n\nBien sûr, les risques existent. Un étudiant qui confie toute sa réflexion à une machine n'apprend rien et peut développer une véritable dépendance. De plus, les données que nous saisissons ne sont pas toujours protégées.\n\nC'est pourquoi je propose un usage encadré. L'IA devrait être autorisée à condition que l'étudiant indique clairement comment il l'a utilisée. Les examens sur table, eux, resteraient sans écran, afin que chacun prouve ce qu'il sait faire seul. Enfin, au cas où un enseignant aurait un doute, un court entretien oral permettrait de vérifier que l'étudiant maîtrise son sujet.\n\nEn somme, l'IA n'est ni un miracle ni une menace en soi : tout dépend de l'usage que nous en faisons. Et vous, qu'en pensez-vous ?\n\nLinh"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "cong-nghe-xa-hoi-noi",
+        "title": "Monologue suivi — Nos données personnelles, prix de la gratuité ?",
+        "prompt": "Document : « Applications gratuites, réseaux sociaux, objets connectés : nous partageons chaque jour une quantité considérable de données personnelles, souvent sans même y penser. Pour beaucoup d'usagers, c'est le prix à payer pour des services pratiques et accessibles à tous. Pour d'autres, c'est une menace sérieuse pour notre vie privée et nos libertés. »\nDégagez le problème soulevé par ce document, puis présentez votre point de vue de manière argumentée et organisée (introduction, plan annoncé, arguments illustrés d'exemples, conclusion). Vous défendrez ensuite votre position au cours d'un débat avec l'examinateur.",
+        "promptVi": "Tài liệu: « Ứng dụng miễn phí, mạng xã hội, thiết bị kết nối: mỗi ngày chúng ta chia sẻ một lượng dữ liệu cá nhân khổng lồ, thường là không hề nghĩ tới. Với nhiều người dùng, đó là cái giá phải trả cho những dịch vụ tiện lợi và ai cũng dùng được. Với những người khác, đó là mối đe doạ nghiêm trọng đối với đời tư và quyền tự do của chúng ta. » Hãy nêu vấn đề mà tài liệu đặt ra, rồi trình bày quan điểm của bạn một cách có lập luận và có tổ chức (mở đầu, báo dàn ý, các lập luận có ví dụ, kết luận). Sau đó bạn sẽ bảo vệ lập trường của mình khi tranh luận với giám khảo.",
+        "level": "B2",
+        "rubric": "delf-b2-po",
+        "prepSeconds": 1800,
+        "speakSeconds": 600,
+        "checklist": [
+          "Giới thiệu chủ đề tài liệu bằng lời của mình và nêu problématique dưới dạng câu hỏi",
+          "Báo trước dàn ý (Je vais d'abord…, puis…, enfin…)",
+          "Trình bày lợi ích và rủi ro của việc chia sẻ dữ liệu, mỗi ý có ví dụ cụ thể (ít nhất một ví dụ từ Việt Nam)",
+          "Đề xuất giải pháp, dùng câu điều kiện (si…, à condition que…)",
+          "Chuyển ý mạch lạc bằng từ nối (cependant, d'un côté… de l'autre, alors…)",
+          "Kết luận trả lời problématique và mở sang phần tranh luận"
+        ],
+        "tips": [
+          "Đề tài công nghệ dễ khiến bạn liệt kê; hãy chọn 2–3 ý lớn (tiện lợi / rủi ro / giải pháp) và phát triển từng ý bằng ví dụ thay vì kể quá nhiều.",
+          "Dùng câu giả thuyết để lập luận: « Si ces applications devenaient payantes, beaucoup de gens ne pourraient plus y accéder. »",
+          "Khi nói về các vụ việc bạn không chắc chắn, dùng conditionnel journalistique: « des entreprises auraient collecté des données sans autorisation »; tránh đưa ra số liệu bạn không chắc.",
+          "Ví dụ từ Việt Nam: thanh toán bằng mã QR, ứng dụng gọi xe, mạng xã hội — rất cụ thể và gần gũi."
+        ],
+        "model": "Le document que j'ai choisi aborde un sujet qui nous concerne tous : nos données personnelles. Chaque jour, en utilisant des applications gratuites, des réseaux sociaux ou des objets connectés, nous laissons une quantité énorme d'informations sur nous-mêmes. Pour certains, c'est simplement le prix à payer pour des services pratiques ; pour d'autres, c'est une menace pour la vie privée.\n\nLa question que je me pose est donc la suivante : faut-il accepter de céder nos données en échange de la gratuité ? Personnellement, je pense que c'est acceptable, mais seulement à certaines conditions.\n\nJe vais d'abord reconnaître les avantages de ce système, puis j'en montrerai les dangers, et enfin je proposerai quelques pistes pour mieux nous protéger.\n\nPremièrement, il faut être honnête : ces services nous facilitent énormément la vie. Au Vietnam, par exemple, on paie presque tout avec son téléphone, même un bol de phở dans la rue, et on commande une moto-taxi en deux clics. C'est rapide et pratique. Et si ces applications devenaient payantes, beaucoup de gens, surtout les plus modestes, ne pourraient plus y accéder.\n\nCependant, ce confort a un coût caché. Nos données révèlent nos habitudes, nos déplacements, parfois même notre santé. Elles peuvent être revendues, utilisées pour nous influencer ou volées lors d'une cyberattaque. On entend régulièrement parler d'entreprises qui auraient collecté des informations sans l'accord de leurs utilisateurs. Le problème, c'est que la plupart d'entre nous acceptent les conditions d'utilisation sans les lire — moi le premier !\n\nAlors, que faire ? À mon avis, la responsabilité est partagée. D'un côté, les États doivent encadrer strictement l'utilisation des données ; en Europe, par exemple, des règles obligent déjà les entreprises à demander le consentement des usagers. De l'autre, chacun de nous doit adopter de bons réflexes : vérifier les autorisations des applications, utiliser des mots de passe différents, limiter ce qu'il publie. Et il serait utile que l'école apprenne aux jeunes à protéger leur vie privée en ligne.\n\nPour conclure, je dirais que la gratuité n'est jamais totalement gratuite. On peut continuer à profiter des services numériques, à condition de rester conscient de ce qu'on donne en échange. Voilà, je suis prêt à en discuter avec vous."
+      }
     }
   ],
   "exercises": [

@@ -106,6 +106,54 @@
         { "speaker": "L'employée", "fr": "Parfait. Et voilà votre carte, Nam !", "vi": "Tốt rồi. Thẻ của bạn đây, Nam!" },
         { "speaker": "Nam", "fr": "Merci beaucoup, madame !", "vi": "Em cảm ơn chị nhiều ạ!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Nhận phòng ký túc xá",
+      "intro": "Thảo đến quầy tiếp tân ký túc xá sinh viên để nhận phòng. Nghe kỹ các con số rồi trả lời câu hỏi.",
+      "script": "— Bonjour, madame. Je suis la nouvelle étudiante. Je m'appelle Thao.\n— Bonjour, Thao ! Bienvenue à la résidence. Vous avez quel âge ?\n— J'ai dix-huit ans.\n— Votre chambre, c'est la chambre soixante-seize.\n— Soixante-seize ? D'accord.\n— Votre numéro de téléphone, s'il vous plaît ?\n— C'est le zéro sept, quatre-vingt-douze, soixante et onze, trente-trois, quinze.\n— Merci. Et pour la clé, c'est vingt euros.\n— Voilà vingt euros. Merci beaucoup, madame !",
+      "questions": [
+        {
+          "prompt": "Quel âge a Thao ?",
+          "options": [
+            "18 ans.",
+            "19 ans.",
+            "16 ans."
+          ],
+          "answer": 0,
+          "explain": "« J'ai dix-huit ans » = 18 tuổi (dix-huit = 10 + 8)."
+        },
+        {
+          "prompt": "Thao a quelle chambre ?",
+          "options": [
+            "La chambre 66.",
+            "La chambre 76.",
+            "La chambre 86."
+          ],
+          "answer": 1,
+          "explain": "« soixante-seize » = 60 + 16 = 76."
+        },
+        {
+          "prompt": "Le numéro de téléphone de Thao, c'est…",
+          "options": [
+            "07 82 61 33 15",
+            "07 92 71 23 05",
+            "07 92 71 33 15"
+          ],
+          "answer": 2,
+          "explain": "« zéro sept, quatre-vingt-douze, soixante et onze, trente-trois, quinze » = 07 92 71 33 15 (quatre-vingt-douze = 4 × 20 + 12; soixante et onze = 60 + 11)."
+        },
+        {
+          "prompt": "La clé, c'est combien ?",
+          "options": [
+            "12 €.",
+            "20 €.",
+            "2 €."
+          ],
+          "answer": 1,
+          "explain": "« pour la clé, c'est vingt euros » = 20 €. (12 € là « douze euros ».)"
+        }
+      ]
     }
   ],
   "exercises": [

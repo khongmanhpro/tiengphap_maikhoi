@@ -71,6 +71,53 @@
         { "speaker": "Mme Martin", "fr": "Très bien, merci, Linh. Et vous ?", "vi": "Cô rất khoẻ, cảm ơn em Linh. Còn em?" },
         { "speaker": "Linh", "fr": "Bien, merci. Au revoir, madame. Bonne journée !", "vi": "Em khoẻ ạ, cảm ơn cô. Em chào cô. Chúc cô một ngày tốt lành!" }
       ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Ngày đầu ở ký túc xá",
+      "intro": "Minh vừa đến ký túc xá ở Pháp và gặp hai người. Nghe đoạn hội thoại rồi trả lời câu hỏi.",
+      "script": "— Bonjour madame !\n— Bonjour monsieur. Vous êtes le nouvel étudiant ?\n— Oui, je m'appelle Minh.\n— Enchantée, Minh. Moi, c'est madame Leroy. Bienvenue !\n— Merci beaucoup, madame.\n— Salut Minh ! Moi, c'est Léa. Ça va ?\n— Salut Léa ! Ça va très bien, merci. Et toi ?\n— Super ! Bon, à ce soir !\n— Oui, à ce soir ! Au revoir, madame !",
+      "questions": [
+        {
+          "prompt": "Minh dit « bonjour » à qui en premier ?",
+          "options": [
+            "À Léa.",
+            "À madame Leroy.",
+            "À un professeur."
+          ],
+          "answer": 1,
+          "explain": "Câu đầu tiên: « Bonjour madame ! » — Minh chào bà Leroy trước."
+        },
+        {
+          "prompt": "Avec madame Leroy, Minh utilise…",
+          "options": [
+            "« tu »",
+            "« vous »"
+          ],
+          "answer": 1,
+          "explain": "Với người lớn tuổi/người mới gặp, Minh lịch sự: « Merci beaucoup, madame ». Bà Leroy cũng nói « Vous êtes le nouvel étudiant ? » — dùng « vous »."
+        },
+        {
+          "prompt": "Comment va Minh ?",
+          "options": [
+            "Très bien.",
+            "Pas mal.",
+            "Mal."
+          ],
+          "answer": 0,
+          "explain": "« Ça va très bien, merci » = mình rất khoẻ, cảm ơn."
+        },
+        {
+          "prompt": "Quand est-ce que Minh et Léa vont se revoir ?",
+          "options": [
+            "Demain.",
+            "Ce soir.",
+            "Lundi."
+          ],
+          "answer": 1,
+          "explain": "« À ce soir ! » = hẹn gặp tối nay."
+        }
+      ]
     }
   ],
   "exercises": [
