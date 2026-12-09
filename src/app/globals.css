@@ -1,5 +1,17 @@
 @import "tailwindcss";
 
+/*
+ * Dấu nối ‿ (liaison): phông chính không có ký tự này nên trình duyệt vẽ thành gạch phẳng
+ * giống « _ ». Phông "Undertie" chỉ chứa riêng ‿ (vẽ thành cung cong), tạo bằng
+ * scripts/build-undertie-font.py; unicode-range khiến nó chỉ được tải khi trang có dấu ‿.
+ */
+@font-face {
+  font-family: "Undertie";
+  src: url("/fonts/undertie.woff2?v=4") format("woff2");
+  unicode-range: U+203F;
+  font-display: swap;
+}
+
 /* ===== Mạnh Khôi — design tokens =====
    Hướng thiết kế: "sổ tay du học" vui nhộn — nền giấy kem, mực xanh đêm,
    ba màu cờ Pháp phá cách (xanh lam, đỏ anh túc, vàng bơ croissant),
@@ -37,9 +49,9 @@
   --color-menthe-soft: var(--menthe-soft);
   --color-lavande: var(--lavande);
   --color-card: var(--card);
-  --font-display: var(--font-baloo);
-  --font-sans: var(--font-bevietnam);
-  --font-hand: var(--font-patrick);
+  --font-display: "Undertie", var(--font-baloo);
+  --font-sans: "Undertie", var(--font-bevietnam);
+  --font-hand: "Undertie", var(--font-patrick);
 }
 
 html {
@@ -49,7 +61,7 @@ html {
 body {
   background-color: var(--paper);
   color: var(--ink);
-  font-family: var(--font-bevietnam), system-ui, sans-serif;
+  font-family: "Undertie", var(--font-bevietnam), system-ui, sans-serif;
   /* giấy kẻ chấm */
   background-image: radial-gradient(rgba(27, 31, 59, 0.09) 1px, transparent 1px);
   background-size: 22px 22px;
@@ -63,10 +75,10 @@ body {
 /* ===== Thành phần dùng chung ===== */
 @layer components {
   .font-display {
-    font-family: var(--font-baloo), system-ui, sans-serif;
+    font-family: "Undertie", var(--font-baloo), system-ui, sans-serif;
   }
   .font-hand {
-    font-family: var(--font-patrick), cursive;
+    font-family: "Undertie", var(--font-patrick), cursive;
   }
 
   /* Thẻ kiểu sticker: viền mực + bóng cứng */
@@ -89,7 +101,7 @@ body {
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
-    font-family: var(--font-baloo), system-ui, sans-serif;
+    font-family: "Undertie", var(--font-baloo), system-ui, sans-serif;
     font-weight: 700;
     font-size: 1.05rem;
     line-height: 1;
@@ -212,13 +224,13 @@ body {
 
   /* Nội dung bài viết (cẩm nang) */
   .prose-guide h2 {
-    font-family: var(--font-baloo), system-ui, sans-serif;
+    font-family: "Undertie", var(--font-baloo), system-ui, sans-serif;
     font-size: 1.6rem;
     font-weight: 800;
     margin: 2rem 0 0.75rem;
   }
   .prose-guide h3 {
-    font-family: var(--font-baloo), system-ui, sans-serif;
+    font-family: "Undertie", var(--font-baloo), system-ui, sans-serif;
     font-size: 1.25rem;
     font-weight: 700;
     margin: 1.5rem 0 0.5rem;
