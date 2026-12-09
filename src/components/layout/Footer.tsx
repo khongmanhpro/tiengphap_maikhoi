@@ -13,7 +13,7 @@ export function Footer() {
           <p className="font-hand mt-3 text-lg text-beurre">Petit à petit, l&apos;oiseau fait son nid.</p>
         </div>
         <FooterCol title="Học" links={[["/lo-trinh", "Lộ trình A1→B2"], ["/kiem-tra-dau-vao", "Kiểm tra đầu vào"], ["/on-tap", "Flashcard ôn tập"], ["/phat-am", "Luyện phát âm"]]} />
-        <FooterCol title="Tra cứu" links={[["/ngu-phap", "Ngữ pháp A1→B2"], ["/chia-dong-tu", "Chia động từ"], ["/tu-vung", "Từ vựng theo cấp"]]} />
+        <FooterCol title="Tra cứu" links={[["/ngu-phap", "Ngữ pháp A1→B2"], ["/chia-dong-tu", "Chia động từ"], ["/tu-vung", "Học từ vựng"], ["/tu-vung/giong-tu", "Luyện giống le/la"]]} />
         <FooterCol title="Thi cử" links={[["/luyen-thi", "Đề luyện TCF/DELF"], ["/kiem-tra/a1", "Kiểm tra cuối cấp"], ["/cam-nang/chon-chung-chi", "Chọn TCF hay DELF?"]]} />
         <FooterCol title="Du học" links={[["/cam-nang", "Cẩm nang du học"], ["/cam-nang/quy-trinh-campus-france", "Quy trình Campus France"], ["/cam-nang/visa-du-hoc", "Visa du học"]]} />
       </div>

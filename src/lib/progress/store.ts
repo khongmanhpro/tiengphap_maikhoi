@@ -3,6 +3,7 @@
 import { useSyncExternalStore } from "react";
 import { createEmptyCard, fsrs, type Card, type Grade } from "ts-fsrs";
 import { todayKey } from "@/lib/utils";
+import { srsId } from "@/lib/vocab/words";
 import { BADGES } from "./badges";
 import { EMPTY_PROGRESS, type MistakeEntry, type ProductionScore, type ProgressState, type SrsDir, type SrsItem, type StoredCard } from "./types";
 
@@ -151,9 +152,7 @@ function revCard(item: SrsItem): Card {
   return item.rev ? fromStored(item.rev) : createEmptyCard(new Date());
 }
 
-export function srsId(fr: string) {
-  return fr.trim().toLowerCase();
-}
+export { srsId };
 
 /** Giữ sổ lỗi sai gọn: tối đa 200 câu đang chờ, 300 mục tổng cộng (bỏ dấu "đã xong" cũ nhất trước) */
 function pruneMistakes(m: Record<string, MistakeEntry>): Record<string, MistakeEntry> {

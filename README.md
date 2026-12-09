@@ -62,6 +62,7 @@ Mặc định người học tự chấm bài viết và bài nói theo barème 
 - API: `GET /api/grade` cho biết đã bật chưa; `POST /api/grade` nhận `{ taskId, text }` — máy chủ tự tra đề và barème theo `taskId`, nên người dùng không sửa được đề hay barème.
 - Giới hạn chi phí: `AI_GRADE_DAILY_LIMIT` lượt/IP/ngày (mặc định 10) và `AI_GRADE_GLOBAL_LIMIT` lượt/ngày cho cả site (mặc định 100). Bộ đếm nằm trong bộ nhớ, khởi động lại app thì đếm lại.
 - Model mặc định `claude-haiku-5-5` (nhanh, rẻ); muốn chấm kỹ hơn thì đặt `AI_GRADE_MODEL=claude-opus-5-5`. Mỗi lượt chấm tốn khoảng vài nghìn token (xem giá tại anthropic.com/pricing).
+- Cùng khoá đó bật **mẹo nhớ từ vựng bằng AI** ở phần Từ vựng: `AI_MNEMONIC_DAILY_LIMIT` lượt/IP/ngày (mặc định 40), `AI_MNEMONIC_GLOBAL_LIMIT` lượt/ngày (1500). Mỗi từ chỉ gọi AI một lần, các lần sau dùng bản đã lưu trong bộ nhớ máy chủ.
 - Bài nói: chỉ gửi bản ghi chữ (nhận diện giọng nói ngay trên trình duyệt), không gửi file ghi âm; phần phát âm người học tự chấm.
 
 ## Bật đăng nhập (Supabase)

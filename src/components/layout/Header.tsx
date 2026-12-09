@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { SearchButton } from "@/components/search/SearchDialog";
 import { usePathname } from "next/navigation";
-import { Flame, Star, Map, Layers, Mic, ClipboardCheck, BookOpen, User } from "lucide-react";
+import { Flame, Star, Map, Layers, Mic, ClipboardCheck, BookOpen, User, Languages } from "lucide-react";
 import { Logo } from "./Logo";
 import { dueCards, dueReverse, useProgress } from "@/lib/progress/store";
 import { cn } from "@/lib/utils";
@@ -11,6 +11,7 @@ import { cn } from "@/lib/utils";
 export const NAV = [
   { href: "/lo-trinh", label: "Lộ trình", icon: Map },
   { href: "/on-tap", label: "Ôn tập", icon: Layers },
+  { href: "/tu-vung", label: "Từ vựng", icon: Languages },
   { href: "/phat-am", label: "Phát âm", icon: Mic },
   { href: "/luyen-thi", label: "Luyện thi", icon: ClipboardCheck },
   { href: "/cam-nang", label: "Cẩm nang", icon: BookOpen },
@@ -77,7 +78,7 @@ export function Header() {
         aria-label="Điều hướng"
         className="fixed inset-x-0 bottom-0 z-40 border-t-[2.5px] border-ink bg-card pb-[env(safe-area-inset-bottom)] md:hidden"
       >
-        <ul className="grid grid-cols-5">
+        <ul className="grid grid-cols-6">
           {NAV.map((n) => {
             const active = path.startsWith(n.href);
             const Icon = n.icon;
