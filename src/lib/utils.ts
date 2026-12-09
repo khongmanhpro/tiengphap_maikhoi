@@ -82,3 +82,8 @@ export const LEVEL_COLOR: Record<string, string> = {
   b1: "bg-beurre",
   b2: "bg-rouge",
 };
+
+/** Đếm từ theo quy ước DELF: mọi nhóm ký tự nằm giữa hai khoảng trắng là một từ */
+export function countWords(s: string) {
+  return s.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+}

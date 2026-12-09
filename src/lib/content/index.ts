@@ -8,8 +8,12 @@ import {
   LessonSchema,
   PlacementSchema,
   PronunciationSchema,
+  RubricsSchema,
   SyllabusSchema,
   type Exam,
+  type Rubric,
+  type SpeakingTask,
+  type WritingTask,
   type Lesson,
   type Level,
   type Syllabus,
@@ -128,6 +132,45 @@ export function getExams(): Exam[] {
 
 export function getExam(slug: string) {
   return getExams().find((e) => e.slug === slug);
+}
+
+export function getRubrics(): Rubric[] {
+  const file = path.join(CONTENT, "rubrics.json");
+  return memo("rubrics", () => parseOrThrow(RubricsSchema, readJson(file), file).rubrics);
+}
+
+export function getRubric(id: string): Rubric | undefined {
+  return getRubrics().find((r) => r.id === id);
+}
+
+export type ProductionTaskRef =
+  | { kind: "writing"; task: WritingTask; source: string }
+  | { kind: "speaking"; task: SpeakingTask; source: string };
+
+/** Mọi bài viết / bài nói trên site (trong đề thi và bài học), tra theo id */
+export function getProductionTasks(): Map<string, ProductionTaskRef> {
+  return memo("production-tasks", () => {
+    const map = new Map<string, ProductionTaskRef>();
+    const add = (ref: ProductionTaskRef) => {
+      if (map.has(ref.task.id)) throw new Error(`Trùng id bài viết/nói "${ref.task.id}" (${ref.source})`);
+      map.set(ref.task.id, ref);
+    };
+    for (const e of getExams())
+      for (const p of e.parts) {
+        if (p.kind === "writing") p.tasks.forEach((task) => add({ kind: "writing", task, source: `/luyen-thi/${e.slug}` }));
+        if (p.kind === "speaking") p.tasks.forEach((task) => add({ kind: "speaking", task, source: `/luyen-thi/${e.slug}` }));
+      }
+    for (const l of getAllLessons())
+      for (const s of l.sections) {
+        if (s.type === "writing") add({ kind: "writing", task: s.task, source: `/bai-hoc/${l.level}/${l.slug}` });
+        if (s.type === "speaking") add({ kind: "speaking", task: s.task, source: `/bai-hoc/${l.level}/${l.slug}` });
+      }
+    return map;
+  });
+}
+
+export function getProductionTask(id: string): ProductionTaskRef | undefined {
+  return getProductionTasks().get(id);
 }
 
 export type GuideMeta = {

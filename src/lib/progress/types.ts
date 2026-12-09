@@ -39,7 +39,20 @@ export type ProgressState = {
   exams: Record<string, { best: number; total: number; at: string }>;
   pronunciation: Record<string, number>;
   placement?: { level: string; score: number; at: string };
+  /** Điểm bài viết / bài nói theo id đề: tự chấm và AI chấm (chỉ lưu điểm, không lưu bài làm) */
+  productions: Record<string, ProductionScore>;
   updatedAt: string;
+};
+
+export type ProductionScore = {
+  /** Điểm tự chấm cao nhất */
+  self?: number;
+  /** Điểm AI chấm cao nhất (trên phần AI chấm được) */
+  ai?: number;
+  /** Tổng điểm tối đa của barème */
+  total: number;
+  attempts: number;
+  at: string;
 };
 
 export const EMPTY_PROGRESS: ProgressState = {
@@ -56,5 +69,6 @@ export const EMPTY_PROGRESS: ProgressState = {
   deviceReviews: {},
   exams: {},
   pronunciation: {},
+  productions: {},
   updatedAt: new Date(0).toISOString(),
 };

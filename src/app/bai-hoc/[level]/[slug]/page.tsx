@@ -3,7 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Clock, Lightbulb, MessagesSquare, Target } from "lucide-react";
 import { LEVELS, LevelSchema, type Level } from "@/lib/content/schema";
-import { getLesson, getLessons, getLevelOutline, getNextLesson } from "@/lib/content";
+import { getLesson, getLessons, getLevelOutline, getNextLesson, getRubric } from "@/lib/content";
+import { WritingTask } from "@/components/production/WritingTask";
+import { SpeakingTask } from "@/components/production/SpeakingTask";
 import { AudioButton } from "@/components/ui/AudioButton";
 import { Rich } from "@/components/lesson/Rich";
 import { LessonPractice } from "@/components/lesson/LessonPractice";
@@ -34,6 +36,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     description: `${lesson.summary} Bài học tiếng Pháp ${LEVEL_LABEL[lesson.level]} có audio, giải thích tiếng Việt và bài tập.`,
     alternates: { canonical: `/bai-hoc/${lesson.level}/${lesson.slug}` },
   };
+}
+
+function rubricFor(id: string) {
+  const r = getRubric(id);
+  if (!r) throw new Error(`Thiếu barème "${id}" trong content/rubrics.json`);
+  return r;
 }
 
 const GENDER = { m: { label: "đực", cls: "bg-bleu-soft text-bleu" }, f: { label: "cái", cls: "bg-rouge-soft text-rouge" } };
@@ -203,13 +211,22 @@ export default async function LessonPage({ params }: { params: Promise<Params> }
               </aside>
             )}
           </section>
-        ) : (
+        ) : s.type === "dialogue" ? (
           <section key={i} className="mt-12">
             <h2 className="font-display flex items-center gap-2 text-2xl font-extrabold sm:text-3xl">
               <MessagesSquare /> {s.title}
             </h2>
             {s.context && <p className="mt-2 text-ink-soft">{s.context}</p>}
             <Dialogue lines={s.lines} />
+          </section>
+        ) : (
+          <section key={i} className="mt-12">
+            <h2 className="font-display flex items-center gap-2 text-2xl font-extrabold sm:text-3xl">
+              {s.type === "writing" ? "✍️ Luyện viết" : "🎙️ Luyện nói"}
+            </h2>
+            <div className="mt-4">
+              {s.type === "writing" ? <WritingTask task={s.task} rubric={rubricFor(s.task.rubric)} /> : <SpeakingTask task={s.task} rubric={rubricFor(s.task.rubric)} />}
+            </div>
           </section>
         ),
       )}

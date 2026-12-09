@@ -1,0 +1,112 @@
+{
+  "rubrics": [
+    {
+      "id": "basic-writing",
+      "title": "Barème viết cơ bản (A1–A2)",
+      "description": "Thang 10 điểm cho bài viết ngắn ở trình độ A1–A2, phỏng theo tinh thần DELF A1/A2.",
+      "criteria": [
+        { "id": "consigne", "label": "Respect de la consigne", "vi": "Viết đúng loại văn bản, đủ các ý đề yêu cầu, đúng số từ.", "max": 3 },
+        { "id": "lexique", "label": "Lexique", "vi": "Dùng từ vựng đúng chủ đề, đủ để diễn đạt ý; chính tả từ.", "max": 2 },
+        { "id": "grammaire", "label": "Grammaire", "vi": "Chia động từ, hợp giống – số, cấu trúc câu đơn giản đúng.", "max": 3 },
+        { "id": "organisation", "label": "Organisation", "vi": "Câu nối với nhau rõ ràng (et, mais, parce que…), có chào và kết phù hợp.", "max": 2 }
+      ]
+    },
+    {
+      "id": "basic-speaking",
+      "title": "Barème nói cơ bản (A1–A2)",
+      "description": "Thang 10 điểm cho bài nói ngắn ở trình độ A1–A2.",
+      "criteria": [
+        { "id": "consigne", "label": "Réalisation de la tâche", "vi": "Nói đủ các ý đề yêu cầu, nói đúng tình huống.", "max": 3 },
+        { "id": "lexique", "label": "Lexique", "vi": "Từ vựng đúng chủ đề, đủ để diễn đạt ý.", "max": 2 },
+        { "id": "grammaire", "label": "Grammaire", "vi": "Chia động từ và cấu trúc câu cơ bản đúng.", "max": 2 },
+        { "id": "phonologie", "label": "Prononciation", "vi": "Phát âm đủ rõ để người Pháp hiểu; ngữ điệu tự nhiên.", "max": 2, "selfOnly": true },
+        { "id": "aisance", "label": "Aisance", "vi": "Nói liền mạch, ít ngắt quãng dài.", "max": 1 }
+      ]
+    },
+    {
+      "id": "delf-b1-pe",
+      "title": "DELF B1 — Production écrite (25 điểm)",
+      "description": "Phỏng theo barème chính thức DELF B1: viết bài trình bày quan điểm 160–180 từ (thư, bài diễn đàn, bài báo).",
+      "criteria": [
+        { "id": "consigne", "label": "Respect de la consigne", "vi": "Đúng loại văn bản và tình huống, đủ số từ tối thiểu.", "max": 2 },
+        { "id": "faits", "label": "Capacité à présenter des faits", "vi": "Kể/miêu tả sự việc, trải nghiệm rõ ràng, có chi tiết.", "max": 4 },
+        { "id": "pensee", "label": "Capacité à exprimer sa pensée", "vi": "Nêu ý kiến, cảm nhận và giải thích được lý do.", "max": 4 },
+        { "id": "coherence", "label": "Cohérence et cohésion", "vi": "Bài có bố cục, các ý nối nhau bằng từ nối phù hợp.", "max": 3 },
+        { "id": "etendue-lex", "label": "Étendue du vocabulaire", "vi": "Vốn từ đủ rộng cho chủ đề, ít lặp từ.", "max": 2 },
+        { "id": "maitrise-lex", "label": "Maîtrise du vocabulaire", "vi": "Dùng từ chính xác, đúng nghĩa và đúng ngữ cảnh.", "max": 2 },
+        { "id": "orthographe", "label": "Maîtrise de l'orthographe lexicale", "vi": "Viết đúng chính tả và dấu của từ.", "max": 2 },
+        { "id": "elaboration", "label": "Degré d'élaboration des phrases", "vi": "Có câu phức (qui, que, où, parce que, quand…), không chỉ câu đơn.", "max": 2 },
+        { "id": "temps", "label": "Choix des temps et des modes", "vi": "Dùng đúng thì và thức (passé composé / imparfait, conditionnel…).", "max": 2 },
+        { "id": "morphosyntaxe", "label": "Morphosyntaxe – orthographe grammaticale", "vi": "Hợp giống – số, chia động từ, trật tự từ đúng.", "max": 2 }
+      ]
+    },
+    {
+      "id": "delf-b2-pe",
+      "title": "DELF B2 — Production écrite (25 điểm)",
+      "description": "Phỏng theo barème chính thức DELF B2: viết bài nghị luận tối thiểu 250 từ (thư, bài báo, bài diễn đàn).",
+      "criteria": [
+        { "id": "consigne", "label": "Respect de la consigne", "vi": "Đúng loại văn bản, đúng tình huống và người nhận, tối thiểu 250 từ.", "max": 2 },
+        { "id": "sociolinguistique", "label": "Correction sociolinguistique", "vi": "Văn phong phù hợp (trang trọng / thân mật), công thức mở – kết đúng.", "max": 2 },
+        { "id": "faits", "label": "Capacité à présenter des faits", "vi": "Trình bày sự việc, ví dụ cụ thể và chính xác.", "max": 3 },
+        { "id": "argumentation", "label": "Capacité à argumenter une prise de position", "vi": "Nêu quan điểm rõ ràng, lập luận thuyết phục, có nhượng bộ – phản bác.", "max": 3 },
+        { "id": "coherence", "label": "Cohérence et cohésion", "vi": "Bố cục mạch lạc, đoạn văn rõ, từ nối đa dạng và chính xác.", "max": 3 },
+        { "id": "etendue-lex", "label": "Étendue du vocabulaire", "vi": "Vốn từ phong phú, dùng được từ trừu tượng, diễn đạt lại thay vì lặp.", "max": 2 },
+        { "id": "maitrise-lex", "label": "Maîtrise du vocabulaire", "vi": "Từ dùng chính xác, ít nhầm nghĩa.", "max": 2 },
+        { "id": "orthographe", "label": "Maîtrise de l'orthographe", "vi": "Chính tả, dấu và dấu câu đúng.", "max": 1 },
+        { "id": "elaboration", "label": "Degré d'élaboration des phrases", "vi": "Câu phức đa dạng: mệnh đề quan hệ, giả định, phân từ, câu điều kiện.", "max": 2 },
+        { "id": "temps", "label": "Choix des temps et des modes", "vi": "Dùng đúng subjonctif, conditionnel, các thì quá khứ.", "max": 2 },
+        { "id": "morphosyntaxe", "label": "Morphosyntaxe – orthographe grammaticale", "vi": "Hợp giống – số, hợp phân từ, đại từ, trật tự từ.", "max": 3 }
+      ]
+    },
+    {
+      "id": "delf-b1-po",
+      "title": "DELF B1 — Production orale (25 điểm)",
+      "description": "Phỏng theo barème DELF B1 (entretien dirigé, exercice en interaction, expression d'un point de vue).",
+      "criteria": [
+        { "id": "presentation", "label": "Se présenter, parler de soi", "vi": "Giới thiệu bản thân, sở thích, kế hoạch một cách tự nhiên.", "max": 3 },
+        { "id": "interaction", "label": "Interaction", "vi": "Xử lý được tình huống giao tiếp, hỏi – đáp, thuyết phục.", "max": 4 },
+        { "id": "point-de-vue", "label": "Exprimer et défendre un point de vue", "vi": "Nêu chủ đề của tài liệu, trình bày ý kiến có lý do và ví dụ.", "max": 5 },
+        { "id": "lexique", "label": "Lexique", "vi": "Vốn từ đủ và chính xác cho chủ đề.", "max": 4 },
+        { "id": "morphosyntaxe", "label": "Morphosyntaxe", "vi": "Ngữ pháp đúng, có câu phức đơn giản, thì chính xác.", "max": 5 },
+        { "id": "phonologie", "label": "Maîtrise du système phonologique", "vi": "Phát âm rõ, ngữ điệu tự nhiên, người nghe hiểu dễ.", "max": 4, "selfOnly": true }
+      ]
+    },
+    {
+      "id": "delf-b2-po",
+      "title": "DELF B2 — Production orale (25 điểm)",
+      "description": "Phỏng theo barème DELF B2: trình bày quan điểm từ một tài liệu ngắn rồi tranh luận với giám khảo.",
+      "criteria": [
+        { "id": "theme", "label": "Dégager le thème et introduire le débat", "vi": "Nêu được vấn đề của tài liệu và đặt câu hỏi thảo luận.", "max": 2 },
+        { "id": "argumentation", "label": "Présenter et défendre un point de vue", "vi": "Lập luận rõ ràng, có ví dụ, có dàn ý.", "max": 4 },
+        { "id": "organisation", "label": "Organiser son discours", "vi": "Bố cục rõ ràng, từ nối mạch lạc giữa các ý.", "max": 2 },
+        { "id": "interaction", "label": "Interaction : réagir, nuancer, convaincre", "vi": "Phản hồi ý kiến trái chiều, giữ hoặc điều chỉnh lập trường.", "max": 4 },
+        { "id": "lexique", "label": "Lexique (étendue et maîtrise)", "vi": "Từ vựng phong phú và chính xác.", "max": 4 },
+        { "id": "morphosyntaxe", "label": "Morphosyntaxe", "vi": "Ngữ pháp B2 đúng: subjonctif, conditionnel, câu phức.", "max": 5 },
+        { "id": "phonologie", "label": "Maîtrise du système phonologique", "vi": "Phát âm rõ, ngữ điệu và nhịp tự nhiên.", "max": 4, "selfOnly": true }
+      ]
+    },
+    {
+      "id": "tcf-ee",
+      "title": "TCF — Expression écrite (20 điểm)",
+      "description": "Phỏng theo tiêu chí chấm TCF: mỗi task chấm trên 20, kết quả quy về mức CEFR.",
+      "criteria": [
+        { "id": "tache", "label": "Réalisation de la tâche", "vi": "Đúng yêu cầu, đúng loại văn bản và người nhận, đủ số từ.", "max": 5 },
+        { "id": "coherence", "label": "Cohérence et cohésion", "vi": "Ý mạch lạc, có từ nối, có bố cục.", "max": 5 },
+        { "id": "lexique", "label": "Lexique", "vi": "Vốn từ phong phú, chính xác, ít lặp.", "max": 5 },
+        { "id": "grammaire", "label": "Grammaire et orthographe", "vi": "Ngữ pháp, chia động từ, hợp giống – số, chính tả.", "max": 5 }
+      ]
+    },
+    {
+      "id": "tcf-eo",
+      "title": "TCF — Expression orale (20 điểm)",
+      "description": "Phỏng theo tiêu chí chấm TCF: mỗi task chấm trên 20, kết quả quy về mức CEFR.",
+      "criteria": [
+        { "id": "tache", "label": "Réalisation de la tâche", "vi": "Làm đúng và đủ yêu cầu của task, giữ được cuộc trao đổi.", "max": 5 },
+        { "id": "coherence", "label": "Cohérence et fluidité", "vi": "Nói liền mạch, ý có trình tự, dùng từ nối.", "max": 5 },
+        { "id": "lexique", "label": "Lexique", "vi": "Vốn từ phong phú và chính xác.", "max": 4 },
+        { "id": "grammaire", "label": "Grammaire", "vi": "Ngữ pháp và chia động từ đúng.", "max": 4 },
+        { "id": "phonologie", "label": "Prononciation", "vi": "Phát âm rõ, ngữ điệu tự nhiên.", "max": 2, "selfOnly": true }
+      ]
+    }
+  ]
+}

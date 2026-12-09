@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
-import { getExam, getExams } from "@/lib/content";
+import { getExam, getExams, getRubrics } from "@/lib/content";
 import { ExamRunner } from "@/components/exam/ExamRunner";
 
 type Params = { slug: string };
@@ -26,7 +26,7 @@ export default async function ExamPage({ params }: { params: Promise<Params> }) 
         <ArrowLeft size={16} /> Luyện thi
       </Link>
       <div className="mt-4">
-        <ExamRunner exam={exam} />
+        <ExamRunner exam={exam} rubrics={Object.fromEntries(getRubrics().map((r) => [r.id, r]))} />
       </div>
     </div>
   );

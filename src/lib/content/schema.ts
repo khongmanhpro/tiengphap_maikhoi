@@ -64,7 +64,66 @@ export const DialogueSectionSchema = z.object({
 });
 export type DialogueSection = z.infer<typeof DialogueSectionSchema>;
 
-export const SectionSchema = z.discriminatedUnion("type", [GrammarSectionSchema, DialogueSectionSchema]);
+/* ===== Bài viết / bài nói tự do (dùng chung cho bài học và đề thi) ===== */
+const TaskBase = {
+  /** Mã duy nhất toàn site — dùng để lưu điểm và để máy chủ tra đề khi AI chấm */
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  title: z.string(),
+  /** Đề bài bằng tiếng Pháp (có thể nhiều dòng) */
+  prompt: z.string(),
+  /** Dịch / giải thích đề bằng tiếng Việt */
+  promptVi: z.string().optional(),
+  /** Cấp độ mục tiêu, vd. "A2", "B1", "B2" — để AI chấm đúng mức */
+  level: z.string(),
+  /** Mã barème trong content/rubrics.json */
+  rubric: z.string(),
+  /** Bài mẫu tham khảo */
+  model: z.string(),
+  /** Các ý đề bài bắt buộc phải có — người học tự đánh dấu */
+  checklist: z.array(z.string()).min(1),
+  tips: z.array(z.string()).optional(),
+};
+
+export const WritingTaskSchema = z.object({
+  ...TaskBase,
+  minWords: z.number().int().positive(),
+  maxWords: z.number().int().positive().optional(),
+  minutes: z.number().int().positive().optional(),
+});
+export type WritingTask = z.infer<typeof WritingTaskSchema>;
+
+export const SpeakingTaskSchema = z.object({
+  ...TaskBase,
+  prepSeconds: z.number().int().nonnegative(),
+  speakSeconds: z.number().int().positive(),
+});
+export type SpeakingTask = z.infer<typeof SpeakingTaskSchema>;
+
+export const RubricSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  title: z.string(),
+  /** Giải thích ngắn bằng tiếng Việt */
+  description: z.string(),
+  criteria: z
+    .array(
+      z.object({
+        id: z.string().regex(/^[a-z0-9-]+$/),
+        label: z.string(),
+        vi: z.string(),
+        max: z.number().positive(),
+        /** Tiêu chí AI không chấm được từ văn bản (vd. phát âm) — người học tự chấm */
+        selfOnly: z.boolean().optional(),
+      }),
+    )
+    .min(1),
+});
+export type Rubric = z.infer<typeof RubricSchema>;
+export const RubricsSchema = z.object({ rubrics: z.array(RubricSchema).min(1) });
+
+export const WritingSectionSchema = z.object({ type: z.literal("writing"), task: WritingTaskSchema });
+export const SpeakingSectionSchema = z.object({ type: z.literal("speaking"), task: SpeakingTaskSchema });
+
+export const SectionSchema = z.discriminatedUnion("type", [GrammarSectionSchema, DialogueSectionSchema, WritingSectionSchema, SpeakingSectionSchema]);
 export type Section = z.infer<typeof SectionSchema>;
 
 /* ===== Bài tập ===== */
@@ -199,21 +258,41 @@ export const ExamQuestionSchema = z.object({
   explain: z.string().optional(),
 });
 
-export const ExamPartSchema = z.object({
-  title: z.string(),
-  kind: z.enum(["listening", "reading"]),
-  instructions: z.string(),
-  items: z
-    .array(
-      z.object({
-        /** Đoạn nghe (sẽ phát audio) hoặc đoạn đọc */
-        stimulus: z.string(),
-        /** Với bài nghe: có hiện transcript sau khi nộp bài */
-        questions: z.array(ExamQuestionSchema).min(1),
-      }),
-    )
-    .min(1),
+export const ExamQuestionItemSchema = z.object({
+  /** Đoạn nghe (sẽ phát audio) hoặc đoạn đọc. Phần ngữ pháp có thể bỏ trống. */
+  stimulus: z.string().optional(),
+  questions: z.array(ExamQuestionSchema).min(1),
 });
+
+/** Phần trắc nghiệm: nghe, đọc hoặc cấu trúc ngôn ngữ (TCF) */
+export const ExamQuestionPartSchema = z.object({
+  title: z.string(),
+  kind: z.enum(["listening", "reading", "grammar"]),
+  instructions: z.string(),
+  items: z.array(ExamQuestionItemSchema).min(1),
+});
+export type ExamQuestionPart = z.infer<typeof ExamQuestionPartSchema>;
+
+export const ExamWritingPartSchema = z.object({
+  title: z.string(),
+  kind: z.literal("writing"),
+  instructions: z.string(),
+  tasks: z.array(WritingTaskSchema).min(1),
+});
+
+export const ExamSpeakingPartSchema = z.object({
+  title: z.string(),
+  kind: z.literal("speaking"),
+  instructions: z.string(),
+  tasks: z.array(SpeakingTaskSchema).min(1),
+});
+
+export const ExamPartSchema = z.union([ExamQuestionPartSchema, ExamWritingPartSchema, ExamSpeakingPartSchema]);
+export type ExamPart = z.infer<typeof ExamPartSchema>;
+
+export function isQuestionPart(p: ExamPart): p is ExamQuestionPart {
+  return p.kind === "listening" || p.kind === "reading" || p.kind === "grammar";
+}
 
 export const ExamSchema = z.object({
   slug: z.string().regex(/^[a-z0-9-]+$/),
@@ -221,10 +300,9 @@ export const ExamSchema = z.object({
   title: z.string(),
   level: z.string(),
   description: z.string(),
+  /** Thời gian cho các phần trắc nghiệm (phần viết/nói có đồng hồ riêng trong từng đề) */
   minutes: z.number().int().positive(),
   parts: z.array(ExamPartSchema).min(1),
-  /** Đề bài viết/nói tham khảo (không tự chấm) */
-  productionPrompts: z.array(z.object({ kind: z.enum(["writing", "speaking"]), prompt: z.string(), tips: z.array(z.string()).optional() })).optional(),
 });
 export type Exam = z.infer<typeof ExamSchema>;
 

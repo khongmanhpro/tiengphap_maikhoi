@@ -38,6 +38,7 @@ content/placement.json                       # bài kiểm tra đầu vào
 content/pronunciation.json                   # chủ đề luyện phát âm
 content/exams/*.json                         # đề luyện TCF/DELF (tự biên soạn)
 content/guides/*.mdx                         # cẩm nang du học (Markdown + frontmatter)
+content/rubrics.json                         # barème chấm bài viết / bài nói
 content/audio-manifest.json                  # do `npm run audio` sinh ra
 ```
 
@@ -50,6 +51,18 @@ content/audio-manifest.json                  # do `npm run audio` sinh ra
 3. `npm run audio -- --dry-run` để xem số ký tự (≈ chi phí), rồi `npm run audio`.
 
 File được lưu ở `public/audio/<mã băm>.mp3`, tên file theo (giọng + câu) nên câu đã có audio không bị tạo lại. Câu chưa có mp3 sẽ tự dùng giọng đọc tiếng Pháp của trình duyệt.
+
+## AI chấm bài viết / bài nói (tuỳ chọn)
+
+Mặc định người học tự chấm bài viết và bài nói theo barème DELF/TCF (`content/rubrics.json`), có checklist và bài mẫu. Muốn có thêm nút **AI chấm** (điểm từng tiêu chí, sửa lỗi kèm giải thích tiếng Việt, bản viết lại):
+
+1. Lấy API key tại console.anthropic.com → điền `ANTHROPIC_API_KEY` vào `.env.local` khi dev, hoặc `.env` trên VPS.
+2. Khởi động lại app (trên VPS: `docker compose up -d`). Không cần build lại vì khoá chỉ dùng phía máy chủ.
+
+- API: `GET /api/grade` cho biết đã bật chưa; `POST /api/grade` nhận `{ taskId, text }` — máy chủ tự tra đề và barème theo `taskId`, nên người dùng không sửa được đề hay barème.
+- Giới hạn chi phí: `AI_GRADE_DAILY_LIMIT` lượt/IP/ngày (mặc định 10) và `AI_GRADE_GLOBAL_LIMIT` lượt/ngày cho cả site (mặc định 100). Bộ đếm nằm trong bộ nhớ, khởi động lại app thì đếm lại.
+- Model mặc định `claude-opus-5-5`; đổi bằng `AI_GRADE_MODEL`. Mỗi lượt chấm tốn khoảng vài nghìn token (xem giá tại anthropic.com/pricing).
+- Bài nói: chỉ gửi bản ghi chữ (nhận diện giọng nói ngay trên trình duyệt), không gửi file ghi âm; phần phát âm người học tự chấm.
 
 ## Bật đăng nhập (Supabase)
 

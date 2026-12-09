@@ -13,6 +13,12 @@ services:
         NEXT_PUBLIC_SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY:-}
     image: manhkhoi-web:latest
     restart: unless-stopped
+    # Biến chỉ dùng phía máy chủ lúc chạy (không đóng vào image): AI chấm bài viết/nói
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      AI_GRADE_MODEL: ${AI_GRADE_MODEL:-}
+      AI_GRADE_DAILY_LIMIT: ${AI_GRADE_DAILY_LIMIT:-10}
+      AI_GRADE_GLOBAL_LIMIT: ${AI_GRADE_GLOBAL_LIMIT:-100}
     ports:
       - "${APP_PORT:-2001}:3000"
 

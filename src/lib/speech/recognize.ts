@@ -6,7 +6,7 @@ import { expandNumbers } from "./numbers";
 /* Kiểu tối thiểu cho Web Speech API (chưa có trong lib.dom của TS) */
 type SRAlternative = { transcript: string; confidence: number };
 type SRResultList = ArrayLike<ArrayLike<SRAlternative> & { isFinal: boolean }>;
-type SREvent = { results: SRResultList };
+type SREvent = { results: SRResultList; resultIndex?: number };
 interface SpeechRecognitionLike {
   lang: string;
   interimResults: boolean;
@@ -62,6 +62,81 @@ export function listenFrench(onInterim?: (t: string) => void): ListenHandle {
   });
   rec.start();
   return { stop: () => rec.stop(), result };
+}
+
+export type TranscriptionHandle = {
+  /** Dừng nghe; trả về toàn bộ lời đã nhận diện */
+  stop: () => Promise<string>;
+};
+
+/**
+ * Nghe liên tục một bài nói dài (vài phút). Trình duyệt hay tự ngắt sau một quãng im lặng,
+ * nên tự khởi động lại cho tới khi gọi stop().
+ */
+export function transcribeFrench(onUpdate: (text: string, interim: string) => void, onError?: (e: string) => void): TranscriptionHandle | null {
+  const Ctor = getCtor();
+  if (!Ctor) return null;
+  let done = "";
+  let session = "";
+  let active = true;
+  let finish: ((t: string) => void) | null = null;
+  let rec: SpeechRecognitionLike;
+
+  const start = () => {
+    rec = new Ctor();
+    rec.lang = "fr-FR";
+    rec.interimResults = true;
+    rec.maxAlternatives = 1;
+    rec.continuous = true;
+    session = "";
+    rec.onresult = (e) => {
+      let finals = "";
+      let interim = "";
+      for (let i = 0; i < e.results.length; i++) {
+        const r = e.results[i];
+        if (r.isFinal) finals += r[0].transcript + " ";
+        else interim += r[0].transcript + " ";
+      }
+      session = finals;
+      onUpdate((done + session).trim(), interim.trim());
+    };
+    rec.onerror = (e) => {
+      if (e.error === "not-allowed" || e.error === "service-not-allowed" || e.error === "audio-capture") {
+        active = false;
+        onError?.(e.error);
+      }
+    };
+    rec.onend = () => {
+      done += session;
+      session = "";
+      if (active) {
+        try {
+          start();
+          return;
+        } catch {
+          active = false;
+        }
+      }
+      finish?.(done.trim());
+    };
+    rec.start();
+  };
+  start();
+
+  return {
+    stop: () =>
+      new Promise<string>((resolve) => {
+        active = false;
+        finish = resolve;
+        try {
+          rec.stop();
+        } catch {
+          resolve((done + session).trim());
+        }
+        // phòng khi trình duyệt không gọi onend
+        setTimeout(() => resolve((done + session).trim()), 1500);
+      }),
+  };
 }
 
 export type WordScore = { word: string; ok: boolean };

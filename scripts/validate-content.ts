@@ -11,12 +11,15 @@ import {
   LessonSchema,
   PlacementSchema,
   PronunciationSchema,
+  RubricsSchema,
   SyllabusSchema,
 } from "../src/lib/content/schema";
 
 const ROOT = path.join(process.cwd(), "content");
 let errors = 0;
 let count = 0;
+/** Mọi bài viết/nói: id → nơi xuất hiện, và barème nó dùng */
+const tasks: { id: string; rubric: string; where: string }[] = [];
 
 function check(file: string, schema: { safeParse: (v: unknown) => { success: boolean; error?: { issues: unknown[] } } }) {
   count++;
@@ -46,6 +49,8 @@ for (const level of LEVELS) {
     if (lesson.slug + ".json" !== f) { errors++; console.error(`✗ ${f}: slug khác tên file`); }
     if (lesson.level !== level) { errors++; console.error(`✗ ${f}: level sai`); }
     if (!planned.has(lesson.slug)) { errors++; console.error(`✗ ${f}: slug không có trong syllabus ${level}`); }
+    for (const sec of lesson.sections ?? [])
+      if (sec.type === "writing" || sec.type === "speaking") tasks.push({ id: sec.task.id, rubric: sec.task.rubric, where: `${level}/${f}` });
   }
 }
 
@@ -63,14 +68,25 @@ for (const f of fs.readdirSync(examDir).filter((f) => f.endsWith(".json"))) {
   const exam = check(path.join(examDir, f), ExamSchema);
   if (exam) {
     if (exam.slug + ".json" !== f) { errors++; console.error(`✗ exams/${f}: slug khác tên file`); }
-    exam.parts?.forEach((p: { items: { questions: { answer: number; options: string[] }[] }[] }, pi: number) =>
-      p.items.forEach((it, ii) =>
+    type Part = { kind: string; items?: { questions: { answer: number; options: string[] }[] }[]; tasks?: { id: string; rubric: string }[] };
+    exam.parts?.forEach((p: Part, pi: number) => {
+      p.items?.forEach((it, ii) =>
         it.questions.forEach((q, qi) => {
           if (q.answer >= q.options.length) { errors++; console.error(`✗ exams/${f}: parts[${pi}].items[${ii}].questions[${qi}] answer vượt số lựa chọn`); }
         }),
-      ),
-    );
+      );
+      p.tasks?.forEach((t) => tasks.push({ id: t.id, rubric: t.rubric, where: `exams/${f}` }));
+    });
   }
+}
+
+const rubrics = check(path.join(ROOT, "rubrics.json"), RubricsSchema);
+const rubricIds = new Set<string>((rubrics?.rubrics ?? []).map((r: { id: string }) => r.id));
+const seen = new Map<string, string>();
+for (const t of tasks) {
+  if (seen.has(t.id)) { errors++; console.error(`✗ id bài viết/nói "${t.id}" bị trùng: ${seen.get(t.id)} và ${t.where}`); }
+  seen.set(t.id, t.where);
+  if (!rubricIds.has(t.rubric)) { errors++; console.error(`✗ ${t.where}: barème "${t.rubric}" (đề ${t.id}) không có trong rubrics.json`); }
 }
 
 const guideDir = path.join(ROOT, "guides");

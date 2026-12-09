@@ -4,7 +4,7 @@ import { useSyncExternalStore } from "react";
 import { createEmptyCard, fsrs, type Card, type Grade } from "ts-fsrs";
 import { todayKey } from "@/lib/utils";
 import { BADGES } from "./badges";
-import { EMPTY_PROGRESS, type ProgressState, type SrsItem, type StoredCard } from "./types";
+import { EMPTY_PROGRESS, type ProductionScore, type ProgressState, type SrsItem, type StoredCard } from "./types";
 
 const KEY = "bonjour-ban-progress-v1";
 const DEVICE_KEY = "bonjour-ban-device";
@@ -248,6 +248,23 @@ export const progress = {
     const next = withXp(state, accuracy > (state.pronunciation[topic] ?? -1) ? 5 : 1);
     commit({ ...next, pronunciation: { ...next.pronunciation, [topic]: Math.max(next.pronunciation[topic] ?? 0, accuracy) } });
   },
+  /**
+   * Ghi điểm bài viết / bài nói. Lần đầu nộp: 15 XP; lần sau chỉ 3 XP luyện tập.
+   * `source` = "self" (tự chấm theo barème) hoặc "ai".
+   */
+  recordProduction(id: string, source: "self" | "ai", score: number, total: number) {
+    load();
+    const prev = state.productions?.[id];
+    const next = withXp(state, prev ? 3 : 15);
+    const entry: ProductionScore = {
+      ...prev,
+      total,
+      attempts: (prev?.attempts ?? 0) + (source === "self" ? 1 : 0),
+      at: new Date().toISOString(),
+      [source]: Math.max(prev?.[source] ?? 0, score),
+    };
+    commit({ ...next, productions: { ...(next.productions ?? {}), [id]: entry } });
+  },
   setPlacement(level: string, score: number) {
     load();
     // XP kiểm tra đầu vào chỉ nhận một lần
@@ -297,6 +314,19 @@ export function mergeProgress(a: ProgressState, b: ProgressState): ProgressState
   for (const [k, v] of Object.entries(b.exams)) exams[k] = !exams[k] || v.best > exams[k].best ? v : exams[k];
   const pronunciation = { ...a.pronunciation };
   for (const [k, v] of Object.entries(b.pronunciation)) pronunciation[k] = Math.max(pronunciation[k] ?? 0, v);
+  const productions: Record<string, ProductionScore> = { ...(a.productions ?? {}) };
+  for (const [k, v] of Object.entries(b.productions ?? {})) {
+    const x = productions[k];
+    productions[k] = !x
+      ? v
+      : {
+          total: v.total,
+          self: x.self === undefined && v.self === undefined ? undefined : Math.max(x.self ?? 0, v.self ?? 0),
+          ai: x.ai === undefined && v.ai === undefined ? undefined : Math.max(x.ai ?? 0, v.ai ?? 0),
+          attempts: Math.max(x.attempts, v.attempts),
+          at: x.at > v.at ? x.at : v.at,
+        };
+  }
   const newer = a.updatedAt > b.updatedAt ? a : b;
   return derive({
     version: 1,
@@ -313,6 +343,7 @@ export function mergeProgress(a: ProgressState, b: ProgressState): ProgressState
     exams,
     pronunciation,
     placement: (a.placement?.at ?? "") > (b.placement?.at ?? "") ? a.placement : b.placement ?? a.placement,
+    productions,
     updatedAt: newer.updatedAt,
   });
 }
