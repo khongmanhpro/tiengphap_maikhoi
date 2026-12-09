@@ -46,7 +46,8 @@
           ["/ɛ̃/", "in, im, ain, ein", "vin, pain, jardin", "miệng mở như « e », hơi qua mũi; tránh đọc thành « anh » hay « in »"],
           ["/œ̃/", "un, um", "un, parfum", "nhiều người đọc giống /ɛ̃/ — bạn có thể đọc như vậy"],
           ["(không mũi)", "nguyên âm + n/m + nguyên âm, nn, mm", "bonne, une, ami", "đọc nguyên âm bình thường và bật rõ « n », « m »"]
-        ]
+        ],
+        "speak": [2]
       },
       "examples": [
         { "fr": "Un bon vin blanc.", "vi": "Một ly vang trắng ngon — câu luyện quen thuộc có đủ các âm mũi /œ̃/, /ɔ̃/, /ɛ̃/, /ɑ̃/." },
@@ -75,7 +76,8 @@
           ["petit ami", "/pə.ti.ta.mi/", "t → /t/"],
           ["il est", "/i.lɛ/", "enchaînement (l vốn được đọc)"],
           ["un garçon et une fille", "/… e | yn fij/", "KHÔNG nối sau « et »"]
-        ]
+        ],
+        "speak": [0]
       },
       "examples": [
         { "fr": "Vous avez un enfant ?", "vi": "Anh/chị có một con à? — đọc /vu.za.ve œ̃.nɑ̃.fɑ̃/" },

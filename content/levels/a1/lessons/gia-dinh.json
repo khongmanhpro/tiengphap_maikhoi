@@ -42,7 +42,8 @@
           ["je (của tôi)", "mon père", "ma mère", "mes parents"],
           ["tu (của bạn)", "ton frère", "ta sœur", "tes frères"],
           ["il / elle (của anh ấy / cô ấy)", "son oncle", "sa tante", "ses cousins"]
-        ]
+        ],
+        "speak": [1, 2, 3]
       },
       "examples": [
         { "fr": "Mon père s'appelle Hùng et ma mère s'appelle Hoa.", "vi": "Bố tôi tên là Hùng và mẹ tôi tên là Hoa." },
@@ -70,7 +71,8 @@
           ["l'oncle", "la tante", "chú, bác, cậu / cô, dì, bác gái"],
           ["le cousin", "la cousine", "anh em họ (nam / nữ)"],
           ["le mari", "la femme", "chồng / vợ"]
-        ]
+        ],
+        "speak": [0, 1]
       },
       "examples": [
         { "fr": "J'ai une grande sœur et un petit frère.", "vi": "Tôi có một chị gái và một em trai." },

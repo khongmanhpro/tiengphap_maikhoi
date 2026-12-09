@@ -46,7 +46,8 @@
           ["thích hơn", "préférer", "Je préfère rester à la maison."],
           ["không thích", "ne pas aimer", "Je n'aime pas les films d'horreur."],
           ["ghét", "détester", "Je déteste attendre le bus."]
-        ]
+        ],
+        "speak": [1, 2]
       },
       "examples": [
         { "fr": "Linh adore chanter, mais elle n'aime pas danser.", "vi": "Linh rất thích hát, nhưng cô ấy không thích nhảy." },
@@ -70,7 +71,8 @@
           ["faire de", "faire du yoga", "faire de la danse", "faire des randonnées"],
           ["jouer à", "jouer au tennis", "jouer à la pétanque", "jouer aux cartes"],
           ["jouer de", "jouer du piano", "jouer de la guitare", "jouer des percussions"]
-        ]
+        ],
+        "speak": [0, 1, 2, 3]
       },
       "examples": [
         { "fr": "Le samedi matin, je fais du yoga avec ma colocataire.", "vi": "Sáng thứ bảy nào tôi cũng tập yoga với bạn cùng nhà." },

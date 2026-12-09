@@ -47,7 +47,8 @@
           ["à moins que", "subjonctif (+ ne explétif)", "Les abus continueront, à moins que la loi ne change."],
           ["au cas où, dans l'hypothèse où", "conditionnel", "Au cas où le site serait en panne, envoyez votre dossier par courriel."],
           ["à condition de / en cas de", "nguyên mẫu / danh từ", "En cas de problème, contactez le service informatique."]
-        ]
+        ],
+        "speak": [2]
       },
       "examples": [
         { "fr": "Si Internet n'existait pas, nos études seraient très différentes.", "vi": "Nếu không có Internet, việc học của chúng ta sẽ rất khác." },
@@ -73,7 +74,8 @@
           ["selon / d'après", "dẫn nguồn", "Selon le journal, la panne serait due à une cyberattaque."],
           ["à en croire", "dẫn nguồn, hơi hoài nghi", "À en croire l'entreprise, son application est sans danger."],
           ["il semblerait que", "phỏng đoán dè dặt", "Il semblerait que le site soit en panne."]
-        ]
+        ],
+        "speak": [2]
       },
       "examples": [
         { "fr": "L'application aurait été téléchargée par de nombreux étudiants.", "vi": "Ứng dụng này được cho là đã được nhiều sinh viên tải về." },

@@ -77,7 +77,8 @@
           ["japonais", "japonaise", "người Nhật"],
           ["coréen", "coréenne", "người Hàn Quốc"],
           ["américain", "américaine", "người Mỹ"]
-        ]
+        ],
+        "speak": [0, 1]
       },
       "examples": [
         { "fr": "Je suis vietnamien, j'habite à Paris.", "vi": "Tôi là người Việt, tôi sống ở Paris." },

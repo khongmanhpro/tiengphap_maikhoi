@@ -47,7 +47,8 @@
           ["Nhấn mạnh", "J'insiste sur… / Retenez bien que… / C'est essentiel.", "Đánh dấu « ! » hoặc khoanh tròn"],
           ["Mở ngoặc, quay lại", "Je fais une parenthèse… / Pour revenir à notre sujet…", "Ghi trong ngoặc ( ) hoặc bỏ qua"],
           ["Kết luận", "Pour résumer… / En somme… / Retenons que…", "Ghi « concl. : … »"]
-        ]
+        ],
+        "speak": [1]
       },
       "examples": [
         { "fr": "Ce cours s'organise en trois parties : nous verrons d'abord les causes, puis les conséquences, enfin les solutions.", "vi": "Bài giảng này gồm ba phần: trước hết chúng ta xem nguyên nhân, sau đó là hệ quả, cuối cùng là giải pháp." },

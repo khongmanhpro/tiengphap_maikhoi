@@ -49,7 +49,8 @@
           ["une tranche de", "quatre tranches de jambon", "bốn lát giăm bông"],
           ["un paquet de", "un paquet de riz", "một gói gạo"],
           ["un peu de / beaucoup de", "un peu de sucre", "một chút / nhiều đường"]
-        ]
+        ],
+        "speak": [0, 1]
       },
       "examples": [
         { "fr": "Je voudrais un kilo de tomates et une bouteille d'eau.", "vi": "Tôi muốn một ký cà chua và một chai nước." },
@@ -74,7 +75,8 @@
           ["cet", "giống đực số ít, trước nguyên âm / h câm", "cet hôtel, cet ami"],
           ["cette", "danh từ giống cái số ít", "cette robe, cette pomme"],
           ["ces", "danh từ số nhiều (đực hoặc cái)", "ces tomates, ces pulls"]
-        ]
+        ],
+        "speak": [0, 2]
       },
       "examples": [
         { "fr": "Je peux essayer ce pull ? – Bien sûr. Vous faites quelle taille ?", "vi": "Tôi thử cái áo len này được không? – Tất nhiên rồi. Anh/chị mặc cỡ nào?" },

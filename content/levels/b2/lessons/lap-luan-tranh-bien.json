@@ -45,7 +45,8 @@
           ["Mục đích", "afin de, pour / afin que, pour que", "nguyên mẫu / subjonctif", "L'université propose du tutorat afin que les étudiants étrangers s'intègrent mieux."],
           ["Đối lập", "néanmoins, pourtant, cependant, en revanche / bien que", "indicatif / subjonctif", "Bien que les frais soient faibles, la vie à Paris coûte cher."],
           ["Bổ sung", "de plus, d'ailleurs, en outre, par ailleurs", "indicatif", "De plus, les transports en commun sont pratiques."]
-        ]
+        ],
+        "speak": [1, 3]
       },
       "examples": [
         { "fr": "Étant donné que je n'ai pas de garant, j'ai demandé la garantie Visale.", "vi": "Bởi lẽ tôi không có người bảo lãnh, tôi đã xin bảo lãnh Visale." },
@@ -69,7 +70,8 @@
           ["2. Giải thích", "Làm rõ vì sao", "En effet, ils permettent à chacun d'organiser son emploi du temps."],
           ["3. Ví dụ", "Minh hoạ cụ thể", "Par exemple, un étudiant qui travaille le soir peut suivre le cours le lendemain."],
           ["4. Kết đoạn", "Rút ra hệ quả, chuyển ý", "Par conséquent, ce format favorise l'accès aux études."]
-        ]
+        ],
+        "speak": [2]
       },
       "examples": [
         { "fr": "En premier lieu, vivre en colocation permet de réduire ses dépenses.", "vi": "Trước hết, ở ghép giúp giảm chi tiêu." },

@@ -43,7 +43,9 @@
           ["un", "danh từ giống đực, số ít", "un café, un croissant"],
           ["une", "danh từ giống cái, số ít", "une bière, une carafe d'eau"],
           ["des", "danh từ số nhiều (đực hoặc cái)", "des croissants, des frites"]
-        ]
+        ],
+        "speak": [0, 2],
+        "speak": [0, 2]
       },
       "examples": [
         { "fr": "Je voudrais un café et un croissant, s'il vous plaît.", "vi": "Tôi muốn một tách cà phê và một cái bánh sừng bò." },

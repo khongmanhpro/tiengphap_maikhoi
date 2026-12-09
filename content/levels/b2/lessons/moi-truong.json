@@ -46,7 +46,8 @@
           ["Nguyên nhân → hệ quả", "être à l'origine de, avoir un impact sur", "Le trafic routier est en partie à l'origine de la pollution de l'air en ville."],
           ["Hệ quả ← nguyên nhân", "être dû à, résulter de, découler de", "L'augmentation des canicules est due en partie au réchauffement climatique."],
           ["Hệ quả ← nguyên nhân", "s'expliquer par", "La hausse des prix de l'énergie s'explique par plusieurs facteurs."]
-        ]
+        ],
+        "speak": [1, 2]
       },
       "examples": [
         { "fr": "Le gaspillage alimentaire engendre des émissions inutiles de gaz à effet de serre.", "vi": "Lãng phí thực phẩm gây ra lượng khí nhà kính phát thải không cần thiết." },
@@ -72,7 +73,8 @@
           ["baisser", "la baisse", "la baisse de la consommation"],
           ["rare", "la rareté", "la rareté des ressources"],
           ["urgent", "l'urgence (f)", "l'urgence climatique"]
-        ]
+        ],
+        "speak": [0, 1, 2]
       },
       "examples": [
         { "fr": "L'interdiction des sacs plastiques a été bien accueillie.", "vi": "Lệnh cấm túi nhựa đã được đón nhận tích cực. (← On a interdit les sacs plastiques.)" },

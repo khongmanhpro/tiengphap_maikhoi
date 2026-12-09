@@ -52,7 +52,8 @@
           ["le Canada", "au Canada", "canadien / canadienne"],
           ["la Suisse", "en Suisse", "suisse / suisse"],
           ["les États-Unis", "aux États-Unis", "américain / américaine"]
-        ]
+        ],
+        "speak": [0, 1, 2]
       },
       "examples": [
         { "fr": "Je suis vietnamien, mais j'habite au Canada.", "vi": "Tôi là người Việt, nhưng tôi sống ở Canada." },
@@ -83,7 +84,8 @@
           ["ingénieur", "ingénieure", "kỹ sư"],
           ["médecin", "médecin", "bác sĩ"],
           ["journaliste", "journaliste", "nhà báo"]
-        ]
+        ],
+        "speak": [0, 1]
       },
       "examples": [
         { "fr": "Qu'est-ce que vous faites dans la vie ? – Je suis ingénieur.", "vi": "Anh làm nghề gì? – Tôi là kỹ sư." },

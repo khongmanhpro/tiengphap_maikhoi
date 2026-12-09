@@ -49,7 +49,8 @@
           ["gentil", "gentille", "gấp đôi l + e", "tốt bụng"],
           ["beau", "belle", "bất quy tắc", "đẹp"],
           ["long", "longue", "bất quy tắc", "dài"]
-        ]
+        ],
+        "speak": [0, 1]
       },
       "examples": [
         { "fr": "Mon père est grand. Ma mère est petite.", "vi": "Bố tôi cao. Mẹ tôi thấp." },
@@ -75,7 +76,8 @@
           ["la taille (vóc dáng)", "grand(e), petit(e), mince, de taille moyenne", "Il est grand et mince."],
           ["porter (đeo, mang)", "des lunettes, une barbe", "Elle porte des lunettes."],
           ["le caractère (tính cách)", "gentil(le), sympa, drôle, timide, sérieux / sérieuse", "Mon ami est drôle et gentil."]
-        ]
+        ],
+        "speak": [0, 1, 2]
       },
       "examples": [
         { "fr": "Ma sœur a les cheveux longs et les yeux noirs.", "vi": "Chị gái tôi có tóc dài và mắt đen." },

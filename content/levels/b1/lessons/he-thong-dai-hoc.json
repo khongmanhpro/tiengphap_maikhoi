@@ -70,7 +70,8 @@
           ["il y a", "cách đây", "passé composé", "Je suis arrivé en France il y a six mois."],
           ["pendant", "trong (suốt)", "mọi thì", "J'ai travaillé pendant l'été."],
           ["dans", "… nữa (tương lai)", "présent / futur", "Je rends mon mémoire dans un mois."]
-        ]
+        ],
+        "speak": [0, 3]
       },
       "tip": "Người Việt hay dịch « tôi đã học tiếng Pháp được hai năm » thành « J'ai appris le français depuis deux ans » ✗. Nếu bạn **vẫn đang học**, phải dùng **hiện tại**: **J'apprends le français depuis deux ans** ✓. Đây là câu gần như chắc chắn bạn sẽ nói trong buổi phỏng vấn Campus France!"
     },

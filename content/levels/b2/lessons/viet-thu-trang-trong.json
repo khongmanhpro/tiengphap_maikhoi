@@ -49,7 +49,8 @@
           ["Thân thư", "3 đoạn: lý do – trình bày – yêu cầu", "Admise en master de sociologie, je me permets de vous écrire…"],
           ["Cuối thư", "Formule de politesse", "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées."],
           ["Dưới cùng bên phải", "Chữ ký và họ tên", "Hoa NGUYEN"]
-        ]
+        ],
+        "speak": [2]
       },
       "examples": [
         { "fr": "Admise en première année de master de sociologie, je me permets de vous écrire afin de solliciter un report de mon inscription.", "vi": "Là người đã trúng tuyển năm nhất thạc sĩ xã hội học, tôi xin phép viết thư này để đề nghị được hoãn nhập học." },
@@ -76,7 +77,8 @@
           ["Đính kèm", "Vous trouverez ci-joint mon relevé de notes."],
           ["Cảm ơn trước", "Je vous remercie par avance de l'attention que vous porterez à ma demande."],
           ["Kết thư", "Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."]
-        ]
+        ],
+        "speak": [1]
       },
       "examples": [
         { "fr": "Je souhaiterais savoir si une attestation de niveau B2 est suffisante.", "vi": "Tôi muốn biết liệu một chứng nhận trình độ B2 có đủ hay không." },

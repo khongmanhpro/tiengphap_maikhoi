@@ -47,7 +47,8 @@
           ["On peut visiter quand ?", "Quand est-ce qu'on peut visiter ?", "Quand peut-on visiter ?"],
           ["Il y a une machine à laver ?", "Est-ce qu'il y a une machine à laver ?", "Y a-t-il une machine à laver ?"],
           ["Les charges sont comprises ?", "Est-ce que les charges sont comprises ?", "Les charges sont-elles comprises ?"]
-        ]
+        ],
+        "speak": [0, 1, 2]
       },
       "tip": "Khi gửi email hỏi về một tin cho thuê trên Leboncoin hay qua agence, hãy dùng **est-ce que** hoặc **đảo ngữ**: bạn sẽ tạo ấn tượng nghiêm túc. Và một lời khuyên sống còn: **không bao giờ chuyển tiền cọc trước khi đi xem nhà và ký bail** — đây là chiêu lừa đảo (arnaque) rất phổ biến nhắm vào sinh viên nước ngoài."
     },

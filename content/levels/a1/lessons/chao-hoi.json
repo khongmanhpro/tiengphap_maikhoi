@@ -41,7 +41,8 @@
           ["Hỏi thăm", "Ça va ?", "Comment allez-vous ?"],
           ["Trả lời", "Ça va bien, et toi ?", "Très bien, merci. Et vous ?"],
           ["Chia tay", "Salut ! / À plus !", "Au revoir, monsieur."]
-        ]
+        ],
+        "speak": [1, 2]
       },
       "tip": "Ở Pháp, khi bước vào cửa hàng hay lên xe buýt, người ta luôn nói « Bonjour » với người bán hàng hoặc tài xế. Không chào bị coi là bất lịch sự!"
     },

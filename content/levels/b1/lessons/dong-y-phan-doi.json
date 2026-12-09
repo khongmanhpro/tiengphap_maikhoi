@@ -46,7 +46,8 @@
           ["Đồng ý một phần", "Je suis plutôt d'accord. / Oui, en partie. / Pas tout à fait."],
           ["Phản đối nhẹ", "Je ne suis pas sûr(e). / Pas vraiment. / Je ne vois pas les choses comme ça."],
           ["Phản đối mạnh", "Je ne suis pas du tout d'accord. / Tu as tort. / Absolument pas !"]
-        ]
+        ],
+        "speak": [1]
       },
       "examples": [
         { "fr": "J'aime les cours du matin. — Moi aussi !", "vi": "Tớ thích học buổi sáng. — Tớ cũng vậy!" },
@@ -73,7 +74,8 @@
           ["bien que", "subjonctif", "Bien que ce soit loin, j'y vais à vélo."],
           ["malgré", "danh từ", "Malgré la distance, j'y vais à vélo."],
           ["pourtant / quand même", "mệnh đề (indicatif)", "C'est loin, pourtant j'y vais à vélo."]
-        ]
+        ],
+        "speak": [0, 2]
       },
       "tip": "Lỗi rất hay gặp: dùng subjonctif sau même si (« même si ce soit » ✗) hoặc indicatif sau bien que (« bien que c'est » ✗). Mẹo nhớ: **même si** có chữ **si**, mà sau si không bao giờ có subjonctif → **indicatif**. **Bien que** thì luôn đi với **subjonctif**, giống **il faut que**."
     },

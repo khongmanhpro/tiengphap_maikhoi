@@ -73,7 +73,8 @@
           ["souvent", "thường xuyên", "Je me couche souvent tard."],
           ["parfois", "thỉnh thoảng", "Parfois, je me lève à midi le dimanche."],
           ["ne… jamais", "0% – không bao giờ", "Je ne me lève jamais avant six heures."]
-        ]
+        ],
+        "speak": [0, 2]
       },
       "examples": [
         { "fr": "Il est sept heures et demie : je me dépêche !", "vi": "Bảy giờ rưỡi rồi: tôi phải nhanh lên!" },

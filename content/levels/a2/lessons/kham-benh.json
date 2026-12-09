@@ -48,7 +48,9 @@
           ["l'oreille (tai)", "f", "J'ai mal à l'oreille."],
           ["les dents (răng)", "f, số nhiều", "J'ai mal aux dents."],
           ["les yeux (mắt)", "m, số nhiều", "J'ai mal aux yeux."]
-        ]
+        ],
+        "speak": [0, 2],
+        "say": { "l'oreille (tai)": "l'oreille" }
       },
       "examples": [
         { "fr": "Après le match de foot, j'ai mal aux jambes.", "vi": "Sau trận bóng, tôi bị đau chân." },

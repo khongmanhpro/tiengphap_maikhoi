@@ -60,7 +60,7 @@ for (const level of fs.readdirSync(path.join(CONTENT, "levels"))) {
         const t = s.table;
         if (t?.speak)
           t.rows.forEach((row: string[], ri: number) => {
-            for (const ci of t.speak) if (row[ci]?.trim()) add(tableCellSpeech(t, ri, ci));
+            for (const ci of t.speak) add(tableCellSpeech(t, ri, ci));
           });
       }
       if (s.type === "dialogue") {

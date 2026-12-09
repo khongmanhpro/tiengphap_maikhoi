@@ -50,7 +50,8 @@
           ["14:20", "deux heures vingt (de l'après-midi)", "quatorze heures vingt"],
           ["19:30", "sept heures et demie (du soir)", "dix-neuf heures trente"],
           ["0:00", "minuit", "zéro heure"]
-        ]
+        ],
+        "speak": [1, 2]
       },
       "examples": [
         { "fr": "Il est quelle heure ? – Il est dix heures et quart.", "vi": "Mấy giờ rồi? – 10 giờ 15." },
@@ -78,7 +79,8 @@
           ["vendredi", "thứ Sáu", "mai (5)", "novembre (11)"],
           ["samedi", "thứ Bảy", "juin (6)", "décembre (12)"],
           ["dimanche", "Chủ nhật", "—", "—"]
-        ]
+        ],
+        "speak": [0, 2, 3]
       },
       "examples": [
         { "fr": "On est quel jour ? – On est vendredi.", "vi": "Hôm nay thứ mấy? – Hôm nay thứ Sáu." },

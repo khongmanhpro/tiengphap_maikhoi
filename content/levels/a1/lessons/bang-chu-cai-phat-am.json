@@ -112,7 +112,8 @@
           ["è, ê", "/ɛ/", "mère, fête", "như « e »"],
           ["ç", "/s/", "français, ça", "luôn đọc là « s »"],
           ["h", "(câm)", "hôtel, homme", "không đọc"]
-        ]
+        ],
+        "speak": [2]
       },
       "examples": [
         { "fr": "Tu habites à Paris ?", "vi": "Bạn sống ở Paris à?" },

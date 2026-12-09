@@ -47,7 +47,8 @@
           ["il faut que / il est important que", "subjonctif", "Il faut que tu fasses tes devoirs."],
           ["je veux que / je voudrais que", "subjonctif", "Je voudrais que vous veniez à l'heure."],
           ["je doute que", "subjonctif", "Je doute qu'il puisse venir."]
-        ]
+        ],
+        "speak": [0, 2]
       },
       "tip": "Mẹo nhớ: **chắc chắn → indicatif**, **không chắc / mong muốn / bắt buộc → subjonctif**. « Je pense que… » = tôi tin điều đó là thật → indicatif. « Je ne pense pas que… » = tôi nghi ngờ → subjonctif."
     },

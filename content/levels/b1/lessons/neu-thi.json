@@ -72,7 +72,8 @@
           ["Có thể xảy ra", "si + présent", "futur / présent / impératif", "S'il pleut demain, je resterai chez moi."],
           ["Tưởng tượng, khó xảy ra", "si + imparfait", "conditionnel présent", "Si j'étais riche, je ferais le tour du monde."],
           ["Khuyên nhủ", "si j'étais toi / vous", "conditionnel présent", "Si j'étais toi, j'irais voir le médecin."]
-        ]
+        ],
+        "speak": [3]
       },
       "tip": "Tiếng Việt chỉ có một cặp « nếu… thì… » cho mọi trường hợp, còn tiếng Pháp phân biệt rõ. Hãy tự hỏi: **chuyện này có thật sự có thể xảy ra không?** Có → si + présent. Chỉ là mơ, là tưởng tượng → si + imparfait + conditionnel. Và nhớ: tiếng Pháp **không thêm chữ « thì »** (không nói « alors ») ở đầu vế sau."
     },

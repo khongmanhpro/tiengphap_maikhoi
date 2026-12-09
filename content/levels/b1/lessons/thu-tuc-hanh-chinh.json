@@ -46,7 +46,8 @@
           ["Xin phép", "Est-ce que je pourrais / Puis-je + nguyên mẫu ?", "Est-ce que je pourrais envoyer les documents par e-mail ?"],
           ["Hỏi giấy tờ", "Quels documents faut-il fournir ?", "Quels documents faut-il fournir pour la CAF ?"],
           ["Hỏi thời gian chờ", "Quel est le délai pour… ?", "Quel est le délai pour recevoir la carte ?"]
-        ]
+        ],
+        "speak": [2]
       },
       "examples": [
         { "fr": "Bonjour, madame. Je voudrais prendre rendez-vous avec un conseiller.", "vi": "Chào chị. Tôi muốn đặt lịch hẹn với một nhân viên tư vấn." },
@@ -71,7 +72,8 @@
           ["Vous avez besoin d'un RIB ?", "Oui, j'en ai besoin."],
           ["Vous allez à la banque cet après-midi ?", "Oui, j'y vais à quinze heures."],
           ["Tu es déjà allé à la préfecture ?", "Non, je n'y suis jamais allé."]
-        ]
+        ],
+        "speak": [0, 1]
       },
       "tip": "Người Việt hay trả lời lặp lại cả câu (« Oui, j'ai un RIB ») — không sai nhưng nặng nề. Với nhân viên ngân hàng, câu ngắn **« Oui, j'en ai un »** nghe tự nhiên hơn nhiều. Nhớ giữ số lượng ở cuối: j'en ai **un**, j'en ai **deux**."
     },

@@ -74,7 +74,8 @@
           ["đường ray", "Le train part de quelle voie ?", "De la voie B."],
           ["giá vé", "C'est combien, l'aller-retour ?", "Quarante-huit euros."],
           ["chỗ đổi tàu", "Où est-ce qu'il faut changer ?", "À Châtelet."]
-        ]
+        ],
+        "speak": [1, 2]
       },
       "examples": [
         { "fr": "Il faut acheter un billet avant de monter dans le train.", "vi": "Phải mua vé trước khi lên tàu." },

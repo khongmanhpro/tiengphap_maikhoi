@@ -47,7 +47,8 @@
           ["Hỏi bữa sáng", "Est-ce que le petit-déjeuner est compris ?"],
           ["Nhận phòng", "Bonsoir, j'ai une réservation au nom de Trần."],
           ["Xin phép", "Est-ce que je peux laisser mes bagages à la réception ?"]
-        ]
+        ],
+        "speak": [1]
       },
       "examples": [
         { "fr": "Je voudrais une chambre calme, avec vue sur la mer.", "vi": "Tôi muốn một phòng yên tĩnh, nhìn ra biển." },
@@ -72,7 +73,8 @@
           ["la chambre (f)", "la / l'", "La chambre douze ? — Je la prends."],
           ["les bagages (số nhiều)", "les", "Vos bagages ? — Je les laisse à la réception."],
           ["le petit-déjeuner (m)", "le / l'", "Le petit-déjeuner ? — Nous le servons à sept heures."]
-        ]
+        ],
+        "speak": [0, 2]
       },
       "examples": [
         { "fr": "La clé ? Je la laisse à la réception.", "vi": "Chìa khóa à? Tôi để nó ở quầy lễ tân." },

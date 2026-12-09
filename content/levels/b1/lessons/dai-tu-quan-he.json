@@ -45,7 +45,8 @@
           ["J'ai un colocataire. Je l'aime bien.", "J'ai un colocataire que j'aime bien.", "l' = tân ngữ → que"],
           ["C'est un cours. Ce cours commence à huit heures.", "C'est un cours qui commence à huit heures.", "ce cours = chủ ngữ → qui"],
           ["C'est un cours. Tout le monde le trouve difficile.", "C'est un cours que tout le monde trouve difficile.", "le = tân ngữ → que"]
-        ]
+        ],
+        "speak": [0, 1]
       },
       "tip": "Mẹo nhanh: nhìn từ **ngay sau** chỗ trống. Nếu là **động từ** → thường là **qui** (qui parle, qui habite). Nếu là **chủ ngữ** (je, tu, il, Marie, mes amis…) → **que** (que je connais, que Marie adore). Tiếng Việt hay dùng « mà » hoặc bỏ hẳn (« người (mà) tôi quen », « người sống cạnh nhà »), nhưng trong tiếng Pháp **không được bỏ** đại từ quan hệ."
     },
@@ -64,7 +65,8 @@
           ["que / qu'", "bổ ngữ trực tiếp", "Le film que nous avons vu était drôle."],
           ["où", "nơi chốn, thời gian", "Le quartier où j'habite est calme."],
           ["dont", "cụm có de", "C'est le document dont j'ai besoin."]
-        ]
+        ],
+        "speak": [2]
       },
       "examples": [
         { "fr": "Hô Chi Minh-Ville est la ville où j'ai grandi.", "vi": "TP. Hồ Chí Minh là thành phố nơi tôi lớn lên." },

@@ -48,7 +48,8 @@
           ["Continuez jusqu'au feu.", "Đi tiếp đến đèn giao thông."],
           ["Au carrefour, tournez à gauche.", "Đến ngã tư thì rẽ trái."],
           ["Traversez la place.", "Băng qua quảng trường."]
-        ]
+        ],
+        "speak": [0]
       },
       "examples": [
         { "fr": "Excusez-moi, monsieur. Où est le musée, s'il vous plaît ?", "vi": "Xin lỗi ông, làm ơn cho hỏi bảo tàng ở đâu ạ?" },
@@ -76,7 +77,8 @@
           ["entre … et …", "ở giữa … và …", "La banque est entre la pharmacie et le café."],
           ["devant", "phía trước", "Le bus est devant la gare."],
           ["derrière", "phía sau", "Le parc est derrière le musée."]
-        ]
+        ],
+        "speak": [0, 2]
       },
       "examples": [
         { "fr": "Il y a une banque en face de la gare.", "vi": "Có một ngân hàng ở đối diện nhà ga." },

@@ -47,7 +47,8 @@
           ["Kết luận", "En guise de conclusion, … / Pour conclure, je dirais que…"],
           ["Mời đặt câu hỏi", "Je vous remercie de votre attention. Je suis prêt(e) à répondre à vos questions."],
           ["Trả lời câu hỏi", "C'est une excellente question. / Si j'ai bien compris votre question, … / Je n'ai pas d'information précise sur ce point, mais…"]
-        ]
+        ],
+        "speak": [1]
       },
       "examples": [
         { "fr": "Je me suis penchée sur la question suivante : la mobilité internationale favorise-t-elle l'insertion professionnelle ?", "vi": "Tôi đã tìm hiểu câu hỏi sau: việc du học quốc tế có giúp ích cho việc tìm việc làm không?" },
@@ -73,7 +74,8 @@
           ["Les étudiants apprécient beaucoup ce professeur.", "Ce professeur est très apprécié des étudiants."],
           ["Si on compare ces données, on constate une évolution.", "En comparant ces données, on constate une évolution."],
           ["Elle prend des notes pendant qu'elle écoute.", "Elle prend des notes en écoutant."]
-        ]
+        ],
+        "speak": [0, 1]
       },
       "examples": [
         { "fr": "Cette enquête a été réalisée auprès d'étudiants de plusieurs universités.", "vi": "Cuộc khảo sát này được thực hiện với sinh viên của nhiều trường đại học." },

@@ -47,7 +47,8 @@
           ["avoir beau", "động từ nguyên mẫu", "Elle a beau être fatiguée, elle va en cours."],
           ["quel que soit", "danh từ (hoà hợp)", "Quelle que soit la météo, elle va en cours."],
           ["certes… mais, il n'empêche que", "mệnh đề indicatif", "Certes, elle est fatiguée, mais elle va en cours."]
-        ]
+        ],
+        "speak": [0, 2]
       },
       "examples": [
         { "fr": "Bien qu'il ait obtenu une bourse, Minh travaille le week-end.", "vi": "Mặc dù đã nhận được học bổng, Minh vẫn làm thêm vào cuối tuần." },
@@ -71,7 +72,8 @@
           ["2. Phản bác", "Il n'empêche qu'elles représentent un investissement pour l'avenir.", "Dẫu vậy, đó là một khoản đầu tư cho tương lai."],
           ["3. Củng cố", "En effet, elles favorisent l'autonomie et l'ouverture d'esprit.", "Thật vậy, du học thúc đẩy tính tự lập và sự cởi mở."],
           ["Biến thể ngắn", "Certes, c'est cher, mais cela en vaut la peine.", "Đúng là đắt, nhưng rất đáng."]
-        ]
+        ],
+        "speak": [1]
       },
       "examples": [
         { "fr": "Contrairement à mes camarades français, je n'ai pas de famille en France.", "vi": "Khác với các bạn cùng lớp người Pháp, tôi không có gia đình ở Pháp." },

@@ -158,14 +158,14 @@ export default async function LessonPage({ params }: { params: Promise<Params> }
                       <tr key={ri} className="odd:bg-paper/60">
                         {row.map((c, ci) => (
                           <td key={ci} className="border-t border-ink/15 px-4 py-2.5">
-                            {s.table?.speak?.includes(ci) && c.trim() ? (
-                              <span className="inline-flex items-center gap-2.5">
+                            {s.table?.speak?.includes(ci) && tableCellSpeech(s.table, ri, ci) ? (
+                              <span className="flex items-start gap-2.5">
                                 <AudioButton
                                   text={tableCellSpeech(s.table, ri, ci)}
                                   size="sm"
                                   label={`Nghe: ${c.replace(/\*\*/g, "")}`}
                                 />
-                                <span className="font-semibold">
+                                <span className={c.length <= 40 ? "pt-1 font-semibold" : "pt-1"}>
                                   <Rich text={c} />
                                 </span>
                               </span>

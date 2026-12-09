@@ -73,7 +73,8 @@
           ["Il faisait beau et les enfants jouaient.", "Soudain, il a commencé à pleuvoir."],
           ["Je lisais un livre…", "… quand le téléphone a sonné."],
           ["C'était une petite maison.", "Nous avons déménagé en 2015."]
-        ]
+        ],
+        "speak": [0, 1]
       },
       "examples": [
         { "fr": "Quand j'avais dix ans, je jouais au badminton tous les soirs.", "vi": "Hồi mười tuổi, tối nào tôi cũng chơi cầu lông." },

@@ -76,7 +76,8 @@
           ["la semaine prochaine", "tuần sau", "La semaine prochaine, elle va passer un examen."],
           ["dans deux jours", "hai ngày nữa", "Dans deux jours, je vais rentrer au Vietnam."],
           ["l'année prochaine", "năm sau", "L'année prochaine, tu vas habiter à Paris ?"]
-        ]
+        ],
+        "speak": [0, 2]
       },
       "examples": [
         { "fr": "Je ne vais pas prendre le bus, je vais marcher.", "vi": "Tôi sẽ không đi xe buýt, tôi sẽ đi bộ." },

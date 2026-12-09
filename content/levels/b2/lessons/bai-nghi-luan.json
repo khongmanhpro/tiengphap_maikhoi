@@ -47,7 +47,8 @@
           ["Thân bài", "Chuyển phần", "Cependant, cette expérience présente aussi des inconvénients."],
           ["Kết bài", "Bilan", "En définitive, le travail étudiant est bénéfique, à condition de rester raisonnable."],
           ["Kết bài", "Ouverture", "Ne faudrait-il pas, dès lors, mieux aider financièrement les étudiants ?"]
-        ]
+        ],
+        "speak": [2]
       },
       "examples": [
         { "fr": "Dans quelle mesure l'apprentissage d'une langue étrangère favorise-t-il l'ouverture d'esprit ?", "vi": "Việc học một ngoại ngữ thúc đẩy sự cởi mở đến mức nào?" },
@@ -72,7 +73,8 @@
           ["il est essentiel que", "subjonctif", "Il est essentiel que les universités soient plus flexibles."],
           ["il est regrettable que", "subjonctif", "Il est regrettable que certains étudiants aient autant de difficultés financières."],
           ["on peut se demander si", "indicatif (câu hỏi gián tiếp)", "On peut se demander si cette mesure est efficace."]
-        ]
+        ],
+        "speak": [0, 2]
       },
       "examples": [
         { "fr": "Il est souhaitable que chaque étudiant puisse se consacrer pleinement à ses études.", "vi": "Điều đáng mong muốn là mỗi sinh viên có thể toàn tâm cho việc học." },

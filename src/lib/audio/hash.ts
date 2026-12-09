@@ -21,6 +21,13 @@ export function audioKey(text: string, voice: Voice = "f") {
   return (h1 >>> 0).toString(16).padStart(8, "0") + (h2 >>> 0).toString(16).padStart(8, "0");
 }
 
+/** Chữ chỉ có trong tiếng Việt (tiếng Pháp không dùng) */
+const VIET_ONLY = /[ăđơưáíóúýãĩõũỹảẻỉỏủỷạẹịọụỵấầẩẫậắằẳẵặếềểễệốồổỗộớờởỡợứừửữựìòỳ]/i;
+
+function isNote(inner: string) {
+  return /\d/.test(inner) || /^[mf]$/i.test(inner.trim()) || VIET_ONLY.test(inner);
+}
+
 type SpeakTable = { rows: string[][]; say?: Record<string, string>; subject?: number };
 
 /** Chủ ngữ để đọc: bỏ phần chú thích trong ngoặc, lấy lựa chọn đầu ("il / elle / on" → "il") */
@@ -37,11 +44,17 @@ function subjectOf(cell: string) {
 export function tableCellSpeech(table: SpeakTable, ri: number, ci: number) {
   const cell = table.rows[ri]?.[ci] ?? "";
   if (table.say?.[cell]) return cleanForSpeech(table.say[cell]);
-  let t = cell.replace(/\*\*/g, "").replace(/\((?:e|s|es)\)/g, "").trim();
+  let t = cell
+    .replace(/\*\*/g, "")
+    .replace(/\((?:e|s|es|le|ne)\)/g, "")
+    // bỏ chú thích không phải tiếng Pháp trong ngoặc: "(đầu)", "(1)", "(m)", "(f)"
+    .replace(/\s*\(([^)]*)\)/g, (m, inner: string) => (isNote(inner) ? "" : m))
+    .trim();
+  if (!/\p{L}/u.test(t)) return "";
   if (table.subject !== undefined && ci !== table.subject && !/\s/.test(t)) {
     const subj = subjectOf(table.rows[ri]?.[table.subject] ?? "");
     if (subj) t = /(^|\s)je$/i.test(subj) && /^[aeiouyéèêâîôûh]/i.test(t) ? `${subj.slice(0, -1)}'${t}` : `${subj} ${t}`;
   }
-  t = t.replace(/([.!?])\s*\/\s*/g, "$1 ").replace(/\s+\/\s+/g, ", ");
+  t = t.replace(/([.!?,;:])\s*\/\s*/g, "$1 ").replace(/\s*\/\s*/g, ", ");
   return cleanForSpeech(t);
 }

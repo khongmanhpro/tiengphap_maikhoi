@@ -46,7 +46,8 @@
           ["Hỏi thăm", "Comment vas-tu ?", "J'espère que vous allez bien."],
           ["Kết thúc", "À bientôt ! / À plus !", "Merci d'avance pour votre réponse."],
           ["Lời kết", "Bises / Grosses bises", "Cordialement / Bien cordialement"]
-        ]
+        ],
+        "speak": [1, 2]
       },
       "examples": [
         { "fr": "Objet : Absence au cours du lundi 3 mars", "vi": "Tiêu đề: Vắng mặt ở buổi học thứ hai, ngày 3 tháng Ba" },
@@ -73,7 +74,8 @@
           ["à nous", "nous", "Le professeur nous a répondu."],
           ["à vous", "vous", "Je vous écris pour demander un rendez-vous."],
           ["à eux / à elles", "leur", "Je leur écris tous les dimanches."]
-        ]
+        ],
+        "speak": [2]
       },
       "examples": [
         { "fr": "Mon propriétaire ? Je lui ai écrit hier, mais il ne m'a pas répondu.", "vi": "Chủ nhà của tôi à? Hôm qua tôi đã viết thư cho ông ấy, nhưng ông ấy chưa trả lời tôi." },
