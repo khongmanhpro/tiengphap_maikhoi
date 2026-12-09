@@ -58,3 +58,17 @@ export function tableCellSpeech(table: SpeakTable, ri: number, ci: number) {
   t = t.replace(/([.!?,;:])\s*\/\s*/g, "$1 ").replace(/\s*\/\s*/g, ", ");
   return cleanForSpeech(t);
 }
+
+/** Các câu cần đọc trong cú pháp {{hiển thị}} / {{hiển thị|câu đọc}} của văn bản bài học */
+export function inlineSpeech(text: string | undefined): string[] {
+  if (!text) return [];
+  return [...text.matchAll(/\{\{([^}]+)\}\}/g)].map((m) => {
+    const [shown, speech] = m[1].split("|");
+    return cleanForSpeech(speech ?? shown);
+  });
+}
+
+/** Bỏ định dạng **in đậm** và {{…}} để hiện văn bản thường (mô tả SEO, đoạn tóm tắt) */
+export function plainText(text: string) {
+  return text.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\{\{([^}|]+)(?:\|[^}]*)?\}\}/g, "« $1 »");
+}

@@ -17,7 +17,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { config } from "dotenv";
-import { audioKey, cleanForSpeech, tableCellSpeech, type Voice } from "../src/lib/audio/hash";
+import { audioKey, cleanForSpeech, inlineSpeech, tableCellSpeech, type Voice } from "../src/lib/audio/hash";
 import { voiceMap } from "../src/lib/audio/voices";
 
 config({ path: ".env.local" });
@@ -57,6 +57,7 @@ for (const level of fs.readdirSync(path.join(CONTENT, "levels"))) {
     for (const s of l.sections ?? []) {
       if (s.type === "grammar") {
         for (const e of s.examples ?? []) add(e.fr);
+        for (const x of [...s.body, s.tip]) for (const t of inlineSpeech(x)) add(t);
         const t = s.table;
         if (t?.speak)
           t.rows.forEach((row: string[], ri: number) => {
@@ -83,6 +84,7 @@ if (fs.existsSync(placementFile)) for (const q of readJson(placementFile).questi
 const pronFile = path.join(CONTENT, "pronunciation.json");
 if (fs.existsSync(pronFile)) {
   for (const t of readJson(pronFile).topics) {
+    for (const x of [...t.explain, t.tip]) for (const w of inlineSpeech(x)) add(w);
     for (const p of t.pairs ?? []) {
       add(p.a.fr);
       add(p.b.fr);

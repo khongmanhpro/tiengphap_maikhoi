@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, Mic } from "lucide-react";
 import { getPronunciation } from "@/lib/content";
 import { PronScore } from "@/components/pronunciation/PronScore";
+import { plainText } from "@/lib/audio/hash";
 
 export const metadata: Metadata = {
   title: "Luyện phát âm tiếng Pháp cho người Việt",
@@ -38,7 +39,7 @@ export default function PronunciationPage() {
           >
             <span className="font-display text-4xl font-extrabold">{t.sound}</span>
             <h2 className="font-display mt-3 text-xl font-extrabold">{t.title}</h2>
-            <p className="mt-1 line-clamp-2 flex-1 text-sm text-ink-soft">{t.explain[0]}</p>
+            <p className="mt-1 line-clamp-2 flex-1 text-sm text-ink-soft">{plainText(t.explain[0])}</p>
             <div className="mt-4 flex items-center justify-between">
               <PronScore slug={t.slug} />
               <ArrowRight className="transition group-hover:translate-x-1" />

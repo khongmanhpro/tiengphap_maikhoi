@@ -6,6 +6,7 @@ import { getPronunciation } from "@/lib/content";
 import { AudioButton } from "@/components/ui/AudioButton";
 import { Rich } from "@/components/lesson/Rich";
 import { PracticeList } from "@/components/pronunciation/PracticeList";
+import { plainText } from "@/lib/audio/hash";
 
 type Params = { slug: string };
 
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!t) return {};
   return {
     title: `Phát âm ${t.sound} — ${t.title}`,
-    description: t.explain[0].slice(0, 155),
+    description: plainText(t.explain[0]).slice(0, 155),
     alternates: { canonical: `/phat-am/${t.slug}` },
   };
 }
