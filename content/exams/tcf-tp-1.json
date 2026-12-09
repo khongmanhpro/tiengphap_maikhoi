@@ -1,0 +1,762 @@
+{
+  "slug": "tcf-tp-1",
+  "exam": "tcf",
+  "title": "Đề luyện TCF TP số 1 — đủ 5 phần",
+  "level": "A1–C1",
+  "description": "Đề mô phỏng đầy đủ cấu trúc TCF Tout Public nhưng rút gọn: 12 câu nghe, 12 câu cấu trúc ngôn ngữ và 12 câu đọc (độ khó tăng dần từ A1 đến C1, khoảng 45 phút), cùng 3 task viết và 3 task nói. Phần trắc nghiệm được quy ra điểm ước tính trên thang 100–699; phần viết và nói có barème tự chấm, bài mẫu và AI chấm.",
+  "minutes": 45,
+  "parts": [
+    {
+      "title": "Compréhension orale",
+      "kind": "listening",
+      "instructions": "Bạn sẽ nghe 12 đoạn ghi âm (thông báo, hội thoại ngắn, tin nhắn thoại, tin radio, trích đoạn ý kiến và phỏng vấn), độ khó tăng dần từ A1 đến C1. Mỗi đoạn có một câu hỏi và chỉ nghe một lần như thi thật — hãy đọc câu hỏi và 4 đáp án trước khi bấm nghe. Chọn đáp án đúng duy nhất. Transcript sẽ hiện sau khi bạn nộp bài.",
+      "items": [
+        {
+          "stimulus": "Chers clients, notre magasin fermera ses portes dans quinze minutes. Merci de vous diriger vers les caisses. Nous vous souhaitons une bonne soirée.",
+          "questions": [
+            {
+              "prompt": "Que va-t-il se passer dans quinze minutes ?",
+              "options": [
+                "Une promotion va commencer.",
+                "Les caisses vont ouvrir.",
+                "Le magasin va fermer.",
+                "Le magasin va ouvrir."
+              ],
+              "answer": 2,
+              "explain": "« notre magasin fermera ses portes dans quinze minutes » = cửa hàng sẽ đóng cửa sau 15 phút. « Se diriger vers les caisses » chỉ là lời mời ra quầy thanh toán, không phải quầy mới mở."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Bonjour, je voudrais deux croissants et une baguette, s'il vous plaît.\n— Voilà. Ça fait trois euros quarante.\n— Tenez. Merci, bonne journée !",
+          "questions": [
+            {
+              "prompt": "Combien le client paie-t-il ?",
+              "options": [
+                "3,40 €",
+                "2,40 €",
+                "4,30 €",
+                "3,14 €"
+              ],
+              "answer": 0,
+              "explain": "« Ça fait trois euros quarante » = tổng cộng 3 euro 40 xu. Cẩn thận với số đếm: « deux » là số lượng bánh sừng bò, không phải giá tiền."
+            }
+          ]
+        },
+        {
+          "stimulus": "Salut Linh, c'est Hugo. Petit changement pour ce soir : on se retrouve devant le cinéma à dix-neuf heures trente, et pas à vingt heures. Le film commence plus tôt que prévu. À ce soir !",
+          "questions": [
+            {
+              "prompt": "Pourquoi Hugo laisse-t-il ce message ?",
+              "options": [
+                "Pour annuler la sortie au cinéma.",
+                "Pour changer le lieu du rendez-vous.",
+                "Pour inviter Linh au restaurant.",
+                "Pour changer l'heure du rendez-vous."
+              ],
+              "answer": 3,
+              "explain": "« on se retrouve… à dix-neuf heures trente, et pas à vingt heures » — chỉ đổi giờ hẹn (19h30 thay vì 20h). Địa điểm vẫn là « devant le cinéma »."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Bonjour, j'ai mal à la gorge depuis deux jours.\n— Vous avez de la fièvre ?\n— Non, pas du tout.\n— Alors prenez ces pastilles, trois fois par jour. Si ça ne va pas mieux dans trois jours, allez voir un médecin.",
+          "questions": [
+            {
+              "prompt": "Que conseille le pharmacien si la situation ne s'améliore pas ?",
+              "options": [
+                "De prendre plus de pastilles.",
+                "De consulter un médecin.",
+                "De revenir à la pharmacie demain.",
+                "De rester au lit une semaine."
+              ],
+              "answer": 1,
+              "explain": "« Si ça ne va pas mieux dans trois jours, allez voir un médecin » — nếu sau 3 ngày không đỡ thì đi khám bác sĩ. « Consulter un médecin » = « aller voir un médecin »."
+            }
+          ]
+        },
+        {
+          "stimulus": "Information pour les étudiants internationaux : la réunion d'accueil aura lieu jeudi à quatorze heures, dans l'amphithéâtre A. N'oubliez pas d'apporter votre passeport et votre certificat de scolarité. Un goûter sera offert à la fin de la réunion.",
+          "questions": [
+            {
+              "prompt": "Qu'est-ce que les étudiants doivent apporter ?",
+              "options": [
+                "Une photo et leur carte bancaire.",
+                "Leur passeport et leur certificat de scolarité.",
+                "Leur passeport et un goûter.",
+                "Un stylo et un cahier."
+              ],
+              "answer": 1,
+              "explain": "« N'oubliez pas d'apporter votre passeport et votre certificat de scolarité » — mang hộ chiếu và giấy chứng nhận đang học. Bữa ăn nhẹ (« un goûter ») là do trường mời, sinh viên không phải mang."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Je voudrais ouvrir un compte, mais je n'ai pas encore de justificatif de domicile.\n— Ce n'est pas un problème : une attestation d'hébergement de votre résidence suffit.\n— Ah bon ? Je peux la demander à l'accueil de la résidence ?\n— Oui, tout à fait. Revenez avec ce document et votre passeport, et on pourra tout faire en vingt minutes.",
+          "questions": [
+            {
+              "prompt": "Que doit faire l'étudiant ?",
+              "options": [
+                "Attendre de recevoir une facture d'électricité.",
+                "Ouvrir son compte en ligne.",
+                "Prendre rendez-vous dans une autre agence.",
+                "Revenir avec une attestation de sa résidence et son passeport."
+              ],
+              "answer": 3,
+              "explain": "« une attestation d'hébergement de votre résidence suffit » và « Revenez avec ce document et votre passeport » — chỉ cần giấy xác nhận chỗ ở của ký túc xá thay cho hoá đơn điện nước, kèm hộ chiếu."
+            }
+          ]
+        },
+        {
+          "stimulus": "Les étudiants qui cherchent un job pour l'été peuvent se rendre samedi au Forum de l'emploi saisonnier, organisé au parc des expositions. Plus de quatre-vingts employeurs y seront présents, notamment dans l'hôtellerie, la restauration et l'agriculture. L'entrée est libre, mais les organisateurs conseillent de venir avec plusieurs exemplaires de son CV et, si possible, de consulter la liste des offres sur le site du forum avant de se déplacer.",
+          "questions": [
+            {
+              "prompt": "Que recommandent les organisateurs ?",
+              "options": [
+                "Préparer plusieurs CV et regarder les offres à l'avance.",
+                "S'inscrire et payer l'entrée en ligne.",
+                "Venir seulement si l'on a déjà travaillé dans l'hôtellerie.",
+                "Arriver tôt le matin pour éviter la foule."
+              ],
+              "answer": 0,
+              "explain": "« venir avec plusieurs exemplaires de son CV » và « consulter la liste des offres… avant de se déplacer » — mang nhiều bản CV và xem trước danh sách việc làm. « L'entrée est libre » = vào cửa tự do, không mất tiền."
+            }
+          ]
+        },
+        {
+          "stimulus": "Bonjour, ici le cabinet du docteur Martin. Nous vous appelons au sujet de votre rendez-vous de mardi à dix heures. Le docteur sera absent ce jour-là pour une formation. Nous pouvons vous proposer mercredi à la même heure, ou vendredi en fin d'après-midi. Si aucun de ces créneaux ne vous convient, vous pouvez aussi réserver directement en ligne. Merci de nous rappeler avant lundi midi.",
+          "questions": [
+            {
+              "prompt": "Quel est l'objet de ce message ?",
+              "options": [
+                "Le patient a oublié son rendez-vous de mardi.",
+                "Le cabinet change d'adresse la semaine prochaine.",
+                "Le rendez-vous doit être déplacé parce que le médecin sera absent.",
+                "Le rendez-vous de mardi à dix heures est confirmé."
+              ],
+              "answer": 2,
+              "explain": "« Le docteur sera absent ce jour-là pour une formation. Nous pouvons vous proposer mercredi… ou vendredi » — bác sĩ vắng mặt hôm thứ Ba nên phòng khám đề nghị dời lịch hẹn sang ngày khác."
+            }
+          ]
+        },
+        {
+          "stimulus": "Selon une étude publiée ce matin, près d'un étudiant sur deux consacre plus de la moitié de son budget au logement. Dans les grandes villes, la situation est encore plus tendue : à Paris, le loyer moyen d'un studio dépasse désormais huit cents euros. Pour faire face, de plus en plus de jeunes se tournent vers la colocation intergénérationnelle : ils sont logés à faible coût chez une personne âgée, en échange d'une présence le soir et de quelques petits services. Une formule qui séduit, mais qui reste encore peu connue.",
+          "questions": [
+            {
+              "prompt": "D'après ce reportage, quelle solution se développe ?",
+              "options": [
+                "Quitter Paris pour étudier en province.",
+                "Demander une aide financière à l'université.",
+                "Partager un studio à plusieurs étudiants.",
+                "Habiter chez une personne âgée en échange d'un peu d'aide."
+              ],
+              "answer": 3,
+              "explain": "« de plus en plus de jeunes se tournent vers la colocation intergénérationnelle : ils sont logés à faible coût chez une personne âgée, en échange d'une présence le soir et de quelques petits services » — ở giá rẻ nhà người cao tuổi, đổi lại ở bên cạnh buổi tối và giúp vài việc nhỏ."
+            }
+          ]
+        },
+        {
+          "stimulus": "On entend souvent dire que les jeunes ne lisent plus. Je crois que c'est faux, ou du moins mal posé. Les jeunes lisent énormément : des messages, des articles, des fils de discussion, parfois des romans entiers sur leur téléphone. Ce qui a changé, c'est la manière de lire. On lit par fragments, on passe d'un texte à l'autre, on lit vite. Le vrai défi pour l'école n'est donc pas de convaincre les élèves de lire, mais de leur réapprendre la lecture lente, celle qui demande du temps et de l'attention, et qui permet de suivre un raisonnement complexe jusqu'au bout. Interdire les écrans ne servira à rien si l'on ne propose pas, en parallèle, de vraies occasions de lire autrement.",
+          "questions": [
+            {
+              "prompt": "Quelle est l'opinion de la personne qui parle ?",
+              "options": [
+                "Les jeunes ne lisent presque plus à cause des écrans.",
+                "Les jeunes lisent beaucoup, mais il faut leur réapprendre à lire de façon approfondie.",
+                "L'école doit interdire les téléphones pour encourager la lecture.",
+                "La lecture rapide est plus efficace que la lecture lente."
+              ],
+              "answer": 1,
+              "explain": "« Les jeunes lisent énormément » nhưng « Le vrai défi… c'est de leur réapprendre la lecture lente » — người nói bác bỏ ý « giới trẻ không đọc nữa » và cho rằng cần dạy lại cách đọc chậm, sâu. Người nói cũng nói cấm màn hình « ne servira à rien » nếu chỉ cấm."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Vous dirigez une start-up qui a adopté la semaine de quatre jours. Quel bilan en tirez-vous après un an ?\n— Globalement très positif. Les salariés sont moins fatigués, et l'absentéisme a nettement baissé. Mais je ne veux pas en faire un modèle universel. Chez nous, ça fonctionne parce que nous avons revu toute l'organisation : moins de réunions, des objectifs plus clairs. Si l'on se contente de compresser cinq jours de travail en quatre, on obtient l'effet inverse : du stress et de l'épuisement.\n— Vous déconseillez donc cette mesure aux autres entreprises ?\n— Pas du tout. Je dis simplement qu'elle ne peut réussir que si elle s'accompagne d'une réflexion de fond sur la façon de travailler.",
+          "questions": [
+            {
+              "prompt": "Selon la personne interrogée, à quelle condition la semaine de quatre jours peut-elle réussir ?",
+              "options": [
+                "Si les salariés acceptent de travailler plus longtemps chaque jour.",
+                "Si elle est imposée à toutes les entreprises.",
+                "Si l'entreprise repense en profondeur son organisation du travail.",
+                "Si les salaires sont augmentés en même temps."
+              ],
+              "answer": 2,
+              "explain": "« elle ne peut réussir que si elle s'accompagne d'une réflexion de fond sur la façon de travailler » — chỉ thành công khi đi kèm việc suy nghĩ lại cách làm việc (ít họp hơn, mục tiêu rõ hơn). Dồn 5 ngày vào 4 (« compresser ») thì phản tác dụng."
+            }
+          ]
+        },
+        {
+          "stimulus": "Avec les outils de traduction automatique, certains se demandent s'il est encore utile d'apprendre une langue étrangère. La question me semble révélatrice d'un malentendu. Elle suppose qu'une langue n'est qu'un code, et qu'il suffirait de convertir des mots pour se comprendre. Or apprendre une langue, c'est aussi accéder à une manière de découper le monde, à des sous-entendus, à un humour, et même à des silences. La machine traduit des phrases ; elle ne nous fait pas entrer dans une culture. Cela dit, je me garderais bien de mépriser ces outils : ils ouvrent des portes à ceux qui n'auraient jamais eu les moyens d'apprendre. Le danger n'est pas qu'ils existent, mais qu'on finisse par croire qu'ils nous dispensent de l'effort de comprendre l'autre.",
+          "questions": [
+            {
+              "prompt": "Quelle est la position de l'auteur sur la traduction automatique ?",
+              "options": [
+                "Elle est utile, mais ne remplace pas la compréhension profonde qu'apporte l'apprentissage d'une langue.",
+                "Elle devrait être interdite dans l'enseignement des langues.",
+                "Elle rend désormais inutile l'apprentissage des langues étrangères.",
+                "Elle traduit mal les phrases, donc il vaut mieux l'éviter."
+              ],
+              "answer": 0,
+              "explain": "Quan điểm hai chiều: « je me garderais bien de mépriser ces outils » (không coi thường công cụ dịch) nhưng « La machine traduit des phrases ; elle ne nous fait pas entrer dans une culture ». Ở trình độ C1, cần nắm cả ý nhượng bộ (« Cela dit… ») lẫn ý chính."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Maîtrise des structures de la langue",
+      "kind": "grammar",
+      "instructions": "12 câu trắc nghiệm về ngữ pháp và từ vựng, độ khó tăng dần từ A1 đến C1. Chọn từ hoặc cụm từ đúng để điền vào chỗ trống « ___ ». Mẹo: đọc hết cả câu trước khi chọn — giới từ đi kèm động từ, thì của mệnh đề chính hay liên từ thường là dấu hiệu quyết định đáp án.",
+      "items": [
+        {
+          "questions": [
+            {
+              "prompt": "Le dimanche, je vais souvent ___ marché avec ma colocataire.",
+              "options": [
+                "à la",
+                "au",
+                "aux",
+                "à le"
+              ],
+              "answer": 1,
+              "explain": "Mạo từ rút gọn: à + le = « au ». « Marché » là danh từ giống đực số ít nên « je vais au marché ». Không bao giờ viết « à le »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "L'année prochaine, je vais faire mon master ___ France.",
+              "options": [
+                "à",
+                "au",
+                "dans",
+                "en"
+              ],
+              "answer": 3,
+              "explain": "Giới từ trước tên nước: « en » + nước giống cái (la France → « en France »), « au » + nước giống đực (au Vietnam), « à » + thành phố (à Paris)."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "— Tu as appelé ta mère ?\n— Oui, je ___ ai téléphoné hier soir.",
+              "options": [
+                "lui",
+                "l'",
+                "la",
+                "leur"
+              ],
+              "answer": 0,
+              "explain": "Đại từ bổ ngữ gián tiếp (COI): « téléphoner à quelqu'un » → « lui » (số ít). « l' / la » là COD, dùng cho động từ không có « à »; « leur » là số nhiều."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Quand je suis arrivé à Paris, il ___ très froid et je n'avais pas de manteau.",
+              "options": [
+                "a fait",
+                "fera",
+                "faisait",
+                "fasse"
+              ],
+              "answer": 2,
+              "explain": "Imparfait dùng để tả bối cảnh, thời tiết trong quá khứ: « il faisait très froid », song song với « je n'avais pas ». Passé composé (« je suis arrivé ») dùng cho hành động xảy ra tại một thời điểm."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "— Tu as besoin de ton dictionnaire ce soir ?\n— Non, je n'___ ai pas besoin, tu peux le prendre.",
+              "options": [
+                "en",
+                "y",
+                "le",
+                "lui"
+              ],
+              "answer": 0,
+              "explain": "Đại từ « en » thay cho bổ ngữ đi với « de »: « avoir besoin de quelque chose » → « j'en ai besoin » / « je n'en ai pas besoin ». « y » thay cho bổ ngữ đi với « à »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "C'est le professeur ___ je t'ai parlé : ses cours sont passionnants.",
+              "options": [
+                "que",
+                "où",
+                "dont",
+                "qui"
+              ],
+              "answer": 2,
+              "explain": "Đại từ quan hệ « dont » thay cho bổ ngữ có « de »: « parler de quelqu'un » → « le professeur dont je t'ai parlé ». « que » dùng cho COD, « qui » cho chủ ngữ, « où » cho nơi chốn/thời gian."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Il faut que tu ___ ta demande de visa avant la fin du mois.",
+              "options": [
+                "fais",
+                "feras",
+                "faire",
+                "fasses"
+              ],
+              "answer": 3,
+              "explain": "« Il faut que » + subjonctif. Subjonctif của « faire »: que je fasse, que tu « fasses », qu'il fasse… « Il faut » + động từ nguyên mẫu (« faire ») thì không có « que »."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "C'est ___ des erreurs qu'on apprend vraiment une langue.",
+              "options": [
+                "faisant",
+                "en faisant",
+                "en faire",
+                "de faire"
+              ],
+              "answer": 1,
+              "explain": "Gérondif « en + participe présent » diễn tả cách thức / phương tiện: « C'est en faisant des erreurs qu'on apprend » = chính nhờ mắc lỗi mà ta học được. Thiếu « en » (« faisant ») hoặc dùng động từ nguyên mẫu (« en faire », « de faire ») đều sai."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Si j'avais su que le loyer était si cher, je ___ une autre ville l'an dernier.",
+              "options": [
+                "choisirais",
+                "avais choisi",
+                "aurais choisi",
+                "aurai choisi"
+              ],
+              "answer": 2,
+              "explain": "Câu điều kiện loại 3 (giả định trái với quá khứ): « Si + plus-que-parfait » → conditionnel passé « j'aurais choisi ». « l'an dernier » cho thấy hậu quả nằm trong quá khứ, nên không dùng « choisirais ». « aurai choisi » (không có s) là futur antérieur."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "Mon directeur de stage m'a dit qu'il ___ ma candidature la semaine suivante.",
+              "options": [
+                "examinerait",
+                "examinera",
+                "examine",
+                "ait examiné"
+              ],
+              "answer": 0,
+              "explain": "Lời nói gián tiếp ở quá khứ (concordance des temps): động từ chính « m'a dit » ở quá khứ → tương lai trong lời nói đổi thành conditionnel présent « il examinerait ». « la semaine suivante » (không phải « prochaine ») cũng là dấu hiệu của lời gián tiếp."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "La bourse grâce à ___ j'ai pu venir étudier en France est financée par l'ambassade.",
+              "options": [
+                "qui",
+                "laquelle",
+                "quoi",
+                "lequel"
+              ],
+              "answer": 1,
+              "explain": "Đại từ quan hệ ghép sau giới từ: « grâce à + laquelle » vì « la bourse » giống cái số ít. « qui » sau giới từ chỉ dùng cho người; « quoi » dùng cho tiền ngữ không xác định (ce, rien…); « lequel » sai giống."
+            }
+          ]
+        },
+        {
+          "questions": [
+            {
+              "prompt": "___ les financements promis par la région n'ont jamais été versés, le projet de résidence étudiante a été abandonné.",
+              "options": [
+                "Si bien que",
+                "Faute de quoi",
+                "Pour autant que",
+                "Dans la mesure où"
+              ],
+              "answer": 3,
+              "explain": "Từ nối chỉ nguyên nhân: « Dans la mesure où » = vì, xét rằng (+ indicatif). « Si bien que » (nên, kết quả) và « faute de quoi » (nếu không thì) không đứng đầu câu trước mệnh đề chính được; « pour autant que » (miễn là) đòi subjonctif « n'aient »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compréhension écrite",
+      "kind": "reading",
+      "instructions": "Đọc 12 văn bản (biển báo, tin rao, lời nhắn, email, bài báo, tóm tắt nghiên cứu, trích đoạn nghị luận và văn chương), độ khó tăng dần từ A1 đến C1. Mỗi văn bản có một câu hỏi, chỉ một đáp án đúng. Mẹo: đọc câu hỏi trước rồi tìm thông tin; ở các câu khó, đáp án đúng thường diễn đạt lại ý của văn bản bằng từ khác — cẩn thận với đáp án lặp lại đúng từ trong bài nhưng sai ý.",
+      "items": [
+        {
+          "stimulus": "PISCINE MUNICIPALE\nBonnet de bain obligatoire.\nInterdit de manger au bord du bassin.\nDouche obligatoire avant la baignade.",
+          "questions": [
+            {
+              "prompt": "Qu'est-ce qui est obligatoire ?",
+              "options": [
+                "Apporter son repas.",
+                "Réserver à l'avance.",
+                "Payer par carte.",
+                "Porter un bonnet de bain."
+              ],
+              "answer": 3,
+              "explain": "« Bonnet de bain obligatoire » = bắt buộc đội mũ bơi. Ngược lại, ăn uống bên hồ bơi bị cấm (« Interdit de manger »)."
+            }
+          ]
+        },
+        {
+          "stimulus": "Salut Mai,\nJe suis au supermarché. Il n'y a plus de lait dans le frigo, alors j'en achète. Tu peux sortir la poubelle avant 20 h, s'il te plaît ? Merci !\nJulie",
+          "questions": [
+            {
+              "prompt": "Que demande Julie à Mai ?",
+              "options": [
+                "D'acheter du lait.",
+                "De sortir la poubelle.",
+                "D'aller au supermarché.",
+                "De nettoyer le frigo."
+              ],
+              "answer": 1,
+              "explain": "« Tu peux sortir la poubelle avant 20 h ? » = bạn mang thùng rác ra ngoài trước 20h được không? Sữa thì Julie tự mua (« j'en achète »)."
+            }
+          ]
+        },
+        {
+          "stimulus": "COURS DE CUISINE FRANÇAISE pour étudiants étrangers\nChaque mercredi de 18 h à 20 h — Maison des étudiants\n15 € la séance, ingrédients compris\nVous repartez avec votre plat !\nInscription obligatoire à l'accueil — 12 places maximum",
+          "questions": [
+            {
+              "prompt": "Que faut-il faire pour participer ?",
+              "options": [
+                "Apporter ses ingrédients.",
+                "Venir avec un plat.",
+                "S'inscrire à l'accueil.",
+                "Être étudiant en cuisine."
+              ],
+              "answer": 2,
+              "explain": "« Inscription obligatoire à l'accueil » = bắt buộc đăng ký ở quầy lễ tân. Nguyên liệu đã bao gồm trong giá (« ingrédients compris »), và « Vous repartez avec votre plat » nghĩa là được mang món mình nấu về."
+            }
+          ]
+        },
+        {
+          "stimulus": "LAVERIE DE LA RÉSIDENCE\nÀ partir du lundi 3 février, les machines à laver fonctionnent uniquement avec l'application « LaveFacile ». Les pièces de monnaie ne sont plus acceptées. Les jetons achetés avant cette date seront remboursés à l'accueil jusqu'au 28 février.",
+          "questions": [
+            {
+              "prompt": "Qu'est-ce qui change à partir du 3 février ?",
+              "options": [
+                "On doit payer avec une application.",
+                "La laverie est fermée le lundi.",
+                "Les machines deviennent gratuites.",
+                "On doit acheter des jetons à l'accueil."
+              ],
+              "answer": 0,
+              "explain": "« les machines à laver fonctionnent uniquement avec l'application » = máy giặt chỉ chạy bằng ứng dụng. Xu (« jetons ») cũ không dùng nữa mà được hoàn tiền (« remboursés »)."
+            }
+          ]
+        },
+        {
+          "stimulus": "Objet : Votre colis\n\nBonjour,\nNous sommes passés aujourd'hui à 11 h 15 pour livrer votre colis, mais vous étiez absent. Votre colis est disponible au point relais « Tabac de la Gare », 12 avenue Jean-Jaurès, à partir de demain 14 h. Vous avez 10 jours pour le récupérer. N'oubliez pas de présenter une pièce d'identité.\n\nCordialement,\nLe service de livraison",
+          "questions": [
+            {
+              "prompt": "Que doit faire le destinataire ?",
+              "options": [
+                "Attendre une nouvelle livraison demain à 11 h 15.",
+                "Appeler le service de livraison dans les 10 jours.",
+                "Aller chercher son colis au point relais avec une pièce d'identité.",
+                "Récupérer son colis aujourd'hui avant 14 h."
+              ],
+              "answer": 2,
+              "explain": "« Votre colis est disponible au point relais… N'oubliez pas de présenter une pièce d'identité » — tự đến điểm nhận hàng lấy gói, mang theo giấy tờ tuỳ thân. Gói hàng chỉ có từ 14h ngày mai, không phải hôm nay."
+            }
+          ]
+        },
+        {
+          "stimulus": "Objet : Cours de français langue étrangère (FLE) — second semestre\n\nChers étudiants,\nLes cours de FLE du second semestre commenceront le 20 janvier. Ils sont gratuits pour les étudiants inscrits à l'université, mais le nombre de places est limité. Pour être placés dans le groupe adapté à votre niveau, vous devez passer un test en ligne avant le 10 janvier. Les étudiants qui ont déjà suivi un cours de FLE au premier semestre n'ont pas besoin de repasser le test : ils seront automatiquement inscrits au niveau supérieur.\n\nLe service des relations internationales",
+          "questions": [
+            {
+              "prompt": "Qui n'a pas besoin de passer le test ?",
+              "options": [
+                "Les étudiants qui ont suivi un cours de FLE au premier semestre.",
+                "Les étudiants qui veulent un cours gratuit.",
+                "Les étudiants qui arrivent après le 10 janvier.",
+                "Les étudiants qui ont déjà un bon niveau de français."
+              ],
+              "answer": 0,
+              "explain": "« Les étudiants qui ont déjà suivi un cours de FLE au premier semestre n'ont pas besoin de repasser le test » — ai đã học lớp FLE kỳ 1 thì được xếp thẳng lên trình độ trên. Trình độ tốt không phải là điều kiện miễn thi."
+            }
+          ]
+        },
+        {
+          "stimulus": "Depuis septembre, le restaurant universitaire du campus Nord propose chaque soir ses invendus à prix réduit grâce à une application mobile. Les étudiants réservent un « panier surprise » à 2 euros et viennent le chercher entre 19 h et 19 h 30. En trois mois, plus de quatre mille repas ont ainsi été sauvés de la poubelle. Face au succès de l'opération, le Crous envisage de l'étendre à toutes les cafétérias de la ville dès la rentrée prochaine.",
+          "questions": [
+            {
+              "prompt": "Quel est le but principal de cette initiative ?",
+              "options": [
+                "Offrir des repas gratuits aux étudiants en difficulté.",
+                "Limiter le gaspillage alimentaire en vendant moins cher les repas non vendus.",
+                "Remplacer les repas du midi par des paniers du soir.",
+                "Faire connaître une nouvelle application de livraison."
+              ],
+              "answer": 1,
+              "explain": "« propose… ses invendus à prix réduit » và « quatre mille repas ont ainsi été sauvés de la poubelle » — bán rẻ đồ ăn còn thừa để không phải bỏ đi, tức chống lãng phí thực phẩm. Giỏ đồ ăn giá 2 euro, không phải miễn phí."
+            }
+          ]
+        },
+        {
+          "stimulus": "Une enquête récente montre qu'un étudiant sur trois a déjà exercé une activité bénévole pendant ses études. Aide aux devoirs, distribution alimentaire, accompagnement de personnes âgées : les domaines sont variés. Si la volonté d'être utile reste la première motivation citée, une majorité reconnaît aussi y voir un moyen d'enrichir son CV. Les universités l'ont bien compris : nombre d'entre elles permettent désormais de valider des crédits grâce à un engagement associatif, à condition que celui-ci représente au moins soixante heures sur l'année.",
+          "questions": [
+            {
+              "prompt": "Selon l'article, à quelle condition un engagement associatif peut-il rapporter des crédits ?",
+              "options": [
+                "S'il concerne l'aide aux devoirs.",
+                "S'il est mentionné dans le CV de l'étudiant.",
+                "S'il est effectué pendant les vacances.",
+                "S'il représente au moins soixante heures dans l'année."
+              ],
+              "answer": 3,
+              "explain": "« à condition que celui-ci représente au moins soixante heures sur l'année » — điều kiện là tối thiểu 60 giờ mỗi năm. « À condition que » = với điều kiện là (theo sau là subjonctif)."
+            }
+          ]
+        },
+        {
+          "stimulus": "La gratuité des transports en commun, adoptée par une quarantaine de villes françaises, séduit par sa simplicité : plus besoin de ticket ni de contrôleur, il suffit de monter dans le bus. Pourtant, ses bénéfices écologiques restent discutés. Dans plusieurs agglomérations, les nouveaux voyageurs ne sont pas d'anciens automobilistes, mais des piétons et des cyclistes qui ont délaissé la marche ou le vélo. Autrement dit, la mesure remplit les bus sans vider les routes. Faut-il pour autant y renoncer ? Pas nécessairement. Pour les ménages modestes, elle représente un gain de pouvoir d'achat bien réel. Mais si l'objectif est de réduire la place de la voiture, la gratuité ne suffit pas : elle doit s'accompagner d'une offre plus dense, de lignes plus rapides et d'une politique de stationnement plus contraignante.",
+          "questions": [
+            {
+              "prompt": "Selon l'auteur, quelle est la principale limite de la gratuité des transports ?",
+              "options": [
+                "Elle attire surtout des personnes qui se déplaçaient déjà sans voiture.",
+                "Elle coûte trop cher aux ménages modestes.",
+                "Elle n'a été adoptée que par très peu de villes.",
+                "Elle provoque une hausse de la circulation automobile."
+              ],
+              "answer": 0,
+              "explain": "« les nouveaux voyageurs ne sont pas d'anciens automobilistes, mais des piétons et des cyclistes » — « la mesure remplit les bus sans vider les routes »: người đi xe buýt miễn phí chủ yếu là người vốn đi bộ, đi xe đạp, nên không giảm được ô tô. Với hộ thu nhập thấp, biện pháp này lại có lợi."
+            }
+          ]
+        },
+        {
+          "stimulus": "Résumé — Cette étude examine l'effet du multilinguisme sur la réussite universitaire de 1 200 étudiants internationaux, originaires de quarante-cinq pays, inscrits dans des universités françaises. Les données ont été recueillies par questionnaire, puis complétées par une trentaine d'entretiens individuels menés à la fin de la première année. Contrairement à l'hypothèse initiale, le nombre de langues parlées n'apparaît pas, à lui seul, comme un facteur prédictif de réussite. En revanche, le niveau de maîtrise de la langue d'enseignement au moment de l'arrivée et, plus encore, l'intégration dans des réseaux sociaux mixtes au cours du premier semestre sont fortement corrélés aux résultats obtenus. Ces données invitent à renforcer les dispositifs d'accompagnement dès les premières semaines, plutôt qu'à concentrer les efforts sur la sélection à l'entrée.",
+          "questions": [
+            {
+              "prompt": "Que montre principalement cette étude ?",
+              "options": [
+                "Parler plusieurs langues garantit de meilleurs résultats universitaires.",
+                "Il faudrait sélectionner plus strictement les étudiants internationaux.",
+                "Le niveau de français à l'arrivée n'a aucune influence sur la réussite.",
+                "Les relations sociales nouées en début de séjour comptent davantage que le nombre de langues parlées."
+              ],
+              "answer": 3,
+              "explain": "« le nombre de langues parlées n'apparaît pas, à lui seul, comme un facteur prédictif » nhưng « plus encore, l'intégration dans des réseaux sociaux mixtes au cours du premier semestre » gắn chặt với kết quả học tập. Nghiên cứu khuyên tăng hỗ trợ đầu kỳ « plutôt qu'à » siết tuyển chọn đầu vào."
+            }
+          ]
+        },
+        {
+          "stimulus": "Le premier hiver, je n'ai pas eu froid. C'est du moins ce que j'écrivais à ma mère, chaque dimanche, dans des messages où tout allait bien. Je lui décrivais les façades claires, les marchés du samedi, la boulangerie au coin de ma rue, dont je connaissais désormais les horaires mieux que ceux de mes cours. Je ne lui parlais pas des soirées trop longues, ni de cette façon qu'avait la langue de m'échapper dès que la conversation s'accélérait, me laissant sourire au mauvais moment. Je ne lui disais pas non plus qu'au bout de quelques semaines, j'avais cessé de lever la main en cours. Ce n'est que bien plus tard, en relisant ces messages, que j'ai compris qu'ils ne s'adressaient pas seulement à elle. En lui racontant une vie sans nuages, c'était moi que j'essayais de convaincre.",
+          "questions": [
+            {
+              "prompt": "Que comprend le narrateur en relisant ses messages ?",
+              "options": [
+                "Qu'il avait oublié de parler de ses cours à sa mère.",
+                "Que sa mère n'avait jamais cru à ses récits.",
+                "Qu'il écrivait aussi pour se rassurer lui-même.",
+                "Que son premier hiver avait été plus facile qu'il ne le pensait."
+              ],
+              "answer": 2,
+              "explain": "« ils ne s'adressaient pas seulement à elle… c'était moi que j'essayais de convaincre » — những tin nhắn « mọi thứ đều ổn » cũng là cách người kể tự trấn an chính mình. Câu mở đầu « je n'ai pas eu froid. C'est du moins ce que j'écrivais » đã gợi ý rằng thực tế không như vậy."
+            }
+          ]
+        },
+        {
+          "stimulus": "On présente volontiers l'échec comme une étape nécessaire de tout parcours réussi. Les biographies d'entrepreneurs regorgent de faillites surmontées, et les conférences inspirantes célèbrent l'art de « rebondir ». On aurait tort, pourtant, de voir dans ce discours une simple réhabilitation de l'erreur. Car l'échec n'y est valorisé qu'à condition d'avoir été dépassé : il ne devient respectable qu'une fois racheté par le succès qui le suit. Celui qui échoue sans se relever, ou qui se relève sans briller, n'a pas sa place dans ce récit. Loin d'alléger la pression, cette rhétorique l'accroît : il ne suffit plus de réussir, il faut encore que nos échecs servent à quelque chose. Peut-être faudrait-il, plus modestement, accepter que certains échecs ne nous apprennent rien, et qu'ils n'en sont pas moins pardonnables.",
+          "questions": [
+            {
+              "prompt": "Quelle critique l'auteur adresse-t-il au discours actuel sur l'échec ?",
+              "options": [
+                "Ce discours encourage les jeunes à prendre trop de risques financiers.",
+                "Ce discours ne valorise l'échec que s'il mène au succès, ce qui augmente la pression.",
+                "Ce discours refuse de reconnaître que l'échec peut être utile.",
+                "Ce discours s'appuie sur des entrepreneurs qui n'ont jamais échoué."
+              ],
+              "answer": 1,
+              "explain": "« l'échec n'y est valorisé qu'à condition d'avoir été dépassé » và « Loin d'alléger la pression, cette rhétorique l'accroît » — thất bại chỉ được tôn vinh khi dẫn tới thành công, nên áp lực càng tăng. Cấu trúc « ne… que » = chỉ; « Loin de + inf. » = không những không… mà còn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Expression écrite",
+      "kind": "writing",
+      "instructions": "TCF có 3 task viết trong tổng cộng 60 phút, độ khó tăng dần: tin nhắn (A2, ~10 phút), bài kể trải nghiệm và nêu ý kiến (B1, ~20 phút), tóm tắt hai quan điểm rồi lập luận (B2, ~30 phút). Hãy bấm giờ cho từng task, viết đúng số từ, rồi tự chấm theo barème hoặc nhờ AI chấm.",
+      "tasks": [
+        {
+          "id": "tcf-tp-1-ee-1",
+          "title": "Tâche 1 — Invitation à une fête",
+          "level": "A2",
+          "rubric": "tcf-ee",
+          "minWords": 60,
+          "maxWords": 120,
+          "minutes": 10,
+          "prompt": "Pour le Têt (le Nouvel An vietnamien), vous organisez une petite fête dans votre résidence universitaire. Écrivez un message à un ami français pour l'inviter. Précisez la date, l'heure et le lieu, décrivez le programme de la soirée et dites-lui ce qu'il peut apporter.\n(60 à 120 mots)",
+          "promptVi": "Nhân dịp Tết, bạn tổ chức một bữa tiệc nhỏ ở ký túc xá. Viết tin nhắn mời một người bạn Pháp: nói rõ ngày, giờ, địa điểm, mô tả chương trình buổi tối và cho bạn ấy biết có thể mang gì đến. (60–120 từ)",
+          "checklist": [
+            "Chào và kết thư thân mật, xưng « tu »",
+            "Lời mời rõ ràng, giải thích ngắn Tết là gì",
+            "Ngày, giờ và địa điểm cụ thể",
+            "Mô tả chương trình (món ăn, hoạt động)",
+            "Nói bạn có thể mang gì / nhờ trả lời",
+            "Đúng 60–120 từ"
+          ],
+          "tips": [
+            "Thư cho bạn bè nên dùng « tu », mở bằng « Salut… ! » / « Coucou… ! » và kết bằng « Bises », « À bientôt ! ».",
+            "Giám khảo kiểm tra đủ các ý đề yêu cầu: thời gian – địa điểm, chương trình, đồ mang theo. Thiếu một ý là mất điểm « Réalisation de la tâche ».",
+            "Dùng futur proche để nói về kế hoạch: « on va préparer des nems », « on va écouter de la musique ».",
+            "Người Pháp có thể chưa biết Tết: thêm một câu giải thích ngắn (« le Nouvel An vietnamien ») cho tự nhiên."
+          ],
+          "model": "Salut Camille !\n\nTu vas bien ? Samedi prochain, je fête le Têt, le Nouvel An vietnamien, avec des amis de la résidence, et j'aimerais beaucoup que tu viennes !\n\nLa fête commence à 19 heures dans la salle commune, au rez-de-chaussée du bâtiment B. On va préparer des plats vietnamiens : des nems, des rouleaux de printemps et du bánh chưng, un gâteau de riz traditionnel. Après le repas, on va jouer à des jeux et écouter de la musique.\n\nTu n'as rien à apporter, mais si tu veux, tu peux venir avec une boisson ou un dessert.\n\nTu me réponds avant jeudi ?\n\nBises,\nLan"
+        },
+        {
+          "id": "tcf-tp-1-ee-2",
+          "title": "Tâche 2 — Article de blog : un premier job en France",
+          "level": "B1",
+          "rubric": "tcf-ee",
+          "minWords": 120,
+          "maxWords": 150,
+          "minutes": 20,
+          "prompt": "L'association des étudiants internationaux de votre université publie sur son blog des témoignages sur la vie en France. Écrivez un article dans lequel vous racontez votre première expérience de travail en France (un job étudiant, un stage…). Dites ce qui a été difficile et ce que vous avez appris, puis donnez votre opinion : est-ce une bonne idée de travailler pendant ses études ?\n(120 à 150 mots)",
+          "promptVi": "Hội sinh viên quốc tế của trường đăng các bài chia sẻ về cuộc sống ở Pháp trên blog. Viết một bài kể lại trải nghiệm đi làm đầu tiên của bạn ở Pháp (việc làm thêm, thực tập…): điều gì khó khăn, bạn học được gì, rồi nêu ý kiến: đi làm trong lúc đi học có phải là ý hay không? (120–150 từ)",
+          "checklist": [
+            "Có tiêu đề bài viết",
+            "Kể trải nghiệm: ở đâu, khi nào, công việc gì",
+            "Nêu khó khăn và điều học được, có chi tiết cụ thể",
+            "Nêu ý kiến rõ ràng và giải thích lý do",
+            "Dùng đúng passé composé / imparfait khi kể",
+            "Đúng 120–150 từ"
+          ],
+          "tips": [
+            "Bố cục gợi ý: tiêu đề → kể lại (khi nào, ở đâu, làm gì) → khó khăn và kỷ niệm → ý kiến → câu hỏi hoặc lời khuyên cho người đọc.",
+            "Kể chuyện quá khứ: passé composé cho sự việc (j'ai trouvé, ils m'ont aidé), imparfait cho bối cảnh và thói quen (je travaillais le samedi, c'était difficile).",
+            "Nêu ý kiến bằng « À mon avis… », « Je pense que… », có cả mặt lợi và mặt hạn chế (« Attention quand même : … »).",
+            "Một chi tiết cụ thể hoặc hài hước (một lần nhầm lẫn, một câu nói của đồng nghiệp) làm bài sống động hơn nhiều so với liệt kê chung chung."
+          ],
+          "model": "Mon premier job étudiant en France\n\nL'année dernière, deux mois après mon arrivée à Toulouse, j'ai trouvé un job dans une crêperie du centre-ville. Je travaillais le samedi et le dimanche, de midi à six heures.\n\nAu début, c'était vraiment difficile. Les clients parlaient très vite et je ne comprenais pas toujours leurs commandes. Un jour, j'ai même servi une crêpe au sucre à la place d'une galette au jambon ! Heureusement, mes collègues étaient patients et ils m'ont beaucoup aidé.\n\nÀ mon avis, travailler pendant ses études est une très bonne idée. On gagne un peu d'argent, bien sûr, mais surtout, on progresse en français et on découvre la vie quotidienne des Français. Attention quand même : il ne faut pas travailler trop, sinon on n'a plus le temps de réviser.\n\nEt vous, avez-vous déjà eu un job étudiant ?"
+        },
+        {
+          "id": "tcf-tp-1-ee-3",
+          "title": "Tâche 3 — Comparer deux points de vue",
+          "level": "B2",
+          "rubric": "tcf-ee",
+          "minWords": 120,
+          "maxWords": 180,
+          "minutes": 30,
+          "prompt": "Les cours en ligne doivent-ils remplacer les cours en amphithéâtre ?\n\nDocument 1 : « Les cours en ligne offrent une liberté précieuse : chacun peut revoir une explication autant de fois que nécessaire, avancer à son rythme et concilier études et travail. Pour un étudiant qui doit financer ses études ou qui habite loin du campus, c'est une véritable chance d'accéder à l'enseignement supérieur. » — Sophie, étudiante salariée\n\nDocument 2 : « Un amphithéâtre n'est pas seulement un lieu où l'on transmet des connaissances. C'est là qu'on pose des questions, qu'on rencontre d'autres étudiants, qu'on apprend à débattre. Derrière un écran, beaucoup décrochent au bout de quelques semaines, faute de motivation et de contacts humains. » — Marc, professeur d'économie\n\nPrésentez brièvement les deux points de vue, puis donnez votre opinion de façon argumentée.\n(120 à 180 mots)",
+          "promptVi": "Câu hỏi tranh luận: Học trực tuyến có nên thay thế học trên giảng đường không? Tài liệu 1 (Sophie, sinh viên vừa học vừa làm): học online cho sự tự do — xem lại bài nhiều lần, học theo nhịp riêng, kết hợp học và làm; là cơ hội cho người phải tự trang trải hoặc ở xa trường. Tài liệu 2 (Marc, giảng viên kinh tế): giảng đường là nơi đặt câu hỏi, gặp bạn bè, học tranh luận; học sau màn hình nhiều người bỏ cuộc sau vài tuần vì thiếu động lực và tiếp xúc. Hãy tóm tắt ngắn hai quan điểm, rồi nêu ý kiến của bạn có lập luận. (120–180 từ)",
+          "checklist": [
+            "Giới thiệu vấn đề tranh luận",
+            "Tóm tắt quan điểm của tài liệu 1 bằng lời của mình",
+            "Tóm tắt quan điểm của tài liệu 2 bằng lời của mình",
+            "Nêu ý kiến cá nhân rõ ràng, có lập luận và ví dụ",
+            "Có kết luận, dùng từ nối đa dạng",
+            "Đúng 120–180 từ"
+          ],
+          "tips": [
+            "Chia khoảng 1/3 bài cho phần tóm tắt hai quan điểm và 2/3 cho ý kiến của bạn. Không chép nguyên câu của tài liệu — hãy diễn đạt lại (reformuler).",
+            "Từ nối để đối chiếu: « Pour Sophie… », « Marc estime au contraire que… », « alors que », « en revanche ».",
+            "Ở trình độ B2, nên có nhượng bộ – phản bác (« Certes…, mais… », « Pourtant… ») và một ví dụ từ trải nghiệm của chính bạn.",
+            "Thể hiện ngữ pháp B2: conditionnel để đề xuất (« il serait préférable de… »), subjonctif (« sans que l'université perde… »), gérondif (« tout en proposant… »)."
+          ],
+          "model": "Faut-il remplacer les cours en amphithéâtre par des cours en ligne ? Les avis sont partagés.\n\nPour Sophie, étudiante salariée, l'enseignement à distance offre une grande souplesse : on peut revoir les cours, avancer à son rythme et travailler en même temps. Marc, professeur, estime au contraire que le cours en présentiel est irremplaçable, car il favorise les échanges et la motivation, alors que beaucoup d'étudiants abandonnent derrière un écran.\n\nPersonnellement, je pense que les deux formules sont complémentaires. Quand je suis arrivé en France, les vidéos des cours m'ont été très utiles : je pouvais les réécouter pour comprendre le vocabulaire technique. Pourtant, c'est en amphithéâtre et en travaux dirigés que je me suis fait des amis et que j'ai osé prendre la parole.\n\nC'est pourquoi il me semble préférable de garder les cours en présentiel tout en proposant les enregistrements en ligne. Ainsi, les étudiants qui travaillent ne seraient pas pénalisés, sans que l'université perde ce qui fait sa richesse : la rencontre."
+        }
+      ]
+    },
+    {
+      "title": "Expression orale",
+      "kind": "speaking",
+      "instructions": "TCF có 3 task nói (khoảng 12 phút) với giám khảo: phỏng vấn có hướng dẫn (A2), hội thoại nhập vai để hỏi thông tin (B1), trình bày quan điểm có lập luận (B2). Khi luyện một mình, hãy tưởng tượng giám khảo đang ngồi trước mặt — tự đặt câu hỏi, tự hình dung câu trả lời — và nói liên tục trong thời gian quy định. Ghi âm lại để tự chấm theo barème hoặc nhờ AI chấm.",
+      "tasks": [
+        {
+          "id": "tcf-tp-1-eo-1",
+          "title": "Tâche 1 — Entretien dirigé",
+          "level": "A2",
+          "rubric": "tcf-eo",
+          "prepSeconds": 0,
+          "speakSeconds": 120,
+          "prompt": "Entretien dirigé, sans préparation. L'examinateur vous pose des questions sur vous-même. Présentez-vous : votre nom, votre âge, votre pays et votre ville d'origine, vos études, votre famille, vos loisirs et vos projets en France.",
+          "promptVi": "Phỏng vấn có hướng dẫn, không có thời gian chuẩn bị. Giám khảo hỏi về bản thân bạn. Hãy giới thiệu: tên, tuổi, quê quán, việc học, gia đình, sở thích và dự định ở Pháp. (Khi luyện một mình: tưởng tượng giám khảo hỏi từng câu — « Vous pouvez vous présenter ? », « Qu'est-ce que vous faites dans la vie ? », « Pourquoi la France ? » — và trả lời liền mạch trong 2 phút.)",
+          "checklist": [
+            "Giới thiệu tên, tuổi, quê quán",
+            "Nói về việc học hoặc công việc hiện tại",
+            "Nói về gia đình",
+            "Nói về sở thích, có lý do hoặc ví dụ",
+            "Nói về dự định ở Pháp (dùng futur proche hoặc futur simple)",
+            "Nói đủ khoảng 2 phút, không ngắt quãng dài"
+          ],
+          "tips": [
+            "Mỗi ý nói 2–3 câu: một câu thông tin + một chi tiết hoặc lý do (parce que…). Đừng chỉ trả lời một từ.",
+            "Dùng đúng thì: présent cho hiện tại, passé composé cho việc đã làm (j'ai commencé le français il y a deux ans), futur proche cho dự định (je vais faire un master).",
+            "Dùng « vous » với giám khảo và giữ thái độ tự nhiên; nếu không hiểu câu hỏi: « Pardon, vous pouvez répéter, s'il vous plaît ? »",
+            "Tên riêng tiếng Việt khó đọc với người Pháp: nói chậm và có thể đánh vần tên của bạn."
+          ],
+          "model": "Bonjour ! Je m'appelle Nguyễn Minh Anh, mais en France, tout le monde m'appelle Anh. J'ai vingt-deux ans et je viens du Vietnam, plus précisément de Đà Nẵng, une ville au bord de la mer, au centre du pays.\nJ'ai fini une licence d'économie à l'université de Đà Nẵng l'année dernière. Maintenant, j'apprends le français parce que je voudrais faire un master de commerce international en France.\nDans ma famille, nous sommes quatre : mes parents, mon petit frère et moi. Mon père est ingénieur et ma mère tient un petit restaurant. Mon frère a seize ans, il est au lycée.\nPendant mon temps libre, j'aime beaucoup cuisiner et faire du badminton avec mes amis. J'aime aussi regarder des films français avec des sous-titres, c'est un bon moyen de progresser.\nEn France, je vais d'abord étudier deux ans à Lyon. Ensuite, j'aimerais faire un stage dans une entreprise française, et peut-être travailler quelques années là-bas avant de rentrer au Vietnam."
+        },
+        {
+          "id": "tcf-tp-1-eo-2",
+          "title": "Tâche 2 — Exercice en interaction",
+          "level": "B1",
+          "rubric": "tcf-eo",
+          "prepSeconds": 120,
+          "speakSeconds": 330,
+          "prompt": "Vous voulez vous inscrire dans une salle de sport près de votre université. Vous vous adressez à l'employé(e) de l'accueil (l'examinateur). Posez-lui des questions pour obtenir le plus d'informations possible : tarifs, réductions pour les étudiants, horaires d'ouverture, cours collectifs, durée de l'abonnement, conditions de résiliation…",
+          "promptVi": "Bạn muốn đăng ký một phòng tập thể thao gần trường. Bạn hỏi nhân viên lễ tân (giám khảo đóng vai). Hãy đặt câu hỏi để có nhiều thông tin nhất: giá, ưu đãi sinh viên, giờ mở cửa, lớp tập nhóm, thời hạn gói tập, điều kiện huỷ gói… (Khi luyện một mình: nói các câu hỏi, tự tưởng tượng câu trả lời và phản hồi lại trước khi hỏi tiếp.)",
+          "checklist": [
+            "Chào hỏi và nói lý do mình đến",
+            "Hỏi về giá và ưu đãi cho sinh viên",
+            "Hỏi về giờ mở cửa và lớp tập nhóm",
+            "Hỏi về thời hạn gói tập và cách huỷ",
+            "Phản hồi câu trả lời (ồ, tiện quá / hơi đắt…) và hỏi tiếp tự nhiên",
+            "Kết thúc lịch sự (hẹn tập thử, cảm ơn, chào)"
+          ],
+          "tips": [
+            "Chuẩn bị nhiều dạng câu hỏi để không lặp: « Est-ce que… ? », « Combien coûte… ? », « À quelle heure… ? », « Qu'est-ce qui est compris dans… ? », « Il faut… ? », câu hỏi gián tiếp « Je voudrais savoir si… ».",
+            "Dùng « vous » và các công thức lịch sự: « Excusez-moi », « Je voudrais quelques renseignements », « Ce serait possible de… ? ».",
+            "Đây là hội thoại: sau mỗi câu trả lời, phản ứng một câu (« Ah, c'est intéressant ! », « C'est un peu cher pour moi… ») rồi mới hỏi tiếp.",
+            "Trong 2 phút chuẩn bị, ghi nhanh 6–8 chủ đề cần hỏi thay vì viết cả câu."
+          ],
+          "model": "Bonjour madame ! Je voudrais quelques renseignements : j'aimerais m'inscrire dans votre salle, j'étudie à l'université juste à côté.\nAlors d'abord, combien coûte l'abonnement ? Est-ce que vous avez un tarif réduit pour les étudiants ? Il faut montrer sa carte d'étudiant, c'est ça ?\nAh, d'accord, c'est intéressant. Et l'abonnement, c'est pour combien de temps ? Est-ce qu'il y a un engagement d'un an, ou je peux payer mois par mois ?\nJe voudrais savoir aussi comment on peut résilier. Par exemple, si je rentre au Vietnam pendant l'été, est-ce que je peux suspendre mon abonnement ?\nTrès bien. Et la salle est ouverte à quelle heure ? Le soir, vous fermez tard ? Parce que j'ai souvent cours jusqu'à dix-huit heures.\nEt qu'est-ce qui est compris dans l'abonnement ? Est-ce que les cours collectifs sont inclus, le yoga ou la zumba par exemple ? Il faut réserver à l'avance ?\nAh, super ! Dernière question : est-ce qu'il y a des vestiaires avec des casiers ? Il faut apporter son cadenas ?\nParfait. Est-ce que ce serait possible de faire une séance d'essai avant de m'inscrire ? Demain après-midi, ça irait ?\nMerci beaucoup pour toutes ces informations, madame. À demain, au revoir !"
+        },
+        {
+          "id": "tcf-tp-1-eo-3",
+          "title": "Tâche 3 — Expression d'un point de vue",
+          "level": "B2",
+          "rubric": "tcf-eo",
+          "prepSeconds": 0,
+          "speakSeconds": 270,
+          "prompt": "« Les réseaux sociaux aident-ils les étudiants étrangers à s'intégrer dans leur pays d'accueil, ou au contraire les en empêchent-ils ? »\nDonnez votre point de vue de façon argumentée et illustrez-le par des exemples. L'examinateur pourra vous poser des questions pour approfondir.",
+          "promptVi": "« Mạng xã hội giúp sinh viên nước ngoài hoà nhập vào nước sở tại, hay ngược lại cản trở họ? » Hãy trình bày quan điểm có lập luận và ví dụ minh hoạ. Giám khảo có thể hỏi thêm để đào sâu. (Không có thời gian chuẩn bị — khi luyện một mình, dành vài giây sắp xếp ý rồi nói liên tục khoảng 4 phút 30.)",
+          "checklist": [
+            "Nhắc lại vấn đề và nêu rõ quan điểm ngay từ đầu",
+            "Ít nhất 2 lập luận, mỗi lập luận có ví dụ cụ thể",
+            "Nhắc đến quan điểm ngược lại rồi phản bác hoặc nhượng bộ",
+            "Dùng từ nối để dẫn dắt (d'abord, ensuite, cependant, en somme…)",
+            "Có kết luận, có thể đưa ra lời khuyên hoặc đề xuất",
+            "Nói đủ thời gian, liền mạch"
+          ],
+          "tips": [
+            "Trả lời theo khung: mở (nhắc lại câu hỏi + quan điểm) → lập luận 1 + ví dụ → lập luận 2 + ví dụ → « Cela dit… » (ý ngược lại) → kết luận.",
+            "Ví dụ từ trải nghiệm thật (nhóm Facebook du học sinh, ứng dụng tìm bạn trao đổi ngôn ngữ…) giúp bài nói thuyết phục và tự nhiên hơn.",
+            "Dùng các cấu trúc B2 để nêu ý kiến: « Il me semble que… », « Je suis convaincu(e) que… », « Je ne pense pas que + subjonctif », « Tout dépend de… ».",
+            "Nếu bí ý, đừng im lặng: diễn đạt lại ý vừa nói hoặc dùng « Pour être plus précis… », « Prenons un exemple… »."
+          ],
+          "model": "C'est une question qui me touche directement, parce que je suis moi-même étudiant étranger. À mon avis, les réseaux sociaux peuvent beaucoup aider à s'intégrer, mais seulement si on les utilise comme un point de départ, et pas comme un refuge.\nD'abord, ils sont très utiles pour les démarches pratiques. Avant de partir, j'ai trouvé mon logement et des conseils pour le visa grâce à un groupe Facebook d'étudiants vietnamiens en France. Sans ce groupe, mon arrivée aurait été beaucoup plus difficile.\nEnsuite, ils permettent de rencontrer des gens du pays. Par exemple, il existe des applications d'échange linguistique : on aide un Français à apprendre le vietnamien, et lui nous aide en français. Moi, c'est comme ça que j'ai rencontré mon premier ami français.\nCela dit, il y a aussi un vrai risque. Quand on se sent seul, c'est tentant de rester toute la soirée sur son téléphone à parler avec sa famille ou avec d'autres Vietnamiens. On a l'impression d'être entouré, mais en réalité, on ne parle pas français et on ne découvre pas la culture du pays. Certains étudiants restent ainsi dans une sorte de bulle pendant des années.\nEn somme, je ne pense pas que les réseaux sociaux soient bons ou mauvais en eux-mêmes. Tout dépend de l'usage qu'on en fait. Mon conseil, ce serait de s'en servir pour trouver des activités et des rencontres, et ensuite d'éteindre son téléphone pour vivre ces rencontres en vrai."
+        }
+      ]
+    }
+  ]
+}

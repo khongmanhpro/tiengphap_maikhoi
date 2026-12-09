@@ -1,0 +1,383 @@
+{
+  "slug": "delf-b2-1",
+  "exam": "delf",
+  "title": "Đề luyện DELF B2 số 1 — đủ 4 kỹ năng",
+  "level": "B2",
+  "description": "Đề luyện DELF B2 đủ 4 kỹ năng: nghe 2 tài liệu radio, đọc 2 bài báo nghị luận (khoảng 60 phút cho phần trắc nghiệm), kèm một đề viết thư nghị luận và một đề nói monologue. Phần viết và nói có barème tự chấm, bài mẫu và AI chấm.",
+  "minutes": 60,
+  "parts": [
+    {
+      "title": "Compréhension orale",
+      "kind": "listening",
+      "instructions": "Phần nghe DELF B2 thật kéo dài khoảng 30 phút. Đề này có 2 tài liệu: một đoạn phỏng vấn ngắn trên radio và một trích đoạn tranh luận dài hơn. Ở bài thi thật, tài liệu ngắn chỉ được nghe một lần, tài liệu dài được nghe hai lần — hãy đọc kỹ câu hỏi trước khi bấm nghe và ghi chú từ khoá trong lúc nghe. Câu hỏi B2 không chỉ hỏi thông tin mà còn hỏi ý kiến, lập luận và sắc thái của người nói. Transcript sẽ hiện sau khi bạn nộp bài.",
+      "items": [
+        {
+          "stimulus": "— Bonjour, vous êtes à l'origine d'une association qui met en relation des étudiants et des personnes âgées. Comment est née cette idée ?\n— Tout simplement d'un double constat. D'un côté, à Lyon, beaucoup d'étudiants n'arrivent pas à se loger : les loyers ont augmenté de près de vingt pour cent en cinq ans. De l'autre, de nombreuses personnes âgées vivent seules dans des appartements devenus trop grands pour elles.\n— Concrètement, comment ça fonctionne ?\n— L'étudiant dispose d'une chambre meublée et ne paie qu'une participation aux charges, entre cent et deux cents euros par mois. En échange, il s'engage à être présent quelques soirs par semaine et à rendre de petits services : faire les courses, aider avec l'ordinateur… Attention, ce n'est pas une aide à domicile : l'étudiant n'assure aucun soin médical.\n— Et ça marche ?\n— Plutôt bien ! Cette année, nous avons formé quatre-vingts binômes. Le plus difficile, honnêtement, ce n'est pas de trouver des étudiants, c'est de convaincre les familles des personnes âgées, qui sont souvent méfiantes au départ.",
+          "questions": [
+            {
+              "prompt": "Quelle est l'activité de l'association présentée ?",
+              "options": [
+                "Construire de nouvelles résidences pour étudiants.",
+                "Proposer des soins à domicile aux personnes âgées.",
+                "Faire vivre ensemble des étudiants et des personnes âgées.",
+                "Aider les étudiants à trouver un emploi à Lyon."
+              ],
+              "answer": 2,
+              "explain": "« une association qui met en relation des étudiants et des personnes âgées » = hiệp hội kết nối sinh viên với người cao tuổi; sinh viên được ở một phòng trong nhà người cao tuổi (ở ghép liên thế hệ). Phương án B sai vì bà nói rõ đây không phải dịch vụ chăm sóc tại nhà."
+            },
+            {
+              "prompt": "Quel problème des étudiants lyonnais l'invitée mentionne-t-elle ?",
+              "options": [
+                "Les loyers ont fortement augmenté.",
+                "Les logements sont trop loin des universités.",
+                "Les résidences universitaires sont en travaux.",
+                "Les appartements disponibles sont trop grands."
+              ],
+              "answer": 0,
+              "explain": "« les loyers ont augmenté de près de vingt pour cent en cinq ans » = tiền thuê nhà tăng gần 20% trong 5 năm. Chi tiết « trop grands » là nói về căn hộ của người cao tuổi, không phải vấn đề của sinh viên."
+            },
+            {
+              "prompt": "Que doit faire l'étudiant en échange de sa chambre ?",
+              "options": [
+                "Payer un loyer au prix du marché.",
+                "Faire le ménage tous les jours.",
+                "Rester à la maison tous les week-ends.",
+                "Être présent certains soirs et rendre de petits services."
+              ],
+              "answer": 3,
+              "explain": "« il s'engage à être présent quelques soirs par semaine et à rendre de petits services » = cam kết có mặt vài buổi tối mỗi tuần và giúp những việc nhỏ (đi chợ, hỗ trợ dùng máy tính). Sinh viên chỉ đóng « une participation aux charges » (một phần chi phí điện nước), không phải tiền thuê theo giá thị trường."
+            },
+            {
+              "prompt": "Quelle précision l'invitée apporte-t-elle sur ce dispositif ?",
+              "options": [
+                "Il est réservé aux étudiants en médecine.",
+                "L'étudiant ne remplace pas une aide-soignante.",
+                "Les personnes âgées doivent payer l'étudiant.",
+                "L'étudiant peut choisir de ne venir que le week-end."
+              ],
+              "answer": 1,
+              "explain": "« ce n'est pas une aide à domicile : l'étudiant n'assure aucun soin médical » = đây không phải dịch vụ giúp việc/chăm sóc tại nhà, sinh viên không làm bất kỳ việc chăm sóc y tế nào. « Attention » báo hiệu một lưu ý quan trọng."
+            },
+            {
+              "prompt": "Selon l'invitée, quelle est la principale difficulté ?",
+              "options": [
+                "Trouver suffisamment d'étudiants intéressés.",
+                "Obtenir des aides financières de la ville.",
+                "Gagner la confiance des familles des personnes âgées.",
+                "Trouver des personnes âgées qui ont une chambre libre."
+              ],
+              "answer": 2,
+              "explain": "« Le plus difficile… ce n'est pas de trouver des étudiants, c'est de convaincre les familles… qui sont souvent méfiantes » — khó nhất là thuyết phục gia đình người cao tuổi vốn hay e dè (méfiant = nghi ngại). Cấu trúc « ce n'est pas X, c'est Y » loại thẳng phương án A."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Bonsoir à tous. Depuis l'arrivée des outils d'intelligence artificielle capables de rédiger un texte en quelques secondes, les universités s'interrogent : faut-il les interdire pour les devoirs à la maison ? Pour en débattre, nous recevons une professeure de philosophie et un étudiant en master d'informatique. Madame, commençons par vous.\n— Merci. En tant qu'enseignante, je ne suis pas hostile à la technologie, mais je constate un problème très concret : une dissertation rendue à la maison ne me dit plus rien sur les capacités réelles de l'étudiant. Écrire, ce n'est pas seulement produire un texte, c'est apprendre à penser. Si une machine fait ce travail à sa place, l'étudiant obtient une note, mais il n'apprend rien. C'est pourquoi, dans mon département, nous avons remis à l'honneur les examens écrits sur table et les oraux.\n— Je comprends cette inquiétude, mais en tant qu'étudiant, je trouve l'interdiction à la fois illusoire et contre-productive. Illusoire, parce qu'il est impossible de vérifier ce que chacun fait chez soi. Contre-productive, parce que ces outils seront partout dans notre vie professionnelle. Si l'université refuse d'en parler, qui nous apprendra à nous en servir avec un esprit critique ?\n— Mais savoir s'en servir, ce n'est pas lui demander d'écrire à votre place !\n— Justement, je ne défends pas la triche. Ce que je propose, c'est de changer les exercices : par exemple, demander aux étudiants de comparer leur propre texte avec celui produit par la machine et d'en repérer les erreurs. Un de mes professeurs l'a fait l'an dernier, et j'ai rarement autant réfléchi à la manière de construire un argument.\n— Sur ce point, je vous rejoins en partie : ce type d'exercice peut être très formateur. Mais il demande aux enseignants un temps que beaucoup n'ont pas, avec des groupes de cinquante étudiants.\n— Le débat reste donc ouvert. Ce qui semble certain, c'est que la manière d'évaluer les étudiants devra évoluer. Restez avec nous, nous reprenons après une courte pause.",
+          "questions": [
+            {
+              "prompt": "Quelle question est au centre de ce débat ?",
+              "options": [
+                "La place de la philosophie dans les études d'informatique.",
+                "Le coût des outils numériques pour les universités.",
+                "La fraude pendant les examens oraux.",
+                "L'usage de l'intelligence artificielle pour les devoirs à la maison."
+              ],
+              "answer": 3,
+              "explain": "Người dẫn chương trình đặt vấn đề ngay từ đầu: « faut-il les interdire pour les devoirs à la maison ? » — có nên cấm dùng công cụ AI cho bài tập về nhà không. Ở DELF B2, câu hỏi đầu tiên thường hỏi chủ đề chung: hãy nghe kỹ phần giới thiệu."
+            },
+            {
+              "prompt": "Selon la professeure, quel est le principal problème posé par ces outils ?",
+              "options": [
+                "Ils produisent des textes de mauvaise qualité.",
+                "Un devoir fait à la maison ne permet plus d'évaluer le niveau réel de l'étudiant.",
+                "Ils sont trop chers pour la plupart des étudiants.",
+                "Ils finiront par remplacer les enseignants."
+              ],
+              "answer": 1,
+              "explain": "« une dissertation rendue à la maison ne me dit plus rien sur les capacités réelles de l'étudiant » = bài luận làm ở nhà không còn cho biết gì về năng lực thật của sinh viên. Bà không chê chất lượng văn bản của máy."
+            },
+            {
+              "prompt": "Quelle mesure a été prise dans le département de la professeure ?",
+              "options": [
+                "Le retour des examens écrits en salle et des oraux.",
+                "L'interdiction des ordinateurs pendant les cours.",
+                "L'utilisation d'un logiciel de détection de l'IA.",
+                "La suppression des notes pour les devoirs à la maison."
+              ],
+              "answer": 0,
+              "explain": "« nous avons remis à l'honneur les examens écrits sur table et les oraux » — « remettre à l'honneur » = coi trọng trở lại, khôi phục; « sur table » = thi viết tại chỗ, trong phòng thi. Các phương án khác không được nhắc tới."
+            },
+            {
+              "prompt": "Pourquoi l'étudiant juge-t-il l'interdiction « illusoire » ?",
+              "options": [
+                "Parce que les étudiants ne savent pas encore utiliser ces outils.",
+                "Parce que les professeurs utilisent eux-mêmes ces outils.",
+                "Parce qu'on ne peut pas contrôler ce que les étudiants font chez eux.",
+                "Parce que la loi ne permet pas aux universités de l'imposer."
+              ],
+              "answer": 2,
+              "explain": "« Illusoire, parce qu'il est impossible de vérifier ce que chacun fait chez soi » — « illusoire » = ảo tưởng, không thể thực hiện được, vì không ai kiểm tra được sinh viên làm gì ở nhà."
+            },
+            {
+              "prompt": "Quel argument montre, selon l'étudiant, que l'interdiction serait « contre-productive » ?",
+              "options": [
+                "Elle augmenterait la charge de travail des enseignants.",
+                "Ces outils seront partout au travail : l'université doit apprendre à les utiliser de façon critique.",
+                "Elle pousserait les étudiants à abandonner leurs études.",
+                "Les entreprises refusent de recruter des diplômés qui ne maîtrisent pas l'IA."
+              ],
+              "answer": 1,
+              "explain": "« ces outils seront partout dans notre vie professionnelle. Si l'université refuse d'en parler, qui nous apprendra à nous en servir avec un esprit critique ? » — « contre-productif » = phản tác dụng: cấm đoán khiến sinh viên không được học cách dùng AI một cách có phản biện. Phương án D đi quá xa so với lời anh ấy."
+            },
+            {
+              "prompt": "Que propose concrètement l'étudiant ?",
+              "options": [
+                "Autoriser l'IA à rédiger les dissertations notées.",
+                "Supprimer complètement les devoirs à la maison.",
+                "Réserver ces outils aux étudiants en informatique.",
+                "Faire comparer aux étudiants leur texte avec celui de la machine."
+              ],
+              "answer": 3,
+              "explain": "« demander aux étudiants de comparer leur propre texte avec celui produit par la machine et d'en repérer les erreurs » = cho sinh viên so sánh bài của mình với bài máy viết và tìm lỗi. Anh nói rõ « je ne défends pas la triche » (tôi không bênh vực gian lận), nên phương án A sai."
+            },
+            {
+              "prompt": "Comment la professeure réagit-elle à cette proposition ?",
+              "options": [
+                "Elle reconnaît son intérêt mais souligne le manque de temps des enseignants.",
+                "Elle la rejette en expliquant qu'elle encourage la triche.",
+                "Elle l'approuve sans aucune réserve.",
+                "Elle affirme l'avoir déjà appliquée dans tous ses cours."
+              ],
+              "answer": 0,
+              "explain": "« je vous rejoins en partie : ce type d'exercice peut être très formateur. Mais il demande aux enseignants un temps que beaucoup n'ont pas » — « rejoindre quelqu'un en partie » = đồng ý một phần. Đây là kiểu sắc thái (nuance) DELF B2 hay hỏi: đồng ý nhưng có điều kiện, nên loại cả B (bác bỏ) lẫn C (đồng ý hoàn toàn)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compréhension écrite — Document 1",
+      "kind": "reading",
+      "instructions": "Đọc bài báo dưới đây rồi trả lời 6 câu hỏi. Ở trình độ B2, câu hỏi không chỉ hỏi thông tin mà còn hỏi quan điểm của tác giả và cách lập luận. Mẹo: đọc lướt toàn bài một lượt để nắm ý chính của từng đoạn, sau đó mới đọc câu hỏi và quay lại tìm chi tiết.",
+      "items": [
+        {
+          "stimulus": "Le cours magistral a-t-il encore un avenir ?\n\nImaginez un amphithéâtre de quatre cents places, un enseignant au micro et, dans les gradins, des rangées d'écrans d'ordinateurs portables. Pour beaucoup d'étudiants, cette scène résume l'université. Elle est pourtant de plus en plus contestée. À l'heure où les cours peuvent être filmés et visionnés à volonté, à quoi bon se déplacer pour écouter, pendant deux heures, un exposé que l'on pourrait suivre depuis son canapé ?\n\nLes critiques ne datent pas d'hier. De nombreux travaux en sciences de l'éducation montrent que l'attention d'un auditeur passif décroît rapidement au bout d'une vingtaine de minutes. Le cours magistral favoriserait ainsi une mémorisation superficielle, centrée sur la prise de notes plutôt que sur la compréhension. Dans ce contexte, certaines universités expérimentent la « classe inversée » : les étudiants découvrent le contenu théorique chez eux, grâce à des vidéos ou à des lectures, et le temps passé en salle est consacré à des exercices, à des débats ou à des projets en petits groupes.\n\nLes premiers résultats sont encourageants, mais ils doivent être nuancés. La classe inversée suppose en effet que chacun ait fait le travail préparatoire, ce qui avantage les étudiants déjà autonomes et bien organisés. Ceux qui occupent un emploi à côté de leurs études, ou qui disposent de mauvaises conditions de travail chez eux, risquent au contraire d'être pénalisés. Par ailleurs, ce modèle exige des enseignants un investissement considérable : concevoir des activités interactives prend bien plus de temps que préparer un exposé.\n\nFaut-il alors défendre le cours magistral tel qu'il existe ? Pas nécessairement. Ses partisans rappellent cependant qu'un bon cours n'est pas une simple transmission d'informations : c'est aussi une manière de penser qui se donne à voir, un raisonnement qui se construit devant l'auditoire, avec ses hésitations et ses détours. Aucune vidéo ne remplace tout à fait cette présence. Le cours en amphithéâtre est en outre un moment collectif, qui rythme la semaine et crée un sentiment d'appartenance, ce dont les étudiants isolés ont particulièrement besoin.\n\nPlutôt que d'opposer les deux modèles, de plus en plus d'établissements cherchent donc à les articuler : un cours magistral plus court, ponctué de questions, complété par des séances de travail en groupe. La véritable question n'est peut-être pas de savoir s'il faut supprimer l'amphithéâtre, mais ce que l'on choisit d'y faire.",
+          "questions": [
+            {
+              "prompt": "Quel est le sujet principal de cet article ?",
+              "options": [
+                "L'augmentation du nombre d'étudiants dans les universités.",
+                "La remise en question du cours magistral et ses alternatives.",
+                "Le coût des équipements numériques à l'université.",
+                "La formation pédagogique des enseignants."
+              ],
+              "answer": 1,
+              "explain": "Ngay tiêu đề và đoạn 1 đặt câu hỏi về tương lai của bài giảng truyền thống (cours magistral), các đoạn sau bàn về « classe inversée » như một giải pháp thay thế. Các phương án khác chỉ là chi tiết phụ hoặc không có trong bài."
+            },
+            {
+              "prompt": "Selon les travaux cités, quel est le principal défaut du cours magistral ?",
+              "options": [
+                "Il coûte trop cher aux universités.",
+                "Il est trop court pour traiter un sujet en profondeur.",
+                "L'attention baisse vite et l'apprentissage reste superficiel.",
+                "Il oblige les étudiants à travailler en groupe."
+              ],
+              "answer": 2,
+              "explain": "Đoạn 2: « l'attention… décroît rapidement au bout d'une vingtaine de minutes » và « une mémorisation superficielle ». Lưu ý động từ ở conditionnel « favoriserait » — tác giả thuật lại ý kiến của nghiên cứu, chưa khẳng định."
+            },
+            {
+              "prompt": "Dans la « classe inversée », le temps passé en salle sert surtout à…",
+              "options": [
+                "écouter un exposé théorique.",
+                "passer des contrôles écrits.",
+                "regarder des vidéos ensemble.",
+                "pratiquer et échanger en petits groupes."
+              ],
+              "answer": 3,
+              "explain": "« le temps passé en salle est consacré à des exercices, à des débats ou à des projets en petits groupes ». Phần lý thuyết (vidéos, lectures) được làm ở nhà — đó chính là ý « inversé » (đảo ngược)."
+            },
+            {
+              "prompt": "Pourquoi l'auteur nuance-t-il les résultats de la classe inversée ?",
+              "options": [
+                "Parce qu'elle peut désavantager les étudiants peu autonomes ou qui travaillent.",
+                "Parce que les étudiants la trouvent ennuyeuse.",
+                "Parce que plusieurs universités l'ont interdite.",
+                "Parce qu'elle réduit la charge de travail des enseignants."
+              ],
+              "answer": 0,
+              "explain": "Đoạn 3: mô hình này « avantage les étudiants déjà autonomes » còn người đi làm thêm hoặc thiếu điều kiện học « risquent… d'être pénalisés ». Phương án D sai ngược: mô hình đòi hỏi giảng viên đầu tư NHIỀU hơn."
+            },
+            {
+              "prompt": "D'après les défenseurs du cours magistral, qu'est-ce qu'une vidéo ne peut pas totalement remplacer ?",
+              "options": [
+                "La possibilité de revoir le cours plusieurs fois.",
+                "La présence d'un raisonnement qui se construit devant le public.",
+                "La distribution de documents écrits.",
+                "La rapidité de l'exposé."
+              ],
+              "answer": 1,
+              "explain": "« un raisonnement qui se construit devant l'auditoire… Aucune vidéo ne remplace tout à fait cette présence. » Phương án A thực ra là ưu điểm của video, không phải của bài giảng trực tiếp."
+            },
+            {
+              "prompt": "Quelle conclusion l'auteur propose-t-il ?",
+              "options": [
+                "Supprimer progressivement les amphithéâtres.",
+                "Conserver le cours magistral traditionnel sans rien changer.",
+                "Associer un cours magistral rénové et du travail en groupe.",
+                "Laisser chaque étudiant libre d'assister ou non aux cours."
+              ],
+              "answer": 2,
+              "explain": "Đoạn cuối: « Plutôt que d'opposer les deux modèles… les articuler » — kết hợp bài giảng ngắn hơn, có đặt câu hỏi, với giờ làm việc nhóm. Câu kết chuyển trọng tâm sang « ce que l'on choisit d'y faire »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compréhension écrite — Document 2",
+      "kind": "reading",
+      "instructions": "Đọc bài báo về làm việc từ xa rồi trả lời 6 câu hỏi. Chú ý các từ nối báo hiệu bước ngoặt lập luận (toutefois, d'abord, ensuite, enfin, pour autant) — chúng giúp bạn xác định nhanh mỗi đoạn nói về điều gì.",
+      "items": [
+        {
+          "stimulus": "Télétravail : la liberté a un prix\n\nIl y a quelques années encore, travailler depuis chez soi relevait du privilège ou de l'exception. Aujourd'hui, pour une partie importante des salariés de bureau, deux ou trois jours de télétravail par semaine font partie du quotidien. Ceux qui en bénéficient en vantent volontiers les avantages : finies les heures perdues dans les transports, place à une organisation plus souple, qui permet de concilier vie professionnelle et vie familiale. Beaucoup affirment même être plus efficaces loin du bruit des open spaces.\n\nCe tableau idyllique mérite toutefois d'être nuancé. D'abord, le télétravail n'est pas accessible à tous : caissiers, infirmières ou ouvriers ne peuvent évidemment pas exercer leur métier à distance. Cette inégalité nourrit un sentiment d'injustice dans certaines entreprises, où les équipes « de terrain » ont parfois l'impression que d'autres jouissent d'un confort qui leur est refusé.\n\nEnsuite, la frontière entre temps de travail et temps personnel tend à s'effacer. Lorsque le bureau se trouve à deux mètres du canapé, il devient tentant de répondre à un dernier message à vingt-deux heures ou de consulter sa messagerie le week-end. Le droit à la déconnexion, en vigueur en France depuis 2017, reste difficile à faire respecter dans les faits.\n\nEnfin, et c'est sans doute le point le plus préoccupant, le travail à distance peut isoler. Les échanges informels autour de la machine à café, qui semblaient anodins, jouent en réalité un rôle essentiel : ils permettent de transmettre des savoir-faire, de résoudre rapidement de petits problèmes et de tisser des liens de confiance. Les jeunes recrues, qui n'ont pas encore de réseau dans l'entreprise, sont les premières à en pâtir.\n\nFaut-il pour autant revenir au « tout présentiel », comme le souhaitent certains dirigeants ? Ce serait sans doute une erreur, tant les salariés sont attachés à cette nouvelle liberté. L'enjeu est plutôt de repenser l'organisation collective : définir des jours de présence communs, former les managers à encadrer des équipes à distance, faire du bureau un lieu de rencontre plutôt qu'un simple poste de travail. Le télétravail n'est ni une solution miracle ni une menace : c'est un outil, et tout dépend de l'usage que l'on en fait.",
+          "questions": [
+            {
+              "prompt": "Quels avantages du télétravail sont mentionnés dans le premier paragraphe ?",
+              "options": [
+                "Un salaire plus élevé et davantage de congés.",
+                "Moins de temps dans les transports et une organisation plus flexible.",
+                "Des bureaux plus modernes et plus confortables.",
+                "Des relations plus fortes avec les collègues."
+              ],
+              "answer": 1,
+              "explain": "« finies les heures perdues dans les transports, place à une organisation plus souple » — « souple » đồng nghĩa với « flexible ». Phương án D thậm chí trái ngược với đoạn 4."
+            },
+            {
+              "prompt": "Pourquoi le télétravail peut-il créer un sentiment d'injustice ?",
+              "options": [
+                "Parce qu'il coûte cher aux entreprises.",
+                "Parce que les télétravailleurs sont mieux payés.",
+                "Parce que les cadres travaillent moins que les autres.",
+                "Parce que de nombreux métiers ne peuvent pas s'exercer à distance."
+              ],
+              "answer": 3,
+              "explain": "Đoạn 2: thu ngân, y tá, công nhân « ne peuvent évidemment pas exercer leur métier à distance » — sự bất bình đẳng này tạo cảm giác bất công. Bài không nói gì về lương."
+            },
+            {
+              "prompt": "Selon l'auteur, le droit à la déconnexion…",
+              "options": [
+                "est difficile à appliquer concrètement.",
+                "n'existe pas encore en France.",
+                "a réglé le problème des messages tardifs.",
+                "ne concerne que les fonctionnaires."
+              ],
+              "answer": 0,
+              "explain": "« reste difficile à faire respecter dans les faits » — luật đã có (en vigueur depuis 2017) nhưng khó áp dụng trong thực tế. « Dans les faits » ≈ « concrètement »."
+            },
+            {
+              "prompt": "L'expression « en pâtir » (quatrième paragraphe) signifie…",
+              "options": [
+                "en profiter.",
+                "s'en moquer.",
+                "en souffrir.",
+                "s'en souvenir."
+              ],
+              "answer": 2,
+              "explain": "« Pâtir de quelque chose » = chịu thiệt hại vì điều gì. Ngữ cảnh: nhân viên mới chưa có mối quan hệ nên là người đầu tiên chịu ảnh hưởng xấu của sự cô lập."
+            },
+            {
+              "prompt": "D'après l'auteur, quel rôle jouent les échanges informels au bureau ?",
+              "options": [
+                "Ils font perdre du temps aux salariés.",
+                "Ils favorisent la transmission des savoir-faire et la confiance.",
+                "Ils servent uniquement à se détendre.",
+                "Ils remplacent les réunions officielles."
+              ],
+              "answer": 1,
+              "explain": "« qui semblaient anodins, jouent en réalité un rôle essentiel : ils permettent de transmettre des savoir-faire… de tisser des liens de confiance ». Cấu trúc « semblaient… en réalité » báo hiệu tác giả bác bỏ ấn tượng ban đầu."
+            },
+            {
+              "prompt": "Quelle est la position finale de l'auteur ?",
+              "options": [
+                "Le télétravail devrait être interdit.",
+                "Le télétravail résout tous les problèmes du monde du travail.",
+                "Il faut revenir au travail entièrement sur site.",
+                "Le télétravail est utile s'il est bien organisé collectivement."
+              ],
+              "answer": 3,
+              "explain": "Đoạn cuối: quay lại « tout présentiel » là sai lầm; cần « repenser l'organisation collective ». Câu kết: télétravail là công cụ, « tout dépend de l'usage que l'on en fait »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Production écrite",
+      "kind": "writing",
+      "instructions": "Phần viết DELF B2 kéo dài 60 phút: bạn viết một bài nghị luận có lập luận (thư gửi báo, bài đăng diễn đàn, thư khiếu nại…) dài tối thiểu 250 từ. Hãy bấm giờ, lập dàn ý trong 10 phút đầu, viết đủ số từ, rồi tự chấm theo barème DELF B2 hoặc nhờ AI chấm. Bài mẫu chỉ nên xem sau khi bạn đã viết xong.",
+      "tasks": [
+        {
+          "id": "delf-b2-1-pe",
+          "title": "Lettre au courrier des lecteurs",
+          "level": "B2",
+          "rubric": "delf-b2-pe",
+          "minWords": 250,
+          "maxWords": 320,
+          "minutes": 60,
+          "prompt": "Dans le courrier des lecteurs d'un magazine étudiant, on peut lire : « Les études supérieures devraient être entièrement gratuites, y compris pour les étudiants étrangers. C'est un investissement pour toute la société. » Vous écrivez au magazine pour donner votre opinion sur cette question. Vous présentez des arguments précis, illustrés d'exemples.",
+          "promptVi": "Trong mục thư bạn đọc của một tạp chí sinh viên có ý kiến: « Giáo dục đại học nên hoàn toàn miễn phí, kể cả cho sinh viên nước ngoài. Đó là một khoản đầu tư cho cả xã hội. » Bạn viết thư gửi tạp chí để nêu ý kiến của mình về vấn đề này, với các lập luận cụ thể có ví dụ minh hoạ. (Tối thiểu 250 từ)",
+          "checklist": [
+            "Đúng hình thức thư: lời gọi « Madame, Monsieur, », công thức kết thư trang trọng và chữ ký",
+            "Mở bài nhắc lại ý kiến của độc giả kia và nêu rõ quan điểm của bạn",
+            "Ít nhất 2 lập luận, mỗi lập luận nằm trong một đoạn riêng",
+            "Mỗi lập luận có ví dụ cụ thể (có thể lấy từ Việt Nam hoặc trải nghiệm du học)",
+            "Có đoạn nhượng bộ rồi phản bác (Certes…, il n'en reste pas moins que…)",
+            "Có kết luận khẳng định lại quan điểm",
+            "Tối thiểu 250 từ, dùng từ nối đa dạng"
+          ],
+          "tips": [
+            "DELF B2 yêu cầu tối thiểu 250 từ và chấm cả hình thức: thư gửi tạp chí cần có lời gọi (Madame, Monsieur,), kết thư trang trọng (Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.) và chữ ký.",
+            "Bố cục gợi ý: mở bài (nêu ý kiến của độc giả kia + quan điểm của bạn) → 2–3 đoạn lập luận, mỗi đoạn một ý + một ví dụ cụ thể → đoạn nhượng bộ (Certes…, il n'en reste pas moins que…) → kết luận.",
+            "Ví dụ có thể lấy từ trải nghiệm thật của bạn: chi phí du học, học bổng, so sánh Việt Nam – Pháp. Giám khảo đánh giá cao ví dụ cá nhân, cụ thể.",
+            "Đa dạng từ nối và cấu trúc B2: non seulement… mais aussi, dans la mesure où, en revanche, il est indispensable que + subjonctif, si + imparfait → conditionnel.",
+            "Dành 5 phút cuối soát lỗi hợp giống – số và dấu câu (khoảng trắng trước « : ; ? ! » trong tiếng Pháp)."
+          ],
+          "model": "Madame, Monsieur,\n\nDans votre dernier numéro, un lecteur affirmait que les études supérieures devraient être entièrement gratuites, y compris pour les étudiants étrangers. Étudiante vietnamienne inscrite en master à Toulouse, je souhaite réagir, car je partage pleinement ce point de vue.\n\nTout d'abord, la gratuité des études est une question d'égalité des chances. Si l'université devenait payante, seuls les jeunes issus de familles aisées pourraient y accéder. Dans mon pays, une année dans une bonne université privée peut coûter plusieurs mois de salaire d'un ouvrier : de nombreux élèves brillants renoncent donc à poursuivre leurs études.\n\nEnsuite, former des étudiants est un investissement rentable pour toute la société. Un jeune diplômé trouvera plus facilement un emploi qualifié, paiera davantage d'impôts et contribuera à l'innovation. Quant aux étudiants étrangers, ils ne sont pas seulement des bénéficiaires : beaucoup restent travailler en France dans des secteurs qui manquent de main-d'œuvre, comme l'ingénierie ou la santé, et ceux qui rentrent chez eux deviennent souvent des partenaires privilégiés des entreprises françaises.\n\nCertes, la gratuité a un coût pour les contribuables, et l'on peut comprendre que certains hésitent à financer la formation de jeunes venus d'ailleurs. Il n'en reste pas moins que ce coût doit être comparé à ce qu'il rapporte : le rayonnement scientifique et culturel d'un pays dépend en grande partie de sa capacité à attirer des talents du monde entier. Augmenter les frais d'inscription reviendrait à les décourager au profit d'autres pays.\n\nEn conclusion, il me semble indispensable que l'enseignement supérieur reste gratuit pour tous. Plutôt qu'une dépense, c'est un pari sur l'avenir que notre société ne peut pas se permettre de perdre.\n\nVeuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\n\nNguyen Thi Lan"
+        }
+      ]
+    },
+    {
+      "title": "Production orale",
+      "kind": "speaking",
+      "instructions": "Phần nói DELF B2: bạn bốc một tài liệu ngắn, có 30 phút chuẩn bị, rồi thi khoảng 20 phút gồm hai phần — tự trình bày quan điểm có lập luận (monologue suivi), sau đó tranh luận với giám khảo (exercice en interaction). Ở đây bạn luyện phần monologue: chuẩn bị dàn ý trong thời gian cho phép, rồi nói liên tục khoảng 5–7 phút. Sau đó tự chấm theo barème hoặc nhờ AI chấm bản ghi.",
+      "tasks": [
+        {
+          "id": "delf-b2-1-po",
+          "title": "Monologue suivi — La voiture en ville",
+          "level": "B2",
+          "rubric": "delf-b2-po",
+          "prepSeconds": 1800,
+          "speakSeconds": 420,
+          "prompt": "Document : « De plus en plus de villes européennes limitent, voire interdisent, la circulation automobile dans leur centre. Pour les uns, c'est une avancée pour la santé et le climat ; pour les autres, une mesure qui pénalise les habitants des périphéries et les commerçants. » Dégagez le problème soulevé par ce document, puis présentez votre point de vue de manière argumentée. Vous défendrez ensuite votre position au cours d'un débat avec l'examinateur.",
+          "promptVi": "Tài liệu: « Ngày càng nhiều thành phố châu Âu hạn chế, thậm chí cấm, ô tô lưu thông ở trung tâm. Với người này, đó là một bước tiến cho sức khoẻ và khí hậu; với người khác, đó là biện pháp gây thiệt cho cư dân vùng ven và giới buôn bán. » Hãy nêu vấn đề mà tài liệu đặt ra, rồi trình bày quan điểm của bạn có lập luận. Sau đó bạn sẽ bảo vệ lập trường của mình khi tranh luận với giám khảo.",
+          "checklist": [
+            "Giới thiệu chủ đề của tài liệu bằng lời của mình",
+            "Nêu vấn đề (problématique) dưới dạng câu hỏi",
+            "Nói trước dàn ý cho giám khảo (Dans un premier temps…, ensuite…, enfin…)",
+            "2–3 lập luận rõ ràng, mỗi lập luận có ví dụ (ít nhất một ví dụ từ Việt Nam)",
+            "Nhắc tới quan điểm trái chiều và phản hồi lại",
+            "Kết luận khẳng định lập trường và mở sang phần tranh luận"
+          ],
+          "tips": [
+            "Mở đầu bằng cách nêu chủ đề và đặt vấn đề dưới dạng câu hỏi: « Ce document aborde la question de… On peut se demander si… »",
+            "Trình bày theo dàn ý rõ ràng, nói trước cho giám khảo biết: « Dans un premier temps…, ensuite…, enfin… ». Ghi dàn ý ra giấy nháp, đừng viết cả bài để đọc.",
+            "Dùng ví dụ từ Việt Nam để bài nói có cá tính: xe máy ở Hà Nội, phố đi bộ, ô nhiễm không khí, so sánh với thành phố Pháp bạn biết.",
+            "Trong phần tranh luận, giám khảo sẽ cố tình phản bác — hãy giữ lập trường nhưng thừa nhận ý đối phương: « Je comprends votre point de vue, mais… », « C'est vrai, toutefois… ».",
+            "Nếu cần thời gian suy nghĩ, dùng câu đệm tự nhiên: « C'est une question intéressante… », « Comment dire… » thay vì im lặng."
+          ],
+          "model": "Le document que j'ai choisi aborde une question qui fait débat dans de nombreuses villes européennes : faut-il limiter, voire interdire, la voiture dans les centres-villes ? Pour certains, c'est un progrès pour la santé et pour le climat ; pour d'autres, c'est une mesure injuste, qui pénalise ceux qui habitent loin du centre, ainsi que les commerçants.\n\nOn peut donc se demander si l'on peut réduire la place de la voiture en ville sans exclure une partie de la population. Personnellement, je pense que oui, mais à une condition : que cette politique soit accompagnée.\n\nDans un premier temps, je vais expliquer pourquoi limiter la voiture me paraît nécessaire. Ensuite, je reconnaîtrai que ces mesures peuvent créer des inégalités. Enfin, je proposerai quelques solutions.\n\nAlors, d'abord, la santé. La pollution de l'air liée à la circulation provoque chaque année des milliers de décès prématurés en Europe. Moi, je viens de Hanoï, et là-bas, en hiver, l'air est parfois tellement pollué que beaucoup de gens portent un masque toute la journée. Quand j'ai découvert les rues piétonnes autour du lac Hoàn Kiếm, le week-end, j'ai été frappée par la différence : moins de bruit, des familles, des enfants qui jouent… La ville appartient de nouveau à ses habitants. Et puis il y a le climat : les transports font partie des principales sources de gaz à effet de serre.\n\nCela dit, il faut être honnête : ces mesures ne touchent pas tout le monde de la même façon. Prenons une infirmière qui habite à trente kilomètres et qui commence son service à six heures du matin : bien souvent, elle n'a pas d'autre choix que de prendre sa voiture. Quant aux commerçants, ils ont peur de perdre des clients, et c'est une inquiétude tout à fait légitime.\n\nAlors, que faire ? À mon avis, une interdiction ne peut fonctionner que si l'on propose de vraies alternatives. Il faut des transports en commun fréquents et bon marché, des parkings relais à l'entrée de la ville et des pistes cyclables sûres. À Strasbourg, par exemple, le tramway et le vélo ont permis de réduire fortement la circulation dans le centre, et celui-ci est resté très animé et commerçant.\n\nPour conclure, je dirais que limiter la voiture en ville est non seulement une bonne chose, mais une nécessité. Cependant, cela ne doit pas se faire contre les habitants des périphéries. L'essentiel, ce n'est pas seulement d'interdire, c'est de proposer mieux. Voilà, je suis prête à en discuter avec vous."
+        }
+      ]
+    }
+  ]
+}

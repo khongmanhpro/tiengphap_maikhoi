@@ -1,0 +1,353 @@
+{
+  "slug": "delf-b1-1",
+  "exam": "delf",
+  "title": "Đề luyện DELF B1 số 1 — đủ 4 kỹ năng",
+  "level": "B1",
+  "description": "Đề mô phỏng DELF B1 đủ 4 kỹ năng: nghe và đọc hiểu trắc nghiệm trong 60 phút, kèm một đề viết bài diễn đàn và một đề nói trình bày quan điểm. Phần viết và nói có barème tự chấm theo thang DELF, bài mẫu tham khảo và AI chấm.",
+  "minutes": 60,
+  "parts": [
+    {
+      "title": "Compréhension orale",
+      "kind": "listening",
+      "instructions": "Bạn sẽ nghe 3 tài liệu: một đoạn hội thoại ngắn, một thông báo trên radio và một cuộc phỏng vấn dài hơn, độ khó tăng dần. Như thi DELF B1 thật, mỗi tài liệu được nghe tối đa 2 lần — hãy đọc kỹ câu hỏi trước khi bấm nghe, lần 1 nắm ý chính, lần 2 kiểm tra chi tiết (số tiền, ngày giờ, lý do). Chọn đáp án đúng duy nhất. Transcript sẽ hiện sau khi bạn nộp bài.",
+      "items": [
+        {
+          "stimulus": "— Salut Linh ! Tu as l'air fatiguée.\n— Je passe toutes mes journées assise à la bibliothèque. J'aimerais faire du sport, mais la salle de gym près de chez moi coûte quarante euros par mois. C'est trop pour moi.\n— Tu sais que l'université propose des activités sportives ? L'inscription coûte trente euros pour toute l'année.\n— Pour toute l'année ? Ce n'est pas cher ! Il y a quoi comme sports ?\n— Du badminton, de la natation, de la danse… Moi, je fais de l'escalade le mardi soir.\n— L'escalade, ça me fait un peu peur. Je préfère le badminton.\n— Alors dépêche-toi : les inscriptions se terminent vendredi, et il faut s'inscrire en ligne, sur le site de l'université.",
+          "questions": [
+            {
+              "prompt": "Pourquoi la jeune femme ne va-t-elle pas à la salle de gym près de chez elle ?",
+              "options": [
+                "Elle n'a pas le temps.",
+                "C'est trop cher pour elle.",
+                "La salle est trop loin.",
+                "Elle n'aime pas le sport."
+              ],
+              "answer": 1,
+              "explain": "« la salle de gym… coûte quarante euros par mois. C'est trop pour moi » = phòng gym tốn 40 euro/tháng, quá đắt với cô ấy. Cô ấy mệt vì ngồi thư viện cả ngày, nhưng không nói là không có thời gian; ngược lại cô ấy nói « J'aimerais faire du sport » (mình muốn chơi thể thao)."
+            },
+            {
+              "prompt": "Combien coûte l'inscription aux activités sportives de l'université ?",
+              "options": [
+                "30 € par mois.",
+                "40 € par mois.",
+                "30 € pour toute l'année.",
+                "Elle est gratuite."
+              ],
+              "answer": 2,
+              "explain": "« L'inscription coûte trente euros pour toute l'année » = phí đăng ký 30 euro cho cả năm. Con số 40 euro/tháng là giá phòng gym gần nhà — một bẫy thường gặp: nghe đúng số nhưng gán sai đối tượng."
+            },
+            {
+              "prompt": "Que doit faire la jeune femme avant vendredi ?",
+              "options": [
+                "S'inscrire sur le site de l'université.",
+                "Aller au bureau des sports.",
+                "Essayer l'escalade un mardi soir.",
+                "Acheter une raquette de badminton."
+              ],
+              "answer": 0,
+              "explain": "« les inscriptions se terminent vendredi, et il faut s'inscrire en ligne, sur le site de l'université » = hạn đăng ký là thứ Sáu, phải đăng ký trực tuyến trên trang web của trường. Leo núi (escalade) là môn của người bạn, cô ấy lại « préfère le badminton »."
+            }
+          ]
+        },
+        {
+          "stimulus": "Vous êtes étudiant et vous cherchez un petit boulot pour l'été ? Ne manquez pas le Forum des jobs d'été, ce samedi, de dix heures à dix-sept heures, à l'hôtel de ville de Nantes. Plus de soixante employeurs seront présents : restaurants, parcs d'attractions, centres de vacances, magasins et exploitations agricoles. Au total, près de mille cinq cents offres seront proposées, dont certaines ouvertes aux étudiants étrangers. Pensez à apporter plusieurs exemplaires de votre CV : de nombreux recruteurs feront passer des entretiens directement sur place. Vous n'avez pas encore de CV, ou il n'est pas à jour ? Pas de panique : dans l'espace « Atelier CV », au premier étage, des conseillers vous aideront gratuitement à le rédiger. L'entrée est libre et il n'est pas nécessaire de s'inscrire. Plus d'informations sur le site internet de la ville.",
+          "questions": [
+            {
+              "prompt": "À qui s'adresse surtout cette annonce ?",
+              "options": [
+                "Aux entreprises qui veulent recruter.",
+                "Aux touristes en visite à Nantes.",
+                "Aux étudiants qui cherchent un emploi pour l'été.",
+                "Aux lycéens qui choisissent leur université."
+              ],
+              "answer": 2,
+              "explain": "Câu mở đầu: « Vous êtes étudiant et vous cherchez un petit boulot pour l'été ? » — « un petit boulot » = việc làm thêm. Nhà tuyển dụng có mặt ở hội chợ nhưng thông báo nói với sinh viên."
+            },
+            {
+              "prompt": "Qu'est-ce qu'on conseille d'apporter au forum ?",
+              "options": [
+                "Une pièce d'identité.",
+                "Plusieurs exemplaires de son CV.",
+                "Une lettre de motivation.",
+                "Une photo d'identité."
+              ],
+              "answer": 1,
+              "explain": "« Pensez à apporter plusieurs exemplaires de votre CV » = nhớ mang theo nhiều bản CV, vì « de nombreux recruteurs feront passer des entretiens directement sur place » (nhiều nhà tuyển dụng phỏng vấn ngay tại chỗ)."
+            },
+            {
+              "prompt": "Que peut-on faire au premier étage ?",
+              "options": [
+                "S'inscrire au forum.",
+                "Passer un entretien d'embauche.",
+                "Rencontrer les employeurs agricoles.",
+                "Recevoir de l'aide pour rédiger son CV."
+              ],
+              "answer": 3,
+              "explain": "« dans l'espace « Atelier CV », au premier étage, des conseillers vous aideront gratuitement à le rédiger » = ở tầng 1, có chuyên viên giúp viết CV miễn phí. Không cần đăng ký: « il n'est pas nécessaire de s'inscrire »."
+            }
+          ]
+        },
+        {
+          "stimulus": "— Bonjour Camille Martin. Vous travaillez pour une association qui met en relation des étudiants et des personnes âgées. Comment ça fonctionne ?\n— Bonjour. Le principe est simple : une personne âgée qui vit seule dans un grand logement propose une chambre à un étudiant. En échange, l'étudiant paie un loyer très modeste, entre cinquante et deux cents euros par mois, et il s'engage à être présent certains soirs, à partager un repas de temps en temps ou à rendre de petits services, comme faire les courses.\n— Qui sont les étudiants qui choisissent cette formule ?\n— Il y a beaucoup d'étudiants étrangers. Au début, ils viennent surtout pour des raisons financières, parce que les loyers sont très chers dans les grandes villes. Mais ils découvrent vite d'autres avantages : ils progressent en français beaucoup plus rapidement et ils comprennent mieux la culture française.\n— Et pour les personnes âgées, qu'est-ce que ça change ?\n— Énormément ! Elles se sentent moins seules, et leurs enfants sont rassurés de savoir qu'il y a quelqu'un à la maison le soir.\n— Est-ce qu'il y a parfois des difficultés ?\n— Bien sûr, vivre ensemble demande des efforts. C'est pour ça qu'avant chaque installation, nous organisons une rencontre et nous faisons signer une charte qui fixe les règles : les horaires, les invités, le bruit… Et nous restons disponibles toute l'année en cas de problème.",
+          "questions": [
+            {
+              "prompt": "Qu'est-ce que l'étudiant donne en échange de sa chambre ?",
+              "options": [
+                "Un petit loyer et un peu de son temps.",
+                "Rien : le logement est entièrement gratuit.",
+                "Des cours de langue à la personne âgée.",
+                "Il fait tout le ménage de la maison."
+              ],
+              "answer": 0,
+              "explain": "« l'étudiant paie un loyer très modeste… et il s'engage à être présent certains soirs, à partager un repas… ou à rendre de petits services » = trả tiền thuê rất thấp và dành thời gian ở bên, giúp việc vặt. « modeste » ở đây = thấp, ít tiền, nên phương án « gratuit » (miễn phí) sai."
+            },
+            {
+              "prompt": "Selon Camille Martin, pourquoi les étudiants étrangers choisissent-ils d'abord cette formule ?",
+              "options": [
+                "Pour apprendre la cuisine française.",
+                "Pour habiter près de leur université.",
+                "Parce que leurs parents le leur demandent.",
+                "Parce que les loyers sont très chers en ville."
+              ],
+              "answer": 3,
+              "explain": "« Au début, ils viennent surtout pour des raisons financières, parce que les loyers sont très chers dans les grandes villes » = ban đầu chủ yếu vì lý do tài chính. « Au début » báo hiệu lý do đầu tiên, khác với các lợi ích họ phát hiện ra sau."
+            },
+            {
+              "prompt": "Quel autre avantage les étudiants découvrent-ils ensuite ?",
+              "options": [
+                "Ils trouvent plus facilement un emploi.",
+                "Ils progressent plus vite en français.",
+                "Ils obtiennent de meilleures notes.",
+                "Ils n'ont plus besoin de faire les courses."
+              ],
+              "answer": 1,
+              "explain": "« ils progressent en français beaucoup plus rapidement et ils comprennent mieux la culture française » = họ tiến bộ tiếng Pháp nhanh hơn nhiều. Bài không nhắc đến việc làm hay điểm số."
+            },
+            {
+              "prompt": "Que fait l'association pour éviter les problèmes de cohabitation ?",
+              "options": [
+                "Elle interdit les invités.",
+                "Elle rend visite au logement chaque semaine.",
+                "Elle organise une rencontre et fait signer une charte.",
+                "Elle choisit seulement des étudiants qui parlent bien français."
+              ],
+              "answer": 2,
+              "explain": "« nous organisons une rencontre et nous faisons signer une charte qui fixe les règles » = tổ chức buổi gặp mặt và cho ký bản cam kết (charte) quy định giờ giấc, khách, tiếng ồn. Charte có quy định về khách chứ không cấm khách; hiệp hội « reste disponible » (sẵn sàng hỗ trợ) chứ không đến thăm hằng tuần."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compréhension écrite",
+      "kind": "reading",
+      "instructions": "Đọc 2 tài liệu: một trang tin so sánh 4 chỗ ở cho sinh viên và một bài báo về việc sinh viên đi làm thêm. Ở tài liệu 1, hãy gạch ra nhu cầu của từng người (giá, khoảng cách, tiện nghi, sở thích) rồi đối chiếu với từng lựa chọn. Với câu « Vrai / Faux / On ne sait pas »: chọn « On ne sait pas » khi văn bản không hề nhắc tới thông tin đó — đừng suy đoán. Mỗi câu chỉ có một đáp án đúng.",
+      "items": [
+        {
+          "stimulus": "Se loger à Lyon : quatre offres pour la rentrée\n\nA. Résidence universitaire Les Tilleuls\nChambre meublée de 9 m² avec lavabo ; douches et cuisine partagées à chaque étage. Loyer : 260 € par mois, charges et Internet compris. À 5 minutes à pied du campus. Priorité aux étudiants boursiers. Animaux interdits.\n\nB. Colocation « La Maison verte »\nGrande maison avec jardin, à 25 minutes du centre-ville en bus. Quatre étudiants cherchent un cinquième colocataire. Chambre de 14 m². Loyer : 420 € + 40 € de charges. Repas en commun le dimanche soir, potager partagé et chat très sympathique !\n\nC. Studio Presqu'île\nStudio de 22 m² entièrement équipé (coin cuisine, salle de bains, lave-linge), en plein centre-ville, au 5e étage avec ascenseur. Rue calme. Loyer : 690 € charges comprises. Garant obligatoire. Idéal pour une personne qui aime son indépendance.\n\nD. Chambre chez l'habitant\nMme Roche, professeure à la retraite, loue une chambre de 12 m² dans son appartement, à deux minutes de la gare Part-Dieu. Loyer : 350 €, petit-déjeuner compris. Accès à la cuisine le soir. Si vous le souhaitez, elle vous propose aussi une heure de conversation en français par semaine. Non-fumeurs uniquement.",
+          "questions": [
+            {
+              "prompt": "Hoa a une bourse. Elle ne peut pas payer plus de 300 € par mois et elle veut aller à ses cours à pied. Quel logement lui convient ?",
+              "options": [
+                "La résidence Les Tilleuls",
+                "La colocation « La Maison verte »",
+                "Le studio Presqu'île",
+                "La chambre chez Mme Roche"
+              ],
+              "answer": 0,
+              "explain": "Résidence Les Tilleuls: « Loyer : 260 € par mois, charges et Internet compris », « À 5 minutes à pied du campus » và « Priorité aux étudiants boursiers » (ưu tiên sinh viên có học bổng). Các chỗ khác đều trên 300 €."
+            },
+            {
+              "prompt": "Duc veut améliorer son français oral, ne pas préparer son petit-déjeuner et habiter près de la gare, car il part souvent le week-end. Quel logement lui convient ?",
+              "options": [
+                "La résidence Les Tilleuls",
+                "La colocation « La Maison verte »",
+                "Le studio Presqu'île",
+                "La chambre chez Mme Roche"
+              ],
+              "answer": 3,
+              "explain": "Phòng nhà bà Roche: « à deux minutes de la gare Part-Dieu », « petit-déjeuner compris » (bao bữa sáng) và « une heure de conversation en français par semaine » — đáp ứng đủ cả 3 nhu cầu của Duc."
+            },
+            {
+              "prompt": "Minh travaille tard le soir. Il veut vivre seul, au calme, et avoir sa propre machine à laver. Ses parents peuvent être ses garants. Quel logement lui convient ?",
+              "options": [
+                "La résidence Les Tilleuls",
+                "La colocation « La Maison verte »",
+                "Le studio Presqu'île",
+                "La chambre chez Mme Roche"
+              ],
+              "answer": 2,
+              "explain": "Studio Presqu'île: « entièrement équipé (…lave-linge) », « Rue calme », « Idéal pour une personne qui aime son indépendance » và yêu cầu « Garant obligatoire » (bắt buộc có người bảo lãnh) — bố mẹ Minh làm được việc này."
+            },
+            {
+              "prompt": "Lan adore les animaux et le jardinage, et elle aime partager ses repas avec d'autres jeunes. Quel logement lui convient ?",
+              "options": [
+                "La résidence Les Tilleuls",
+                "La colocation « La Maison verte »",
+                "Le studio Presqu'île",
+                "La chambre chez Mme Roche"
+              ],
+              "answer": 1,
+              "explain": "La Maison verte: « Repas en commun le dimanche soir, potager partagé et chat très sympathique » — « potager » = vườn rau, « en commun » = cùng nhau. Résidence Les Tilleuls thì « Animaux interdits »."
+            },
+            {
+              "prompt": "Vrai, faux ou on ne sait pas ? « Dans la résidence Les Tilleuls, chaque chambre a sa propre douche. »",
+              "options": [
+                "Vrai",
+                "Faux",
+                "On ne sait pas"
+              ],
+              "answer": 1,
+              "explain": "Sai (Faux): « Chambre meublée de 9 m² avec lavabo ; douches et cuisine partagées à chaque étage » — trong phòng chỉ có bồn rửa (lavabo), còn phòng tắm vòi sen (douches) là dùng chung ở mỗi tầng."
+            }
+          ]
+        },
+        {
+          "stimulus": "Petits boulots étudiants : un équilibre fragile\n\nServeur le week-end, baby-sitter le mercredi, vendeuse pendant les vacances… En France, environ quatre étudiants sur dix ont une activité rémunérée pendant l'année universitaire. Pour la plupart, ce n'est pas un choix : avec la hausse des loyers et des prix de l'alimentation, l'aide des parents et les bourses ne suffisent plus.\n\nPour les étudiants étrangers, la situation est souvent encore plus difficile. Ils ont le droit de travailler, mais dans la limite de 964 heures par an, soit une vingtaine d'heures par semaine. Loin de leur famille, beaucoup d'entre eux comptent uniquement sur ce salaire pour payer leur logement.\n\nTravailler pendant ses études présente pourtant de vrais avantages. Un emploi permet de gagner en autonomie, d'apprendre à s'organiser et d'acquérir une première expérience que les recruteurs apprécient. Pour un étudiant étranger, c'est aussi une excellente occasion de pratiquer le français au quotidien et de se faire des amis en dehors de l'université.\n\nMais l'équilibre est fragile. Selon plusieurs enquêtes, au-delà de quinze heures de travail par semaine, les risques d'échec aux examens augmentent nettement. Fatigue, cours manqués, manque de temps pour réviser : les étudiants qui travaillent beaucoup réussissent moins bien que les autres. « Pendant ma première année, je travaillais trente heures par semaine dans un fast-food, raconte Thomas, 21 ans. J'ai raté la moitié de mes partiels. Cette année, j'ai trouvé un emploi à la bibliothèque universitaire : je gagne moins, mais c'est sur place et les horaires sont adaptés à mes cours. »\n\nLes emplois proposés par les universités elles-mêmes — tutorat, accueil des nouveaux étudiants, aide à la bibliothèque — sont en effet une solution intéressante. Malheureusement, ils restent trop rares pour répondre à la demande.\n\nFaut-il alors interdire aux étudiants de trop travailler ? Ce ne serait pas réaliste. Il faudrait plutôt augmenter les bourses et créer davantage d'emplois sur les campus. Car aucun étudiant ne devrait avoir à choisir entre réussir ses études et payer son loyer.",
+          "questions": [
+            {
+              "prompt": "Quel est le thème principal de cet article ?",
+              "options": [
+                "La difficulté de trouver un logement étudiant.",
+                "Les avantages et les risques du travail pendant les études.",
+                "Les nouvelles règles de travail pour les étudiants étrangers.",
+                "Les métiers proposés dans les bibliothèques universitaires."
+              ],
+              "answer": 1,
+              "explain": "Tiêu đề « un équilibre fragile » (một sự cân bằng mong manh) và bố cục bài: đoạn 3 nói về lợi ích (« de vrais avantages »), đoạn 4 nói về rủi ro (« Mais l'équilibre est fragile »). Nhà ở và thư viện chỉ là chi tiết phụ."
+            },
+            {
+              "prompt": "Selon l'article, pourquoi la plupart des étudiants travaillent-ils ?",
+              "options": [
+                "Pour pouvoir voyager pendant les vacances.",
+                "Pour acquérir une expérience professionnelle.",
+                "Parce que leurs ressources ne suffisent pas pour vivre.",
+                "Parce que leur université les y oblige."
+              ],
+              "answer": 2,
+              "explain": "« Pour la plupart, ce n'est pas un choix : … l'aide des parents et les bourses ne suffisent plus » = với đa số, đi làm không phải là lựa chọn, vì tiền bố mẹ cho và học bổng không còn đủ. Kinh nghiệm nghề nghiệp là một lợi ích, không phải lý do chính."
+            },
+            {
+              "prompt": "Vrai, faux ou on ne sait pas ? « Les étudiants étrangers n'ont pas le droit de travailler plus de 964 heures par an. »",
+              "options": [
+                "Vrai",
+                "Faux",
+                "On ne sait pas"
+              ],
+              "answer": 0,
+              "explain": "Đúng (Vrai): « Ils ont le droit de travailler, mais dans la limite de 964 heures par an » — « dans la limite de » = trong giới hạn, tức là tối đa 964 giờ/năm."
+            },
+            {
+              "prompt": "Vrai, faux ou on ne sait pas ? « Cette année, Thomas a de meilleurs résultats aux examens. »",
+              "options": [
+                "Vrai",
+                "Faux",
+                "On ne sait pas"
+              ],
+              "answer": 2,
+              "explain": "Không biết (On ne sait pas): Thomas chỉ nói năm nay anh « gagne moins » (kiếm ít tiền hơn) và giờ làm « adaptés à mes cours » (phù hợp lịch học). Bài không cho biết kết quả thi năm nay của anh — đừng tự suy luận."
+            },
+            {
+              "prompt": "Dans le quatrième paragraphe, « les risques d'échec aux examens augmentent nettement » signifie que les étudiants…",
+              "options": [
+                "…trouvent les examens plus difficiles qu'avant.",
+                "…changent souvent de travail pendant l'année.",
+                "…obtiennent des notes un peu meilleures.",
+                "…ont beaucoup plus de risques de rater leurs examens."
+              ],
+              "answer": 3,
+              "explain": "« échec » = sự thất bại, thi trượt; « nettement » = rõ rệt, đáng kể. Câu này nghĩa là: làm quá 15 giờ/tuần thì khả năng trượt thi tăng lên rõ rệt — đúng với phương án D."
+            },
+            {
+              "prompt": "Quel est l'intérêt des emplois proposés par les universités ?",
+              "options": [
+                "Ils sont sur le campus et compatibles avec les cours.",
+                "Ils sont mieux payés que les autres emplois.",
+                "Ils sont réservés aux étudiants étrangers.",
+                "Ils sont disponibles pour tous les étudiants."
+              ],
+              "answer": 0,
+              "explain": "Qua ví dụ của Thomas: « c'est sur place et les horaires sont adaptés à mes cours » (ngay tại trường, giờ giấc hợp lịch học). Thomas còn nói « je gagne moins » nên phương án B sai; còn D sai vì những việc này « restent trop rares » (vẫn quá ít)."
+            },
+            {
+              "prompt": "Quelle est l'opinion de l'auteur ?",
+              "options": [
+                "Il faut interdire aux étudiants de travailler plus de quinze heures par semaine.",
+                "Les étudiants devraient demander plus d'aide à leurs parents.",
+                "Le travail étudiant n'apporte rien de positif.",
+                "Il faudrait augmenter les bourses et créer plus d'emplois sur les campus."
+              ],
+              "answer": 3,
+              "explain": "Đoạn cuối: « Faut-il alors interdire… ? Ce ne serait pas réaliste. Il faudrait plutôt augmenter les bourses et créer davantage d'emplois sur les campus » — tác giả bác bỏ ý cấm và đề xuất tăng học bổng, tạo thêm việc làm trong trường. « davantage » = nhiều hơn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Production écrite",
+      "kind": "writing",
+      "instructions": "Phần viết DELF B1 làm trong 45 phút: bạn viết một bài tối thiểu 160 từ (thư, bài diễn đàn hoặc bài báo) để kể lại trải nghiệm và trình bày quan điểm của mình về một chủ đề quen thuộc. Hãy bấm giờ, lập dàn ý nhanh trong 5 phút đầu, viết xong thì đếm từ và đọc soát lỗi. Sau đó tự chấm theo barème 25 điểm hoặc nhờ AI chấm, rồi so với bài mẫu.",
+      "tasks": [
+        {
+          "id": "delf-b1-1-pe",
+          "title": "Article de forum — Peut-on apprendre une langue sans partir à l'étranger ?",
+          "level": "B1",
+          "rubric": "delf-b1-pe",
+          "minWords": 160,
+          "maxWords": 200,
+          "minutes": 45,
+          "prompt": "Sur le forum du magazine « Planète Étudiants », vous lisez ce message :\n« Je voudrais vraiment bien parler anglais, mais je n'ai pas les moyens de partir à l'étranger. Mes amis disent qu'on ne peut pas apprendre une langue sans vivre dans le pays. Vous êtes d'accord ? » — Julie, 20 ans\n\nVous répondez à Julie sur le forum. Vous racontez votre propre expérience d'apprentissage d'une langue étrangère et vous donnez votre opinion : peut-on bien apprendre une langue sans partir à l'étranger ? Vous lui donnez aussi des conseils.\n(160 mots minimum)",
+          "promptVi": "Trên diễn đàn của tạp chí « Planète Étudiants », bạn đọc được tin nhắn của Julie (20 tuổi): cô ấy rất muốn nói tốt tiếng Anh nhưng không đủ tiền ra nước ngoài, và bạn bè bảo rằng không sống ở nước đó thì không thể học giỏi ngoại ngữ. Bạn trả lời Julie trên diễn đàn: kể lại trải nghiệm học ngoại ngữ của chính bạn, nêu quan điểm (có thể học tốt ngoại ngữ mà không ra nước ngoài không?) và cho cô ấy lời khuyên. (Tối thiểu 160 từ)",
+          "checklist": [
+            "Đúng thể loại trả lời diễn đàn: chào Julie, xưng « tu », có lời chúc và ký tên ở cuối",
+            "Kể trải nghiệm học ngoại ngữ của bản thân (học ở đâu, từ khi nào, học bằng cách nào) bằng các thì quá khứ",
+            "Nêu rõ quan điểm: có thể học tốt ngoại ngữ mà không ra nước ngoài hay không",
+            "Giải thích lý do, có ít nhất một ví dụ cụ thể",
+            "Đưa ra ít nhất một lời khuyên thiết thực cho Julie",
+            "Tối thiểu 160 từ, chia đoạn rõ ràng"
+          ],
+          "tips": [
+            "Bố cục gợi ý 4 đoạn: (1) chào và phản hồi tin nhắn của Julie, (2) kể trải nghiệm, (3) quan điểm và lý do, (4) lời khuyên và kết thư. Chia đoạn rõ giúp bạn ghi điểm « cohérence ».",
+            "Phần kể chuyện là cơ hội thể hiện ngữ pháp B1: dùng passé composé cho sự việc đã xảy ra (j'ai commencé, j'ai fait des progrès) và imparfait cho thói quen, bối cảnh (je regardais, j'écoutais).",
+            "Dùng các cụm nêu ý kiến và từ nối: à mon avis, je pense que, pourtant, mais, car, parce que, c'est pourquoi, alors. Câu phức với qui / que / ce qui… c'est… giúp tăng điểm « élaboration des phrases ».",
+            "Đây là trao đổi với một bạn trẻ trên diễn đàn nên văn phong thân thiện (tu, Bon courage !), nhưng vẫn viết câu hoàn chỉnh, không dùng kiểu nhắn tin viết tắt."
+          ],
+          "model": "Bonjour Julie,\n\nTon message m'a beaucoup touché, parce que j'étais dans la même situation il y a deux ans. Je suis vietnamien et j'ai commencé à apprendre le français à Hô Chi Minh-Ville, sans jamais aller en France.\n\nAu début, je pensais moi aussi que c'était impossible. Pourtant, j'ai fait de grands progrès sans quitter mon pays. Je suivais des cours deux fois par semaine, mais ce qui m'a le plus aidé, c'est ce que je faisais chez moi : je regardais des séries françaises avec des sous-titres, j'écoutais des podcasts dans le bus et je parlais chaque semaine en ligne avec une étudiante de Lyon qui apprenait le vietnamien.\n\nÀ mon avis, vivre dans le pays est un vrai avantage, car on entend la langue toute la journée. Mais ce n'est pas indispensable : ce qui compte, c'est la régularité et la motivation.\n\nAlors, voici mon conseil : pratique un peu chaque jour et cherche des occasions de parler, même sur Internet. Tu verras, tu vas progresser plus vite que tu le penses !\n\nBon courage,\nMinh"
+        }
+      ]
+    },
+    {
+      "title": "Production orale",
+      "kind": "speaking",
+      "instructions": "Thi nói DELF B1 kéo dài khoảng 15 phút với giám khảo, gồm 3 phần: (1) Entretien dirigé — 2–3 phút, không chuẩn bị, bạn giới thiệu bản thân, việc học, sở thích, dự định; (2) Exercice en interaction — 3–4 phút, bạn bốc thăm một tình huống đời thường và đóng vai với giám khảo (thuyết phục, phàn nàn, thương lượng…); (3) Expression d'un point de vue — khoảng 5–7 phút: bạn có 10 phút chuẩn bị với một đoạn văn ngắn, rồi nêu chủ đề của tài liệu, trình bày quan điểm có lập luận, ví dụ và trả lời câu hỏi của giám khảo. Ở đây bạn luyện phần 3: đọc tài liệu, chuẩn bị 10 phút, rồi nói liền mạch tối đa 5 phút.",
+      "tasks": [
+        {
+          "id": "delf-b1-1-po",
+          "title": "Expression d'un point de vue — Des menus végétariens au restaurant universitaire",
+          "level": "B1",
+          "rubric": "delf-b1-po",
+          "prepSeconds": 600,
+          "speakSeconds": 300,
+          "prompt": "Document :\n« Restaurants universitaires : de plus en plus de menus végétariens »\nDepuis la rentrée, plusieurs restaurants universitaires proposent chaque jour un menu sans viande ni poisson. Certains vont plus loin et servent uniquement des repas végétariens deux jours par semaine. Pour les responsables, c'est bon pour la santé des étudiants et pour la planète. Mais une partie des étudiants proteste : selon eux, chacun doit pouvoir choisir ce qu'il mange.\n\nDégagez le thème soulevé par ce document. Présentez ensuite votre opinion sur ce thème de manière argumentée et avec des exemples. L'examinateur pourra vous poser quelques questions.",
+          "promptVi": "Tài liệu: « Nhà ăn đại học: ngày càng nhiều thực đơn chay ». Từ đầu năm học, nhiều nhà ăn sinh viên mỗi ngày có một thực đơn không thịt, không cá. Một số nơi còn chỉ phục vụ món chay hai ngày mỗi tuần. Ban quản lý cho rằng điều này tốt cho sức khoẻ sinh viên và cho hành tinh. Nhưng một bộ phận sinh viên phản đối: theo họ, mỗi người phải được tự chọn món mình ăn.\n\nHãy nêu chủ đề mà tài liệu đặt ra, sau đó trình bày quan điểm của bạn về chủ đề này, có lập luận và ví dụ. Giám khảo có thể hỏi thêm vài câu.",
+          "checklist": [
+            "Giới thiệu ngắn nội dung tài liệu và nêu vấn đề tranh luận thành một câu hỏi",
+            "Nêu rõ quan điểm của mình ngay sau phần giới thiệu",
+            "Đưa ra ít nhất 2 lập luận, có từ nối (d'abord, ensuite, par contre…)",
+            "Có ví dụ cụ thể, nhất là từ trải nghiệm cá nhân hoặc so sánh với Việt Nam",
+            "Nhắc tới ý kiến trái chiều (các sinh viên phản đối) và phản hồi lại",
+            "Có kết luận rõ ràng (donc, à mon avis, en conclusion…)"
+          ],
+          "tips": [
+            "Trong 10 phút chuẩn bị, đừng viết cả bài ra giấy — chỉ ghi dàn ý bằng từ khoá: vấn đề → quan điểm → 2–3 lập luận + ví dụ → ý kiến trái chiều → kết luận. Đọc nguyên văn sẽ bị đánh giá thấp.",
+            "Mở đầu bằng câu nêu chủ đề: « Ce document parle de… », « La question posée, c'est de savoir si… ». Giám khảo chấm riêng khả năng « dégager le thème ».",
+            "Ví dụ từ trải nghiệm của bạn (ẩm thực Việt Nam, bữa ăn ở nhà ăn sinh viên, thói quen ăn uống của bạn) làm bài nói tự nhiên và thuyết phục hơn ví dụ chung chung.",
+            "Sau phần độc thoại giám khảo sẽ hỏi và có thể phản bác ý bạn — hãy bình tĩnh giữ quan điểm: « Je comprends votre point de vue, mais… », « C'est vrai, cependant… »."
+          ],
+          "model": "Alors, ce document parle des restaurants universitaires qui proposent de plus en plus de repas végétariens. Certains servent même uniquement des plats sans viande deux jours par semaine. La question, c'est donc : est-ce qu'on doit pousser les étudiants à manger moins de viande, pour leur santé et pour la planète ?\n\nPersonnellement, je trouve que proposer un menu végétarien tous les jours, c'est une très bonne idée. Par contre, je suis plus réservé sur les journées où on n'a pas le choix.\n\nD'abord, il y a l'argument de l'environnement. On sait que la production de viande, surtout de bœuf, consomme beaucoup d'eau et produit beaucoup de gaz à effet de serre. Si des milliers d'étudiants mangent un peu moins de viande, ça peut faire une vraie différence.\n\nEnsuite, c'est bon pour la santé. Au Vietnam, par exemple, on mange beaucoup de légumes, de tofu et de riz, et les repas sont équilibrés sans être pleins de viande. Moi-même, depuis que je suis étudiant, je mange de la viande seulement trois ou quatre fois par semaine, et je me sens très bien.\n\nMais je comprends aussi les étudiants qui protestent. Pour beaucoup d'entre eux, le repas au restaurant universitaire est le seul vrai repas de la journée, parce qu'il n'est pas cher. Si on leur impose un plat qu'ils n'aiment pas, ils risquent d'aller au fast-food, et ça, c'est pire pour la santé !\n\nDonc, à mon avis, la meilleure solution, c'est de laisser le choix, mais de rendre le menu végétarien plus attirant : des plats bons, variés, et un peu moins chers que les autres. Comme ça, les étudiants changent leurs habitudes sans se sentir obligés.\n\nVoilà, c'est mon point de vue."
+        }
+      ]
+    }
+  ]
+}
