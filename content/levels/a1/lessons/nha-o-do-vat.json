@@ -1,0 +1,247 @@
+{
+  "slug": "nha-o-do-vat",
+  "level": "a1",
+  "unit": "nha-thoi-tiet",
+  "title": "Nhà ở & đồ vật",
+  "titleFr": "Le logement et les objets",
+  "summary": "Gọi tên các phòng và đồ đạc, nói có gì / không có gì với il y a – il n'y a pas de, chỉ vị trí đồ vật bằng sur, sous, dans, devant, à côté de… và miêu tả căn phòng sinh viên của mình.",
+  "minutes": 15,
+  "objectives": [
+    "Gọi tên các phòng trong nhà và đồ đạc thường gặp trong một studio sinh viên",
+    "Nói có gì / không có gì: il y a un lit – il n'y a pas de canapé",
+    "Chỉ vị trí đồ vật với sur, sous, dans, devant, derrière, à côté de, entre, en face de (và du / des)",
+    "Miêu tả ngắn gọn phòng ở hoặc studio của mình"
+  ],
+  "vocab": [
+    { "fr": "l'appartement", "vi": "căn hộ", "ipa": "/a.paʁ.tə.mɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "L'appartement a trois pièces.", "vi": "Căn hộ có ba phòng." } },
+    { "fr": "le studio", "vi": "căn studio (căn hộ một phòng)", "ipa": "/sty.djo/", "gender": "m", "pos": "n", "example": { "fr": "J'habite dans un petit studio.", "vi": "Tôi sống trong một căn studio nhỏ." } },
+    { "fr": "la pièce", "vi": "phòng, gian (nói chung)", "ipa": "/pjɛs/", "gender": "f", "pos": "n", "example": { "fr": "Le studio a une seule pièce.", "vi": "Căn studio chỉ có một phòng." } },
+    { "fr": "la cuisine", "vi": "nhà bếp; việc nấu ăn", "ipa": "/kɥi.zin/", "gender": "f", "pos": "n", "example": { "fr": "La cuisine est petite.", "vi": "Nhà bếp nhỏ." } },
+    { "fr": "la salle de bains", "vi": "phòng tắm", "ipa": "/sal də bɛ̃/", "gender": "f", "pos": "n", "example": { "fr": "La salle de bains est à côté de la cuisine.", "vi": "Phòng tắm ở cạnh nhà bếp." } },
+    { "fr": "le salon", "vi": "phòng khách", "ipa": "/sa.lɔ̃/", "gender": "m", "pos": "n", "example": { "fr": "Il y a un canapé dans le salon.", "vi": "Trong phòng khách có một chiếc ghế sofa." } },
+    { "fr": "les toilettes", "vi": "nhà vệ sinh (luôn dùng số nhiều)", "ipa": "/twa.lɛt/", "gender": "f", "pos": "n", "example": { "fr": "Où sont les toilettes, s'il vous plaît ?", "vi": "Làm ơn cho hỏi nhà vệ sinh ở đâu?" } },
+    { "fr": "le lit", "vi": "cái giường", "ipa": "/li/", "gender": "m", "pos": "n", "example": { "fr": "Le lit est sous la fenêtre.", "vi": "Cái giường ở dưới cửa sổ." } },
+    { "fr": "la table", "vi": "cái bàn", "ipa": "/tabl/", "gender": "f", "pos": "n", "example": { "fr": "La table est dans la cuisine.", "vi": "Cái bàn ở trong bếp." } },
+    { "fr": "la chaise", "vi": "cái ghế", "ipa": "/ʃɛz/", "gender": "f", "pos": "n", "example": { "fr": "Il y a deux chaises.", "vi": "Có hai cái ghế." } },
+    { "fr": "le bureau", "vi": "bàn làm việc, bàn học; văn phòng", "ipa": "/by.ʁo/", "gender": "m", "pos": "n", "example": { "fr": "Mon bureau est devant la fenêtre.", "vi": "Bàn học của tôi ở trước cửa sổ." } },
+    { "fr": "l'armoire", "vi": "tủ quần áo", "ipa": "/aʁ.mwaʁ/", "gender": "f", "pos": "n", "example": { "fr": "Mes vêtements sont dans l'armoire.", "vi": "Quần áo của tôi ở trong tủ." } },
+    { "fr": "l'étagère", "vi": "cái kệ, giá sách", "ipa": "/e.ta.ʒɛʁ/", "gender": "f", "pos": "n", "example": { "fr": "Les livres sont sur l'étagère.", "vi": "Sách ở trên kệ." } },
+    { "fr": "le canapé", "vi": "ghế sofa, ghế dài", "ipa": "/ka.na.pe/", "gender": "m", "pos": "n", "example": { "fr": "Il n'y a pas de canapé.", "vi": "Không có ghế sofa." } },
+    { "fr": "la lampe", "vi": "cái đèn", "ipa": "/lɑ̃p/", "gender": "f", "pos": "n", "example": { "fr": "La lampe est sur le bureau.", "vi": "Cái đèn ở trên bàn học." } },
+    { "fr": "le frigo", "vi": "tủ lạnh (cách nói thường ngày)", "ipa": "/fʁi.ɡo/", "gender": "m", "pos": "n", "example": { "fr": "Il y a du lait dans le frigo.", "vi": "Trong tủ lạnh có sữa." } },
+    { "fr": "la fenêtre", "vi": "cửa sổ", "ipa": "/fə.nɛtʁ/", "gender": "f", "pos": "n", "example": { "fr": "Ouvre la fenêtre, s'il te plaît.", "vi": "Mở cửa sổ giúp mình với." } },
+    { "fr": "la porte", "vi": "cửa ra vào", "ipa": "/pɔʁt/", "gender": "f", "pos": "n", "example": { "fr": "Le sac est derrière la porte.", "vi": "Cái túi ở sau cánh cửa." } },
+    { "fr": "sur", "vi": "trên (đặt lên mặt)", "ipa": "/syʁ/", "pos": "prep", "example": { "fr": "Le téléphone est sur la table.", "vi": "Điện thoại ở trên bàn." } },
+    { "fr": "sous", "vi": "dưới", "ipa": "/su/", "pos": "prep", "example": { "fr": "Le chat est sous le lit.", "vi": "Con mèo ở dưới gầm giường." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Il y a / Il n'y a pas de — Có gì, không có gì",
+      "body": [
+        "**{{Il y a}}** nghĩa là « có » (có cái gì đó ở đâu đó). Cụm này **không bao giờ đổi**, dù theo sau là một hay nhiều đồ vật: {{Il y a un lit.}} (Có một cái giường.) — {{Il y a deux chaises.}} (Có hai cái ghế.)",
+        "Thường đặt nơi chốn ở đầu hoặc cuối câu: **Dans ma chambre, il y a** un bureau. = Il y a un bureau **dans ma chambre**.",
+        "Câu phủ định: **{{Il n'y a pas de}}** + danh từ. Chú ý quan trọng: sau « pas », các mạo từ **un, une, des** đều biến thành **de** (hoặc **d'** trước nguyên âm): il y a **un** canapé → il n'y a **pas de** canapé; il y a **une** armoire → il n'y a **pas d'**armoire; il y a **des** chaises → il n'y a **pas de** chaises.",
+        "Đặt câu hỏi rất dễ — chỉ cần lên giọng ở cuối: {{Il y a un frigo ?}} hoặc dùng **est-ce que**: {{Est-ce qu'il y a une cuisine ?}} Muốn hỏi « có những gì? »: {{Qu'est-ce qu'il y a dans le studio ?}}"
+      ],
+      "table": {
+        "headers": ["Khẳng định", "Phủ định", "Nghĩa"],
+        "rows": [
+          ["Il y a un lit.", "Il n'y a pas de lit.", "Có / Không có giường."],
+          ["Il y a une fenêtre.", "Il n'y a pas de fenêtre.", "Có / Không có cửa sổ."],
+          ["Il y a des chaises.", "Il n'y a pas de chaises.", "Có / Không có ghế."],
+          ["Il y a une armoire.", "Il n'y a pas d'armoire.", "Có / Không có tủ quần áo."],
+          ["Il y a un ascenseur.", "Il n'y a pas d'ascenseur.", "Có / Không có thang máy."]
+        ],
+        "speak": [0, 1]
+      },
+      "examples": [
+        { "fr": "Dans le studio, il y a un lit, un bureau et une armoire.", "vi": "Trong căn studio có một cái giường, một bàn học và một tủ quần áo." },
+        { "fr": "Il y a une cuisine ? – Non, il n'y a pas de cuisine.", "vi": "Có bếp không? – Không, không có bếp." },
+        { "fr": "Il n'y a pas d'étagère, mais il y a une armoire.", "vi": "Không có kệ, nhưng có tủ quần áo." }
+      ],
+      "tip": "Tiếng Việt nói « không có **cái** bàn nào », nên người Việt hay giữ lại mạo từ: « Il n'y a pas **une** table » ✗. Hãy nhớ công thức cố định: **pas de** + danh từ (không cần un, une, des). Và đừng chia « il y a » theo số nhiều: « Il y ont deux chaises » ✗ → **Il y a** deux chaises ✓."
+    },
+    {
+      "type": "grammar",
+      "title": "Đồ vật ở đâu? — Giới từ chỉ vị trí",
+      "body": [
+        "Để nói một đồ vật ở đâu, dùng **être** + giới từ: La lampe **est sur** le bureau. Les livres **sont sur** l'étagère. Hỏi vị trí: **{{Où est la lampe ?}}** hoặc **{{Il est où, mon téléphone ?}}** (thường ngày).",
+        "Các giới từ **ngắn** đứng ngay trước danh từ: **{{sur}}** (trên), **{{sous}}** (dưới), **{{dans}}** (trong), **{{devant}}** (trước), **{{derrière}}** (sau), **{{entre}}** … **et** … (giữa … và …).",
+        "Các giới từ **dài** kết thúc bằng **de**: **{{à côté de}}** (bên cạnh), **{{en face de}}** (đối diện). Như bài hỏi đường, **de** gặp **le** thành **du**, gặp **les** thành **des**; với la, l' thì giữ nguyên: à côté **du** lit, en face **de la** porte, à côté **de l'**armoire, en face **des** fenêtres."
+      ],
+      "table": {
+        "headers": ["Giới từ", "Nghĩa", "Ví dụ"],
+        "rows": [
+          ["sur", "trên", "Le livre est sur la table."],
+          ["sous", "dưới", "Les chaussures sont sous le lit."],
+          ["dans", "trong", "Le lait est dans le frigo."],
+          ["devant", "trước", "La chaise est devant le bureau."],
+          ["derrière", "sau", "Le sac est derrière la porte."],
+          ["entre … et …", "giữa … và …", "La table est entre la porte et la fenêtre."],
+          ["à côté de", "bên cạnh", "L'armoire est à côté du lit."],
+          ["en face de", "đối diện", "Le canapé est en face de la fenêtre."]
+        ],
+        "speak": [0, 2]
+      },
+      "examples": [
+        { "fr": "Où est la lampe ? – Elle est sur le bureau.", "vi": "Cái đèn đâu? – Nó ở trên bàn học." },
+        { "fr": "L'étagère est à côté du bureau.", "vi": "Cái kệ ở cạnh bàn học." },
+        { "fr": "Mon lit est entre l'armoire et la fenêtre.", "vi": "Giường của tôi ở giữa tủ quần áo và cửa sổ." }
+      ],
+      "tip": "**sur** và **sous** chỉ khác nhau một nguyên âm nhưng nghĩa ngược hẳn! **sous** /su/ đọc như « xu » tiếng Việt; **sur** /syʁ/ có âm /y/ — tròn môi như « u » nhưng lưỡi đặt như « i » — và có âm /ʁ/ cuối. Mẹo nhớ: s**ou**s có « ou » như « **u** », « **u** » → ở **dưới**. Nếu người nghe chưa rõ, chỉ tay lên hoặc xuống kèm theo câu!"
+    },
+    {
+      "type": "grammar",
+      "title": "Miêu tả phòng ở của mình",
+      "body": [
+        "Một đoạn miêu tả ngắn ở trình độ A1 thường có ba bước: **1)** Nói đó là loại chỗ ở nào và nó thế nào: {{J'habite dans un studio. Il est petit, mais il est calme.}} **2)** Liệt kê đồ đạc với **il y a**: {{Il y a un lit, un bureau et une armoire.}} **3)** Nói vị trí và điều **không có**: {{Le bureau est devant la fenêtre. Il n'y a pas de canapé.}}",
+        "Dùng tính từ sở hữu đã học: **mon** studio, **ma** chambre, **mes** livres. Trước danh từ giống cái bắt đầu bằng nguyên âm thì dùng **mon**: **mon** armoire, **mon** étagère (không nói « ma armoire »).",
+        "Ở Pháp, nhiều sinh viên sống trong **studio** hoặc trong một phòng ở **résidence universitaire** (ký túc xá). Khi đi xem phòng, câu hỏi quen thuộc nhất là: {{Il y a une cuisine ?}}, {{Il y a une salle de bains dans la chambre ?}}"
+      ],
+      "examples": [
+        { "fr": "Ma chambre est petite. Il y a un lit, un bureau et une étagère.", "vi": "Phòng tôi nhỏ. Có một cái giường, một bàn học và một cái kệ." },
+        { "fr": "Mon armoire est à côté de la porte.", "vi": "Tủ quần áo của tôi ở cạnh cửa ra vào." },
+        { "fr": "Il n'y a pas de salon, mais la cuisine est grande.", "vi": "Không có phòng khách, nhưng nhà bếp thì rộng." }
+      ],
+      "tip": "Người Việt thường nói « phòng » cho mọi loại phòng, nhưng tiếng Pháp phân biệt: **la chambre** là phòng **ngủ**, **la pièce** là phòng nói chung (để đếm: un appartement de trois pièces), **la salle de bains** là phòng tắm. Khi đọc tin cho thuê nhà, « studio » nghĩa là căn hộ **một phòng** có bếp nhỏ và phòng tắm riêng."
+    },
+    {
+      "type": "dialogue",
+      "title": "Đi xem studio",
+      "context": "Minh vừa đến Toulouse để học đại học. Anh đi xem một căn studio cho thuê cùng bà chủ nhà, bà Martin.",
+      "lines": [
+        { "speaker": "Mme Martin", "fr": "Bonjour, entrez ! Voilà le studio.", "vi": "Chào cháu, vào đi! Đây là căn studio." },
+        { "speaker": "Minh", "fr": "Bonjour, madame. Oh, il est clair ! Il y a une grande fenêtre.", "vi": "Cháu chào bà. Ồ, sáng sủa quá! Có một cửa sổ lớn." },
+        { "speaker": "Mme Martin", "fr": "Oui. Ici, il y a un lit et un bureau. Le bureau est devant la fenêtre.", "vi": "Ừ. Ở đây có một cái giường và một bàn học. Bàn học đặt trước cửa sổ." },
+        { "speaker": "Minh", "fr": "Et pour les vêtements, il y a une armoire ?", "vi": "Còn để quần áo thì có tủ không ạ?" },
+        { "speaker": "Mme Martin", "fr": "Oui, l'armoire est à côté du lit. Et l'étagère est entre le bureau et la porte.", "vi": "Có, tủ quần áo ở cạnh giường. Còn cái kệ thì ở giữa bàn học và cửa ra vào." },
+        { "speaker": "Minh", "fr": "Il y a une cuisine ?", "vi": "Có bếp không ạ?" },
+        { "speaker": "Mme Martin", "fr": "Une petite cuisine, là, derrière la porte. Il y a un frigo, mais il n'y a pas de four.", "vi": "Có một bếp nhỏ, kia kìa, sau cánh cửa. Có tủ lạnh, nhưng không có lò nướng." },
+        { "speaker": "Minh", "fr": "Ce n'est pas grave. Et la salle de bains ?", "vi": "Không sao ạ. Còn phòng tắm thì sao ạ?" },
+        { "speaker": "Mme Martin", "fr": "Elle est en face de la cuisine. Et le studio est près du métro !", "vi": "Nó ở đối diện nhà bếp. Mà căn studio này lại gần ga tàu điện ngầm nữa!" },
+        { "speaker": "Minh", "fr": "Parfait ! J'aime beaucoup le studio.", "vi": "Tuyệt quá! Cháu rất thích căn studio này." }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Phòng ký túc xá của Linh",
+      "intro": "Linh vừa chuyển vào một phòng ở ký túc xá. Cô kể cho một người bạn nghe về căn phòng của mình. Nghe kỹ rồi trả lời câu hỏi.",
+      "script": "— Alors, Linh, ta chambre à la résidence, elle est comment ?\n— Elle est petite, mais elle est jolie. Il y a un lit, un bureau et une armoire.\n— Il y a une cuisine ?\n— Non, il n'y a pas de cuisine dans la chambre. La cuisine est en face de ma chambre.\n— Et la salle de bains ?\n— Il y a une petite salle de bains, à côté de la porte.\n— Et ton ordinateur, il est où ?\n— Sur le bureau, devant la fenêtre !",
+      "questions": [
+        {
+          "prompt": "La chambre de Linh est comment ?",
+          "options": ["Grande et jolie.", "Petite mais jolie.", "Petite et triste."],
+          "answer": 1,
+          "explain": "« Elle est petite, mais elle est jolie » — phòng nhỏ nhưng xinh."
+        },
+        {
+          "prompt": "Qu'est-ce qu'il n'y a pas dans la chambre ?",
+          "options": ["Un lit.", "Une armoire.", "Une cuisine."],
+          "answer": 2,
+          "explain": "« il n'y a pas de cuisine dans la chambre » — bếp ở phòng đối diện."
+        },
+        {
+          "prompt": "Où est la salle de bains ?",
+          "options": ["À côté de la porte.", "En face de la chambre.", "Sous la fenêtre."],
+          "answer": 0,
+          "explain": "« une petite salle de bains, à côté de la porte ». Cái ở đối diện phòng là nhà bếp."
+        },
+        {
+          "prompt": "Où est l'ordinateur de Linh ?",
+          "options": ["Sous le bureau.", "Sur le bureau.", "Sur le lit."],
+          "answer": 1,
+          "explain": "« Sur le bureau, devant la fenêtre ! » — máy tính ở trên bàn học."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chọn từ đúng: « Il n'y a pas ___ armoire. »",
+      "options": ["une", "de", "d'", "des"],
+      "answer": 2,
+      "explain": "Sau « pas », un/une/des → de; trước nguyên âm « de » thành « d' »: il n'y a pas d'armoire."
+    },
+    {
+      "type": "fill",
+      "sentence": "Il n'y a pas ___ canapé dans le studio.",
+      "answers": ["de"],
+      "vi": "Trong căn studio không có ghế sofa.",
+      "hint": "Phủ định của « il y a un… »",
+      "explain": "il y a un canapé → il n'y a pas de canapé."
+    },
+    {
+      "type": "mcq",
+      "prompt": "« Le chat est sous le lit » nghĩa là:",
+      "options": ["Con mèo ở trên giường.", "Con mèo ở dưới gầm giường.", "Con mèo ở cạnh giường.", "Con mèo ở trước giường."],
+      "answer": 1,
+      "explain": "« sous » = dưới. « sur » = trên, « à côté de » = cạnh, « devant » = trước."
+    },
+    {
+      "type": "fill",
+      "sentence": "L'armoire est à côté ___ lit.",
+      "answers": ["du"],
+      "vi": "Tủ quần áo ở cạnh giường.",
+      "hint": "de + le (lit là giống đực)",
+      "explain": "à côté de + le lit → à côté du lit."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn cách nói đúng « đối diện cửa sổ »:",
+      "options": ["en face du fenêtre", "en face la fenêtre", "en face de la fenêtre", "en face des fenêtre"],
+      "answer": 2,
+      "explain": "« fenêtre » là giống cái nên giữ nguyên « de la »: en face de la fenêtre. « du » chỉ dùng với danh từ giống đực."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "le lit", "vi": "cái giường" },
+        { "fr": "l'armoire", "vi": "tủ quần áo" },
+        { "fr": "la cuisine", "vi": "nhà bếp" },
+        { "fr": "la fenêtre", "vi": "cửa sổ" },
+        { "fr": "l'étagère", "vi": "cái kệ" },
+        { "fr": "la salle de bains", "vi": "phòng tắm" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "La lampe est sur le bureau.",
+      "options": ["Cái đèn ở dưới bàn học.", "Cái đèn ở trong bàn học.", "Cái đèn ở cạnh bàn học.", "Cái đèn ở trên bàn học."],
+      "answer": 3,
+      "explain": "« sur » /syʁ/ = trên. Đừng nhầm với « sous » /su/ = dưới."
+    },
+    {
+      "type": "fill",
+      "sentence": "La table est ___ la porte et la fenêtre.",
+      "answers": ["entre"],
+      "vi": "Cái bàn ở giữa cửa ra vào và cửa sổ.",
+      "hint": "« giữa … và … »",
+      "explain": "entre … et … = giữa … và …: entre la porte et la fenêtre."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Bạn muốn hỏi bà chủ nhà « Có tủ lạnh không ạ? ». Câu nào đúng?",
+      "options": ["Il y a un frigo ?", "Il est un frigo ?", "Il y a de frigo ?", "Il y ont un frigo ?"],
+      "answer": 0,
+      "explain": "« Có … không? » = « Il y a … ? » + mạo từ un/une. « de » chỉ dùng trong câu phủ định; « il y a » không bao giờ đổi thành « il y ont »."
+    },
+    {
+      "type": "dictation",
+      "fr": "Dans mon studio, il y a un lit et un bureau.",
+      "vi": "Trong căn studio của tôi có một cái giường và một bàn học."
+    },
+    {
+      "type": "reorder",
+      "fr": "La chaise est devant le bureau.",
+      "vi": "Cái ghế ở trước bàn học."
+    },
+    {
+      "type": "speak",
+      "fr": "Il n'y a pas de cuisine dans ma chambre.",
+      "vi": "Trong phòng tôi không có bếp."
+    }
+  ]
+}

@@ -28,9 +28,10 @@ export default async function VocabLevelPage({ params }: { params: Promise<Param
   const lv = LevelSchema.safeParse((await params).level);
   if (!lv.success) notFound();
   const bySlug = new Map(getLessons(lv.data).map((l) => [l.slug, l]));
-  const lessons = getLevelOutline(lv.data)
-    .units.flatMap((u) => u.lessons)
-    .flatMap((o) => (bySlug.get(o.slug) ? [bySlug.get(o.slug)!] : []));
+  const units = getLevelOutline(lv.data).units;
+  const lessons = units.flatMap((u) => u.lessons).flatMap((o) => (bySlug.get(o.slug) ? [bySlug.get(o.slug)!] : []));
+  const extras = units.filter((u) => u.extraVocab?.length);
+  const extraCount = extras.reduce((n, u) => n + (u.extraVocab?.length ?? 0), 0);
   const total = lessons.reduce((n, l) => n + l.vocab.length, 0);
   return (
     <div className="mx-auto max-w-4xl px-4 py-10">
@@ -39,7 +40,7 @@ export default async function VocabLevelPage({ params }: { params: Promise<Param
       </Link>
       <h1 className="font-display mt-2 text-4xl font-extrabold sm:text-5xl">Từ vựng {LEVEL_LABEL[lv.data]}</h1>
       <p className="mt-2 text-lg text-ink-soft">
-        {total} từ trong {lessons.length} bài.
+        {total} từ trong {lessons.length} bài{extraCount > 0 && <> · {extraCount} từ mở rộng theo chủ đề</>}.
       </p>
       <nav aria-label="Chủ đề" className="mt-6 flex flex-wrap gap-2">
         {lessons.map((l) => (
@@ -47,6 +48,11 @@ export default async function VocabLevelPage({ params }: { params: Promise<Param
             {l.title}
           </a>
         ))}
+        {extras.length > 0 && (
+          <a href="#mo-rong" className="chip bg-beurre-soft hover:bg-bleu-soft">
+            ➕ Từ mở rộng
+          </a>
+        )}
       </nav>
       {lessons.map((l) => (
         <section key={l.slug} id={l.slug} className="mt-12 scroll-mt-24">
@@ -66,6 +72,28 @@ export default async function VocabLevelPage({ params }: { params: Promise<Param
           </ul>
         </section>
       ))}
+      {extras.length > 0 && (
+        <div id="mo-rong" className="mt-16 scroll-mt-24">
+          <h2 className="font-display text-3xl font-extrabold">Từ mở rộng theo chủ đề</h2>
+          <p className="mt-1 text-ink-soft">Không bắt buộc trong bài học, nhưng rất hay gặp — thêm vào flashcard để vốn từ đủ cho kỳ thi.</p>
+          {extras.map((u) => (
+            <section key={u.slug} id={`mo-rong-${u.slug}`} className="mt-10 scroll-mt-24">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <h3 className="font-display text-2xl font-extrabold">
+                  {u.title} <span className="font-hand text-lg font-normal text-ink-soft">· {u.titleFr}</span>{" "}
+                  <span className="text-base font-semibold text-ink-soft">({u.extraVocab!.length})</span>
+                </h3>
+                <AddToReview items={u.extraVocab!} source={`${lv.data}/mo-rong/${u.slug}`} />
+              </div>
+              <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+                {u.extraVocab!.map((v) => (
+                  <VocabCard key={v.fr} v={v} />
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

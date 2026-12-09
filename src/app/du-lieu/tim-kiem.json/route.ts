@@ -1,5 +1,5 @@
 import { LEVELS } from "@/lib/content/schema";
-import { getExams, getGrammarIndex, getGuides, getLessons, getVerbs } from "@/lib/content";
+import { getExams, getGrammarIndex, getGuides, getLessons, getSyllabus, getVerbs } from "@/lib/content";
 import { LEVEL_LABEL, verbSlug } from "@/lib/utils";
 
 export const dynamic = "force-static";
@@ -16,6 +16,8 @@ export function GET() {
       out.push({ t: l.title, d: `Bài học ${L} · ${l.titleFr}`, u: `/bai-hoc/${lv}/${l.slug}`, k: "bai" });
       for (const v of l.vocab) out.push({ t: v.fr, d: `${v.vi} · từ vựng ${L}`, u: `/tu-vung/${lv}#${l.slug}`, k: "tu" });
     }
+    for (const u of getSyllabus(lv).units)
+      for (const v of u.extraVocab ?? []) out.push({ t: v.fr, d: `${v.vi} · từ mở rộng ${L}`, u: `/tu-vung/${lv}#mo-rong-${u.slug}`, k: "tu" });
     for (const g of getGrammarIndex(lv)) out.push({ t: g.section.title, d: `Ngữ pháp ${L} · ${g.lesson.title}`, u: `/ngu-phap/${lv}#${g.anchor}`, k: "ngu-phap" });
   }
   for (const v of getVerbs()) out.push({ t: v.inf, d: `Chia động từ · ${v.vi}`, u: `/chia-dong-tu/${verbSlug(v.inf)}`, k: "dong-tu" });

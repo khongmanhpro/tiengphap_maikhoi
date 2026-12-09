@@ -15,8 +15,251 @@
       "title": "Âm thanh tiếng Pháp",
       "titleFr": "Les sons du français",
       "lessons": [
-        { "slug": "bang-chu-cai-phat-am", "title": "Bảng chữ cái & quy tắc phát âm" },
-        { "slug": "am-mui-va-noi-am", "title": "Âm mũi và nối âm (liaison)" }
+        {
+          "slug": "bang-chu-cai-phat-am",
+          "title": "Bảng chữ cái & quy tắc phát âm"
+        },
+        {
+          "slug": "am-mui-va-noi-am",
+          "title": "Âm mũi và nối âm (liaison)"
+        }
+      ],
+      "extraVocab": [
+        {
+          "fr": "le son",
+          "vi": "âm, âm thanh",
+          "ipa": "/sɔ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Le son « u » est difficile.",
+            "vi": "Âm « u » khó."
+          }
+        },
+        {
+          "fr": "la voyelle",
+          "vi": "nguyên âm",
+          "ipa": "/vwa.jɛl/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "« A » est une voyelle.",
+            "vi": "« A » là một nguyên âm."
+          }
+        },
+        {
+          "fr": "la consonne",
+          "vi": "phụ âm",
+          "ipa": "/kɔ̃.sɔn/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "« B » est une consonne.",
+            "vi": "« B » là một phụ âm."
+          }
+        },
+        {
+          "fr": "la syllabe",
+          "vi": "âm tiết",
+          "ipa": "/si.lab/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "« Bonjour » a deux syllabes.",
+            "vi": "« Bonjour » có hai âm tiết."
+          }
+        },
+        {
+          "fr": "l'accent",
+          "vi": "giọng (vùng miền); dấu (trên chữ)",
+          "ipa": "/ak.sɑ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Il a un petit accent.",
+            "vi": "Anh ấy có chút giọng lơ lớ."
+          }
+        },
+        {
+          "fr": "le mot",
+          "vi": "từ",
+          "ipa": "/mo/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Ce mot est nouveau pour moi.",
+            "vi": "Từ này mới với tôi."
+          }
+        },
+        {
+          "fr": "la phrase",
+          "vi": "câu",
+          "ipa": "/fʁɑz/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Lisez la phrase, s'il vous plaît.",
+            "vi": "Mời bạn đọc câu này."
+          }
+        },
+        {
+          "fr": "prononcer",
+          "vi": "phát âm",
+          "ipa": "/pʁɔ.nɔ̃.se/",
+          "pos": "v",
+          "example": {
+            "fr": "Je prononce bien le « r » ?",
+            "vi": "Tôi phát âm chữ « r » đúng chưa?"
+          }
+        },
+        {
+          "fr": "répéter",
+          "vi": "nhắc lại",
+          "ipa": "/ʁe.pe.te/",
+          "pos": "v",
+          "example": {
+            "fr": "Répétez après moi.",
+            "vi": "Hãy nhắc lại theo tôi."
+          }
+        },
+        {
+          "fr": "écouter",
+          "vi": "nghe",
+          "ipa": "/e.ku.te/",
+          "pos": "v",
+          "example": {
+            "fr": "Écoutez et répétez.",
+            "vi": "Hãy nghe và nhắc lại."
+          }
+        },
+        {
+          "fr": "épeler",
+          "vi": "đánh vần",
+          "ipa": "/e.pə.le/",
+          "pos": "v",
+          "example": {
+            "fr": "Vous pouvez épeler votre nom ?",
+            "vi": "Bạn đánh vần tên mình được không?"
+          }
+        },
+        {
+          "fr": "écrire",
+          "vi": "viết",
+          "ipa": "/e.kʁiʁ/",
+          "pos": "v",
+          "example": {
+            "fr": "Écrivez le mot au tableau.",
+            "vi": "Hãy viết từ đó lên bảng."
+          }
+        },
+        {
+          "fr": "lire",
+          "vi": "đọc",
+          "ipa": "/liʁ/",
+          "pos": "v",
+          "example": {
+            "fr": "Je lis un livre en français.",
+            "vi": "Tôi đọc một cuốn sách tiếng Pháp."
+          }
+        },
+        {
+          "fr": "comprendre",
+          "vi": "hiểu",
+          "ipa": "/kɔ̃.pʁɑ̃dʁ/",
+          "pos": "v",
+          "example": {
+            "fr": "Vous comprenez ?",
+            "vi": "Bạn có hiểu không?"
+          }
+        },
+        {
+          "fr": "le dictionnaire",
+          "vi": "từ điển",
+          "ipa": "/dik.sjɔ.nɛʁ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Regarde dans le dictionnaire.",
+            "vi": "Tra trong từ điển đi."
+          }
+        },
+        {
+          "fr": "le cahier",
+          "vi": "quyển vở",
+          "ipa": "/ka.je/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Ouvrez votre cahier.",
+            "vi": "Mở vở ra."
+          }
+        },
+        {
+          "fr": "le stylo",
+          "vi": "bút bi",
+          "ipa": "/sti.lo/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "le livre",
+          "vi": "quyển sách",
+          "ipa": "/livʁ/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "la page",
+          "vi": "trang (sách)",
+          "ipa": "/paʒ/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Ouvrez le livre page dix.",
+            "vi": "Mở sách trang mười."
+          }
+        },
+        {
+          "fr": "l'exercice",
+          "vi": "bài tập",
+          "ipa": "/e.ɡzɛʁ.sis/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "Comment ça se prononce ?",
+          "vi": "Cái này phát âm thế nào?",
+          "ipa": "/kɔ.mɑ̃ sa sə pʁɔ.nɔ̃s/",
+          "pos": "expr"
+        },
+        {
+          "fr": "Pouvez-vous répéter ?",
+          "vi": "Bạn nhắc lại được không ạ?",
+          "ipa": "/pu.ve vu ʁe.pe.te/",
+          "pos": "expr"
+        },
+        {
+          "fr": "plus lentement",
+          "vi": "chậm hơn",
+          "ipa": "/ply lɑ̃t.mɑ̃/",
+          "pos": "expr",
+          "example": {
+            "fr": "Plus lentement, s'il vous plaît.",
+            "vi": "Làm ơn nói chậm hơn."
+          }
+        },
+        {
+          "fr": "Je ne comprends pas.",
+          "vi": "Tôi không hiểu.",
+          "ipa": "/ʒə nə kɔ̃.pʁɑ̃ pa/",
+          "pos": "expr"
+        },
+        {
+          "fr": "Qu'est-ce que ça veut dire ?",
+          "vi": "Cái đó nghĩa là gì?",
+          "ipa": "/kɛs.kə sa vø diʁ/",
+          "pos": "expr"
+        }
       ]
     },
     {
@@ -24,9 +267,256 @@
       "title": "Làm quen",
       "titleFr": "Faire connaissance",
       "lessons": [
-        { "slug": "chao-hoi", "title": "Chào hỏi & tạm biệt" },
-        { "slug": "gioi-thieu-ban-than", "title": "Giới thiệu bản thân" },
-        { "slug": "quoc-tich-nghe-nghiep", "title": "Quốc tịch & nghề nghiệp" }
+        {
+          "slug": "chao-hoi",
+          "title": "Chào hỏi & tạm biệt"
+        },
+        {
+          "slug": "gioi-thieu-ban-than",
+          "title": "Giới thiệu bản thân"
+        },
+        {
+          "slug": "quoc-tich-nghe-nghiep",
+          "title": "Quốc tịch & nghề nghiệp"
+        }
+      ],
+      "extraVocab": [
+        {
+          "fr": "mademoiselle",
+          "vi": "cô (cô gái trẻ, chưa chồng)",
+          "ipa": "/mad.mwa.zɛl/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Bonjour, mademoiselle !",
+            "vi": "Chào cô!"
+          }
+        },
+        {
+          "fr": "bonne journée",
+          "vi": "chúc một ngày tốt lành",
+          "ipa": "/bɔn ʒuʁ.ne/",
+          "pos": "expr",
+          "example": {
+            "fr": "Merci, bonne journée !",
+            "vi": "Cảm ơn, chúc một ngày tốt lành!"
+          }
+        },
+        {
+          "fr": "bonne soirée",
+          "vi": "chúc buổi tối vui vẻ",
+          "ipa": "/bɔn swa.ʁe/",
+          "pos": "expr",
+          "example": {
+            "fr": "Au revoir, bonne soirée !",
+            "vi": "Tạm biệt, chúc buổi tối vui vẻ!"
+          }
+        },
+        {
+          "fr": "de rien",
+          "vi": "không có gì",
+          "ipa": "/də ʁjɛ̃/",
+          "pos": "expr",
+          "example": {
+            "fr": "Merci ! – De rien.",
+            "vi": "Cảm ơn! – Không có gì."
+          }
+        },
+        {
+          "fr": "pardon",
+          "vi": "xin lỗi; xin lỗi, gì cơ ạ?",
+          "ipa": "/paʁ.dɔ̃/",
+          "pos": "expr",
+          "example": {
+            "fr": "Pardon, vous pouvez répéter ?",
+            "vi": "Xin lỗi, bạn nhắc lại được không?"
+          }
+        },
+        {
+          "fr": "excusez-moi",
+          "vi": "xin lỗi (lịch sự, để hỏi/làm phiền)",
+          "ipa": "/ɛk.sky.ze mwa/",
+          "pos": "expr",
+          "example": {
+            "fr": "Excusez-moi, vous êtes Madame Durand ?",
+            "vi": "Xin lỗi, bà có phải là bà Durand không ạ?"
+          }
+        },
+        {
+          "fr": "l'adresse",
+          "vi": "địa chỉ",
+          "ipa": "/a.dʁɛs/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Quelle est votre adresse ?",
+            "vi": "Địa chỉ của bạn là gì?"
+          }
+        },
+        {
+          "fr": "l'âge",
+          "vi": "tuổi",
+          "ipa": "/aʒ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Quel âge as-tu ?",
+            "vi": "Bạn bao nhiêu tuổi?"
+          }
+        },
+        {
+          "fr": "la nationalité",
+          "vi": "quốc tịch",
+          "ipa": "/na.sjɔ.na.li.te/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Quelle est votre nationalité ?",
+            "vi": "Quốc tịch của bạn là gì?"
+          }
+        },
+        {
+          "fr": "la France",
+          "vi": "nước Pháp",
+          "ipa": "/fʁɑ̃s/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "J'étudie en France.",
+            "vi": "Tôi học ở Pháp."
+          }
+        },
+        {
+          "fr": "la Chine",
+          "vi": "Trung Quốc",
+          "ipa": "/ʃin/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Wei habite en Chine.",
+            "vi": "Wei sống ở Trung Quốc."
+          }
+        },
+        {
+          "fr": "chinois, chinoise",
+          "vi": "(người) Trung Quốc (nam / nữ)",
+          "ipa": "/ʃi.nwa/ – /ʃi.nwaz/",
+          "pos": "adj",
+          "example": {
+            "fr": "Mon amie Li est chinoise.",
+            "vi": "Bạn tôi, Li, là người Trung Quốc."
+          }
+        },
+        {
+          "fr": "anglais, anglaise",
+          "vi": "(người) Anh (nam / nữ); tiếng Anh",
+          "ipa": "/ɑ̃.ɡlɛ/ – /ɑ̃.ɡlɛz/",
+          "pos": "adj",
+          "example": {
+            "fr": "Je parle anglais.",
+            "vi": "Tôi nói tiếng Anh."
+          }
+        },
+        {
+          "fr": "espagnol, espagnole",
+          "vi": "(người) Tây Ban Nha (nam / nữ)",
+          "ipa": "/ɛs.pa.ɲɔl/",
+          "pos": "adj"
+        },
+        {
+          "fr": "japonais, japonaise",
+          "vi": "(người) Nhật (nam / nữ)",
+          "ipa": "/ʒa.pɔ.nɛ/ – /ʒa.pɔ.nɛz/",
+          "pos": "adj"
+        },
+        {
+          "fr": "américain, américaine",
+          "vi": "(người) Mỹ (nam / nữ)",
+          "ipa": "/a.me.ʁi.kɛ̃/ – /a.me.ʁi.kɛn/",
+          "pos": "adj"
+        },
+        {
+          "fr": "l'avocat",
+          "vi": "luật sư (nam)",
+          "ipa": "/a.vɔ.ka/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Mon père est avocat.",
+            "vi": "Bố tôi là luật sư."
+          }
+        },
+        {
+          "fr": "le cuisinier",
+          "vi": "đầu bếp (nam)",
+          "ipa": "/kɥi.zi.nje/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Il est cuisinier dans un restaurant.",
+            "vi": "Anh ấy là đầu bếp ở một nhà hàng."
+          }
+        },
+        {
+          "fr": "le chauffeur",
+          "vi": "tài xế",
+          "ipa": "/ʃo.fœʁ/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "l'informaticien",
+          "vi": "chuyên viên tin học (nam)",
+          "ipa": "/ɛ̃.fɔʁ.ma.ti.sjɛ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Mon frère est informaticien.",
+            "vi": "Anh trai tôi làm tin học."
+          }
+        },
+        {
+          "fr": "le journaliste",
+          "vi": "nhà báo (nam)",
+          "ipa": "/ʒuʁ.na.list/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "l'architecte",
+          "vi": "kiến trúc sư",
+          "ipa": "/aʁ.ʃi.tɛkt/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "l'université",
+          "vi": "trường đại học",
+          "ipa": "/y.ni.vɛʁ.si.te/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "J'étudie à l'université de Lyon.",
+            "vi": "Tôi học ở Đại học Lyon."
+          }
+        },
+        {
+          "fr": "l'école",
+          "vi": "trường học",
+          "ipa": "/e.kɔl/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "étudier",
+          "vi": "học (ở trường, đại học)",
+          "ipa": "/e.ty.dje/",
+          "pos": "v",
+          "example": {
+            "fr": "J'étudie le français.",
+            "vi": "Tôi học tiếng Pháp."
+          }
+        }
       ]
     },
     {
@@ -34,8 +524,245 @@
       "title": "Con số & thời gian",
       "titleFr": "Les nombres et le temps",
       "lessons": [
-        { "slug": "so-dem", "title": "Số đếm 0–100" },
-        { "slug": "gio-va-ngay", "title": "Giờ giấc, ngày, tháng" }
+        {
+          "slug": "so-dem",
+          "title": "Số đếm 0–100"
+        },
+        {
+          "slug": "gio-va-ngay",
+          "title": "Giờ giấc, ngày, tháng"
+        }
+      ],
+      "extraVocab": [
+        {
+          "fr": "onze",
+          "vi": "mười một",
+          "ipa": "/ɔ̃z/",
+          "pos": "num",
+          "example": {
+            "fr": "J'ai onze cours par semaine.",
+            "vi": "Tôi có mười một buổi học mỗi tuần."
+          }
+        },
+        {
+          "fr": "douze",
+          "vi": "mười hai",
+          "ipa": "/duz/",
+          "pos": "num"
+        },
+        {
+          "fr": "quinze",
+          "vi": "mười lăm",
+          "ipa": "/kɛ̃z/",
+          "pos": "num",
+          "example": {
+            "fr": "Le bus arrive dans quinze minutes.",
+            "vi": "Mười lăm phút nữa xe buýt đến."
+          }
+        },
+        {
+          "fr": "trente",
+          "vi": "ba mươi",
+          "ipa": "/tʁɑ̃t/",
+          "pos": "num"
+        },
+        {
+          "fr": "cinquante",
+          "vi": "năm mươi",
+          "ipa": "/sɛ̃.kɑ̃t/",
+          "pos": "num"
+        },
+        {
+          "fr": "mille",
+          "vi": "một nghìn",
+          "ipa": "/mil/",
+          "pos": "num",
+          "example": {
+            "fr": "Le billet coûte mille euros.",
+            "vi": "Vé giá một nghìn euro."
+          }
+        },
+        {
+          "fr": "premier, première",
+          "vi": "thứ nhất, đầu tiên (nam / nữ)",
+          "ipa": "/pʁə.mje/ – /pʁə.mjɛʁ/",
+          "pos": "adj",
+          "example": {
+            "fr": "C'est mon premier jour en France.",
+            "vi": "Đây là ngày đầu tiên của tôi ở Pháp."
+          }
+        },
+        {
+          "fr": "deuxième",
+          "vi": "thứ hai",
+          "ipa": "/dø.zjɛm/",
+          "pos": "adj"
+        },
+        {
+          "fr": "la minute",
+          "vi": "phút",
+          "ipa": "/mi.nyt/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Attends une minute !",
+            "vi": "Đợi một phút!"
+          }
+        },
+        {
+          "fr": "la seconde",
+          "vi": "giây",
+          "ipa": "/sə.ɡɔ̃d/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "minuit",
+          "vi": "nửa đêm, 12 giờ đêm",
+          "ipa": "/mi.nɥi/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Il est minuit.",
+            "vi": "Bây giờ là nửa đêm."
+          }
+        },
+        {
+          "fr": "le matin",
+          "vi": "buổi sáng",
+          "ipa": "/ma.tɛ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Le matin, je bois un café.",
+            "vi": "Buổi sáng tôi uống một cốc cà phê."
+          }
+        },
+        {
+          "fr": "l'après-midi",
+          "vi": "buổi chiều",
+          "ipa": "/a.pʁɛ.mi.di/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "J'ai cours l'après-midi.",
+            "vi": "Tôi có giờ học vào buổi chiều."
+          }
+        },
+        {
+          "fr": "la nuit",
+          "vi": "ban đêm",
+          "ipa": "/nɥi/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Bonne nuit !",
+            "vi": "Chúc ngủ ngon!"
+          }
+        },
+        {
+          "fr": "hier",
+          "vi": "hôm qua",
+          "ipa": "/jɛʁ/",
+          "pos": "adv"
+        },
+        {
+          "fr": "maintenant",
+          "vi": "bây giờ",
+          "ipa": "/mɛ̃t.nɑ̃/",
+          "pos": "adv",
+          "example": {
+            "fr": "Je suis libre maintenant.",
+            "vi": "Bây giờ tôi rảnh."
+          }
+        },
+        {
+          "fr": "le week-end",
+          "vi": "cuối tuần",
+          "ipa": "/wi.kɛnd/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Bon week-end !",
+            "vi": "Cuối tuần vui vẻ!"
+          }
+        },
+        {
+          "fr": "l'année",
+          "vi": "năm (cả năm)",
+          "ipa": "/a.ne/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Bonne année !",
+            "vi": "Chúc mừng năm mới!"
+          }
+        },
+        {
+          "fr": "la date",
+          "vi": "ngày tháng",
+          "ipa": "/dat/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Quelle est la date aujourd'hui ?",
+            "vi": "Hôm nay là ngày mấy?"
+          }
+        },
+        {
+          "fr": "le calendrier",
+          "vi": "lịch",
+          "ipa": "/ka.lɑ̃.dʁi.je/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "tôt",
+          "vi": "sớm",
+          "ipa": "/to/",
+          "pos": "adv",
+          "example": {
+            "fr": "Je me lève tôt.",
+            "vi": "Tôi dậy sớm."
+          }
+        },
+        {
+          "fr": "tard",
+          "vi": "muộn",
+          "ipa": "/taʁ/",
+          "pos": "adv"
+        },
+        {
+          "fr": "en retard",
+          "vi": "đến muộn, trễ",
+          "ipa": "/ɑ̃ ʁə.taʁ/",
+          "pos": "expr",
+          "example": {
+            "fr": "Désolé, je suis en retard !",
+            "vi": "Xin lỗi, tôi đến muộn!"
+          }
+        },
+        {
+          "fr": "à l'heure",
+          "vi": "đúng giờ",
+          "ipa": "/a lœʁ/",
+          "pos": "expr",
+          "example": {
+            "fr": "Le train est à l'heure.",
+            "vi": "Tàu chạy đúng giờ."
+          }
+        },
+        {
+          "fr": "le centime",
+          "vi": "xu (1/100 euro)",
+          "ipa": "/sɑ̃.tim/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Ça coûte deux euros cinquante centimes.",
+            "vi": "Cái này giá hai euro năm mươi xu."
+          }
+        }
       ]
     },
     {
@@ -43,8 +770,231 @@
       "title": "Gia đình & bạn bè",
       "titleFr": "La famille et les amis",
       "lessons": [
-        { "slug": "gia-dinh", "title": "Gia đình tôi" },
-        { "slug": "mieu-ta-nguoi", "title": "Miêu tả ngoại hình & tính cách" }
+        {
+          "slug": "gia-dinh",
+          "title": "Gia đình tôi"
+        },
+        {
+          "slug": "mieu-ta-nguoi",
+          "title": "Miêu tả ngoại hình & tính cách"
+        }
+      ],
+      "extraVocab": [
+        {
+          "fr": "le cousin",
+          "vi": "anh/em họ (nam)",
+          "ipa": "/ku.zɛ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Mon cousin habite à Huế.",
+            "vi": "Anh họ tôi sống ở Huế."
+          }
+        },
+        {
+          "fr": "la cousine",
+          "vi": "chị/em họ (nữ)",
+          "ipa": "/ku.zin/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "le neveu",
+          "vi": "cháu trai (con của anh chị em)",
+          "ipa": "/nə.vø/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "la nièce",
+          "vi": "cháu gái (con của anh chị em)",
+          "ipa": "/njɛs/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "les grands-parents",
+          "vi": "ông bà",
+          "ipa": "/ɡʁɑ̃.pa.ʁɑ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Mes grands-parents habitent à la campagne.",
+            "vi": "Ông bà tôi sống ở quê."
+          }
+        },
+        {
+          "fr": "le bébé",
+          "vi": "em bé",
+          "ipa": "/be.be/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "le copain",
+          "vi": "bạn (nam, thân mật); bạn trai",
+          "ipa": "/kɔ.pɛ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "C'est mon copain Paul.",
+            "vi": "Đây là bạn tôi, Paul."
+          }
+        },
+        {
+          "fr": "la copine",
+          "vi": "bạn (nữ, thân mật); bạn gái",
+          "ipa": "/kɔ.pin/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "le voisin",
+          "vi": "hàng xóm (nam)",
+          "ipa": "/vwa.zɛ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Mon voisin est très gentil.",
+            "vi": "Ông hàng xóm của tôi rất tốt bụng."
+          }
+        },
+        {
+          "fr": "la voisine",
+          "vi": "hàng xóm (nữ)",
+          "ipa": "/vwa.zin/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "marié, mariée",
+          "vi": "đã kết hôn (nam / nữ)",
+          "ipa": "/ma.ʁje/",
+          "pos": "adj",
+          "example": {
+            "fr": "Ma sœur est mariée.",
+            "vi": "Chị gái tôi đã lập gia đình."
+          }
+        },
+        {
+          "fr": "célibataire",
+          "vi": "độc thân",
+          "ipa": "/se.li.ba.tɛʁ/",
+          "pos": "adj",
+          "example": {
+            "fr": "Mon frère est célibataire.",
+            "vi": "Anh trai tôi độc thân."
+          }
+        },
+        {
+          "fr": "aîné, aînée",
+          "vi": "lớn nhất, cả (anh/chị cả)",
+          "ipa": "/e.ne/",
+          "pos": "adj",
+          "example": {
+            "fr": "C'est ma sœur aînée.",
+            "vi": "Đây là chị cả của tôi."
+          }
+        },
+        {
+          "fr": "cadet, cadette",
+          "vi": "út, nhỏ hơn (em)",
+          "ipa": "/ka.dɛ/ – /ka.dɛt/",
+          "pos": "adj",
+          "example": {
+            "fr": "Mon frère cadet a dix ans.",
+            "vi": "Em trai tôi mười tuổi."
+          }
+        },
+        {
+          "fr": "vieux, vieille",
+          "vi": "già, cũ (nam / nữ)",
+          "ipa": "/vjø/ – /vjɛj/",
+          "pos": "adj"
+        },
+        {
+          "fr": "blond, blonde",
+          "vi": "tóc vàng (nam / nữ)",
+          "ipa": "/blɔ̃/ – /blɔ̃d/",
+          "pos": "adj",
+          "example": {
+            "fr": "Julie est blonde.",
+            "vi": "Julie tóc vàng."
+          }
+        },
+        {
+          "fr": "roux, rousse",
+          "vi": "tóc đỏ hung (nam / nữ)",
+          "ipa": "/ʁu/ – /ʁus/",
+          "pos": "adj"
+        },
+        {
+          "fr": "court, courte",
+          "vi": "ngắn (nam / nữ)",
+          "ipa": "/kuʁ/ – /kuʁt/",
+          "pos": "adj",
+          "example": {
+            "fr": "Il a les cheveux courts.",
+            "vi": "Anh ấy tóc ngắn."
+          }
+        },
+        {
+          "fr": "les lunettes",
+          "vi": "kính đeo mắt",
+          "ipa": "/ly.nɛt/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Mon père porte des lunettes.",
+            "vi": "Bố tôi đeo kính."
+          }
+        },
+        {
+          "fr": "la barbe",
+          "vi": "râu (quai nón)",
+          "ipa": "/baʁb/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "intelligent, intelligente",
+          "vi": "thông minh (nam / nữ)",
+          "ipa": "/ɛ̃.te.li.ʒɑ̃/ – /ɛ̃.te.li.ʒɑ̃t/",
+          "pos": "adj"
+        },
+        {
+          "fr": "généreux, généreuse",
+          "vi": "hào phóng, rộng lượng (nam / nữ)",
+          "ipa": "/ʒe.ne.ʁø/ – /ʒe.ne.ʁøz/",
+          "pos": "adj"
+        },
+        {
+          "fr": "calme",
+          "vi": "điềm tĩnh, trầm tính; yên tĩnh",
+          "ipa": "/kalm/",
+          "pos": "adj",
+          "example": {
+            "fr": "Ma mère est calme.",
+            "vi": "Mẹ tôi điềm tĩnh."
+          }
+        },
+        {
+          "fr": "bavard, bavarde",
+          "vi": "nói nhiều, hay chuyện (nam / nữ)",
+          "ipa": "/ba.vaʁ/ – /ba.vaʁd/",
+          "pos": "adj"
+        },
+        {
+          "fr": "le chien",
+          "vi": "con chó",
+          "ipa": "/ʃjɛ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Nous avons un chien.",
+            "vi": "Nhà tôi có một con chó."
+          }
+        }
       ]
     },
     {
@@ -52,9 +1002,527 @@
       "title": "Cuộc sống hằng ngày",
       "titleFr": "La vie quotidienne",
       "lessons": [
-        { "slug": "o-quan-ca-phe", "title": "Ở quán cà phê" },
-        { "slug": "di-cho-mua-sam", "title": "Đi chợ & mua sắm" },
-        { "slug": "hoi-duong", "title": "Hỏi đường trong thành phố" }
+        {
+          "slug": "o-quan-ca-phe",
+          "title": "Ở quán cà phê"
+        },
+        {
+          "slug": "di-cho-mua-sam",
+          "title": "Đi chợ & mua sắm"
+        },
+        {
+          "slug": "hoi-duong",
+          "title": "Hỏi đường trong thành phố"
+        }
+      ],
+      "extraVocab": [
+        {
+          "fr": "le supermarché",
+          "vi": "siêu thị",
+          "ipa": "/sy.pɛʁ.maʁ.ʃe/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Je fais les courses au supermarché.",
+            "vi": "Tôi đi chợ ở siêu thị."
+          }
+        },
+        {
+          "fr": "la baguette",
+          "vi": "bánh mì que",
+          "ipa": "/ba.ɡɛt/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Une baguette, s'il vous plaît.",
+            "vi": "Cho tôi một ổ bánh mì que."
+          }
+        },
+        {
+          "fr": "le lait",
+          "vi": "sữa",
+          "ipa": "/lɛ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Un café au lait, s'il vous plaît.",
+            "vi": "Cho tôi một cà phê sữa."
+          }
+        },
+        {
+          "fr": "le beurre",
+          "vi": "bơ",
+          "ipa": "/bœʁ/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "l'œuf",
+          "vi": "quả trứng",
+          "ipa": "/œf/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Je voudrais six œufs.",
+            "vi": "Tôi muốn mua sáu quả trứng."
+          }
+        },
+        {
+          "fr": "la viande",
+          "vi": "thịt",
+          "ipa": "/vjɑ̃d/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "le poisson",
+          "vi": "cá",
+          "ipa": "/pwa.sɔ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Le vendredi, je mange du poisson.",
+            "vi": "Thứ Sáu nào tôi cũng ăn cá."
+          }
+        },
+        {
+          "fr": "le riz",
+          "vi": "gạo; cơm",
+          "ipa": "/ʁi/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Je mange du riz tous les jours.",
+            "vi": "Ngày nào tôi cũng ăn cơm."
+          }
+        },
+        {
+          "fr": "le légume",
+          "vi": "rau, củ",
+          "ipa": "/le.ɡym/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Les légumes sont frais.",
+            "vi": "Rau tươi."
+          }
+        },
+        {
+          "fr": "le fruit",
+          "vi": "trái cây",
+          "ipa": "/fʁɥi/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "le verre",
+          "vi": "cái cốc thuỷ tinh; ly",
+          "ipa": "/vɛʁ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Un verre d'eau, s'il vous plaît.",
+            "vi": "Cho tôi một cốc nước."
+          }
+        },
+        {
+          "fr": "la tasse",
+          "vi": "cái tách",
+          "ipa": "/tas/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "le gâteau",
+          "vi": "bánh ngọt",
+          "ipa": "/ɡa.to/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "le prix",
+          "vi": "giá",
+          "ipa": "/pʁi/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Quel est le prix ?",
+            "vi": "Giá bao nhiêu?"
+          }
+        },
+        {
+          "fr": "la carte bancaire",
+          "vi": "thẻ ngân hàng",
+          "ipa": "/kaʁt bɑ̃.kɛʁ/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Je peux payer par carte bancaire ?",
+            "vi": "Tôi trả bằng thẻ được không?"
+          }
+        },
+        {
+          "fr": "en espèces",
+          "vi": "bằng tiền mặt",
+          "ipa": "/ɑ̃.n‿ɛs.pɛs/",
+          "pos": "expr",
+          "example": {
+            "fr": "Je paie en espèces.",
+            "vi": "Tôi trả tiền mặt."
+          }
+        },
+        {
+          "fr": "la caisse",
+          "vi": "quầy thu ngân",
+          "ipa": "/kɛs/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Payez à la caisse, s'il vous plaît.",
+            "vi": "Mời bạn thanh toán ở quầy."
+          }
+        },
+        {
+          "fr": "le pantalon",
+          "vi": "cái quần dài",
+          "ipa": "/pɑ̃.ta.lɔ̃/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "la chemise",
+          "vi": "áo sơ mi",
+          "ipa": "/ʃə.miz/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "la chaussure",
+          "vi": "chiếc giày",
+          "ipa": "/ʃo.syʁ/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Ces chaussures sont trop petites.",
+            "vi": "Đôi giày này chật quá."
+          }
+        },
+        {
+          "fr": "la place",
+          "vi": "quảng trường",
+          "ipa": "/plas/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "le carrefour",
+          "vi": "ngã tư",
+          "ipa": "/kaʁ.fuʁ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Au carrefour, tournez à droite.",
+            "vi": "Đến ngã tư thì rẽ phải."
+          }
+        },
+        {
+          "fr": "le pont",
+          "vi": "cây cầu",
+          "ipa": "/pɔ̃/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "l'arrêt de bus",
+          "vi": "trạm xe buýt",
+          "ipa": "/a.ʁɛ də bys/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "L'arrêt de bus est devant la poste.",
+            "vi": "Trạm xe buýt ở trước bưu điện."
+          }
+        },
+        {
+          "fr": "la poste",
+          "vi": "bưu điện",
+          "ipa": "/pɔst/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "le centre-ville",
+          "vi": "trung tâm thành phố",
+          "ipa": "/sɑ̃.tʁə.vil/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "J'habite dans le centre-ville.",
+            "vi": "Tôi sống ở trung tâm thành phố."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "nha-thoi-tiet",
+      "title": "Nhà ở & thời tiết",
+      "titleFr": "Chez moi et la météo",
+      "lessons": [
+        {
+          "slug": "thoi-tiet-mua",
+          "title": "Thời tiết & bốn mùa"
+        },
+        {
+          "slug": "nha-o-do-vat",
+          "title": "Nhà ở & đồ vật"
+        }
+      ],
+      "extraVocab": [
+        {
+          "fr": "la neige",
+          "vi": "tuyết",
+          "ipa": "/nɛʒ/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Les enfants jouent dans la neige.",
+            "vi": "Bọn trẻ chơi trong tuyết."
+          }
+        },
+        {
+          "fr": "l'orage",
+          "vi": "cơn dông",
+          "ipa": "/ɔ.ʁaʒ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Il y a un orage ce soir.",
+            "vi": "Tối nay có dông."
+          }
+        },
+        {
+          "fr": "le brouillard",
+          "vi": "sương mù",
+          "ipa": "/bʁu.jaʁ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Il y a du brouillard ce matin.",
+            "vi": "Sáng nay có sương mù."
+          }
+        },
+        {
+          "fr": "il fait doux",
+          "vi": "trời ấm áp, dễ chịu",
+          "ipa": "/il fɛ du/",
+          "pos": "expr",
+          "example": {
+            "fr": "Au printemps, il fait doux.",
+            "vi": "Vào mùa xuân, trời ấm áp dễ chịu."
+          }
+        },
+        {
+          "fr": "il fait gris",
+          "vi": "trời âm u",
+          "ipa": "/il fɛ ɡʁi/",
+          "pos": "expr"
+        },
+        {
+          "fr": "le ciel",
+          "vi": "bầu trời",
+          "ipa": "/sjɛl/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Le ciel est bleu.",
+            "vi": "Bầu trời xanh."
+          }
+        },
+        {
+          "fr": "nuageux, nuageuse",
+          "vi": "nhiều mây (nam / nữ)",
+          "ipa": "/nɥa.ʒø/ – /nɥa.ʒøz/",
+          "pos": "adj",
+          "example": {
+            "fr": "Demain, le temps est nuageux.",
+            "vi": "Ngày mai trời nhiều mây."
+          }
+        },
+        {
+          "fr": "ensoleillé, ensoleillée",
+          "vi": "nắng, có nắng (nam / nữ)",
+          "ipa": "/ɑ̃.sɔ.le.je/",
+          "pos": "adj"
+        },
+        {
+          "fr": "humide",
+          "vi": "ẩm ướt",
+          "ipa": "/y.mid/",
+          "pos": "adj",
+          "example": {
+            "fr": "En été, Hanoï est très humide.",
+            "vi": "Mùa hè, Hà Nội rất ẩm."
+          }
+        },
+        {
+          "fr": "sec, sèche",
+          "vi": "khô (nam / nữ)",
+          "ipa": "/sɛk/ – /sɛʃ/",
+          "pos": "adj"
+        },
+        {
+          "fr": "le manteau",
+          "vi": "áo khoác dày (áo măng tô)",
+          "ipa": "/mɑ̃.to/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Prends ton manteau, il fait froid !",
+            "vi": "Mang áo khoác theo đi, trời lạnh đấy!"
+          }
+        },
+        {
+          "fr": "l'écharpe",
+          "vi": "khăn quàng cổ",
+          "ipa": "/e.ʃaʁp/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "le bonnet",
+          "vi": "mũ len",
+          "ipa": "/bɔ.nɛ/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "le loyer",
+          "vi": "tiền thuê nhà",
+          "ipa": "/lwa.je/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Le loyer est de quatre cents euros.",
+            "vi": "Tiền thuê nhà là bốn trăm euro."
+          }
+        },
+        {
+          "fr": "le propriétaire",
+          "vi": "chủ nhà (nam)",
+          "ipa": "/pʁɔ.pʁi.je.tɛʁ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Je paie le loyer au propriétaire.",
+            "vi": "Tôi trả tiền thuê cho chủ nhà."
+          }
+        },
+        {
+          "fr": "la résidence universitaire",
+          "vi": "ký túc xá sinh viên",
+          "ipa": "/ʁe.zi.dɑ̃s y.ni.vɛʁ.si.tɛʁ/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "J'habite dans une résidence universitaire.",
+            "vi": "Tôi sống ở ký túc xá."
+          }
+        },
+        {
+          "fr": "l'étage",
+          "vi": "tầng (lầu)",
+          "ipa": "/e.taʒ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "J'habite au troisième étage.",
+            "vi": "Tôi sống ở tầng ba."
+          }
+        },
+        {
+          "fr": "l'ascenseur",
+          "vi": "thang máy",
+          "ipa": "/a.sɑ̃.sœʁ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Il n'y a pas d'ascenseur.",
+            "vi": "Không có thang máy."
+          }
+        },
+        {
+          "fr": "l'escalier",
+          "vi": "cầu thang",
+          "ipa": "/ɛs.ka.lje/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "le mur",
+          "vi": "bức tường",
+          "ipa": "/myʁ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Il y a une photo sur le mur.",
+            "vi": "Trên tường có một bức ảnh."
+          }
+        },
+        {
+          "fr": "la douche",
+          "vi": "vòi sen; việc tắm",
+          "ipa": "/duʃ/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Il y a une douche dans la salle de bains.",
+            "vi": "Trong phòng tắm có vòi sen."
+          }
+        },
+        {
+          "fr": "le four",
+          "vi": "lò nướng",
+          "ipa": "/fuʁ/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "meublé, meublée",
+          "vi": "có sẵn đồ đạc (nam / nữ)",
+          "ipa": "/mœ.ble/",
+          "pos": "adj",
+          "example": {
+            "fr": "Je cherche un studio meublé.",
+            "vi": "Tôi tìm một căn studio có sẵn đồ."
+          }
+        },
+        {
+          "fr": "clair, claire",
+          "vi": "sáng sủa (nam / nữ)",
+          "ipa": "/klɛʁ/",
+          "pos": "adj"
+        },
+        {
+          "fr": "bruyant, bruyante",
+          "vi": "ồn ào (nam / nữ)",
+          "ipa": "/bʁɥi.jɑ̃/ – /bʁɥi.jɑ̃t/",
+          "pos": "adj",
+          "example": {
+            "fr": "La rue est bruyante.",
+            "vi": "Con phố ồn ào."
+          }
+        },
+        {
+          "fr": "l'ordinateur",
+          "vi": "máy tính",
+          "ipa": "/ɔʁ.di.na.tœʁ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Mon ordinateur est sur le bureau.",
+            "vi": "Máy tính của tôi ở trên bàn học."
+          }
+        }
       ]
     }
   ]

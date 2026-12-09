@@ -19,7 +19,7 @@ export default function VocabIndexPage() {
       <ul className="mt-10 grid gap-5 sm:grid-cols-2">
         {LEVELS.map((lv) => {
           const lessons = getLessons(lv);
-          const words = new Set(lessons.flatMap((l) => l.vocab.map((v) => v.fr))).size;
+          const words = new Set([...lessons.flatMap((l) => l.vocab.map((v) => v.fr)), ...getSyllabus(lv).units.flatMap((u) => (u.extraVocab ?? []).map((v) => v.fr))]).size;
           return (
             <li key={lv}>
               <Link href={`/tu-vung/${lv}`} className="sticker group flex h-full items-center gap-4 bg-card p-6 transition hover:-translate-y-1">

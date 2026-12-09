@@ -1,0 +1,284 @@
+{
+  "slug": "cac-thi-hoan-thanh",
+  "level": "b2",
+  "unit": "ngu-phap-nang-cao",
+  "title": "Subjonctif passé, conditionnel passé, futur antérieur",
+  "titleFr": "Les temps composés : subjonctif passé, conditionnel passé, futur antérieur",
+  "summary": "Ba thì ghép giúp bạn nói về những việc « đã xong »: vui vì bạn đã đỗ (subjonctif passé), tiếc vì lẽ ra đã chọn khác (conditionnel passé), hứa sẽ làm xong trước hạn (futur antérieur). Rất cần để kể chuyện học hành, nói về tiếc nuối và lập kế hoạch học tập.",
+  "minutes": 25,
+  "objectives": [
+    "Chia đúng subjonctif passé, conditionnel passé và futur antérieur với avoir / être",
+    "Dùng subjonctif passé sau bien que, content que, il faut que… khi hành động đã hoàn thành",
+    "Diễn đạt tiếc nuối, trách móc, thông tin chưa xác nhận và giả định trái quá khứ (si + plus-que-parfait) bằng conditionnel passé",
+    "Dùng futur antérieur sau quand, dès que, une fois que và trước một mốc thời hạn; dùng nó để phỏng đoán"
+  ],
+  "vocab": [
+    { "fr": "date limite", "vi": "hạn chót", "ipa": "/dat li.mit/", "gender": "f", "pos": "n", "example": { "fr": "La date limite d'inscription est le 15 septembre.", "vi": "Hạn chót đăng ký là ngày 15 tháng Chín." } },
+    { "fr": "échéance", "vi": "thời hạn, hạn phải hoàn thành", "ipa": "/e.ʃe.ɑ̃s/", "gender": "f", "pos": "n", "example": { "fr": "À cette échéance, nous aurons terminé la première partie du projet.", "vi": "Đến hạn đó, chúng ta sẽ hoàn thành xong phần đầu của dự án." } },
+    { "fr": "délai", "vi": "khoảng thời gian cho phép, thời hạn", "ipa": "/de.lɛ/", "gender": "m", "pos": "n", "example": { "fr": "Vous avez un délai de deux semaines pour rendre le dossier.", "vi": "Bạn có hai tuần để nộp hồ sơ." } },
+    { "fr": "rendre", "vi": "nộp (bài, luận văn)", "ipa": "/ʁɑ̃dʁ/", "pos": "v", "example": { "fr": "Il faut que vous ayez rendu votre rapport avant vendredi.", "vi": "Các bạn phải nộp xong báo cáo trước thứ Sáu." } },
+    { "fr": "soutenir", "vi": "bảo vệ (luận văn, luận án)", "ipa": "/sut.niʁ/", "pos": "v", "example": { "fr": "Elle soutiendra son mémoire en septembre.", "vi": "Cô ấy sẽ bảo vệ luận văn vào tháng Chín." } },
+    { "fr": "valider", "vi": "qua (môn, học kỳ), được công nhận tín chỉ", "ipa": "/va.li.de/", "pos": "v", "example": { "fr": "D'ici juin, j'aurai validé tous mes crédits.", "vi": "Từ giờ đến tháng Sáu, tôi sẽ qua hết các tín chỉ." } },
+    { "fr": "redoubler", "vi": "học lại (lưu ban) một năm", "ipa": "/ʁə.du.ble/", "pos": "v", "example": { "fr": "Si elle avait raté ce partiel, elle aurait redoublé.", "vi": "Nếu trượt bài thi đó, cô ấy đã phải học lại." } },
+    { "fr": "se réorienter", "vi": "chuyển hướng học, đổi ngành", "ipa": "/sə ʁe.ɔ.ʁjɑ̃.te/", "pos": "v", "example": { "fr": "Après sa première année, il s'est réorienté vers l'informatique.", "vi": "Sau năm thứ nhất, anh ấy chuyển sang ngành tin học." } },
+    { "fr": "regretter", "vi": "tiếc, hối tiếc", "ipa": "/ʁə.ɡʁɛ.te/", "pos": "v", "example": { "fr": "Je regrette que tu ne sois pas venu à ma soutenance.", "vi": "Tôi tiếc là bạn đã không đến buổi bảo vệ của tôi." } },
+    { "fr": "regret", "vi": "sự hối tiếc", "ipa": "/ʁə.ɡʁɛ/", "gender": "m", "pos": "n", "example": { "fr": "Mon seul regret, c'est de ne pas avoir appris le français plus tôt.", "vi": "Điều tôi tiếc duy nhất là đã không học tiếng Pháp sớm hơn." } },
+    { "fr": "reproche", "vi": "lời trách móc", "ipa": "/ʁə.pʁɔʃ/", "gender": "m", "pos": "n", "example": { "fr": "Ce n'est pas un reproche, mais tu aurais pu me prévenir.", "vi": "Không phải mình trách đâu, nhưng lẽ ra cậu có thể báo trước cho mình." } },
+    { "fr": "j'aurais dû", "vi": "lẽ ra tôi phải (đã làm)", "ipa": "/ʒɔ.ʁɛ dy/", "pos": "expr", "example": { "fr": "J'aurais dû m'inscrire plus tôt.", "vi": "Lẽ ra tôi phải đăng ký sớm hơn." } },
+    { "fr": "j'aurais pu", "vi": "lẽ ra tôi đã có thể", "ipa": "/ʒɔ.ʁɛ py/", "pos": "expr", "example": { "fr": "J'aurais pu demander une bourse, mais je ne le savais pas.", "vi": "Lẽ ra tôi đã có thể xin học bổng, nhưng tôi không biết điều đó." } },
+    { "fr": "à ta place", "vi": "nếu mình là cậu", "ipa": "/a ta plas/", "pos": "expr", "example": { "fr": "À ta place, j'aurais choisi l'autre master.", "vi": "Nếu là cậu, mình đã chọn chương trình thạc sĩ kia." } },
+    { "fr": "d'ici", "vi": "từ giờ đến (một mốc thời gian)", "ipa": "/di.si/", "pos": "prep", "example": { "fr": "D'ici la fin du mois, nous aurons fini le chapitre deux.", "vi": "Từ giờ đến cuối tháng, chúng ta sẽ làm xong chương hai." } },
+    { "fr": "dès que", "vi": "ngay khi", "ipa": "/dɛ kə/", "pos": "conj", "example": { "fr": "Dès que j'aurai reçu mes résultats, je t'appellerai.", "vi": "Ngay khi nhận được kết quả, mình sẽ gọi cho cậu." } },
+    { "fr": "une fois que", "vi": "một khi (đã)", "ipa": "/yn fwa kə/", "pos": "conj", "example": { "fr": "Une fois que tu auras trouvé un logement, tout sera plus simple.", "vi": "Một khi cậu đã tìm được chỗ ở, mọi chuyện sẽ đơn giản hơn." } },
+    { "fr": "d'après", "vi": "theo (nguồn tin)", "ipa": "/da.pʁɛ/", "pos": "prep", "example": { "fr": "D'après la rumeur, la date limite aurait été repoussée.", "vi": "Theo lời đồn, hạn chót có lẽ đã được lùi lại." } },
+    { "fr": "imprévu", "vi": "việc bất ngờ, sự cố ngoài dự kiến", "ipa": "/ɛ̃.pʁe.vy/", "gender": "m", "pos": "n", "example": { "fr": "Sauf imprévu, j'aurai fini mon stage fin août.", "vi": "Nếu không có gì bất ngờ, tôi sẽ thực tập xong vào cuối tháng Tám." } },
+    { "fr": "se réjouir que", "vi": "vui mừng vì (+ subjonctif)", "ipa": "/sə ʁe.ʒwiʁ kə/", "pos": "v", "example": { "fr": "Je me réjouis que vous ayez obtenu votre visa.", "vi": "Tôi mừng là bạn đã nhận được visa." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Subjonctif passé: việc đã hoàn thành sau que",
+      "body": [
+        "Cả ba thì trong bài đều là **thì ghép**: **trợ động từ avoir / être + quá khứ phân từ**, với đúng quy tắc chọn trợ động từ và hoà hợp như passé composé. Chỉ có **trợ động từ** thay đổi: ở subjonctif passé, nó chia ở **subjonctif présent**: {{que j'aie fini}}, {{qu'elle soit partie}}, {{que nous nous soyons inscrits}}.",
+        "Dùng subjonctif passé ở **mọi chỗ cần subjonctif** (sau cảm xúc, nghi ngờ, bien que, il faut que…) khi hành động trong mệnh đề que **đã xảy ra trước** hành động chính. So sánh: {{Je suis content que tu réussisses.}} (bạn đang / sẽ thành công) – {{Je suis content que tu aies réussi.}} (bạn đã đỗ rồi).",
+        "Subjonctif passé còn diễn tả việc **phải hoàn thành trước một hạn chót** trong tương lai: {{Il faut que vous ayez rendu votre mémoire avant le 15 juin.}} — tức là đến 15/6 việc nộp phải **xong**.",
+        "Với **bien que**, đây là cách tự nhiên để nhượng bộ về một việc đã qua: {{Bien qu'elle ait envoyé son dossier en retard, elle a été acceptée.}}"
+      ],
+      "table": {
+        "headers": ["Chủ ngữ", "Với avoir", "Với être"],
+        "rows": [
+          ["je", "que j'aie fini", "que je sois arrivé"],
+          ["tu", "que tu aies réussi", "que tu sois venu"],
+          ["il / elle", "qu'il ait compris", "qu'elle soit partie"],
+          ["nous", "que nous ayons rendu", "que nous soyons rentrés"],
+          ["vous", "que vous ayez choisi", "que vous vous soyez inscrits"],
+          ["ils / elles", "qu'ils aient validé", "qu'elles se soient réorientées"]
+        ],
+        "speak": [1, 2]
+      },
+      "examples": [
+        { "fr": "Je suis ravie que tu aies validé ton semestre.", "vi": "Mình rất vui là cậu đã qua học kỳ." },
+        { "fr": "Bien qu'il ait beaucoup révisé, il a eu du mal au partiel.", "vi": "Mặc dù đã ôn rất nhiều, anh ấy vẫn chật vật trong bài thi." },
+        { "fr": "Je doute qu'elle soit déjà rentrée au Vietnam.", "vi": "Tôi không chắc là cô ấy đã về Việt Nam rồi." }
+      ],
+      "tip": "Tiếng Việt chỉ cần thêm « **đã** » nên nhiều bạn viết « Je suis content que tu **as** réussi ». Sai hai lần: sau content que phải dùng subjonctif, và việc đã xong thì dùng **subjonctif passé**: {{que tu aies réussi}}. Phát âm: aie, aies, ait, aient đều đọc là /ɛ/ — chỉ khác nhau khi viết."
+    },
+    {
+      "type": "grammar",
+      "title": "Conditionnel passé: tiếc nuối, trách móc, tin chưa xác nhận",
+      "body": [
+        "Cách chia: **avoir / être ở conditionnel présent + quá khứ phân từ**: {{j'aurais aimé}}, {{tu aurais dû}}, {{il serait venu}}, {{nous aurions pu}}, {{elles se seraient trompées}}. Conditionnel passé nói về điều **đã không xảy ra** trong quá khứ.",
+        "**1. Tiếc nuối**: {{J'aurais aimé étudier la médecine.}} Với **devoir** và **pouvoir**, nó tạo hai cụm rất hay dùng: **j'aurais dû** (lẽ ra tôi phải) và **j'aurais pu** (lẽ ra tôi đã có thể).",
+        "**2. Trách móc** (reproche): đổi chủ ngữ sang tu / vous: {{Tu aurais pu me prévenir !}}, {{Vous auriez dû vérifier la date limite.}}",
+        "**3. Thông tin chưa được xác nhận**, rất hay gặp trên báo đài: {{Selon la presse, la réforme aurait été reportée.}} = có lẽ đã bị hoãn, nhưng nhà báo không khẳng định.",
+        "**4. Giả định trái với quá khứ**: **si + plus-que-parfait → conditionnel passé**: {{Si j'avais su, je me serais inscrit en droit.}} Nếu hệ quả nằm ở **hiện tại**, dùng conditionnel présent: {{Si j'avais choisi l'informatique, je serais aujourd'hui en stage.}}"
+      ],
+      "table": {
+        "headers": ["Cách dùng", "Ví dụ", "Nghĩa"],
+        "rows": [
+          ["Tiếc nuối", "J'aurais aimé étudier la médecine.", "Tôi đã rất muốn học y (nhưng không được)."],
+          ["Tự trách", "J'aurais dû m'inscrire plus tôt.", "Lẽ ra tôi phải đăng ký sớm hơn."],
+          ["Trách móc", "Tu aurais pu me prévenir !", "Lẽ ra cậu có thể báo cho mình chứ!"],
+          ["Tin chưa xác nhận", "Selon la presse, la réforme aurait été reportée.", "Theo báo chí, cuộc cải cách có lẽ đã bị hoãn."],
+          ["Si + plus-que-parfait", "Si j'avais su, je ne serais pas venu.", "Nếu biết trước thì tôi đã không đến."]
+        ],
+        "speak": [1]
+      },
+      "examples": [
+        { "fr": "À ta place, j'aurais demandé un rendez-vous au responsable du master.", "vi": "Nếu là cậu, mình đã xin gặp người phụ trách chương trình thạc sĩ." },
+        { "fr": "Si nous étions partis plus tôt, nous n'aurions pas raté le train.", "vi": "Nếu chúng ta đi sớm hơn thì đã không lỡ tàu." },
+        { "fr": "D'après le communiqué, aucun étudiant n'aurait été blessé.", "vi": "Theo thông cáo, có lẽ không sinh viên nào bị thương." }
+      ],
+      "tip": "Lỗi kinh điển, ngay cả người Pháp cũng mắc: « **Si j'aurais su** ». Sau **si** giả định **không bao giờ** dùng conditionnel: phải là {{Si j'avais su}}. Mẹo nhớ: « Les scies n'aiment pas les raies » (si không đi với -rait). Ngoài ra, j'aurais dû /ʒɔ.ʁɛ dy/ và j'aurai dû (futur antérieur) đọc gần giống nhau — hãy dựa vào ngữ cảnh."
+    },
+    {
+      "type": "grammar",
+      "title": "Futur antérieur: xong trước một mốc tương lai",
+      "body": [
+        "Cách chia: **avoir / être ở futur simple + quá khứ phân từ**: {{j'aurai fini}}, {{tu seras arrivé}}, {{nous aurons rendu}}, {{ils se seront inscrits}}. Thì này diễn tả một việc **sẽ hoàn thành trước** một việc khác hoặc một mốc thời gian trong tương lai.",
+        "**1. Sau quand, lorsque, dès que, une fois que, après que**: việc xảy ra trước dùng futur antérieur, việc xảy ra sau dùng futur simple: {{Quand j'aurai fini mon mémoire, je partirai en vacances.}} Lưu ý: **après que + indicatif** (không phải subjonctif): {{après que le jury aura délibéré}}.",
+        "**2. Trước một hạn chót**: {{D'ici juin, j'aurai validé tous mes crédits.}}, {{Avant la fin du mois, nous aurons rendu le rapport.}}",
+        "**3. Phỏng đoán về một việc đã xảy ra** (≈ il a dû…): {{Minh n'est pas venu au TD ? Il aura oublié.}} = chắc là cậu ấy quên rồi."
+      ],
+      "table": {
+        "headers": ["Cấu trúc", "Ví dụ", "Nghĩa"],
+        "rows": [
+          ["quand / lorsque", "Quand j'aurai fini mon mémoire, je partirai en vacances.", "Khi nào viết xong luận văn, tôi sẽ đi nghỉ."],
+          ["dès que", "Dès que tu auras reçu tes résultats, appelle-moi.", "Ngay khi nhận được kết quả, hãy gọi cho mình."],
+          ["une fois que", "Une fois que nous aurons rendu le rapport, nous serons libres.", "Một khi đã nộp báo cáo, chúng ta sẽ được rảnh."],
+          ["après que (+ indicatif)", "Les résultats seront affichés après que le jury aura délibéré.", "Kết quả sẽ được dán lên sau khi hội đồng đã họp xét."],
+          ["d'ici / avant + mốc", "D'ici juin, j'aurai validé tous mes crédits.", "Từ giờ đến tháng Sáu, tôi sẽ qua hết các tín chỉ."],
+          ["Phỏng đoán", "Il n'est pas venu ? Il aura oublié l'heure.", "Cậu ấy không đến à? Chắc là quên giờ rồi."]
+        ],
+        "speak": [1]
+      },
+      "examples": [
+        { "fr": "Lorsque vous aurez soutenu votre mémoire, vous recevrez une attestation de réussite.", "vi": "Khi đã bảo vệ luận văn, bạn sẽ nhận được giấy chứng nhận đạt." },
+        { "fr": "Sauf imprévu, nous aurons terminé l'enquête avant les vacances.", "vi": "Nếu không có gì bất ngờ, chúng tôi sẽ hoàn thành cuộc khảo sát trước kỳ nghỉ." },
+        { "fr": "Le colis n'est pas arrivé ; il se sera perdu.", "vi": "Gói hàng chưa đến; chắc là thất lạc rồi." }
+      ],
+      "tip": "Tiếng Việt nói « Khi nào tôi làm **xong**, tôi sẽ đi chơi » — không cần đánh dấu thì trong vế « khi ». Tiếng Pháp thì **bắt buộc**: tương lai sau quand phải là futur, và nếu việc đó xong trước thì là **futur antérieur**: {{Quand j'aurai fini, je sortirai.}} Viết « Quand j'ai fini, je sortirai » là lỗi giám khảo DELF B2 rất hay bắt."
+    },
+    {
+      "type": "dialogue",
+      "title": "Gặp người phụ trách đào tạo sau khi trượt một môn",
+      "context": "Tại văn phòng khoa Kinh tế của một trường đại học ở Toulouse, Lan (năm nhất thạc sĩ) gặp ông Moreau, người phụ trách đào tạo (responsable pédagogique), sau khi biết mình chưa qua học kỳ 1.",
+      "lines": [
+        { "speaker": "M. Moreau", "fr": "Bonjour Lan, asseyez-vous. Je suis content que vous ayez pris rendez-vous aussi vite après les résultats.", "vi": "Chào Lan, em ngồi đi. Tôi mừng là em đã hẹn gặp ngay sau khi có kết quả." },
+        { "speaker": "Lan", "fr": "Merci. Je suis un peu déçue, je dois dire. Si j'avais mieux organisé mon temps, j'aurais validé le semestre.", "vi": "Em cảm ơn thầy. Phải nói là em hơi thất vọng. Nếu em sắp xếp thời gian tốt hơn thì đã qua được học kỳ rồi." },
+        { "speaker": "M. Moreau", "fr": "Il ne vous manque qu'une seule matière, c'est rattrapable. Mais vous auriez dû venir me voir plus tôt, dès les premières difficultés.", "vi": "Em chỉ thiếu đúng một môn, vẫn thi lại được. Nhưng lẽ ra em nên đến gặp tôi sớm hơn, ngay từ khi mới gặp khó khăn." },
+        { "speaker": "Lan", "fr": "Vous avez raison. J'aurais pu demander de l'aide, mais je n'osais pas. Bien que j'aie assisté à tous les cours, je ne comprenais pas les exercices de statistiques.", "vi": "Thầy nói đúng. Lẽ ra em đã có thể nhờ giúp đỡ, nhưng em không dám. Mặc dù đã dự đủ các buổi học, em vẫn không hiểu bài tập thống kê." },
+        { "speaker": "M. Moreau", "fr": "Je vois. Pour la session de rattrapage, il faudra que vous ayez rendu le dossier de statistiques avant le 15 juin.", "vi": "Tôi hiểu. Với kỳ thi lại, em sẽ phải nộp xong hồ sơ bài tập thống kê trước ngày 15 tháng Sáu." },
+        { "speaker": "Lan", "fr": "D'accord. Une amie m'a dit que la date limite aurait été repoussée au 30 juin. C'est vrai ?", "vi": "Vâng ạ. Một người bạn bảo em là hạn chót có lẽ đã được lùi đến 30 tháng Sáu. Có đúng không ạ?" },
+        { "speaker": "M. Moreau", "fr": "Non, c'est une rumeur. Fiez-vous uniquement aux informations officielles. Quand vous aurez terminé le dossier, envoyez-le-moi pour une relecture.", "vi": "Không, đó là tin đồn. Em chỉ nên tin thông tin chính thức. Khi nào làm xong hồ sơ, em gửi tôi đọc lại nhé." },
+        { "speaker": "Lan", "fr": "Promis. D'ici la fin du mois, j'aurai revu tous les chapitres, et je me serai inscrite au tutorat.", "vi": "Em hứa ạ. Từ giờ đến cuối tháng, em sẽ ôn lại xong tất cả các chương, và sẽ đăng ký xong lớp phụ đạo." },
+        { "speaker": "M. Moreau", "fr": "Très bien. Ne vous inquiétez pas : une fois que vous aurez validé cette matière, vous passerez en deuxième année sans problème.", "vi": "Tốt lắm. Em đừng lo: một khi đã qua môn này, em sẽ lên năm hai mà không gặp vấn đề gì." },
+        { "speaker": "Lan", "fr": "Merci, monsieur. La prochaine fois, je viendrai vous voir avant qu'il soit trop tard !", "vi": "Em cảm ơn thầy. Lần sau em sẽ đến gặp thầy trước khi quá muộn!" }
+      ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "cac-thi-hoan-thanh-viet",
+        "title": "Article — Se tromper d'orientation : un échec ou une chance ?",
+        "prompt": "Le magazine des étudiants de votre université prépare un dossier intitulé « Se tromper d'orientation : un échec ou une chance ? ». Vous rédigez un article dans lequel vous racontez un choix d'études que vous regrettez ou que vous auriez pu faire différemment. Puis vous défendez, à l'aide d'arguments et d'exemples précis, l'idée que l'enseignement supérieur devrait mieux reconnaître le droit à l'erreur. Vous terminez en présentant vos projets pour les années à venir.\n(250 mots minimum)",
+        "promptVi": "Tạp chí sinh viên của trường bạn đang làm chuyên đề « Chọn sai ngành: thất bại hay cơ hội? ». Bạn viết một bài báo kể về một lựa chọn học tập mà bạn hối tiếc hoặc lẽ ra đã có thể làm khác. Sau đó, bằng lập luận và ví dụ cụ thể, bạn bảo vệ quan điểm rằng giáo dục đại học nên công nhận « quyền được sai » nhiều hơn. Cuối bài, bạn trình bày dự định của mình trong những năm tới. (Tối thiểu 250 từ)",
+        "level": "B2",
+        "rubric": "delf-b2-pe",
+        "minWords": 250,
+        "maxWords": 320,
+        "minutes": 60,
+        "checklist": [
+          "Có tiêu đề bài báo và giọng văn phù hợp với tạp chí sinh viên",
+          "Kể một lựa chọn học tập đáng tiếc bằng conditionnel passé (j'aurais dû, j'aurais aimé…) và ít nhất một câu si + plus-que-parfait",
+          "Có ít nhất hai lập luận về « droit à l'erreur », mỗi lập luận có ví dụ",
+          "Dùng subjonctif passé ít nhất hai lần (bien que…, je suis heureux que…, avant que…)",
+          "Phần dự định dùng futur antérieur (d'ici…, quand / une fois que + futur antérieur)",
+          "Bố cục rõ ràng với từ nối; tối thiểu 250 từ"
+        ],
+        "tips": [
+          "Mỗi phần của bài hợp với một thì: quá khứ đáng tiếc → conditionnel passé; nhượng bộ về điều đã qua → bien que + subjonctif passé; kế hoạch → futur antérieur.",
+          "Đừng quên quy tắc si: Si j'avais su… (plus-que-parfait), không bao giờ « si j'aurais ».",
+          "Dùng « Avec le recul, … » (nhìn lại) để mở phần tiếc nuối một cách tự nhiên.",
+          "Chú ý hoà hợp quá khứ phân từ với être: je me serais inscrite (nếu người viết là nữ)."
+        ],
+        "model": "Se tromper d'orientation : et si c'était une chance ?\n\nÀ dix-huit ans, j'ai choisi d'étudier la comptabilité à Hanoï. Ce n'était pas vraiment mon choix : mes parents auraient voulu que je devienne expert-comptable, et je n'ai pas osé les contredire. Avec le recul, j'aurais dû écouter davantage mes envies. Si j'avais pris le temps de me renseigner, je me serais sans doute inscrit en sciences de l'environnement dès le départ.\n\nPourtant, je ne considère pas ces deux années comme du temps perdu. Bien que je me sois trompé de voie, j'ai acquis des compétences en gestion qui me servent aujourd'hui. Mon cas n'a rien d'exceptionnel : beaucoup d'étudiants changent de filière, et certains réussissent bien mieux ensuite, parce qu'ils ont enfin trouvé leur voie.\n\nC'est pourquoi l'université devrait mieux reconnaître le droit à l'erreur. D'abord, il faudrait faciliter les passerelles entre les filières, afin qu'un étudiant n'ait pas à tout recommencer à zéro. Ensuite, les entretiens d'orientation devraient être proposés avant que les étudiants aient abandonné, et non après. J'aurais tellement aimé qu'un conseiller m'aide à réfléchir dès ma première année ! Enfin, les familles devraient voir une réorientation comme un choix mûri plutôt que comme un échec.\n\nQuant à moi, j'ai désormais un projet clair. D'ici deux ans, j'aurai obtenu mon master en gestion de l'environnement. Une fois que j'aurai acquis une première expérience professionnelle en France, je rentrerai au Vietnam pour travailler sur la protection du delta du Mékong.\n\nSe tromper n'est pas grave ; ce qui compte, c'est d'apprendre de ses erreurs. Je suis heureux d'avoir eu le courage de changer de voie, et je souhaite que d'autres étudiants osent faire de même.\n\nTran Minh Duc"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "cac-thi-hoan-thanh-noi",
+        "title": "Monologue suivi — Choisir son avenir à dix-huit ans ?",
+        "prompt": "Document : « Dès la terminale, les lycéens français doivent choisir les formations dans lesquelles ils souhaitent poursuivre leurs études. Beaucoup estiment qu'à dix-sept ou dix-huit ans, il est trop tôt pour décider de son avenir professionnel ; d'autres pensent au contraire qu'un choix précoce permet de construire un projet solide et de gagner du temps. »\nDégagez le problème soulevé par ce document, puis présentez votre point de vue de manière argumentée et organisée (introduction, plan annoncé, arguments illustrés d'exemples, conclusion). Vous défendrez ensuite votre position au cours d'un débat avec l'examinateur.",
+        "promptVi": "Tài liệu: « Ngay từ năm cuối cấp ba, học sinh Pháp phải chọn các chương trình đào tạo mà họ muốn theo học tiếp. Nhiều người cho rằng ở tuổi 17, 18 còn quá sớm để quyết định tương lai nghề nghiệp; người khác lại nghĩ rằng chọn sớm giúp xây dựng một dự định vững chắc và tiết kiệm thời gian. » Hãy nêu vấn đề mà tài liệu đặt ra, rồi trình bày quan điểm của bạn một cách có lập luận và có tổ chức (mở đầu, báo dàn ý, các lập luận có ví dụ, kết luận). Sau đó bạn bảo vệ lập trường khi tranh luận với giám khảo.",
+        "level": "B2",
+        "rubric": "delf-b2-po",
+        "prepSeconds": 1800,
+        "speakSeconds": 600,
+        "checklist": [
+          "Giới thiệu tài liệu và nêu problématique dưới dạng câu hỏi",
+          "Báo trước dàn ý rồi trình bày cả ưu điểm và rủi ro của việc chọn ngành sớm",
+          "Kể trải nghiệm cá nhân với conditionnel passé và si + plus-que-parfait (Si j'avais…, j'aurais…)",
+          "Dùng futur antérieur ít nhất một lần (quand / une fois que…, d'ici…)",
+          "Dùng subjonctif passé ít nhất một lần (bien que j'aie…, il faudrait que… ait…)",
+          "Kết luận rõ ràng và mở sang phần tranh luận"
+        ],
+        "tips": [
+          "Trải nghiệm chọn ngành ở Việt Nam là ví dụ rất tự nhiên: « Si j'avais été mieux informé, j'aurais choisi… ».",
+          "Để đề xuất giải pháp, kết hợp conditionnel présent và subjonctif passé: « Il serait souhaitable que chaque lycéen ait rencontré un conseiller avant de choisir. »",
+          "Khi giám khảo phản bác, bạn có thể đáp bằng giả định: « Si on avait laissé plus de temps aux jeunes, beaucoup n'auraient pas abandonné. »"
+        ],
+        "model": "Le document que j'ai choisi pose une question que se posent beaucoup de jeunes et de parents. En France, les lycéens doivent choisir leurs formations supérieures dès la terminale. Certains pensent qu'à dix-huit ans, il est trop tôt pour décider de son avenir ; d'autres estiment qu'un choix précoce permet de gagner du temps.\n\nOn peut donc se demander s'il est raisonnable de demander à des adolescents de choisir leur avenir si tôt. À mon avis, ce choix est nécessaire, mais il ne doit pas être définitif.\n\nJe présenterai d'abord les avantages d'un choix précoce, puis ses risques, et je terminerai par mon expérience personnelle.\n\nD'abord, il est vrai qu'un choix précoce a des avantages. Un lycéen qui sait ce qu'il veut faire peut se spécialiser plus vite. Quand il aura terminé ses études, vers vingt-trois ans, il aura déjà acquis de solides compétences, et parfois même une première expérience professionnelle.\n\nCependant, ce système comporte des risques. À dix-huit ans, on connaît mal les métiers, et on se laisse souvent influencer par ses parents ou ses amis. Beaucoup d'étudiants regrettent leur choix : ils auraient préféré prendre une année pour réfléchir, ou ils se seraient orientés autrement s'ils avaient été mieux informés.\n\nC'est un peu mon cas. Au Vietnam, j'ai choisi le commerce parce que tous mes amis le faisaient. Si j'avais été plus mûr, j'aurais choisi l'informatique dès le départ. Bien que j'aie réussi ma licence, je n'étais pas vraiment passionné. Heureusement, j'ai pu me réorienter en master en France.\n\nPour conclure, je pense qu'il faut choisir tôt, mais garder la possibilité de changer d'avis. Il serait souhaitable que chaque lycéen ait rencontré un conseiller d'orientation avant de faire son choix. Et une fois que les jeunes auront compris qu'une erreur n'est pas un échec, ils choisiront avec moins d'angoisse. Voilà, je suis prêt à en discuter avec vous."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Je suis ravi que tu ___ ton semestre.",
+      "options": ["as validé", "aies validé", "auras validé", "aurais validé"],
+      "answer": 1,
+      "explain": "« Être ravi que » + subjonctif; việc qua học kỳ đã xong → subjonctif passé « que tu aies validé »."
+    },
+    {
+      "type": "fill",
+      "sentence": "Si j'avais su, je ___ inscrit plus tôt.",
+      "answers": ["me serais"],
+      "vi": "Nếu biết trước, tôi đã đăng ký sớm hơn.",
+      "hint": "s'inscrire, conditionnel passé, ngôi je",
+      "explain": "Si + plus-que-parfait → conditionnel passé. S'inscrire dùng trợ động từ être: je me serais inscrit."
+    },
+    {
+      "type": "fill",
+      "sentence": "Quand tu ___ fini ton mémoire, on fêtera ça !",
+      "answers": ["auras"],
+      "vi": "Khi nào cậu viết xong luận văn, chúng ta sẽ ăn mừng!",
+      "hint": "avoir, futur simple, ngôi tu (để tạo futur antérieur)",
+      "explain": "Việc viết xong xảy ra trước việc ăn mừng (futur simple) → futur antérieur: tu auras fini."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào là thông tin CHƯA ĐƯỢC XÁC NHẬN?",
+      "options": ["Le ministère a augmenté les frais d'inscription.", "Le ministère augmentera les frais d'inscription.", "Le ministère aurait augmenté les frais d'inscription.", "Le ministère avait augmenté les frais d'inscription."],
+      "answer": 2,
+      "explain": "Conditionnel passé « aurait augmenté » là cách báo chí đưa tin chưa được kiểm chứng."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Tu ___ me prévenir que le TD était annulé !",
+      "options": ["aurais pu", "auras pu", "aies pu", "avais pu"],
+      "answer": 0,
+      "explain": "Trách móc về một việc đã không làm trong quá khứ → conditionnel passé « tu aurais pu »."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "j'aurais dû", "vi": "lẽ ra tôi phải" },
+        { "fr": "j'aurais pu", "vi": "lẽ ra tôi đã có thể" },
+        { "fr": "quand j'aurai fini", "vi": "khi nào tôi làm xong" },
+        { "fr": "bien qu'il soit parti", "vi": "mặc dù anh ấy đã đi" },
+        { "fr": "il aura oublié", "vi": "chắc là anh ấy đã quên" },
+        { "fr": "si j'avais su", "vi": "nếu tôi biết trước" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Minh n'est pas venu au partiel. Câu nào diễn đạt một PHỎNG ĐOÁN bằng futur antérieur?",
+      "options": ["Il a oublié la date.", "Il oubliera la date.", "Il oubliait la date.", "Il aura oublié la date."],
+      "answer": 3,
+      "explain": "Futur antérieur « il aura oublié » ở đây không nói về tương lai mà mang nghĩa « chắc là cậu ấy đã quên »."
+    },
+    {
+      "type": "fill",
+      "sentence": "Il faut que vous ___ rendu votre rapport avant vendredi.",
+      "answers": ["ayez"],
+      "vi": "Các bạn phải nộp xong báo cáo trước thứ Sáu.",
+      "hint": "avoir, subjonctif présent, ngôi vous",
+      "explain": "« Il faut que » + subjonctif; việc phải hoàn thành trước hạn chót → subjonctif passé « que vous ayez rendu »."
+    },
+    {
+      "type": "fill",
+      "sentence": "D'ici juin, nous ___ terminé tous nos examens.",
+      "answers": ["aurons"],
+      "vi": "Từ giờ đến tháng Sáu, chúng tôi sẽ thi xong tất cả các môn.",
+      "hint": "avoir, futur simple, ngôi nous",
+      "explain": "« D'ici juin » là mốc trong tương lai; việc sẽ xong trước mốc đó → futur antérieur « nous aurons terminé »."
+    },
+    {
+      "type": "dictation",
+      "fr": "Si j'avais su, j'aurais choisi une autre filière.",
+      "vi": "Nếu biết trước, tôi đã chọn một ngành khác."
+    },
+    {
+      "type": "reorder",
+      "fr": "Dès que j'aurai obtenu mon diplôme, je chercherai un emploi.",
+      "vi": "Ngay khi lấy được bằng, tôi sẽ tìm việc làm."
+    },
+    {
+      "type": "speak",
+      "fr": "Je regrette que tu ne sois pas venu à ma soutenance.",
+      "vi": "Mình tiếc là cậu đã không đến buổi bảo vệ của mình."
+    }
+  ]
+}

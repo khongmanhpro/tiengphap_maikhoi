@@ -1,0 +1,230 @@
+{
+  "slug": "thoi-tiet-mua",
+  "level": "a1",
+  "unit": "nha-thoi-tiet",
+  "title": "Thời tiết & bốn mùa",
+  "titleFr": "La météo et les saisons",
+  "summary": "Hỏi và nói về thời tiết (il fait beau, il pleut, il y a du vent…), gọi tên bốn mùa với au printemps, en été, en automne, en hiver và bắt chuyện xã giao về trời nắng mưa như người Pháp.",
+  "minutes": 15,
+  "objectives": [
+    "Hỏi thời tiết: « Quel temps fait-il ? » và trả lời với il fait…, il pleut, il neige, il y a du…",
+    "Nói nhiệt độ: Il fait vingt degrés, il fait moins deux",
+    "Gọi tên bốn mùa và dùng đúng au printemps / en été / en automne / en hiver",
+    "Bắt chuyện xã giao về thời tiết và phân biệt « il fait froid » với « j'ai froid »"
+  ],
+  "vocab": [
+    { "fr": "la météo", "vi": "dự báo thời tiết; thời tiết", "ipa": "/me.te.o/", "gender": "f", "pos": "n", "example": { "fr": "La météo dit qu'il pleut demain.", "vi": "Dự báo thời tiết nói ngày mai trời mưa." } },
+    { "fr": "il fait beau", "vi": "trời đẹp, trời nắng ráo", "ipa": "/il fɛ bo/", "pos": "expr", "example": { "fr": "Aujourd'hui, il fait beau.", "vi": "Hôm nay trời đẹp." } },
+    { "fr": "il fait mauvais", "vi": "trời xấu", "ipa": "/il fɛ mo.vɛ/", "pos": "expr", "example": { "fr": "Il fait mauvais, je reste à la maison.", "vi": "Trời xấu, tôi ở nhà." } },
+    { "fr": "il fait chaud", "vi": "trời nóng", "ipa": "/il fɛ ʃo/", "pos": "expr", "example": { "fr": "En été, il fait chaud à Hanoï.", "vi": "Vào mùa hè, ở Hà Nội trời nóng." } },
+    { "fr": "il fait froid", "vi": "trời lạnh", "ipa": "/il fɛ fʁwa/", "pos": "expr", "example": { "fr": "Il fait froid ce matin.", "vi": "Sáng nay trời lạnh." } },
+    { "fr": "il pleut", "vi": "trời mưa", "ipa": "/il plø/", "pos": "expr", "example": { "fr": "Il pleut, prends ton parapluie !", "vi": "Trời mưa đấy, cầm ô theo đi!" } },
+    { "fr": "il neige", "vi": "trời có tuyết rơi", "ipa": "/il nɛʒ/", "pos": "expr", "example": { "fr": "Il neige à la montagne.", "vi": "Trên núi có tuyết rơi." } },
+    { "fr": "le soleil", "vi": "mặt trời; nắng", "ipa": "/sɔ.lɛj/", "gender": "m", "pos": "n", "example": { "fr": "Il y a du soleil aujourd'hui.", "vi": "Hôm nay có nắng." } },
+    { "fr": "le vent", "vi": "gió", "ipa": "/vɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Il y a du vent sur la plage.", "vi": "Trên bãi biển có gió." } },
+    { "fr": "la pluie", "vi": "mưa, cơn mưa", "ipa": "/plɥi/", "gender": "f", "pos": "n", "example": { "fr": "Je n'aime pas la pluie.", "vi": "Tôi không thích mưa." } },
+    { "fr": "le nuage", "vi": "đám mây", "ipa": "/nɥaʒ/", "gender": "m", "pos": "n", "example": { "fr": "Il y a des nuages, mais il ne pleut pas.", "vi": "Có mây, nhưng trời không mưa." } },
+    { "fr": "le degré", "vi": "độ (nhiệt độ)", "ipa": "/də.ɡʁe/", "gender": "m", "pos": "n", "example": { "fr": "Il fait vingt degrés.", "vi": "Trời 20 độ." } },
+    { "fr": "la température", "vi": "nhiệt độ", "ipa": "/tɑ̃.pe.ʁa.tyʁ/", "gender": "f", "pos": "n", "example": { "fr": "La température est de cinq degrés.", "vi": "Nhiệt độ là 5 độ." } },
+    { "fr": "la saison", "vi": "mùa", "ipa": "/sɛ.zɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "En France, il y a quatre saisons.", "vi": "Ở Pháp có bốn mùa." } },
+    { "fr": "le printemps", "vi": "mùa xuân", "ipa": "/pʁɛ̃.tɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Au printemps, il fait doux.", "vi": "Vào mùa xuân, trời ấm áp dễ chịu." } },
+    { "fr": "l'été", "vi": "mùa hè", "ipa": "/e.te/", "gender": "m", "pos": "n", "example": { "fr": "En été, je vais à la plage.", "vi": "Vào mùa hè, tôi đi biển." } },
+    { "fr": "l'automne", "vi": "mùa thu", "ipa": "/o.tɔn/", "gender": "m", "pos": "n", "example": { "fr": "En automne, il pleut souvent à Paris.", "vi": "Vào mùa thu, ở Paris trời hay mưa." } },
+    { "fr": "l'hiver", "vi": "mùa đông", "ipa": "/i.vɛʁ/", "gender": "m", "pos": "n", "example": { "fr": "En hiver, il fait froid.", "vi": "Vào mùa đông, trời lạnh." } },
+    { "fr": "le parapluie", "vi": "cái ô, cái dù", "ipa": "/pa.ʁa.plɥi/", "gender": "m", "pos": "n", "example": { "fr": "J'ai toujours un parapluie dans mon sac.", "vi": "Tôi luôn có một cái ô trong túi." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Quel temps fait-il ? — Nói về thời tiết",
+      "body": [
+        "Hỏi thời tiết: **{{Quel temps fait-il ?}}** (trang trọng hơn) hoặc **{{Quel temps il fait ?}}** (thường ngày). Chữ **temps** ở đây nghĩa là « thời tiết ». Muốn hỏi một nơi cụ thể, thêm **à** + thành phố: Quel temps fait-il **à Lyon** ?",
+        "Trong mọi câu về thời tiết, chủ ngữ luôn là **il** — một chữ « il » không chỉ ai cả, giống « trời » trong « trời mưa ». Có ba mẫu câu chính:",
+        "**1. il fait + tính từ**: {{il fait beau}} (trời đẹp), {{il fait mauvais}} (trời xấu), {{il fait chaud}} (nóng), {{il fait froid}} (lạnh), {{il fait doux}} (ấm áp dễ chịu), {{il fait gris}} (trời âm u). Nhiệt độ cũng dùng **il fait**: {{Il fait vingt degrés.}} (20 độ), {{Il fait moins deux.}} (−2 độ).",
+        "**2. il + động từ thời tiết**: {{il pleut}} (trời mưa, động từ pleuvoir), {{il neige}} (có tuyết rơi, động từ neiger). Hai động từ này chỉ dùng với « il ».",
+        "**3. il y a + du / de la / des + danh từ**: {{il y a du soleil}} (có nắng), {{il y a du vent}} (có gió), {{il y a des nuages}} (có mây). Chọn **du** cho danh từ giống đực, **de la** cho giống cái, **des** cho số nhiều."
+      ],
+      "table": {
+        "headers": ["Mẫu câu", "Tiếng Pháp", "Nghĩa"],
+        "rows": [
+          ["il fait + tính từ", "Il fait beau.", "Trời đẹp."],
+          ["il fait + tính từ", "Il fait froid.", "Trời lạnh."],
+          ["il fait + nhiệt độ", "Il fait quinze degrés.", "Trời 15 độ."],
+          ["il + động từ", "Il pleut.", "Trời mưa."],
+          ["il + động từ", "Il neige.", "Trời có tuyết rơi."],
+          ["il y a du…", "Il y a du vent.", "Trời có gió."],
+          ["il y a des…", "Il y a des nuages.", "Trời có mây."]
+        ],
+        "speak": [1]
+      },
+      "examples": [
+        { "fr": "Quel temps fait-il à Paris ? – Il pleut et il fait froid.", "vi": "Ở Paris thời tiết thế nào? – Trời mưa và lạnh." },
+        { "fr": "Il fait beau, il y a du soleil.", "vi": "Trời đẹp, có nắng." },
+        { "fr": "Il fait trente-cinq degrés à Hô-Chi-Minh-Ville !", "vi": "Ở Thành phố Hồ Chí Minh trời 35 độ!" }
+      ],
+      "tip": "Tiếng Việt nói « trời nóng » và « tôi nóng » đều dùng chữ « nóng », nhưng tiếng Pháp tách hẳn hai cách: **trời** nóng/lạnh = {{Il fait chaud.}} / {{Il fait froid.}}; **người** thấy nóng/lạnh = **avoir**: {{J'ai chaud.}} / {{J'ai froid.}}. Đừng bao giờ nói « Je suis chaud » hay « Je suis froid » để tả cảm giác — câu này sai và nghe rất kỳ!"
+    },
+    {
+      "type": "grammar",
+      "title": "Bốn mùa, các tháng và chuyện phiếm về thời tiết",
+      "body": [
+        "Tên bốn mùa đều **giống đực**: le printemps, l'été, l'automne, l'hiver. Để nói « vào mùa… », dùng **en** trước ba mùa bắt đầu bằng nguyên âm: **{{en été}}**, **{{en automne}}**, **{{en hiver}}** (nhớ nối âm: en‿été /ɑ̃.n‿e.te/). Riêng mùa xuân bắt đầu bằng phụ âm nên dùng **au**: **{{au printemps}}**.",
+        "Nhắc lại tên tháng (bài « Giờ giấc, ngày, tháng »): dùng **en** + tháng — {{en janvier}}, {{en juillet}}, {{en octobre}}. Ở Pháp, người ta thường chia mùa đại khái như sau: mùa xuân từ tháng 3 đến tháng 5, mùa hè từ tháng 6 đến tháng 8, mùa thu từ tháng 9 đến tháng 11, mùa đông từ tháng 12 đến tháng 2.",
+        "Ở miền Nam Việt Nam chỉ có hai mùa: **{{la saison des pluies}}** (mùa mưa) và **{{la saison sèche}}** (mùa khô). Câu này rất hữu ích khi người Pháp hỏi về thời tiết quê bạn!",
+        "Người Pháp rất hay **bắt chuyện bằng thời tiết** — ở trạm xe buýt, trong thang máy, với hàng xóm. Vài câu « vạn năng »: {{Il fait beau aujourd'hui, hein ?}} (Hôm nay trời đẹp nhỉ?), {{Quel froid !}} (Lạnh quá!), {{Encore la pluie !}} (Lại mưa nữa!). Trả lời đơn giản: {{Oui, c'est agréable !}} (Ừ, dễ chịu thật!) hoặc {{Oui, c'est l'hiver…}} (Ừ, mùa đông mà…)."
+      ],
+      "table": {
+        "headers": ["Mùa", "« Vào mùa… »", "Tháng (ở Pháp, đại khái)", "Thời tiết ở Paris"],
+        "rows": [
+          ["le printemps", "au printemps", "mars, avril, mai", "Il fait doux."],
+          ["l'été", "en été", "juin, juillet, août", "Il fait chaud."],
+          ["l'automne", "en automne", "septembre, octobre, novembre", "Il pleut souvent."],
+          ["l'hiver", "en hiver", "décembre, janvier, février", "Il fait froid."]
+        ],
+        "speak": [0, 1, 2, 3]
+      },
+      "examples": [
+        { "fr": "Au printemps, il fait doux et il y a du soleil.", "vi": "Vào mùa xuân, trời ấm dễ chịu và có nắng." },
+        { "fr": "En hiver, il fait froid et parfois il neige.", "vi": "Vào mùa đông, trời lạnh và đôi khi có tuyết." },
+        { "fr": "À Hô-Chi-Minh-Ville, il y a deux saisons : la saison des pluies et la saison sèche.", "vi": "Ở Thành phố Hồ Chí Minh có hai mùa: mùa mưa và mùa khô." }
+      ],
+      "tip": "Người Việt hay nói « en printemps » cho đều với en été, en hiver — nhưng phải là **au printemps**. Mẹo nhớ: « **p**rintemps » bắt đầu bằng **p**hụ âm → **au**; ba mùa còn lại bắt đầu bằng nguyên âm → **en** + nối âm. Thêm một mẹo: âm « -ver » trong {{hiver}} đọc rõ /vɛʁ/, chữ h câm nên đọc /i.vɛʁ/, không phải « hi-ve »."
+    },
+    {
+      "type": "dialogue",
+      "title": "Chuyện trời mưa ở trạm xe buýt",
+      "context": "Một buổi sáng tháng Mười Một ở Lyon. Linh, sinh viên Việt Nam, đang đợi xe buýt thì gặp Thomas, bạn cùng lớp.",
+      "lines": [
+        { "speaker": "Thomas", "fr": "Salut, Linh ! Oh là là, quel froid ce matin !", "vi": "Chào Linh! Trời ơi, sáng nay lạnh quá!" },
+        { "speaker": "Linh", "fr": "Oui ! Et il pleut encore… Il fait combien ?", "vi": "Ừ! Lại còn mưa nữa… Bây giờ bao nhiêu độ nhỉ?" },
+        { "speaker": "Thomas", "fr": "Il fait six degrés. C'est normal, c'est l'automne.", "vi": "Sáu độ. Bình thường thôi, mùa thu mà." },
+        { "speaker": "Linh", "fr": "Six degrés ? Pour moi, c'est l'hiver ! J'ai froid.", "vi": "Sáu độ á? Với mình thế là mùa đông rồi! Mình lạnh quá." },
+        { "speaker": "Thomas", "fr": "Et au Vietnam, quel temps fait-il en novembre ?", "vi": "Thế ở Việt Nam, tháng Mười Một thời tiết thế nào?" },
+        { "speaker": "Linh", "fr": "À Hanoï, il fait doux. Mais en été, il fait très chaud.", "vi": "Ở Hà Nội trời mát dễ chịu. Nhưng mùa hè thì nóng lắm." },
+        { "speaker": "Thomas", "fr": "Et il neige ?", "vi": "Thế có tuyết không?" },
+        { "speaker": "Linh", "fr": "Non, il ne neige pas à Hanoï. Je voudrais voir la neige en France !", "vi": "Không, ở Hà Nội không có tuyết. Mình muốn được thấy tuyết ở Pháp!" },
+        { "speaker": "Thomas", "fr": "Patience ! En hiver, il neige à la montagne. Tiens, voilà le bus !", "vi": "Kiên nhẫn nhé! Mùa đông trên núi có tuyết đấy. A, xe buýt đến rồi kìa!" }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Gọi điện hỏi thăm thời tiết",
+      "intro": "Minh ở Paris gọi điện cho Sarah, bạn của anh đang ở Nice (miền Nam nước Pháp). Hai người nói chuyện về thời tiết. Nghe kỹ rồi trả lời câu hỏi.",
+      "script": "— Allô, Sarah ? C'est Minh. Quel temps fait-il à Nice ?\n— Il fait beau ! Il y a du soleil et il fait vingt degrés.\n— Vingt degrés en octobre ? Super !\n— Et à Paris ?\n— Ici, il pleut et il y a du vent. Il fait douze degrés.\n— Oh là là ! Et en hiver, il neige à Paris ?\n— Pas souvent. Il fait froid, mais il ne neige pas beaucoup.\n— Moi, j'adore l'été à Nice. Viens en juillet !",
+      "questions": [
+        {
+          "prompt": "Quel temps fait-il à Nice ?",
+          "options": ["Il pleut.", "Il fait beau.", "Il neige."],
+          "answer": 1,
+          "explain": "« Il fait beau ! Il y a du soleil » — ở Nice trời đẹp, có nắng."
+        },
+        {
+          "prompt": "Il fait combien de degrés à Paris ?",
+          "options": ["20 degrés.", "2 degrés.", "12 degrés."],
+          "answer": 2,
+          "explain": "« Il fait douze degrés » — 12 độ. 20 độ là ở Nice."
+        },
+        {
+          "prompt": "Qu'est-ce qu'il y a à Paris ?",
+          "options": ["Du vent.", "Du soleil.", "De la neige."],
+          "answer": 0,
+          "explain": "« Ici, il pleut et il y a du vent » — ở Paris trời mưa và có gió."
+        },
+        {
+          "prompt": "Sarah invite Minh à Nice en quel mois ?",
+          "options": ["En juin.", "En janvier.", "En juillet."],
+          "answer": 2,
+          "explain": "« Viens en juillet ! » — Sarah rủ Minh đến vào tháng Bảy."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "« Il pleut » nghĩa là:",
+      "options": ["Trời nắng.", "Trời mưa.", "Trời có tuyết.", "Trời có gió."],
+      "answer": 1,
+      "explain": "« il pleut » = trời mưa (động từ pleuvoir). Tuyết là « il neige », gió là « il y a du vent »."
+    },
+    {
+      "type": "fill",
+      "sentence": "Aujourd'hui, il ___ chaud.",
+      "answers": ["fait"],
+      "vi": "Hôm nay trời nóng.",
+      "hint": "il … + tính từ chỉ thời tiết",
+      "explain": "Thời tiết + tính từ dùng « il fait »: il fait chaud, il fait froid, il fait beau."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Bạn muốn nói « Tôi thấy lạnh ». Câu nào đúng?",
+      "options": ["Je suis froid.", "Il fait froid.", "J'ai froid.", "Je fais froid."],
+      "answer": 2,
+      "explain": "Cảm giác của người dùng « avoir »: j'ai froid, j'ai chaud. « Il fait froid » là trời lạnh, không nói về cảm giác của bạn."
+    },
+    {
+      "type": "fill",
+      "sentence": "Il y a ___ vent.",
+      "answers": ["du"],
+      "vi": "Trời có gió.",
+      "hint": "« le vent » là danh từ giống đực",
+      "explain": "il y a + du (giống đực) / de la (giống cái) / des (số nhiều): il y a du vent, il y a du soleil."
+    },
+    {
+      "type": "mcq",
+      "prompt": "« Vào mùa xuân » nói thế nào?",
+      "options": ["au printemps", "en printemps", "à printemps", "dans printemps"],
+      "answer": 0,
+      "explain": "Mùa xuân bắt đầu bằng phụ âm nên dùng « au »: au printemps. Ba mùa còn lại dùng « en »: en été, en automne, en hiver."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "le soleil", "vi": "mặt trời, nắng" },
+        { "fr": "la pluie", "vi": "mưa" },
+        { "fr": "le nuage", "vi": "đám mây" },
+        { "fr": "le parapluie", "vi": "cái ô" },
+        { "fr": "l'hiver", "vi": "mùa đông" },
+        { "fr": "l'été", "vi": "mùa hè" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nhiệt độ đúng:",
+      "audio": "Il fait moins cinq.",
+      "options": ["5 °C", "15 °C", "50 °C", "−5 °C"],
+      "answer": 3,
+      "explain": "« moins cinq » = âm năm độ (−5 °C). « moins » nghĩa là « trừ, âm »."
+    },
+    {
+      "type": "fill",
+      "sentence": "En ___, il fait froid et il neige.",
+      "answers": ["hiver"],
+      "vi": "Vào mùa đông, trời lạnh và có tuyết.",
+      "hint": "mùa đông",
+      "explain": "mùa đông = l'hiver → « en hiver » (nối âm: en‿hiver /ɑ̃.n‿i.vɛʁ/)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ở Pháp, tháng Mười (octobre) thuộc mùa nào?",
+      "options": ["en automne", "en hiver", "au printemps", "en été"],
+      "answer": 0,
+      "explain": "Mùa thu ở Pháp đại khái từ tháng 9 đến tháng 11: septembre, octobre, novembre → en automne."
+    },
+    {
+      "type": "dictation",
+      "fr": "Quel temps fait-il aujourd'hui ?",
+      "vi": "Hôm nay thời tiết thế nào?"
+    },
+    {
+      "type": "reorder",
+      "fr": "En été, il fait chaud à Hanoï.",
+      "vi": "Vào mùa hè, ở Hà Nội trời nóng."
+    },
+    {
+      "type": "speak",
+      "fr": "Il fait beau aujourd'hui, il y a du soleil !",
+      "vi": "Hôm nay trời đẹp, có nắng!"
+    }
+  ]
+}

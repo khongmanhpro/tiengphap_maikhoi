@@ -1,0 +1,279 @@
+{
+  "slug": "dai-tu-quan-he-phuc",
+  "level": "b2",
+  "unit": "ngu-phap-nang-cao",
+  "title": "Đại từ quan hệ phức: lequel, auquel, duquel",
+  "titleFr": "Les pronoms relatifs composés",
+  "summary": "Dùng lequel, laquelle, auquel, duquel… sau giới từ để viết những câu phức chính xác, trang trọng: le projet sur lequel je travaille, le colloque auquel j'ai participé, le laboratoire au sein duquel je fais mon stage. Phân biệt qui và lequel khi nói về người, dont và duquel.",
+  "minutes": 25,
+  "objectives": [
+    "Chia đúng lequel theo giống – số của tiền ngữ và rút gọn với à / de (auquel, duquel, auxquelles…)",
+    "Đặt đúng giới từ của động từ lên trước đại từ quan hệ (travailler sur → sur lequel, participer à → auquel)",
+    "Chọn qui hay lequel khi tiền ngữ là người, và dùng lesquels bắt buộc sau parmi / entre",
+    "Phân biệt dont và duquel / de laquelle trong văn viết học thuật"
+  ],
+  "vocab": [
+    { "fr": "lequel", "vi": "cái mà, điều mà (sau giới từ; giống đực số ít)", "ipa": "/lə.kɛl/", "pos": "pron", "example": { "fr": "Voici le projet sur lequel je travaille depuis six mois.", "vi": "Đây là dự án mà tôi đã làm suốt sáu tháng nay." } },
+    { "fr": "laquelle", "vi": "cái mà, điều mà (sau giới từ; giống cái số ít)", "ipa": "/la.kɛl/", "pos": "pron", "example": { "fr": "L'université dans laquelle j'étudie se trouve à Grenoble.", "vi": "Trường đại học nơi tôi đang học nằm ở Grenoble." } },
+    { "fr": "lesquels / lesquelles", "vi": "những cái mà (sau giới từ; số nhiều đực / cái)", "ipa": "/le.kɛl/", "pos": "pron", "example": { "fr": "Les conditions dans lesquelles nous travaillons sont excellentes.", "vi": "Những điều kiện mà chúng tôi làm việc trong đó rất tốt." } },
+    { "fr": "auquel", "vi": "à + lequel (sau động từ đi với à; giống đực số ít)", "ipa": "/o.kɛl/", "pos": "pron", "example": { "fr": "Le colloque auquel j'ai participé portait sur l'eau.", "vi": "Hội thảo mà tôi đã tham gia có chủ đề về nước." } },
+    { "fr": "auxquels / auxquelles", "vi": "à + lesquels / lesquelles (số nhiều)", "ipa": "/o.kɛl/", "pos": "pron", "example": { "fr": "Voici les bourses auxquelles vous pouvez prétendre.", "vi": "Đây là những học bổng mà bạn có thể ứng tuyển." } },
+    { "fr": "duquel", "vi": "de + lequel (sau giới từ ghép như près de, au cours de)", "ipa": "/dy.kɛl/", "pos": "pron", "example": { "fr": "Le bâtiment près duquel j'habite est la bibliothèque universitaire.", "vi": "Toà nhà mà tôi sống gần đó là thư viện của trường." } },
+    { "fr": "au cours duquel", "vi": "trong quá trình (sự kiện) mà…", "ipa": "/o kuʁ dy.kɛl/", "pos": "expr", "example": { "fr": "C'est un stage au cours duquel j'ai beaucoup appris.", "vi": "Đó là một kỳ thực tập mà trong thời gian đó tôi đã học được rất nhiều." } },
+    { "fr": "parmi lesquels", "vi": "trong số đó (có…) — dùng cả cho người", "ipa": "/paʁ.mi le.kɛl/", "pos": "expr", "example": { "fr": "Vingt doctorants, parmi lesquels trois Vietnamiens, ont présenté leurs travaux.", "vi": "Hai mươi nghiên cứu sinh, trong số đó có ba người Việt, đã trình bày công trình của mình." } },
+    { "fr": "la raison pour laquelle", "vi": "lý do vì sao", "ipa": "/la ʁɛ.zɔ̃ puʁ la.kɛl/", "pos": "expr", "example": { "fr": "Voilà la raison pour laquelle j'ai choisi ce master.", "vi": "Đó là lý do vì sao tôi chọn chương trình thạc sĩ này." } },
+    { "fr": "laboratoire", "vi": "phòng thí nghiệm, phòng nghiên cứu (labo)", "ipa": "/la.bɔ.ʁa.twaʁ/", "gender": "m", "pos": "n", "example": { "fr": "Le laboratoire accueille chaque année des stagiaires étrangers.", "vi": "Phòng nghiên cứu mỗi năm đều nhận thực tập sinh nước ngoài." } },
+    { "fr": "bourse d'études", "vi": "học bổng", "ipa": "/buʁs de.tyd/", "gender": "f", "pos": "n", "example": { "fr": "Elle a obtenu une bourse d'études pour son master.", "vi": "Cô ấy đã giành được học bổng cho chương trình thạc sĩ." } },
+    { "fr": "directeur de recherche", "vi": "người hướng dẫn nghiên cứu", "ipa": "/di.ʁɛk.tœʁ də ʁə.ʃɛʁʃ/", "gender": "m", "pos": "n", "example": { "fr": "Mon directeur de recherche relit chaque chapitre de mon mémoire.", "vi": "Thầy hướng dẫn đọc lại từng chương luận văn của tôi." } },
+    { "fr": "doctorant", "vi": "nghiên cứu sinh (nữ: doctorante)", "ipa": "/dɔk.tɔ.ʁɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Les doctorants présentent leurs résultats une fois par mois.", "vi": "Các nghiên cứu sinh trình bày kết quả mỗi tháng một lần." } },
+    { "fr": "mémoire", "vi": "luận văn (thạc sĩ) — giống đực; la mémoire = trí nhớ", "ipa": "/me.mwaʁ/", "gender": "m", "pos": "n", "example": { "fr": "Je dois rendre mon mémoire de master en juin.", "vi": "Tôi phải nộp luận văn thạc sĩ vào tháng Sáu." } },
+    { "fr": "critère", "vi": "tiêu chí", "ipa": "/kʁi.tɛʁ/", "gender": "m", "pos": "n", "example": { "fr": "Voici les critères selon lesquels les dossiers sont évalués.", "vi": "Đây là các tiêu chí mà theo đó hồ sơ được đánh giá." } },
+    { "fr": "partenariat", "vi": "quan hệ đối tác, hợp tác", "ipa": "/paʁ.tə.na.ʁja/", "gender": "m", "pos": "n", "example": { "fr": "Notre université a signé un partenariat avec une université de Hanoï.", "vi": "Trường chúng tôi đã ký thoả thuận hợp tác với một trường đại học ở Hà Nội." } },
+    { "fr": "financement", "vi": "nguồn tài trợ, kinh phí", "ipa": "/fi.nɑ̃s.mɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Le projet attend encore son financement.", "vi": "Dự án vẫn đang chờ kinh phí." } },
+    { "fr": "s'appuyer sur", "vi": "dựa vào", "ipa": "/sa.pɥi.je syʁ/", "pos": "v", "example": { "fr": "Les données sur lesquelles je m'appuie datent de 2024.", "vi": "Những dữ liệu mà tôi dựa vào có từ năm 2024." } },
+    { "fr": "au sein de", "vi": "trong lòng, bên trong (một tổ chức)", "ipa": "/o sɛ̃ də/", "pos": "prep", "example": { "fr": "Le laboratoire au sein duquel je fais mon stage est réputé.", "vi": "Phòng nghiên cứu nơi tôi thực tập rất có tiếng." } },
+    { "fr": "à l'issue de", "vi": "khi kết thúc, sau (một quá trình)", "ipa": "/a li.sy də/", "pos": "prep", "example": { "fr": "C'est une formation à l'issue de laquelle on obtient un diplôme d'État.", "vi": "Đó là một khoá đào tạo mà khi kết thúc sẽ nhận được bằng quốc gia." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Lequel sau giới từ: hình thức và hoà hợp",
+      "body": [
+        "Ở B1 bạn đã dùng qui, que, dont, où. Nhưng nhiều động từ trong văn học thuật đi với **giới từ cố định**: {{travailler sur}}, {{participer à}}, {{s'appuyer sur}}, {{penser à}}. Khi biến danh từ thành tiền ngữ của mệnh đề quan hệ, giới từ ấy phải **đứng ngay trước đại từ quan hệ**, và đại từ dùng cho vật là **lequel**: {{Je travaille sur ce projet.}} → {{Le projet sur lequel je travaille.}}",
+        "**Lequel hoà hợp giống – số với tiền ngữ**: lequel (đực, ít), laquelle (cái, ít), lesquels (đực, nhiều), lesquelles (cái, nhiều). Ví dụ: {{la raison pour laquelle}}, {{les outils avec lesquels}}, {{les conditions dans lesquelles}}.",
+        "Với giới từ **à** và **de**, lequel **rút gọn** giống như mạo từ le / les: à + lequel → **auquel**, à + lesquels → **auxquels**, à + lesquelles → **auxquelles**; de + lequel → **duquel**, de + lesquels → **desquels**. Riêng giống cái số ít **không rút gọn**: {{à laquelle}}, {{de laquelle}}.",
+        "Dạng **duquel / de laquelle** chủ yếu xuất hiện sau **giới từ ghép kết thúc bằng de**: {{près de}}, {{à côté de}}, {{au cours de}}, {{à cause de}}, {{au sein de}}, {{à l'issue de}}. (Khi « de » đi thẳng sau động từ như parler de, người Pháp dùng **dont** — xem phần 3.)"
+      ],
+      "table": {
+        "headers": ["Giới từ", "Đực, số ít", "Cái, số ít", "Đực, số nhiều", "Cái, số nhiều"],
+        "rows": [
+          ["avec, pour, dans, sur, sans, selon…", "lequel", "laquelle", "lesquels", "lesquelles"],
+          ["à (participer à, penser à…)", "auquel", "à laquelle", "auxquels", "auxquelles"],
+          ["… de (près de, au cours de…)", "duquel", "de laquelle", "desquels", "desquelles"]
+        ],
+        "speak": [1, 2, 3, 4]
+      },
+      "examples": [
+        { "fr": "Le projet sur lequel je travaille est financé par la région.", "vi": "Dự án mà tôi đang làm được vùng tài trợ." },
+        { "fr": "La conférence à laquelle j'ai assisté était passionnante.", "vi": "Buổi hội thảo mà tôi đã dự rất hấp dẫn." },
+        { "fr": "Les questions auxquelles le jury s'intéresse sont très précises.", "vi": "Những câu hỏi mà hội đồng quan tâm rất cụ thể." },
+        { "fr": "Le campus à côté duquel nous habitons est immense.", "vi": "Khuôn viên trường mà chúng tôi sống ngay cạnh đó rất rộng." }
+      ],
+      "tip": "Người Việt hay **bỏ mất giới từ** vì tiếng Việt chỉ cần « mà »: « dự án **mà** tôi làm » → nhiều bạn viết sai « le projet que je travaille ». Hãy tự hỏi: động từ đi với giới từ gì? travailler **sur** → {{sur lequel}}; participer **à** → {{auquel}}. Và **không bao giờ** viết « à lequel » hay « de lesquels »: phải rút gọn thành auquel, desquels."
+    },
+    {
+      "type": "grammar",
+      "title": "Người hay vật? Qui hay lequel sau giới từ",
+      "body": [
+        "Khi tiền ngữ là **người**, sau giới từ người Pháp thường dùng **qui**: {{la professeure avec qui je travaille}}, {{l'ami à qui j'ai écrit}}. Lequel cũng đúng với người ({{la professeure avec laquelle je travaille}}) nhưng trang trọng hơn; nó hữu ích khi cần **tránh hiểu nhầm** vì nó cho biết giống – số của tiền ngữ.",
+        "Khi tiền ngữ là **vật hoặc ý tưởng**, **không bao giờ dùng qui** sau giới từ: phải là lequel. {{Le logiciel avec lequel je travaille}} — không phải « avec qui ».",
+        "**Ngoại lệ bắt buộc**: sau **parmi** và **entre**, luôn dùng **lesquels / lesquelles**, kể cả với người: {{les candidats parmi lesquels le jury choisira}}, {{les deux chercheuses entre lesquelles je suis assis}}.",
+        "Khi **không có danh từ** làm tiền ngữ (ce, rien, quelque chose), dùng **quoi** sau giới từ: {{C'est ce à quoi je pense.}}, {{Il n'y a rien sur quoi on puisse s'appuyer.}}"
+      ],
+      "table": {
+        "headers": ["Tiền ngữ", "Sau giới từ dùng", "Ví dụ"],
+        "rows": [
+          ["Người", "qui (thường gặp) hoặc lequel", "La chercheuse avec qui je travaille est très exigeante."],
+          ["Vật, ý tưởng", "lequel… (không dùng qui)", "Le logiciel avec lequel je travaille est gratuit."],
+          ["Người hoặc vật sau parmi, entre", "lesquels, lesquelles (bắt buộc)", "Les doctorants, parmi lesquels deux Vietnamiens, présenteront leurs travaux."],
+          ["Không có danh từ: ce, rien", "quoi", "C'est ce à quoi je pense depuis des semaines."]
+        ],
+        "speak": [2]
+      },
+      "examples": [
+        { "fr": "Le directeur de recherche à qui j'ai envoyé mon projet m'a répondu.", "vi": "Người hướng dẫn mà tôi đã gửi dự án đã trả lời tôi." },
+        { "fr": "Les critères selon lesquels les dossiers sont sélectionnés sont publiés en ligne.", "vi": "Các tiêu chí mà theo đó hồ sơ được tuyển chọn được đăng trên mạng." },
+        { "fr": "Il y a trente étudiants dans la promotion, parmi lesquels douze étrangers.", "vi": "Khoá có ba mươi sinh viên, trong số đó có mười hai người nước ngoài." }
+      ],
+      "tip": "Mẹo nhớ nhanh: **người → qui, vật → lequel, parmi / entre → lesquels**. Khi viết thư trang trọng hay luận văn, đừng ngại dùng lequel: một câu như {{les raisons pour lesquelles je souhaite intégrer votre laboratoire}} lập tức cho thấy trình độ B2. Lưu ý phát âm: lesquels và lesquelles đọc **giống hệt nhau** /le.kɛl/, auquels không tồn tại — chỉ có auxquels."
+    },
+    {
+      "type": "grammar",
+      "title": "Dont hay duquel?",
+      "body": [
+        "**Dont** thay cho « de + danh từ » khi **de đi thẳng sau động từ, tính từ hoặc danh từ**: parler **de** → {{le projet dont je parle}}; avoir besoin **de** → {{les documents dont j'ai besoin}}; être fier **de** → {{un résultat dont elle est fière}}.",
+        "Nhưng khi **de là phần cuối của một giới từ ghép** (près de, à côté de, au cours de, à cause de, au sein de, en face de, à l'issue de), **không dùng dont**: phải dùng **duquel / de laquelle / desquels / desquelles** (với người có thể dùng **de qui**). {{La grève à cause de laquelle le cours a été annulé.}}",
+        "Trường hợp nâng cao: khi « de + danh từ » bổ nghĩa cho **một danh từ đứng sau giới từ**, cũng không dùng dont. Câu gốc: Je m'intéresse **aux travaux de ce chercheur**. → {{C'est un chercheur aux travaux duquel je m'intéresse.}} Cấu trúc này rất hay gặp trong văn bản học thuật: {{le laboratoire à la tête duquel se trouve Mme Martin}}."
+      ],
+      "table": {
+        "headers": ["Trường hợp", "Đại từ", "Ví dụ"],
+        "rows": [
+          ["Động từ + de (parler de, avoir besoin de)", "dont", "Voici les documents dont tu as besoin."],
+          ["Tính từ + de (fier de, responsable de)", "dont", "C'est un résultat dont elle est fière."],
+          ["Giới từ ghép kết thúc bằng de", "duquel, de laquelle…", "Le laboratoire au sein duquel je travaille est réputé."],
+          ["Giới từ ghép, tiền ngữ là người", "de qui (hoặc duquel…)", "La doctorante à côté de qui je suis assis vient du Brésil."],
+          ["Danh từ đứng sau một giới từ", "duquel, de laquelle…", "C'est un chercheur aux travaux duquel je m'intéresse."]
+        ],
+        "speak": [2]
+      },
+      "examples": [
+        { "fr": "Le séminaire au cours duquel elle a présenté ses résultats a duré trois heures.", "vi": "Buổi seminar mà trong đó cô ấy trình bày kết quả đã kéo dài ba tiếng." },
+        { "fr": "C'est le livre dont je t'ai parlé.", "vi": "Đó là cuốn sách mà mình đã kể với cậu." },
+        { "fr": "Les résidences près desquelles passe le tram sont très demandées.", "vi": "Những khu ký túc xá có tàu điện chạy gần đó rất được săn đón." }
+      ],
+      "tip": "Cách kiểm tra nhanh: viết lại câu gốc. Nếu thấy « **động từ + de** » (je parle **de** ce projet) → **dont**. Nếu thấy « **cụm giới từ + de** » (j'habite **près de** ce bâtiment) → **duquel / de laquelle**. Sai lầm hay gặp của người Việt: « le bâtiment près dont j'habite » — câu này không tồn tại trong tiếng Pháp."
+    },
+    {
+      "type": "dialogue",
+      "title": "Chuẩn bị hồ sơ xin học bổng tiến sĩ",
+      "context": "Ở phòng nghiên cứu của một trường đại học tại Grenoble, Quang (sinh viên năm hai thạc sĩ) xin ý kiến bà Lefèvre, giảng viên hướng dẫn, về hồ sơ ứng tuyển một suất tài trợ làm luận án tiến sĩ (contrat doctoral).",
+      "lines": [
+        { "speaker": "Mme Lefèvre", "fr": "Alors, Quang, vous avez avancé sur votre dossier pour le contrat doctoral ?", "vi": "Thế nào Quang, em đã tiến triển với hồ sơ xin tài trợ tiến sĩ chưa?" },
+        { "speaker": "Quang", "fr": "Oui, mais j'hésite sur la présentation du projet. Je ne sais pas comment expliquer les raisons pour lesquelles j'ai choisi ce sujet.", "vi": "Dạ rồi, nhưng em còn phân vân về phần trình bày dự án. Em không biết giải thích thế nào về những lý do khiến em chọn đề tài này." },
+        { "speaker": "Mme Lefèvre", "fr": "Commencez par le problème auquel votre recherche veut répondre. Le comité de sélection doit comprendre l'enjeu tout de suite.", "vi": "Hãy bắt đầu bằng vấn đề mà nghiên cứu của em muốn giải quyết. Hội đồng tuyển chọn phải hiểu ngay vấn đề cốt lõi." },
+        { "speaker": "Quang", "fr": "D'accord. Je pourrais aussi parler du stage au cours duquel j'ai découvert la modélisation hydrologique ? C'était à Hanoï, dans un laboratoire avec lequel notre équipe a un partenariat.", "vi": "Vâng. Em có thể nói thêm về kỳ thực tập mà trong đó em đã khám phá mô hình hoá thuỷ văn không ạ? Đó là ở Hà Nội, trong một phòng nghiên cứu có hợp tác với nhóm mình." },
+        { "speaker": "Mme Lefèvre", "fr": "Excellente idée. Mentionnez aussi les publications sur lesquelles vous vous appuyez, et les chercheurs avec qui vous avez déjà travaillé.", "vi": "Ý hay đấy. Hãy nhắc cả những công bố mà em dựa vào, và những nhà nghiên cứu mà em đã từng làm việc cùng." },
+        { "speaker": "Quang", "fr": "Parmi lesquels le professeur Hoang, qui a accepté d'écrire une lettre de recommandation.", "vi": "Trong số đó có giáo sư Hoàng, thầy đã đồng ý viết thư giới thiệu cho em." },
+        { "speaker": "Mme Lefèvre", "fr": "Parfait. N'oubliez pas les critères selon lesquels les dossiers sont évalués : l'originalité, la faisabilité et la qualité de l'encadrement.", "vi": "Tuyệt. Đừng quên các tiêu chí mà theo đó hồ sơ được đánh giá: tính mới, tính khả thi và chất lượng hướng dẫn." },
+        { "speaker": "Quang", "fr": "Justement, la faisabilité est le point à propos duquel j'ai le plus de doutes. Le calendrier est très serré.", "vi": "Chính tính khả thi là điểm mà em còn nhiều băn khoăn nhất. Lịch trình rất gấp." },
+        { "speaker": "Mme Lefèvre", "fr": "Présentez un calendrier réaliste, à l'issue duquel vous pourrez publier un premier article. Le comité appréciera.", "vi": "Hãy trình bày một lịch trình thực tế, mà khi kết thúc em có thể công bố một bài báo đầu tiên. Hội đồng sẽ đánh giá cao." },
+        { "speaker": "Quang", "fr": "Merci beaucoup, madame. Ce sont exactement les conseils dont j'avais besoin !", "vi": "Em cảm ơn cô nhiều. Đó chính là những lời khuyên mà em đang cần!" }
+      ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "dai-tu-quan-he-phuc-viet",
+        "title": "Lettre au président de l'université — Sauver un programme d'échange",
+        "prompt": "Le conseil d'administration de votre université envisage de supprimer, pour des raisons budgétaires, le programme d'échange avec plusieurs universités d'Asie du Sud-Est, grâce auquel des dizaines d'étudiants partent chaque année étudier à l'étranger. Vous êtes venu(e) en France grâce à ce programme. Vous écrivez au président de l'université pour vous opposer à cette décision : vous présentez de manière argumentée les apports de ce programme pour les étudiants, les laboratoires et l'université, et vous proposez des solutions de financement.\n(250 mots minimum)",
+        "promptVi": "Hội đồng quản trị trường bạn dự định cắt bỏ, vì lý do ngân sách, chương trình trao đổi với một số trường đại học Đông Nam Á — chương trình giúp hàng chục sinh viên mỗi năm đi học ở nước ngoài. Bạn sang Pháp nhờ chính chương trình này. Bạn viết thư cho hiệu trưởng để phản đối quyết định đó: trình bày có lập luận những đóng góp của chương trình cho sinh viên, cho các phòng nghiên cứu và cho nhà trường, đồng thời đề xuất giải pháp tài chính. (Tối thiểu 250 từ)",
+        "level": "B2",
+        "rubric": "delf-b2-pe",
+        "minWords": 250,
+        "maxWords": 320,
+        "minutes": 60,
+        "checklist": [
+          "Đúng hình thức thư trang trọng: « Monsieur le Président, », formule de politesse đầy đủ, chữ ký",
+          "Mở thư nêu rõ bạn là ai, vì sao viết và quan điểm phản đối",
+          "Trình bày ít nhất ba lợi ích (sinh viên, phòng nghiên cứu, nhà trường), mỗi lợi ích có ví dụ cụ thể",
+          "Thừa nhận khó khăn ngân sách rồi đề xuất ít nhất hai giải pháp tài chính",
+          "Dùng ít nhất 4 đại từ quan hệ phức khác nhau: grâce auquel, au sein duquel, parmi lesquels, pour lesquelles…",
+          "Dùng đúng dont và duquel ít nhất một lần mỗi loại",
+          "Tối thiểu 250 từ, giọng văn lịch sự và thuyết phục"
+        ],
+        "tips": [
+          "Trước khi viết, liệt kê các động từ có giới từ bạn định dùng: participer à, s'appuyer sur, être attaché à, être confronté à, grâce à… rồi tạo mệnh đề quan hệ tương ứng.",
+          "Câu « les raisons pour lesquelles… » rất hợp để mở thư: « Je souhaite vous exposer les raisons pour lesquelles cette décision me paraît regrettable. »",
+          "Đừng nhồi quá nhiều lequel vào một câu: một mệnh đề quan hệ phức mỗi câu là đủ để câu văn vẫn dễ đọc.",
+          "Thư gửi hiệu trưởng nên kết bằng « l'expression de ma haute considération » hoặc « mes salutations respectueuses »."
+        ],
+        "model": "Monsieur le Président,\n\nJ'ai appris avec inquiétude que le conseil d'administration envisageait de supprimer le programme d'échange avec les universités d'Asie du Sud-Est. Étudiante vietnamienne en master de chimie, je suis arrivée en France grâce à ce programme, et je souhaite vous exposer les raisons pour lesquelles sa disparition serait, à mon sens, une grave erreur.\n\nTout d'abord, ce programme représente une chance unique pour les étudiants. Chaque année, il permet à des dizaines de jeunes, parmi lesquels beaucoup n'auraient jamais pu financer seuls un séjour à l'étranger, de découvrir un autre système universitaire. Le semestre d'échange à l'issue duquel j'ai décidé de poursuivre mes études ici a profondément changé mon parcours.\n\nEnsuite, les laboratoires en bénéficient directement. Le laboratoire au sein duquel je prépare mon mémoire travaille depuis dix ans avec une université vietnamienne. Les projets communs sur lesquels reposent ces partenariats ont donné lieu à de nombreuses publications. Supprimer le programme, ce serait fragiliser des collaborations auxquelles nos chercheurs sont très attachés.\n\nEnfin, l'université elle-même y gagne en visibilité. Les classements internationaux, auxquels les futurs étudiants accordent beaucoup d'importance, valorisent souvent l'ouverture internationale.\n\nJe comprends bien les contraintes budgétaires auxquelles vous êtes confronté. C'est pourquoi je me permets de suggérer quelques pistes : solliciter des fonds européens, chercher des entreprises partenaires avec lesquelles cofinancer des bourses, ou encore raccourcir certains séjours plutôt que de les supprimer. Ce sont des solutions dont plusieurs universités voisines ont déjà fait l'expérience.\n\nJe reste à votre disposition pour en discuter et vous prie d'agréer, Monsieur le Président, l'expression de ma haute considération.\n\nNguyen Thi Mai"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "dai-tu-quan-he-phuc-noi",
+        "title": "Monologue suivi — Faire de la recherche dès la licence ?",
+        "prompt": "Document : « Certaines universités proposent aux étudiants de licence de participer à de vrais projets de recherche, au sein des laboratoires dans lesquels travaillent leurs enseignants. Pour les uns, c'est le meilleur moyen de découvrir le métier de chercheur et de donner du sens à ses études ; pour les autres, les étudiants de licence doivent d'abord acquérir des bases solides avant de se lancer dans la recherche. »\nDégagez le problème soulevé par ce document, puis présentez votre point de vue de manière argumentée et organisée (introduction, plan annoncé, arguments illustrés d'exemples, conclusion). Vous défendrez ensuite votre position au cours d'un débat avec l'examinateur.",
+        "promptVi": "Tài liệu: « Một số trường đại học cho sinh viên cử nhân tham gia các dự án nghiên cứu thực sự, ngay trong những phòng nghiên cứu nơi giảng viên của họ làm việc. Với người này, đó là cách tốt nhất để khám phá nghề nghiên cứu và làm cho việc học có ý nghĩa hơn; với người khác, sinh viên cử nhân cần có nền tảng vững chắc trước đã rồi mới bắt tay vào nghiên cứu. » Hãy nêu vấn đề mà tài liệu đặt ra, rồi trình bày quan điểm của bạn một cách có lập luận và có tổ chức (mở đầu, báo dàn ý, các lập luận có ví dụ, kết luận). Sau đó bạn bảo vệ lập trường khi tranh luận với giám khảo.",
+        "level": "B2",
+        "rubric": "delf-b2-po",
+        "prepSeconds": 1800,
+        "speakSeconds": 600,
+        "checklist": [
+          "Giới thiệu tài liệu và nêu problématique dưới dạng câu hỏi",
+          "Báo trước dàn ý (Je parlerai d'abord…, puis…, et je terminerai par…)",
+          "Trình bày cả lợi ích và giới hạn, mỗi ý có ví dụ cụ thể",
+          "Dùng ít nhất 3 đại từ quan hệ phức: dans lesquels, au sein duquel, auquel, parmi lesquels, sans lesquelles…",
+          "Kể một trải nghiệm cá nhân (thực tập, dự án ở Việt Nam hoặc ở Pháp)",
+          "Kết luận rõ ràng và mở sang phần tranh luận"
+        ],
+        "tips": [
+          "Chuẩn bị sẵn vài cụm « đinh »: les raisons pour lesquelles…, le projet auquel j'ai participé…, le laboratoire au sein duquel…, les connaissances sans lesquelles…",
+          "Khi nói, câu quan hệ dài dễ làm bạn « lạc »: hãy dừng một nhịp sau tiền ngữ, rồi mới nói giới từ + lequel.",
+          "Nếu giám khảo phản bác (« Les étudiants de licence n'ont pas le niveau ! »), hãy nhượng bộ trước: « C'est vrai, c'est la raison pour laquelle il faut un encadrement solide. »"
+        ],
+        "model": "Le document que j'ai choisi évoque une pratique proposée par certaines universités : permettre aux étudiants de licence de participer à de vrais projets de recherche, au sein des laboratoires dans lesquels travaillent leurs enseignants. Pour les uns, c'est une excellente manière de découvrir le métier de chercheur ; pour les autres, il vaut mieux d'abord acquérir des bases solides.\n\nOn peut donc se demander si la recherche doit commencer dès la licence. Je pense que oui, à condition que cette expérience soit bien encadrée.\n\nJe parlerai d'abord des raisons pour lesquelles cette pratique me semble utile, puis des limites auxquelles il faut faire attention, et je terminerai par mon expérience personnelle.\n\nD'abord, participer à un projet de recherche donne du sens aux cours. Les notions théoriques sur lesquelles on passe des heures en amphithéâtre deviennent concrètes quand on les applique dans un laboratoire. De plus, l'étudiant découvre un milieu professionnel au sein duquel il pourra peut-être travailler plus tard.\n\nCependant, il faut reconnaître certaines limites. Les étudiants de licence n'ont pas toujours les connaissances sans lesquelles un travail de recherche sérieux est impossible. Et les enseignants-chercheurs, parmi lesquels beaucoup sont déjà très occupés, n'ont pas forcément le temps de les encadrer.\n\nPersonnellement, j'ai eu la chance de faire un petit stage de recherche en troisième année de licence, à Hô Chi Minh-Ville. Le projet auquel j'ai participé portait sur la qualité de l'eau dans le delta du Mékong. Je ne faisais que des tâches simples, mais c'est ce stage, au cours duquel j'ai rencontré des doctorants passionnés, qui m'a donné envie de faire un master en France.\n\nPour conclure, je dirais que la recherche en licence est une chance, à condition de l'organiser intelligemment : des projets courts, un encadrement clair et des objectifs adaptés au niveau des étudiants. Voilà, je suis prêt à en discuter avec vous."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Voilà la raison ___ j'ai choisi ce master.",
+      "options": ["pour lequel", "pour laquelle", "pour qui", "dont"],
+      "answer": 1,
+      "explain": "« La raison » là danh từ giống cái số ít, đi với giới từ pour → « pour laquelle ». Không dùng qui vì tiền ngữ không phải người."
+    },
+    {
+      "type": "fill",
+      "sentence": "Le colloque ___ j'ai participé était consacré à l'intelligence artificielle.",
+      "answers": ["auquel"],
+      "vi": "Hội thảo mà tôi đã tham gia dành cho chủ đề trí tuệ nhân tạo.",
+      "hint": "participer à + le colloque (giống đực số ít)",
+      "explain": "Participer à → à + lequel rút gọn thành « auquel »."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Câu nào SAI ngữ pháp?",
+      "options": ["Le projet sur lequel je travaille avance bien.", "La professeure avec qui je travaille est exigeante.", "Le logiciel avec qui je travaille est gratuit.", "Les doctorants, parmi lesquels deux Vietnamiens, ont présenté leurs travaux."],
+      "answer": 2,
+      "explain": "Tiền ngữ « le logiciel » là vật → sau giới từ phải dùng « avec lequel », không dùng qui. Qui sau giới từ chỉ dùng cho người."
+    },
+    {
+      "type": "fill",
+      "sentence": "Les bourses ___ vous pouvez prétendre sont présentées sur le site de l'université.",
+      "answers": ["auxquelles"],
+      "vi": "Các học bổng mà bạn có thể ứng tuyển được giới thiệu trên trang web của trường.",
+      "hint": "prétendre à + les bourses (giống cái số nhiều)",
+      "explain": "À + lesquelles rút gọn thành « auxquelles »."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Voici le laboratoire ___ je vous ai parlé hier.",
+      "options": ["auquel", "lequel", "à laquelle", "dont"],
+      "answer": 3,
+      "explain": "Parler de qqch: « de » đi thẳng sau động từ → dùng « dont »."
+    },
+    {
+      "type": "fill",
+      "sentence": "Le bâtiment en face ___ se trouve la bibliothèque est en travaux.",
+      "answers": ["duquel"],
+      "vi": "Toà nhà đối diện thư viện đang được sửa chữa.",
+      "hint": "en face de + le bâtiment (giống đực số ít)",
+      "explain": "« En face de » là giới từ ghép kết thúc bằng de → không dùng dont, mà dùng de + lequel = « duquel »."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "la raison pour laquelle", "vi": "lý do vì sao" },
+        { "fr": "le projet sur lequel je travaille", "vi": "dự án mà tôi đang làm" },
+        { "fr": "le colloque auquel j'ai assisté", "vi": "hội thảo mà tôi đã dự" },
+        { "fr": "les critères selon lesquels", "vi": "các tiêu chí mà theo đó" },
+        { "fr": "le stage au cours duquel", "vi": "kỳ thực tập mà trong thời gian đó" },
+        { "fr": "les candidats parmi lesquels", "vi": "các ứng viên mà trong số đó" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Les étudiants, parmi ___ plusieurs Vietnamiens, ont visité le laboratoire.",
+      "options": ["lesquels", "qui", "desquels", "dont"],
+      "answer": 0,
+      "explain": "Sau « parmi » luôn dùng lesquels / lesquelles, kể cả khi tiền ngữ là người. « Parmi qui » không đúng."
+    },
+    {
+      "type": "fill",
+      "sentence": "La conférence à la fin ___ nous avons posé des questions était en anglais.",
+      "answers": ["de laquelle"],
+      "vi": "Buổi hội thảo mà cuối buổi chúng tôi đã đặt câu hỏi được tổ chức bằng tiếng Anh.",
+      "hint": "à la fin de + la conférence (giống cái số ít)",
+      "explain": "« À la fin de » là giới từ ghép → de + laquelle (giống cái số ít không rút gọn) = « de laquelle »."
+    },
+    {
+      "type": "dictation",
+      "fr": "Voici le laboratoire dans lequel je ferai mon stage.",
+      "vi": "Đây là phòng nghiên cứu nơi tôi sẽ thực tập."
+    },
+    {
+      "type": "reorder",
+      "fr": "C'est la raison pour laquelle j'ai changé de master.",
+      "vi": "Đó là lý do vì sao tôi đã đổi chương trình thạc sĩ."
+    },
+    {
+      "type": "speak",
+      "fr": "Le projet sur lequel je travaille est financé par une bourse régionale.",
+      "vi": "Dự án mà tôi đang làm được tài trợ bởi một học bổng của vùng."
+    }
+  ]
+}

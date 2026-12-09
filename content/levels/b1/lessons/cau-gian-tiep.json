@@ -1,0 +1,287 @@
+{
+  "slug": "cau-gian-tiep",
+  "level": "b1",
+  "unit": "ke-lai-tuong-thuat",
+  "title": "Câu gián tiếp & hoà hợp thì",
+  "titleFr": "Rapporter les paroles de quelqu'un",
+  "summary": "Thuật lại lời người khác: dire que, demander si / ce que / où…, dire de + infinitif. Khi động từ dẫn ở quá khứ thì lùi thì (présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel) và đổi mốc thời gian (demain → le lendemain, hier → la veille).",
+  "minutes": 20,
+  "objectives": [
+    "Chuyển câu trần thuật, câu hỏi và câu mệnh lệnh sang lời gián tiếp: que, si, où / quand / ce que / ce qui, de + infinitif",
+    "Hoà hợp thì khi động từ dẫn ở quá khứ: présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel",
+    "Đổi đại từ, tính từ sở hữu và mốc thời gian (demain → le lendemain, hier → la veille…)",
+    "Thuật lại chính xác lời của giáo sư, chủ nhà hay nhân viên préfecture"
+  ],
+  "vocab": [
+    { "fr": "dire que", "vi": "nói rằng", "ipa": "/diʁ kə/", "pos": "expr", "example": { "fr": "Le professeur dit que l'examen est facile.", "vi": "Giáo sư nói rằng bài thi dễ." } },
+    { "fr": "demander si", "vi": "hỏi xem có… không", "ipa": "/də.mɑ̃.de si/", "pos": "expr", "example": { "fr": "Elle m'a demandé si j'avais un garant.", "vi": "Cô ấy hỏi tôi có người bảo lãnh không." } },
+    { "fr": "répondre que", "vi": "trả lời rằng", "ipa": "/ʁe.pɔ̃dʁ kə/", "pos": "expr", "example": { "fr": "J'ai répondu que je n'étais pas disponible.", "vi": "Tôi trả lời rằng tôi không rảnh." } },
+    { "fr": "expliquer que", "vi": "giải thích rằng", "ipa": "/ɛks.pli.ke kə/", "pos": "expr", "example": { "fr": "L'agent m'a expliqué que mon dossier était incomplet.", "vi": "Nhân viên giải thích với tôi rằng hồ sơ của tôi chưa đủ." } },
+    { "fr": "annoncer", "vi": "thông báo", "ipa": "/a.nɔ̃.se/", "pos": "v", "example": { "fr": "Le directeur a annoncé que les cours reprendraient lundi.", "vi": "Ông hiệu trưởng thông báo rằng thứ hai sẽ học lại." } },
+    { "fr": "prévenir", "vi": "báo trước", "ipa": "/pʁev.niʁ/", "pos": "v", "example": { "fr": "Préviens-moi si tu es en retard.", "vi": "Báo cho tớ biết nếu cậu đến muộn nhé." } },
+    { "fr": "préciser", "vi": "nói rõ, nói cụ thể", "ipa": "/pʁe.si.ze/", "pos": "v", "example": { "fr": "Elle a précisé que le rendez-vous était à 9 heures.", "vi": "Cô ấy nói rõ rằng cuộc hẹn lúc 9 giờ." } },
+    { "fr": "promettre de", "vi": "hứa (làm gì)", "ipa": "/pʁɔ.mɛtʁ də/", "pos": "v", "example": { "fr": "Il m'a promis de réparer le chauffage.", "vi": "Ông ấy hứa với tôi sẽ sửa hệ thống sưởi." } },
+    { "fr": "conseiller de", "vi": "khuyên (làm gì)", "ipa": "/kɔ̃.se.je də/", "pos": "v", "example": { "fr": "Ma tutrice m'a conseillé de lire ce livre.", "vi": "Cô hướng dẫn khuyên tôi đọc cuốn sách này." } },
+    { "fr": "rappeler", "vi": "gọi lại; nhắc lại", "ipa": "/ʁa.ple/", "pos": "v", "example": { "fr": "La secrétaire a dit qu'elle me rappellerait.", "vi": "Cô thư ký nói rằng cô ấy sẽ gọi lại cho tôi." } },
+    { "fr": "se plaindre", "vi": "phàn nàn", "ipa": "/sə plɛ̃dʁ/", "pos": "v", "example": { "fr": "Les voisins se sont plaints du bruit.", "vi": "Hàng xóm đã phàn nàn về tiếng ồn." } },
+    { "fr": "lendemain", "vi": "hôm sau, ngày hôm sau (le lendemain)", "ipa": "/lɑ̃d.mɛ̃/", "gender": "m", "pos": "n", "example": { "fr": "Il a dit qu'il viendrait le lendemain.", "vi": "Anh ấy nói rằng hôm sau anh ấy sẽ đến." } },
+    { "fr": "veille", "vi": "hôm trước, ngày hôm trước (la veille)", "ipa": "/vɛj/", "gender": "f", "pos": "n", "example": { "fr": "Elle m'a dit qu'elle était arrivée la veille.", "vi": "Cô ấy nói với tôi rằng cô ấy đã đến từ hôm trước." } },
+    { "fr": "ce jour-là", "vi": "hôm đó, ngày hôm ấy", "ipa": "/sə ʒuʁ la/", "pos": "expr", "example": { "fr": "Ce jour-là, il pleuvait très fort.", "vi": "Hôm đó trời mưa rất to." } },
+    { "fr": "suivant", "vi": "tiếp theo, sau đó (la semaine suivante)", "ipa": "/sɥi.vɑ̃/", "pos": "adj", "example": { "fr": "Il a promis de payer le mois suivant.", "vi": "Anh ấy hứa sẽ trả vào tháng sau đó." } },
+    { "fr": "précédent", "vi": "trước đó (la semaine précédente)", "ipa": "/pʁe.se.dɑ̃/", "pos": "adj", "example": { "fr": "Elle avait envoyé le dossier la semaine précédente.", "vi": "Cô ấy đã gửi hồ sơ từ tuần trước đó." } },
+    { "fr": "préfecture", "vi": "sở cảnh sát hành chính tỉnh (nơi làm thẻ cư trú)", "ipa": "/pʁe.fɛk.tyʁ/", "gender": "f", "pos": "n", "example": { "fr": "J'ai rendez-vous à la préfecture mardi.", "vi": "Thứ ba tôi có hẹn ở préfecture." } },
+    { "fr": "récépissé", "vi": "giấy biên nhận (hồ sơ đang xử lý)", "ipa": "/ʁe.se.pi.se/", "gender": "m", "pos": "n", "example": { "fr": "Gardez bien votre récépissé.", "vi": "Hãy giữ kỹ giấy biên nhận của bạn." } },
+    { "fr": "convocation", "vi": "giấy mời, giấy triệu tập", "ipa": "/kɔ̃.vɔ.ka.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "N'oubliez pas d'apporter votre convocation.", "vi": "Đừng quên mang theo giấy mời." } },
+    { "fr": "date limite", "vi": "hạn chót", "ipa": "/dat li.mit/", "gender": "f", "pos": "n", "example": { "fr": "La date limite est le 15 mars.", "vi": "Hạn chót là ngày 15 tháng ba." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Lời gián tiếp: thuật lại câu nói, câu hỏi, mệnh lệnh",
+      "body": [
+        "**Lời trực tiếp** trích nguyên văn trong ngoặc « »: Le prof dit : « Le cours est annulé. » **Lời gián tiếp** thuật lại bằng một mệnh đề phụ sau **động từ dẫn** ({{dire}}, {{expliquer}}, {{répondre}}, {{annoncer}}, {{demander}}…): Le prof dit **que** le cours est annulé. Bỏ dấu hai chấm và ngoặc kép.",
+        "**Đổi ngôi** theo người đang thuật lại: « **Je** suis fatigué » → Il dit qu'**il** est fatigué. « **Votre** dossier est complet » → Elle me dit que **mon** dossier est complet.",
+        "**Câu trần thuật** → **que** (bắt buộc, không được bỏ; trước nguyên âm thành **qu'**). **Câu hỏi có / không** → **si** ({{s'il}}, {{s'ils}}, nhưng {{si elle}}). **Câu hỏi có từ để hỏi** (où, quand, comment, pourquoi, combien, qui) → giữ từ để hỏi và trả về **trật tự câu thường**: không đảo ngữ, không có est-ce que.",
+        "**Qu'est-ce que…?** → **ce que**; **Qu'est-ce qui…?** → **ce qui**. **Câu mệnh lệnh** → **dire / demander / conseiller à quelqu'un de + infinitif**; phủ định: **de ne pas + infinitif**."
+      ],
+      "table": {
+        "headers": ["Loại câu", "Lời trực tiếp", "Lời gián tiếp"],
+        "rows": [
+          ["Trần thuật → que", "« Le cours est annulé. »", "Le professeur dit que le cours est annulé."],
+          ["Có / không → si", "« Tu as reçu mon mail ? »", "Il me demande si j'ai reçu son mail."],
+          ["Où, quand… → giữ nguyên", "« Quand est-ce que tu pars ? »", "Elle me demande quand je pars."],
+          ["Qu'est-ce que → ce que", "« Qu'est-ce que vous cherchez ? »", "L'agent me demande ce que je cherche."],
+          ["Qu'est-ce qui → ce qui", "« Qu'est-ce qui ne va pas ? »", "Le médecin me demande ce qui ne va pas."],
+          ["Mệnh lệnh → de + infinitif", "« Remplissez ce formulaire ! »", "Elle me dit de remplir ce formulaire."]
+        ],
+        "speak": [1, 2]
+      },
+      "examples": [
+        { "fr": "La propriétaire me demande où je travaille.", "vi": "Bà chủ nhà hỏi tôi làm việc ở đâu." },
+        { "fr": "Mon tuteur me conseille de ne pas choisir trop de cours.", "vi": "Thầy hướng dẫn khuyên tôi đừng chọn quá nhiều môn." },
+        { "fr": "L'agent veut savoir ce que je fais en France.", "vi": "Nhân viên muốn biết tôi làm gì ở Pháp." }
+      ],
+      "tip": "Người Việt hay **bỏ que** vì tiếng Việt nói « Anh ấy bảo anh ấy mệt » — tiếng Pháp bắt buộc: Il dit **qu'il** est fatigué. Lỗi thứ hai là giữ nguyên dạng câu hỏi: ✗ « Il me demande où est-ce que j'habite », ✗ « si est-ce que… ». Đúng: Il me demande **où j'habite**. Và nhớ: « hỏi ai **làm gì** » là **demander à quelqu'un de + infinitif**, không phải « demander que »."
+    },
+    {
+      "type": "grammar",
+      "title": "Hoà hợp thì khi động từ dẫn ở quá khứ",
+      "body": [
+        "Nếu động từ dẫn ở **présent** (il dit, elle demande), thì trong câu thuật lại **giữ nguyên**. Nếu động từ dẫn ở **quá khứ** (il a dit, elle m'a demandé, il expliquait), ta phải **lùi thì** — gọi là **concordance des temps**.",
+        "**présent → imparfait**; **passé composé → plus-que-parfait**; **futur simple → conditionnel présent**; **futur proche** (va + infinitif) → **allait + infinitif**. Còn **imparfait, plus-que-parfait, conditionnel** thì **giữ nguyên**. Mệnh lệnh vẫn là **de + infinitif**.",
+        "**Plus-que-parfait** = imparfait của **avoir / être** + participe passé: {{il avait payé}}, {{elle était partie}} (bài sau sẽ học kỹ). **Conditionnel** ở đây có nghĩa là « **sẽ** » nhìn từ quá khứ (futur dans le passé), không phải giả định."
+      ],
+      "table": {
+        "headers": ["Lời trực tiếp", "Biến đổi thì", "Lời gián tiếp (Il a dit que…)"],
+        "rows": [
+          ["« Je suis malade. »", "présent → imparfait", "Il a dit qu'il était malade."],
+          ["« J'ai perdu mes clés. »", "passé composé → plus-que-parfait", "Il a dit qu'il avait perdu ses clés."],
+          ["« Je viendrai lundi. »", "futur → conditionnel", "Il a dit qu'il viendrait lundi."],
+          ["« Je vais déménager. »", "futur proche → allait + infinitif", "Il a dit qu'il allait déménager."],
+          ["« J'étais à Lyon. »", "imparfait → giữ nguyên", "Il a dit qu'il était à Lyon."]
+        ],
+        "speak": [0, 2]
+      },
+      "examples": [
+        { "fr": "Le propriétaire m'a dit que le chauffage serait réparé avant l'hiver.", "vi": "Chủ nhà nói với tôi rằng hệ thống sưởi sẽ được sửa trước mùa đông." },
+        { "fr": "La professeure nous a demandé si nous avions lu le texte.", "vi": "Cô giáo hỏi chúng tôi đã đọc bài chưa." },
+        { "fr": "L'agente m'a expliqué que mon titre de séjour n'était pas encore prêt.", "vi": "Nữ nhân viên giải thích với tôi rằng thẻ cư trú của tôi chưa làm xong." }
+      ],
+      "tip": "Tiếng Việt không chia thì nên ta cứ giữ nguyên « sẽ », « đã ». Tiếng Pháp thì phải **nhìn động từ dẫn**: ở quá khứ → lùi thì. Câu « Anh ấy nói là **sẽ** đến » = Il a dit qu'il **viendrait** (không phải « viendra »). Trong văn nói, nếu điều được thuật lại **vẫn còn đúng** lúc nói, người Pháp đôi khi giữ présent (Il m'a dit qu'il habite à Lyon), nhưng trong bài thi DELF hãy lùi thì cho chắc."
+    },
+    {
+      "type": "grammar",
+      "title": "Đổi mốc thời gian khi thuật lại",
+      "body": [
+        "Những từ như {{aujourd'hui}}, {{demain}}, {{hier}} lấy **ngày nói** làm gốc. Khi thuật lại vào **một ngày khác**, phải đổi sang mốc lấy **thời điểm trong câu chuyện** làm gốc: « Je pars **demain** » → Elle m'a dit qu'elle partait **le lendemain**.",
+        "Nếu thuật lại **ngay trong ngày** thì mốc vẫn đúng, **giữ nguyên**: Ce matin, le prof a dit qu'il rendrait les copies **demain**. Nơi chốn cũng vậy: {{ici}} thường thành {{là}} hoặc {{là-bas}}."
+      ],
+      "table": {
+        "headers": ["Lời trực tiếp", "Lời gián tiếp (ngày khác)"],
+        "rows": [
+          ["aujourd'hui", "ce jour-là"],
+          ["hier", "la veille"],
+          ["demain", "le lendemain"],
+          ["avant-hier", "l'avant-veille"],
+          ["après-demain", "le surlendemain"],
+          ["la semaine prochaine", "la semaine suivante"],
+          ["la semaine dernière", "la semaine précédente"],
+          ["maintenant", "à ce moment-là"],
+          ["dans deux jours", "deux jours plus tard"],
+          ["il y a trois jours", "trois jours plus tôt"]
+        ],
+        "speak": [0, 1]
+      },
+      "examples": [
+        { "fr": "« Je vous rappellerai demain. » → La secrétaire a dit qu'elle me rappellerait le lendemain.", "vi": "« Tôi sẽ gọi lại cho anh vào ngày mai. » → Cô thư ký nói rằng hôm sau cô ấy sẽ gọi lại cho tôi." },
+        { "fr": "« Je suis arrivé hier. » → Il m'a dit qu'il était arrivé la veille.", "vi": "« Tôi đến hôm qua. » → Anh ấy nói với tôi rằng anh ấy đã đến từ hôm trước." },
+        { "fr": "« Le loyer augmentera la semaine prochaine. » → Elle a annoncé que le loyer augmenterait la semaine suivante.", "vi": "« Tiền nhà sẽ tăng từ tuần sau. » → Bà ấy thông báo rằng tiền nhà sẽ tăng từ tuần sau đó." }
+      ],
+      "tip": "Cặp dễ nhớ cho người Việt: **le lendemain** = « hôm sau », **la veille** = « hôm trước ». Cẩn thận phát âm: **la veille** /vɛj/ (hôm trước) khác **la vieille** /vjɛj/ (bà cụ)! Và đừng dịch word-by-word « le jour suivant » cho mọi trường hợp — người Pháp dùng **le lendemain** tự nhiên hơn nhiều."
+    },
+    {
+      "type": "dialogue",
+      "title": "Cậu ấy đã nói gì?",
+      "context": "Minh vừa đi préfecture về. Chloé, bạn ở ghép người Pháp, đi học cả ngày nên không gặp chủ nhà sáng nay. Minh thuật lại mọi chuyện.",
+      "lines": [
+        { "speaker": "Chloé", "fr": "Alors, Minh, ça s'est bien passé à la préfecture ?", "vi": "Thế nào Minh, ở préfecture ổn chứ?" },
+        { "speaker": "Minh", "fr": "Pas vraiment ! L'agente m'a demandé si j'avais apporté ma convocation et mon justificatif de domicile.", "vi": "Không hẳn! Chị nhân viên hỏi tôi có mang giấy mời và giấy chứng minh chỗ ở không." },
+        { "speaker": "Chloé", "fr": "Et tu ne les avais pas ?", "vi": "Và cậu không mang à?" },
+        { "speaker": "Minh", "fr": "J'avais la convocation, mais j'avais oublié le justificatif. Elle m'a expliqué que mon dossier n'était pas complet et elle m'a dit de revenir mardi.", "vi": "Tôi có giấy mời, nhưng quên giấy chứng minh chỗ ở. Chị ấy giải thích là hồ sơ của tôi chưa đủ và bảo tôi thứ ba quay lại." },
+        { "speaker": "Chloé", "fr": "Oh non… Bon, et M. Durand ? Il devait passer ce matin, non ?", "vi": "Ôi không… Thôi, còn ông Durand? Ông ấy định ghé sáng nay mà, đúng không?" },
+        { "speaker": "Minh", "fr": "Oui, il est passé pendant que tu étais en cours. Il a dit que le plombier viendrait jeudi pour réparer la douche.", "vi": "Ừ, ông ấy ghé lúc cậu đang đi học. Ông ấy nói thứ năm thợ sửa ống nước sẽ đến sửa vòi sen." },
+        { "speaker": "Chloé", "fr": "Enfin ! Il a précisé l'heure ?", "vi": "Cuối cùng cũng sửa! Ông ấy có nói rõ mấy giờ không?" },
+        { "speaker": "Minh", "fr": "Il a demandé si quelqu'un serait là à 9 heures. Je lui ai répondu que moi, je serais là.", "vi": "Ông ấy hỏi có ai ở nhà lúc 9 giờ không. Tôi trả lời là tôi sẽ ở nhà." },
+        { "speaker": "Chloé", "fr": "Parfait. Il a dit autre chose ?", "vi": "Tuyệt. Ông ấy còn nói gì nữa không?" },
+        { "speaker": "Minh", "fr": "Il nous a conseillé de ne pas ouvrir les fenêtres quand le chauffage était allumé. Il a dit que la facture avait beaucoup augmenté l'hiver dernier !", "vi": "Ông ấy khuyên chúng mình đừng mở cửa sổ khi đang bật sưởi. Ông ấy nói hoá đơn mùa đông năm ngoái đã tăng nhiều lắm!" }
+      ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "cau-gian-tiep-viet",
+        "title": "Courriel — Mon rendez-vous à la préfecture",
+        "prompt": "Votre amie vietnamienne Lan doit aller à la préfecture la semaine prochaine pour son titre de séjour. Elle est très stressée. Vous, vous y êtes allé(e) il y a quelques jours.\n\nVous lui écrivez un courriel. Vous racontez comment s'est passé votre rendez-vous, vous rapportez ce que l'agent vous a dit et les questions qu'il vous a posées. Vous lui donnez des conseils pour bien préparer son rendez-vous et vous donnez votre avis sur cette démarche.\n(160 à 180 mots)",
+        "promptVi": "Bạn Lan người Việt của bạn tuần sau phải lên préfecture để làm thẻ cư trú và đang rất lo. Còn bạn thì đã đi cách đây vài ngày.\n\nBạn viết e-mail cho Lan. Bạn kể buổi hẹn của mình diễn ra thế nào, thuật lại những gì nhân viên đã nói và những câu họ đã hỏi bạn. Bạn khuyên Lan cách chuẩn bị tốt và nói cảm nghĩ của bạn về thủ tục này. (160–180 từ)",
+        "level": "B1",
+        "rubric": "delf-b1-pe",
+        "minWords": 160,
+        "maxWords": 200,
+        "minutes": 45,
+        "checklist": [
+          "Đúng thể loại e-mail thân mật: lời chào, lời kết, ký tên",
+          "Kể lại buổi hẹn ở préfecture (passé composé / imparfait)",
+          "Thuật lại ít nhất 2 câu nói của nhân viên bằng lời gián tiếp (Elle m'a dit que…, Elle m'a expliqué que…)",
+          "Thuật lại ít nhất 2 câu hỏi (si…, où / quand…, ce que…) và 1 mệnh lệnh (de + infinitif)",
+          "Lùi thì đúng sau động từ dẫn ở quá khứ (imparfait, plus-que-parfait, conditionnel)",
+          "Đưa ra lời khuyên cụ thể và nêu ý kiến về thủ tục",
+          "Độ dài 160–180 từ"
+        ],
+        "tips": [
+          "Đa dạng động từ dẫn để tránh lặp « il a dit »: expliquer, préciser, répondre, demander, conseiller, promettre, annoncer.",
+          "Kiểm tra từng câu thuật lại: động từ dẫn ở quá khứ → est → était, a demandé → avait demandé, sera → serait.",
+          "Câu hỏi gián tiếp không có dấu « ? » và không đảo ngữ: Elle m'a demandé où j'étudiais.",
+          "Đổi mốc thời gian nếu cần: « Revenez la semaine prochaine » → Elle m'a dit de revenir la semaine suivante."
+        ],
+        "model": "Chère Lan,\n\nTu m'as demandé comment s'était passé mon rendez-vous à la préfecture. Alors voilà !\n\nJ'y suis allé mardi dernier. J'avais une convocation pour 9 heures, mais j'ai attendu presque une heure. Quand mon tour est arrivé, l'agente m'a demandé si j'avais tous les documents de la liste. Elle a vérifié mon passeport, mes photos et mon justificatif de domicile. Ensuite, elle m'a demandé où j'étudiais et ce que je voulais faire après mon master. J'étais un peu stressé, mais elle était plutôt gentille.\n\nMalheureusement, elle m'a expliqué que mon attestation de bourse était trop ancienne et qu'elle ne pouvait pas l'accepter. Elle m'a dit de revenir avec un nouveau document la semaine suivante. Finalement, elle m'a donné un récépissé et elle m'a promis que ma carte serait prête dans un mois.\n\nMes conseils : vérifie la date de chaque document, fais des photocopies et arrive en avance ! À mon avis, cette démarche est longue et stressante, mais si on est bien préparé, tout se passe bien.\n\nBon courage et tiens-moi au courant !\nMinh"
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "cau-gian-tiep-noi",
+        "title": "Exercice en interaction — Le message du propriétaire",
+        "prompt": "Vous partagez un appartement avec un(e) colocataire français(e). Hier, pendant son absence, le propriétaire est passé. Il a annoncé plusieurs changements : des travaux dans l'immeuble, une augmentation des charges et une nouvelle règle pour les vélos. Il vous a aussi posé des questions.\nVotre colocataire rentre. Vous lui rapportez ce que le propriétaire a dit et demandé. Il / Elle n'est pas content(e) et vous pose des questions. Vous discutez ensemble de ce que vous allez faire.\nL'examinateur joue le rôle du / de la colocataire.",
+        "promptVi": "Bạn ở ghép với một bạn người Pháp. Hôm qua, lúc bạn ấy vắng nhà, chủ nhà ghé qua. Ông ấy thông báo vài thay đổi: sửa chữa trong toà nhà, tăng phí dịch vụ và quy định mới về xe đạp. Ông ấy cũng hỏi bạn vài câu. Bạn ở ghép về nhà; bạn thuật lại những gì chủ nhà đã nói và hỏi. Bạn ấy không vui và hỏi bạn nhiều câu. Hai người bàn xem sẽ làm gì. Giám khảo đóng vai bạn ở ghép. (Khi luyện một mình: nói các lượt lời của bạn và tự tưởng tượng câu hỏi của giám khảo để phản hồi.)",
+        "level": "B1",
+        "rubric": "delf-b1-po",
+        "prepSeconds": 120,
+        "speakSeconds": 240,
+        "checklist": [
+          "Mở đầu tự nhiên: chào, nói chủ nhà đã ghé lúc bạn ấy vắng nhà",
+          "Thuật lại ít nhất 3 thông tin bằng lời gián tiếp, lùi thì đúng (Il a dit que…, Il a annoncé que…)",
+          "Thuật lại ít nhất 1 câu hỏi (Il a demandé si…) và 1 yêu cầu (Il nous a dit de…)",
+          "Trả lời câu hỏi của bạn ở ghép, giải thích thêm khi được hỏi",
+          "Cùng đề xuất một giải pháp (écrire au propriétaire, demander les factures…)",
+          "Kết thúc thống nhất ai làm gì"
+        ],
+        "tips": [
+          "Chuẩn bị 2 phút: ghi 4–5 từ khoá (travaux, charges +20 €, vélos, clé…) rồi chọn động từ dẫn cho mỗi ý.",
+          "Futur của chủ nhà → conditionnel khi thuật lại: « Les travaux commenceront en mars » → Il a dit que les travaux commenceraient en mars.",
+          "Khi bạn ở ghép hỏi « Il a dit pourquoi ? », trả lời bằng lời gián tiếp: Je lui ai demandé pourquoi, et il m'a répondu que…",
+          "Đề xuất bằng conditionnel cho mềm mỏng: On pourrait…, Ce serait mieux de…"
+        ],
+        "model": "Salut Julie ! Écoute, M. Bernard, le propriétaire, est passé hier après-midi pendant que tu étais au travail.\nOui, il avait plusieurs choses à nous dire. D'abord, il a annoncé que des travaux allaient commencer dans l'immeuble le mois prochain. Il a dit que les ouvriers changeraient toutes les fenêtres et qu'il y aurait du bruit le matin.\nEnsuite, il nous a prévenus que les charges augmenteraient de vingt euros par mois à partir de janvier. Je lui ai demandé pourquoi, et il m'a répondu que le prix du chauffage avait beaucoup augmenté.\nJe sais, moi non plus, je ne suis pas content… Il a aussi demandé si nous pouvions laisser une clé à la gardienne pendant les travaux. Je lui ai répondu que je devais d'abord en parler avec toi.\nEt il nous a dit de ne plus laisser nos vélos dans le couloir.\nQu'est-ce qu'on fait ? À mon avis, on pourrait lui écrire un mail ensemble. On lui demanderait de nous montrer les factures de chauffage.\nD'accord, je lui écris ce soir et je te montre le mail avant de l'envoyer. Ça te va ?"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "« Vous avez votre passeport ? » → L'agent m'a demandé ___ mon passeport.",
+      "options": ["que j'avais", "si j'avais", "si j'ai eu", "est-ce que j'avais"],
+      "answer": 1,
+      "explain": "Câu hỏi có / không → si. Động từ dẫn ở quá khứ (a demandé) → présent (avez) lùi thành imparfait: si j'avais."
+    },
+    {
+      "type": "mcq",
+      "prompt": "« Qu'est-ce que tu fais ce soir ? » → Elle m'a demandé ___ ce soir-là.",
+      "options": ["qu'est-ce que je faisais", "ce qui je faisais", "ce que je faisais", "que je faisais"],
+      "answer": 2,
+      "explain": "Qu'est-ce que → ce que trong câu hỏi gián tiếp; fais → faisais vì động từ dẫn ở quá khứ."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Le mois dernier, le professeur a dit qu'il ___ les copies la semaine suivante.",
+      "options": ["rendrait", "rendra", "rendait", "avait rendu"],
+      "answer": 0,
+      "explain": "Lời gốc ở futur (« Je rendrai les copies… ») → khi thuật lại ở quá khứ thành conditionnel: rendrait."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Elle m'a dit de remplir ce formulaire.",
+      "options": ["Cô ấy nói rằng cô ấy đã điền mẫu đơn này.", "Cô ấy hỏi tôi đã điền mẫu đơn này chưa.", "Cô ấy nói sẽ điền mẫu đơn này giúp tôi.", "Cô ấy bảo tôi điền mẫu đơn này."],
+      "answer": 3,
+      "explain": "dire à quelqu'un de + infinitif = bảo ai làm gì (lời gián tiếp của câu mệnh lệnh « Remplissez ce formulaire ! »)."
+    },
+    {
+      "type": "fill",
+      "sentence": "« J'ai perdu ma carte d'étudiant. » → Il a dit qu'il ___ sa carte d'étudiant.",
+      "answers": ["avait perdu"],
+      "vi": "Anh ấy nói rằng anh ấy đã làm mất thẻ sinh viên.",
+      "hint": "perdre, passé composé → plus-que-parfait",
+      "explain": "Động từ dẫn ở quá khứ → passé composé (j'ai perdu) lùi thành plus-que-parfait: il avait perdu."
+    },
+    {
+      "type": "fill",
+      "sentence": "« Ne soyez pas en retard ! » → La professeure nous a dit ___ ne pas être en retard.",
+      "answers": ["de"],
+      "vi": "Cô giáo dặn chúng tôi đừng đến muộn.",
+      "hint": "mệnh lệnh → dire … + infinitif",
+      "explain": "Mệnh lệnh phủ định → dire de ne pas + infinitif."
+    },
+    {
+      "type": "fill",
+      "sentence": "« Où habitez-vous ? » → La propriétaire m'a demandé où j'___.",
+      "answers": ["habitais"],
+      "vi": "Bà chủ nhà hỏi tôi sống ở đâu.",
+      "hint": "habiter, imparfait, ngôi je",
+      "explain": "Giữ từ để hỏi où, trật tự câu thường (không đảo ngữ), và lùi présent → imparfait: j'habitais."
+    },
+    {
+      "type": "fill",
+      "sentence": "« Je suis arrivée hier. » → Elle m'a dit qu'elle était arrivée la ___.",
+      "answers": ["veille"],
+      "vi": "Cô ấy nói với tôi rằng cô ấy đã đến từ hôm trước.",
+      "hint": "hier → ?",
+      "explain": "Khi thuật lại vào một ngày khác: hier → la veille, demain → le lendemain."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "le lendemain", "vi": "hôm sau" },
+        { "fr": "la veille", "vi": "hôm trước" },
+        { "fr": "prévenir", "vi": "báo trước" },
+        { "fr": "se plaindre", "vi": "phàn nàn" },
+        { "fr": "un récépissé", "vi": "giấy biên nhận" },
+        { "fr": "une date limite", "vi": "hạn chót" }
+      ]
+    },
+    {
+      "type": "dictation",
+      "fr": "Elle m'a demandé si j'avais apporté ma convocation.",
+      "vi": "Cô ấy hỏi tôi có mang giấy mời theo không."
+    },
+    {
+      "type": "reorder",
+      "fr": "Il m'a dit qu'il viendrait le lendemain.",
+      "vi": "Anh ấy nói với tôi rằng hôm sau anh ấy sẽ đến."
+    },
+    {
+      "type": "speak",
+      "fr": "Le propriétaire a dit que le plombier passerait jeudi.",
+      "vi": "Chủ nhà nói rằng thứ năm thợ sửa ống nước sẽ ghé."
+    }
+  ]
+}

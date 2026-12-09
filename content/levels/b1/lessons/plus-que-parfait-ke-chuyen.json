@@ -1,0 +1,279 @@
+{
+  "slug": "plus-que-parfait-ke-chuyen",
+  "level": "b1",
+  "unit": "ke-lai-tuong-thuat",
+  "title": "Plus-que-parfait & kể chuyện",
+  "titleFr": "Raconter une anecdote",
+  "summary": "Kể một câu chuyện có đầu có đuôi: plus-que-parfait cho việc xảy ra trước đó, imparfait cho bối cảnh, passé composé cho các sự kiện chính, cùng các từ nối d'abord, ensuite, soudain, finalement, la veille… để kể một kỷ niệm những tháng đầu ở Pháp.",
+  "minutes": 20,
+  "objectives": [
+    "Chia plus-que-parfait: imparfait của avoir / être + participe passé, kể cả hợp giống – số với être",
+    "Dùng plus-que-parfait cho việc đã xảy ra trước một việc khác trong quá khứ",
+    "Phối hợp passé composé (sự kiện), imparfait (bối cảnh) và plus-que-parfait (việc trước đó) trong một câu chuyện",
+    "Dùng từ nối kể chuyện để kể một kỷ niệm những tháng đầu ở Pháp"
+  ],
+  "vocab": [
+    { "fr": "anecdote", "vi": "giai thoại, chuyện nhỏ có thật", "ipa": "/a.nɛk.dɔt/", "gender": "f", "pos": "n", "example": { "fr": "Je vais te raconter une anecdote amusante.", "vi": "Tớ sẽ kể cậu nghe một chuyện vui." } },
+    { "fr": "d'abord", "vi": "trước tiên", "ipa": "/da.bɔʁ/", "pos": "adv", "example": { "fr": "D'abord, j'ai cherché une chambre.", "vi": "Trước tiên, tôi đã tìm một phòng." } },
+    { "fr": "ensuite", "vi": "sau đó, tiếp theo", "ipa": "/ɑ̃.sɥit/", "pos": "adv", "example": { "fr": "Ensuite, je suis allée à la banque.", "vi": "Sau đó, tôi đi ngân hàng." } },
+    { "fr": "soudain", "vi": "đột nhiên", "ipa": "/su.dɛ̃/", "pos": "adv", "example": { "fr": "Soudain, la lumière s'est éteinte.", "vi": "Đột nhiên, đèn tắt phụt." } },
+    { "fr": "tout à coup", "vi": "bỗng nhiên", "ipa": "/tu.ta.ku/", "pos": "expr", "example": { "fr": "Tout à coup, quelqu'un a frappé à la porte.", "vi": "Bỗng nhiên có ai đó gõ cửa." } },
+    { "fr": "finalement", "vi": "cuối cùng, rốt cuộc", "ipa": "/fi.nal.mɑ̃/", "pos": "adv", "example": { "fr": "Finalement, tout s'est bien terminé.", "vi": "Cuối cùng thì mọi chuyện kết thúc tốt đẹp." } },
+    { "fr": "à ce moment-là", "vi": "lúc đó, vào lúc ấy", "ipa": "/a sə mɔ.mɑ̃ la/", "pos": "expr", "example": { "fr": "À ce moment-là, je ne parlais pas bien français.", "vi": "Lúc đó tôi chưa nói giỏi tiếng Pháp." } },
+    { "fr": "quelques jours plus tôt", "vi": "vài ngày trước đó", "ipa": "/kɛl.kə ʒuʁ ply to/", "pos": "expr", "example": { "fr": "Quelques jours plus tôt, j'avais trouvé un job.", "vi": "Vài ngày trước đó, tôi đã tìm được một việc làm thêm." } },
+    { "fr": "déjà", "vi": "đã… rồi", "ipa": "/de.ʒa/", "pos": "adv", "example": { "fr": "Quand je suis arrivé, le cours avait déjà commencé.", "vi": "Khi tôi đến, buổi học đã bắt đầu rồi." } },
+    { "fr": "se rendre compte", "vi": "nhận ra", "ipa": "/sə ʁɑ̃dʁ kɔ̃t/", "pos": "v", "example": { "fr": "Je me suis rendu compte que j'avais oublié mon portefeuille.", "vi": "Tôi nhận ra là mình đã quên ví." } },
+    { "fr": "s'apercevoir", "vi": "nhận thấy, phát hiện", "ipa": "/sa.pɛʁ.sə.vwaʁ/", "pos": "v", "example": { "fr": "Elle s'est aperçue qu'elle s'était trompée de salle.", "vi": "Cô ấy phát hiện ra mình đã vào nhầm phòng." } },
+    { "fr": "rater", "vi": "lỡ (tàu, xe); trượt (thi)", "ipa": "/ʁa.te/", "pos": "v", "example": { "fr": "J'ai raté le dernier métro.", "vi": "Tôi lỡ chuyến tàu điện ngầm cuối cùng." } },
+    { "fr": "se perdre", "vi": "bị lạc", "ipa": "/sə pɛʁdʁ/", "pos": "v", "example": { "fr": "Le premier jour, je me suis perdu sur le campus.", "vi": "Ngày đầu tiên, tôi bị lạc trong khuôn viên trường." } },
+    { "fr": "malentendu", "vi": "sự hiểu lầm", "ipa": "/ma.lɑ̃.tɑ̃.dy/", "gender": "m", "pos": "n", "example": { "fr": "C'était un simple malentendu.", "vi": "Đó chỉ là một sự hiểu lầm." } },
+    { "fr": "gêné", "vi": "ngượng, lúng túng", "ipa": "/ʒe.ne/", "pos": "adj", "example": { "fr": "J'étais très gêné devant tout le monde.", "vi": "Tôi rất ngượng trước mặt mọi người." } },
+    { "fr": "avoir honte", "vi": "xấu hổ", "ipa": "/a.vwaʁ ɔ̃t/", "pos": "expr", "example": { "fr": "J'avais honte de mon accent.", "vi": "Tôi từng xấu hổ vì giọng của mình." } },
+    { "fr": "éclater de rire", "vi": "phá lên cười", "ipa": "/e.kla.te də ʁiʁ/", "pos": "expr", "example": { "fr": "Toute la classe a éclaté de rire.", "vi": "Cả lớp phá lên cười." } },
+    { "fr": "au bout de", "vi": "sau (một khoảng thời gian)", "ipa": "/o bu də/", "pos": "expr", "example": { "fr": "Au bout de trois mois, je comprenais presque tout.", "vi": "Sau ba tháng, tôi hiểu gần như mọi thứ." } },
+    { "fr": "heureusement", "vi": "may mà, may thay", "ipa": "/ø.ʁøz.mɑ̃/", "pos": "adv", "example": { "fr": "Heureusement, une voisine m'a aidé.", "vi": "May mà có một chị hàng xóm giúp tôi." } },
+    { "fr": "dépaysé", "vi": "bỡ ngỡ, lạ lẫm (vì ở nơi xa lạ)", "ipa": "/de.pe.i.ze/", "pos": "adj", "example": { "fr": "Les premières semaines, je me sentais un peu dépaysée.", "vi": "Mấy tuần đầu, tôi thấy hơi bỡ ngỡ." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Plus-que-parfait: cách chia",
+      "body": [
+        "**Plus-que-parfait** là « quá khứ của quá khứ »: dùng cho việc đã xảy ra **trước** một việc hoặc một thời điểm khác **cũng ở quá khứ**. Tiếng Việt thường diễn đạt bằng « đã… rồi », « trước đó ».",
+        "**Cách chia**: **imparfait của avoir hoặc être + participe passé**. Chọn trợ động từ **giống hệt passé composé**: j'ai fini → {{j'avais fini}}; je suis arrivé → {{j'étais arrivé}}; je me suis perdu → {{je m'étais perdu}}.",
+        "Quy tắc hợp giống – số cũng như passé composé: với **être**, participe passé hợp với chủ ngữ ({{elle était partie}}, {{ils étaient arrivés}}); với **avoir**, hợp với bổ ngữ trực tiếp đứng trước ({{la lettre que j'avais écrite}}). Phủ định bao quanh trợ động từ: {{je n'avais pas compris}}."
+      ],
+      "table": {
+        "headers": ["Ngôi", "finir (avoir)", "partir (être)", "se perdre"],
+        "rows": [
+          ["je (j')", "j'avais fini", "j'étais parti", "je m'étais perdu"],
+          ["tu", "tu avais fini", "tu étais parti", "tu t'étais perdu"],
+          ["il / elle", "il avait fini", "elle était partie", "elle s'était perdue"],
+          ["nous", "nous avions fini", "nous étions partis", "nous nous étions perdus"],
+          ["vous", "vous aviez fini", "vous étiez partis", "vous vous étiez perdus"],
+          ["ils / elles", "ils avaient fini", "elles étaient parties", "elles s'étaient perdues"]
+        ],
+        "speak": [1, 2, 3]
+      },
+      "examples": [
+        { "fr": "Quand je suis arrivé à la gare, le train était déjà parti.", "vi": "Khi tôi đến ga thì tàu đã chạy mất rồi." },
+        { "fr": "Elle m'a rendu le livre que je lui avais prêté.", "vi": "Cô ấy trả tôi cuốn sách mà tôi đã cho cô ấy mượn." },
+        { "fr": "J'étais fatigué parce que je n'avais pas dormi de la nuit.", "vi": "Tôi mệt vì cả đêm trước đó tôi không ngủ." }
+      ],
+      "tip": "Muốn chia đúng plus-que-parfait, hãy **chia passé composé trước** rồi đổi trợ động từ sang imparfait: je **suis** allé → j'**étais** allé; nous **avons** mangé → nous **avions** mangé. Lỗi hay gặp: ✗ « j'avais allé » (sai trợ động từ) và ✗ « elle était parti » (quên hợp giống với être)."
+    },
+    {
+      "type": "grammar",
+      "title": "Passé composé, imparfait hay plus-que-parfait?",
+      "body": [
+        "Trong một câu chuyện, ba thì chia nhau vai trò: **passé composé** = các **sự kiện chính**, nối tiếp nhau, đẩy câu chuyện tiến lên. **Imparfait** = **bối cảnh**: miêu tả, thời tiết, cảm xúc, việc đang diễn ra. **Plus-que-parfait** = **lùi về trước**: việc đã xảy ra trước thời điểm của câu chuyện, thường để giải thích nguyên nhân.",
+        "Hình dung trên trục thời gian: **plus-que-parfait** ← **passé composé / imparfait** ← **bây giờ**. Câu chuyện đang ở mốc passé composé; khi muốn quay ngược lại xa hơn thì dùng plus-que-parfait.",
+        "Dấu hiệu thường đi với plus-que-parfait: {{déjà}}, {{pas encore}}, {{la veille}}, {{quelques jours plus tôt}}, {{avant}}, và **parce que** khi nguyên nhân xảy ra trước: Je suis arrivé en retard **parce que j'avais raté** le bus."
+      ],
+      "table": {
+        "headers": ["Thì", "Vai trò trong câu chuyện", "Ví dụ"],
+        "rows": [
+          ["Plus-que-parfait", "Việc xảy ra trước đó (lùi xa hơn về quá khứ)", "La veille, j'avais acheté une carte de bus."],
+          ["Imparfait", "Bối cảnh, miêu tả, trạng thái", "C'était un lundi matin et il pleuvait."],
+          ["Passé composé", "Sự kiện chính, hành động nối tiếp", "Je suis monté dans le bus et j'ai montré ma carte."]
+        ],
+        "speak": [2]
+      },
+      "examples": [
+        { "fr": "C'était ma première semaine à Lyon. J'avais trouvé une chambre quelques jours plus tôt, mais je ne connaissais pas encore le quartier.", "vi": "Đó là tuần đầu tiên của tôi ở Lyon. Tôi đã tìm được phòng từ vài ngày trước, nhưng vẫn chưa quen khu phố." },
+        { "fr": "Quand le contrôleur est arrivé, je me suis rendu compte que j'avais oublié de valider mon ticket.", "vi": "Khi nhân viên soát vé đến, tôi mới nhận ra là mình đã quên dập vé." },
+        { "fr": "Elle était très contente parce qu'elle avait réussi tous ses partiels.", "vi": "Cô ấy rất vui vì đã thi đỗ tất cả các môn giữa kỳ." }
+      ],
+      "tip": "Tiếng Việt chỉ cần « đã », « rồi », nên người Việt hay dùng passé composé cho mọi thứ. So sánh ba câu: Quand je suis arrivé, le film **a commencé** (tôi đến **rồi** phim mới bắt đầu) — le film **commençait** (phim **đang** bắt đầu) — le film **avait commencé** (phim **đã** bắt đầu **trước khi** tôi đến). Tự hỏi: « Việc này xảy ra **trước** mốc của câu chuyện không? » Có → plus-que-parfait."
+    },
+    {
+      "type": "grammar",
+      "title": "Từ nối để kể chuyện",
+      "body": [
+        "Một câu chuyện hay cần các **từ nối** để người nghe theo kịp. **Mở đầu**: {{un jour}}, {{c'était en octobre}}. **Trình tự**: {{d'abord}}, {{ensuite}}, {{puis}}, {{après}}. **Bất ngờ**: {{soudain}}, {{tout à coup}} — thường đi với **passé composé**.",
+        "**Đồng thời**: {{à ce moment-là}}, {{pendant que}} (+ imparfait cho việc đang diễn ra). **Lùi về trước**: {{la veille}}, {{quelques jours plus tôt}}, {{deux mois avant}} — thường đi với **plus-que-parfait**. **Kết thúc**: {{finalement}}, {{au bout d'une heure}}, {{heureusement}}."
+      ],
+      "table": {
+        "headers": ["Chức năng", "Từ nối", "Ví dụ"],
+        "rows": [
+          ["Mở đầu", "un jour", "Un jour, je suis allée à la préfecture."],
+          ["Trình tự", "d'abord, ensuite", "D'abord, j'ai fait la queue, ensuite j'ai parlé à l'agent."],
+          ["Bất ngờ", "soudain, tout à coup", "Soudain, j'ai entendu mon nom."],
+          ["Đồng thời", "à ce moment-là", "À ce moment-là, je lisais mes documents."],
+          ["Lùi về trước", "la veille, quelques jours plus tôt", "La veille, j'avais tout préparé."],
+          ["Kết thúc", "finalement, au bout de", "Finalement, au bout d'une heure, je suis repartie avec mon récépissé."]
+        ],
+        "speak": [1, 2]
+      },
+      "examples": [
+        { "fr": "Un jour, pendant que je faisais mes courses, j'ai rencontré mon professeur.", "vi": "Một hôm, trong lúc tôi đang đi chợ thì gặp thầy giáo." },
+        { "fr": "Heureusement, la veille, j'avais noté son numéro de téléphone.", "vi": "May mà hôm trước tôi đã ghi lại số điện thoại của anh ấy." }
+      ],
+      "tip": "Người Việt kể chuyện hay nối bằng « rồi… rồi… » và dịch thành « et après… et après… ». Giám khảo DELF chấm riêng tiêu chí **cohérence** (mạch lạc), nên hãy đổi từ nối: d'abord → ensuite → puis → à ce moment-là → finalement. Một từ nối « lùi về trước » như **la veille** gần như luôn kéo theo **plus-que-parfait**."
+    },
+    {
+      "type": "dialogue",
+      "title": "Ngày đầu đi ngân hàng",
+      "context": "Ở quán cà phê gần trường, Julien hỏi Thảo về những ngày đầu của cô ở Lyon. Thảo kể một kỷ niệm đáng nhớ.",
+      "lines": [
+        { "speaker": "Julien", "fr": "Thảo, tu te souviens de tes premiers jours à Lyon ?", "vi": "Thảo, cậu còn nhớ những ngày đầu ở Lyon không?" },
+        { "speaker": "Thảo", "fr": "Oh oui ! Je n'oublierai jamais mon premier rendez-vous à la banque. C'était ma première semaine en France.", "vi": "Ồ có chứ! Tớ sẽ không bao giờ quên buổi hẹn đầu tiên ở ngân hàng. Đó là tuần đầu tiên của tớ ở Pháp." },
+        { "speaker": "Julien", "fr": "Qu'est-ce qui s'est passé ?", "vi": "Chuyện gì đã xảy ra vậy?" },
+        { "speaker": "Thảo", "fr": "La veille, j'avais noté l'adresse dans mon carnet et j'avais regardé le plan du métro. J'étais très bien préparée !", "vi": "Hôm trước, tớ đã ghi địa chỉ vào sổ và xem bản đồ tàu điện ngầm. Tớ chuẩn bị kỹ lắm!" },
+        { "speaker": "Julien", "fr": "Et alors ?", "vi": "Rồi sao nữa?" },
+        { "speaker": "Thảo", "fr": "D'abord, j'ai pris le métro, ensuite je suis descendue à la bonne station. Mais tout à coup, je me suis rendu compte que j'étais devant une boulangerie, pas devant une banque !", "vi": "Đầu tiên tớ đi tàu điện ngầm, sau đó xuống đúng ga. Nhưng bỗng nhiên tớ nhận ra mình đang đứng trước một tiệm bánh mì chứ không phải ngân hàng!" },
+        { "speaker": "Julien", "fr": "Tu t'étais trompée d'adresse ?", "vi": "Cậu ghi nhầm địa chỉ à?" },
+        { "speaker": "Thảo", "fr": "Oui ! J'avais écrit « 15 » au lieu de « 51 ». Quand je suis enfin arrivée à la banque, j'avais quarante minutes de retard et le conseiller était déjà parti en réunion.", "vi": "Ừ! Tớ đã viết « 15 » thay vì « 51 ». Lúc tớ đến được ngân hàng thì đã trễ bốn mươi phút và anh nhân viên tư vấn đã đi họp mất rồi." },
+        { "speaker": "Julien", "fr": "Oh non ! Tu devais être gênée…", "vi": "Ôi không! Chắc cậu ngượng lắm…" },
+        { "speaker": "Thảo", "fr": "Très gênée ! Mais finalement, la secrétaire m'a donné un autre rendez-vous pour le lendemain, et nous avons éclaté de rire toutes les deux. Depuis, je vérifie toujours les adresses deux fois !", "vi": "Ngượng chín người! Nhưng cuối cùng chị thư ký hẹn lại cho tớ vào hôm sau, và cả hai đứa phá lên cười. Từ đó, tớ luôn kiểm tra địa chỉ hai lần!" }
+      ]
+    },
+    {
+      "type": "writing",
+      "task": {
+        "id": "plus-que-parfait-ke-chuyen-viet",
+        "title": "Témoignage — Une anecdote de mes débuts en France",
+        "prompt": "Le site de l'association des étudiants vietnamiens de votre ville publie des témoignages sur le thème « Mes débuts en France ».\n\nVous écrivez un texte pour raconter une anecdote (drôle ou difficile) qui vous est arrivée pendant vos premiers mois en France. Vous décrivez la situation, vous racontez ce qui s'est passé et ce que vous aviez fait ou prévu avant. Vous expliquez ce que cette expérience vous a appris.\n(160 à 180 mots)",
+        "promptVi": "Trang web của hội sinh viên Việt Nam ở thành phố bạn đăng các bài chia sẻ với chủ đề « Những ngày đầu ở Pháp ».\n\nBạn viết một bài kể lại một kỷ niệm (vui hoặc khó khăn) đã xảy ra với bạn trong những tháng đầu ở Pháp. Bạn miêu tả hoàn cảnh, kể lại chuyện đã xảy ra và những gì bạn đã làm hoặc dự định từ trước. Bạn nói trải nghiệm này đã dạy bạn điều gì. (160–180 từ)",
+        "level": "B1",
+        "rubric": "delf-b1-pe",
+        "minWords": 160,
+        "maxWords": 200,
+        "minutes": 45,
+        "checklist": [
+          "Có tiêu đề và câu mở đầu giới thiệu hoàn cảnh (bạn là ai, đến Pháp khi nào)",
+          "Miêu tả bối cảnh bằng imparfait (thời gian, thời tiết, cảm xúc)",
+          "Kể các sự kiện chính bằng passé composé, theo trình tự rõ ràng",
+          "Dùng plus-que-parfait ít nhất 3 lần cho việc xảy ra trước đó (la veille, quelques jours plus tôt, parce que…)",
+          "Dùng ít nhất 4 từ nối kể chuyện (d'abord, ensuite, soudain, à ce moment-là, finalement…)",
+          "Kết bài: bài học rút ra hoặc cảm nghĩ hiện tại",
+          "Độ dài 160–180 từ"
+        ],
+        "tips": [
+          "Lập dàn ý theo trục thời gian trước khi viết: việc trước đó (PQP) → bối cảnh (imparfait) → sự kiện (PC) → kết thúc → bài học.",
+          "Chọn một câu chuyện nhỏ, cụ thể (một buổi sáng, một chuyến tàu, một cuộc gọi) thay vì kể cả học kỳ.",
+          "Kiểm tra lại mọi participe passé đi với être: je suis arrivée, elle était partie, nous nous étions perdus.",
+          "Thêm cảm xúc bằng imparfait để bài sinh động: j'étais gêné(e), j'avais peur, je ne savais pas quoi faire."
+        ],
+        "model": "Le jour où j'ai découvert la grève\n\nJe suis arrivée à Lille en septembre dernier pour faire un master. Au début, tout était nouveau et je me sentais un peu dépaysée.\n\nUn vendredi d'octobre, je devais passer le week-end à Paris chez une amie vietnamienne. Deux semaines plus tôt, j'avais acheté mon billet de train sur Internet et la veille, j'avais préparé mon sac. J'étais très contente !\n\nCe matin-là, il faisait froid et il pleuvait. Je suis arrivée à la gare en avance. Mais soudain, j'ai vu sur l'écran : « Train supprimé ». Je ne comprenais pas ce qui se passait, parce que je n'avais pas regardé les informations depuis plusieurs jours : il y avait une grève !\n\nFinalement, une étudiante française qui attendait à côté de moi m'a proposé de partir en voiture avec ses amis. Au bout de trois heures de route, nous sommes arrivés à Paris en chantant !\n\nDepuis, je regarde toujours les informations avant de voyager. Cette aventure m'a appris qu'en France, il vaut mieux avoir un plan B… et ne pas avoir peur de demander de l'aide."
+      }
+    },
+    {
+      "type": "speaking",
+      "task": {
+        "id": "plus-que-parfait-ke-chuyen-noi",
+        "title": "Entretien dirigé — Un moment marquant de mes débuts en France",
+        "prompt": "L'examinateur vous dit : « Vous vivez en France depuis quelques mois. Racontez-moi un moment de vos débuts qui vous a marqué(e) : une surprise, une difficulté ou une situation drôle. »\n\nVous racontez cette anecdote en détail : où et quand cela s'est passé, ce qui était arrivé avant, ce qui s'est passé, comment vous avez réagi et ce que vous en pensez aujourd'hui. L'examinateur peut ensuite vous poser quelques questions.",
+        "promptVi": "Giám khảo nói: « Bạn sống ở Pháp được vài tháng rồi. Hãy kể cho tôi một khoảnh khắc đáng nhớ trong những ngày đầu: một điều bất ngờ, một khó khăn hoặc một tình huống buồn cười. »\n\nBạn kể chi tiết câu chuyện: xảy ra ở đâu, khi nào, trước đó đã có chuyện gì, chuyện gì đã xảy ra, bạn phản ứng thế nào và bây giờ bạn nghĩ gì về nó. Sau đó giám khảo có thể hỏi thêm vài câu.",
+        "level": "B1",
+        "rubric": "delf-b1-po",
+        "prepSeconds": 60,
+        "speakSeconds": 180,
+        "checklist": [
+          "Giới thiệu khung cảnh: khi nào, ở đâu, bạn đang ở hoàn cảnh nào (imparfait)",
+          "Nói việc đã xảy ra trước đó bằng plus-que-parfait (quelques jours plus tôt, la veille…)",
+          "Kể các sự kiện chính theo trình tự bằng passé composé với từ nối",
+          "Nói cảm xúc và phản ứng của bạn lúc đó",
+          "Kết lại bằng bài học hoặc cảm nghĩ hiện tại",
+          "Nói liền mạch, không đọc từ giấy"
+        ],
+        "tips": [
+          "Phần entretien dirigé thật không có thời gian chuẩn bị, vì vậy hãy chuẩn bị sẵn 1–2 câu chuyện ở nhà và luyện kể nhiều lần.",
+          "Bắt đầu bằng một câu mở hấp dẫn: Alors, je vais vous raconter une anecdote un peu gênante…",
+          "Nếu quên từ, hãy diễn đạt vòng: c'est une chose qu'on utilise pour…, thay vì dừng lại quá lâu.",
+          "Chú ý phát âm rõ trợ động từ: j'avais /ʒa.vɛ/ khác j'ai /ʒe/ — đó là dấu hiệu duy nhất của plus-que-parfait khi nói."
+        ],
+        "model": "Alors, je vais vous raconter une anecdote un peu gênante. C'était pendant mon premier mois à Toulouse, en septembre. Je ne connaissais encore personne et je parlais assez mal français.\nQuelques jours plus tôt, une camarade de classe, Camille, m'avait invité à une soirée chez elle. Avant de venir en France, je n'avais jamais fait la bise à personne, parce qu'au Viêt Nam, on ne s'embrasse pas pour se dire bonjour.\nQuand je suis arrivé, Camille s'est approchée de moi pour me faire la bise. Moi, je ne savais pas quoi faire. Tout à coup, j'ai reculé et je lui ai tendu la main ! Tout le monde nous regardait. J'avais vraiment honte.\nMais à ce moment-là, Camille a éclaté de rire, et finalement, moi aussi. Ensuite, elle m'a expliqué que le nombre de bises changeait selon les régions.\nAujourd'hui, je fais la bise sans problème. Cette histoire m'a appris qu'il ne faut pas avoir peur des malentendus : c'est comme ça qu'on découvre une nouvelle culture."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Quand je suis arrivé à la gare, le train ___ depuis cinq minutes.",
+      "options": ["est parti", "était parti", "avait parti", "partira"],
+      "answer": 1,
+      "explain": "Tàu đã chạy trước khi tôi đến → plus-que-parfait. Partir dùng trợ động từ être: il était parti (không phải « avait parti »)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "C'était un dimanche matin. La veille, Lan ___ son plan de la ville dans le train, alors ce matin-là elle a dû demander son chemin.",
+      "options": ["oublie", "oubliait", "oubliera", "avait oublié"],
+      "answer": 3,
+      "explain": "« La veille » đưa ta về trước mốc của câu chuyện (ce matin-là) → plus-que-parfait: elle avait oublié."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn thì đúng cho phần bối cảnh: « C'___ l'hiver et il ___ très froid. »",
+      "options": ["était / faisait", "a été / a fait", "avait été / avait fait", "sera / fera"],
+      "answer": 0,
+      "explain": "Miêu tả bối cảnh, thời tiết trong câu chuyện → imparfait: c'était, il faisait."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Quand je suis arrivé, le film avait commencé.",
+      "options": ["Tôi đến rồi phim mới bắt đầu.", "Tôi sẽ đến khi phim bắt đầu.", "Phim đã bắt đầu trước khi tôi đến.", "Phim bắt đầu đúng lúc tôi đang đến."],
+      "answer": 2,
+      "explain": "« avait commencé » là plus-que-parfait → việc phim bắt đầu xảy ra trước việc tôi đến."
+    },
+    {
+      "type": "fill",
+      "sentence": "Je suis arrivée en retard parce que j'___ raté le bus.",
+      "answers": ["avais"],
+      "vi": "Tôi đến muộn vì đã lỡ chuyến xe buýt.",
+      "hint": "trợ động từ avoir, imparfait, ngôi je",
+      "explain": "Việc lỡ xe buýt xảy ra trước việc đến muộn → plus-que-parfait: j'avais raté."
+    },
+    {
+      "type": "fill",
+      "sentence": "Quand nous sommes arrivés à la fête, nos amis ___ déjà partis.",
+      "answers": ["étaient"],
+      "vi": "Khi chúng tôi đến bữa tiệc thì các bạn đã về mất rồi.",
+      "hint": "trợ động từ être, imparfait, ngôi ils",
+      "explain": "Partir dùng être; các bạn đã đi trước khi chúng tôi đến → ils étaient partis."
+    },
+    {
+      "type": "fill",
+      "sentence": "Elle s'était ___ de bus et elle est arrivée à l'autre bout de la ville.",
+      "answers": ["trompée"],
+      "vi": "Cô ấy đã đi nhầm xe buýt và đến tận đầu kia thành phố.",
+      "hint": "se tromper, participe passé, hợp giống",
+      "explain": "Động từ phản thân dùng être, chủ ngữ là elle → trompée (thêm -e)."
+    },
+    {
+      "type": "fill",
+      "sentence": "J'attendais le bus. ___, il a commencé à pleuvoir très fort.",
+      "answers": ["Soudain", "soudain", "Tout à coup", "tout à coup"],
+      "vi": "Tôi đang đợi xe buýt. Đột nhiên trời bắt đầu mưa rất to.",
+      "hint": "đột nhiên",
+      "explain": "Soudain / tout à coup giới thiệu một sự kiện bất ngờ, đi với passé composé (a commencé)."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "une anecdote", "vi": "giai thoại, chuyện nhỏ có thật" },
+        { "fr": "un malentendu", "vi": "sự hiểu lầm" },
+        { "fr": "éclater de rire", "vi": "phá lên cười" },
+        { "fr": "se rendre compte", "vi": "nhận ra" },
+        { "fr": "rater", "vi": "lỡ (tàu, xe)" },
+        { "fr": "dépaysé", "vi": "bỡ ngỡ, lạ lẫm" }
+      ]
+    },
+    {
+      "type": "dictation",
+      "fr": "La veille, j'avais préparé tous mes documents.",
+      "vi": "Hôm trước, tôi đã chuẩn bị xong tất cả giấy tờ."
+    },
+    {
+      "type": "reorder",
+      "fr": "Je me suis rendu compte que j'avais oublié mes clés.",
+      "vi": "Tôi nhận ra là mình đã quên chìa khoá."
+    },
+    {
+      "type": "speak",
+      "fr": "Avant d'arriver en France, je n'avais jamais vu la neige.",
+      "vi": "Trước khi đến Pháp, tôi chưa bao giờ thấy tuyết."
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "slug": "so-sanh",
+  "level": "a2",
+  "unit": "so-sanh-lua-chon",
+  "title": "So sánh hơn, kém, bằng & nhất",
+  "titleFr": "Comparer : plus, moins, aussi, le plus",
+  "summary": "So sánh hai thành phố, hai chỗ ở, hai phương tiện đi lại: plus / moins / aussi … que, plus de / autant de … que, so sánh nhất le plus / le moins, và các dạng đặc biệt meilleur, mieux, pire.",
+  "minutes": 20,
+  "objectives": [
+    "So sánh tính từ và trạng từ với plus… que, moins… que, aussi… que",
+    "So sánh số lượng và hành động với plus de / moins de / autant de… que và động từ + autant que",
+    "Dùng so sánh nhất le / la / les plus (moins) + tính từ (+ de)",
+    "Dùng đúng meilleur, mieux, pire khi chọn chỗ ở, phương tiện, thành phố"
+  ],
+  "vocab": [
+    { "fr": "comparer", "vi": "so sánh", "ipa": "/kɔ̃.pa.ʁe/", "pos": "v", "example": { "fr": "Avant de signer, je compare les loyers de trois appartements.", "vi": "Trước khi ký, tôi so sánh tiền thuê của ba căn hộ." } },
+    { "fr": "meilleur, meilleure", "vi": "tốt hơn, ngon hơn (so sánh hơn của bon)", "ipa": "/mɛ.jœʁ/", "pos": "adj", "example": { "fr": "Ce café est meilleur que le café de la fac.", "vi": "Cà phê này ngon hơn cà phê ở trường." } },
+    { "fr": "mieux", "vi": "tốt hơn, giỏi hơn (so sánh hơn của bien)", "ipa": "/mjø/", "pos": "adv", "example": { "fr": "Tu parles mieux français maintenant !", "vi": "Bây giờ bạn nói tiếng Pháp giỏi hơn rồi!" } },
+    { "fr": "pire", "vi": "tệ hơn", "ipa": "/piʁ/", "pos": "adj", "example": { "fr": "Le bruit ici est pire que dans mon ancien studio.", "vi": "Tiếng ồn ở đây còn tệ hơn ở căn studio cũ của tôi." } },
+    { "fr": "bon marché", "vi": "rẻ (không đổi giống, số)", "ipa": "/bɔ̃ maʁ.ʃe/", "pos": "adj", "example": { "fr": "Les légumes sont bon marché dans ce petit marché.", "vi": "Rau ở cái chợ nhỏ này rẻ." } },
+    { "fr": "coûter", "vi": "có giá, tốn (tiền)", "ipa": "/ku.te/", "pos": "v", "example": { "fr": "Le studio coûte plus cher que la chambre en colocation.", "vi": "Căn studio đắt hơn phòng ở ghép." } },
+    { "fr": "loyer", "vi": "tiền thuê nhà", "ipa": "/lwa.je/", "gender": "m", "pos": "n", "example": { "fr": "Le loyer est de 450 euros par mois, charges comprises.", "vi": "Tiền thuê là 450 euro mỗi tháng, đã gồm phí dịch vụ." } },
+    { "fr": "colocation", "vi": "ở ghép, thuê chung nhà", "ipa": "/kɔ.lɔ.ka.sjɔ̃/", "gender": "f", "pos": "n", "example": { "fr": "En colocation, on paie moins cher et on n'est jamais seul.", "vi": "Ở ghép thì trả ít tiền hơn và không bao giờ cô đơn." } },
+    { "fr": "studio", "vi": "căn hộ studio (một phòng)", "ipa": "/sty.djo/", "gender": "m", "pos": "n", "example": { "fr": "Mon studio est petit, mais il est très lumineux.", "vi": "Căn studio của tôi nhỏ nhưng rất sáng sủa." } },
+    { "fr": "résidence universitaire", "vi": "ký túc xá sinh viên", "ipa": "/ʁe.zi.dɑ̃s y.ni.vɛʁ.si.tɛʁ/", "gender": "f", "pos": "n", "example": { "fr": "La résidence universitaire est la solution la moins chère.", "vi": "Ký túc xá là lựa chọn rẻ nhất." } },
+    { "fr": "quartier", "vi": "khu phố", "ipa": "/kaʁ.tje/", "gender": "m", "pos": "n", "example": { "fr": "C'est le quartier le plus animé de la ville.", "vi": "Đây là khu phố nhộn nhịp nhất thành phố." } },
+    { "fr": "bruyant, bruyante", "vi": "ồn ào", "ipa": "/bʁɥi.jɑ̃, bʁɥi.jɑ̃t/", "pos": "adj", "example": { "fr": "Cette rue est plus bruyante que l'avenue.", "vi": "Con phố này ồn hơn đại lộ." } },
+    { "fr": "calme", "vi": "yên tĩnh", "ipa": "/kalm/", "pos": "adj", "example": { "fr": "La banlieue est plus calme que le centre-ville.", "vi": "Ngoại ô yên tĩnh hơn trung tâm thành phố." } },
+    { "fr": "spacieux, spacieuse", "vi": "rộng rãi", "ipa": "/spa.sjø, spa.sjøz/", "pos": "adj", "example": { "fr": "La cuisine est aussi spacieuse que le salon.", "vi": "Bếp rộng bằng phòng khách." } },
+    { "fr": "pratique", "vi": "tiện lợi", "ipa": "/pʁa.tik/", "pos": "adj", "example": { "fr": "Pour aller à la fac, le tram est plus pratique que la voiture.", "vi": "Để đến trường, đi tàu điện tiện hơn đi ô tô." } },
+    { "fr": "rapide", "vi": "nhanh", "ipa": "/ʁa.pid/", "pos": "adj", "example": { "fr": "Le TGV est plus rapide que le bus.", "vi": "Tàu cao tốc TGV nhanh hơn xe buýt." } },
+    { "fr": "lent, lente", "vi": "chậm", "ipa": "/lɑ̃, lɑ̃t/", "pos": "adj", "example": { "fr": "Le bus est lent aux heures de pointe.", "vi": "Vào giờ cao điểm, xe buýt đi chậm." } },
+    { "fr": "vélo", "vi": "xe đạp", "ipa": "/ve.lo/", "gender": "m", "pos": "n", "example": { "fr": "À vélo, je vais aussi vite qu'en bus.", "vi": "Đi xe đạp, tôi đi nhanh bằng đi xe buýt." } },
+    { "fr": "habitant", "vi": "người dân, cư dân", "ipa": "/a.bi.tɑ̃/", "gender": "m", "pos": "n", "example": { "fr": "Paris a plus d'habitants que Lyon.", "vi": "Paris đông dân hơn Lyon." } },
+    { "fr": "moyen de transport", "vi": "phương tiện đi lại", "ipa": "/mwa.jɛ̃ də tʁɑ̃s.pɔʁ/", "gender": "m", "pos": "n", "example": { "fr": "Le vélo est le moyen de transport le moins cher.", "vi": "Xe đạp là phương tiện đi lại rẻ nhất." } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "So sánh tính từ và trạng từ: plus / moins / aussi … que",
+      "body": [
+        "Để so sánh hai người, hai nơi hay hai lựa chọn, tiếng Pháp đặt **plus** (hơn), **moins** (kém) hoặc **aussi** (bằng) **trước tính từ**, rồi dùng **que** trước vế được so sánh: {{Le métro est plus rapide que le bus.}} / {{Ce studio est moins cher que l'appartement.}} / {{Ce quartier est aussi calme que la banlieue.}}",
+        "Tính từ vẫn **hợp giống và số** với danh từ nó miêu tả: {{La colocation est plus pratique que la résidence.}} / {{Ces chambres sont plus petites que les chambres de l'hôtel.}}",
+        "Với **trạng từ** (vite, tôt, souvent, loin…), cấu trúc giống hệt nhưng trạng từ **không đổi**: {{Hoa se lève plus tôt que moi.}} / {{Le bus passe moins souvent le dimanche.}} Khi vế sau đã rõ, có thể bỏ **que…**.",
+        "Sau **que**, nếu là đại từ thì dùng **đại từ nhấn mạnh** (moi, toi, lui, elle, nous, vous, eux, elles): {{Il est plus âgé que moi.}} **que** thành **qu'** trước nguyên âm: {{Il est aussi sympa qu'elle.}}"
+      ],
+      "table": {
+        "headers": ["Nghĩa", "Cấu trúc", "Ví dụ"],
+        "rows": [
+          ["hơn", "plus + tính từ + que", "Le train est plus rapide que le bus."],
+          ["kém (không… bằng)", "moins + tính từ + que", "Le bus est moins cher que le taxi."],
+          ["bằng", "aussi + tính từ + que", "Ce studio est aussi spacieux que l'autre."],
+          ["với trạng từ", "plus / moins / aussi + trạng từ + que", "Tu parles aussi bien que Léa."]
+        ],
+        "speak": [2]
+      },
+      "examples": [
+        { "fr": "Le TGV est plus rapide que la voiture.", "vi": "Tàu cao tốc TGV nhanh hơn ô tô." },
+        { "fr": "Cette colocation est moins chère qu'un studio.", "vi": "Chỗ ở ghép này rẻ hơn một căn studio." },
+        { "fr": "Ma sœur parle français aussi bien que moi.", "vi": "Chị tôi nói tiếng Pháp giỏi bằng tôi." }
+      ],
+      "tip": "Tiếng Việt đặt « hơn » **sau** tính từ (« nhanh hơn »), còn tiếng Pháp đặt **plus trước** tính từ: **plus rapide** ✓ (không nói « rapide plus » ✗). Mẹo nhớ: **moins … que** chính là « không … bằng »: « Xe buýt không nhanh bằng metro » = **Le bus est moins rapide que le métro.** Phát âm: **plus** trước phụ âm đọc /ply/, trước nguyên âm thì nối âm /plyz/: {{plus intéressant}}."
+    },
+    {
+      "type": "grammar",
+      "title": "So sánh số lượng và hành động: plus de, moins de, autant de",
+      "body": [
+        "Khi so sánh **số lượng** (với danh từ), dùng **plus de / moins de / autant de + danh từ + que**. Sau **de** **không có mạo từ**: {{Paris a plus d'habitants que Lyon.}} / {{Il y a moins de bruit dans ce quartier.}} / {{J'ai autant de cours que toi.}}",
+        "Khi so sánh **hành động** (với động từ), đặt **plus / moins / autant** **sau động từ**: {{Je travaille plus que mon colocataire.}} / {{Elle sort moins que moi.}} / {{Tu étudies autant que Minh ?}}",
+        "Chú ý: « bằng » có hai dạng. **aussi** đi với **tính từ / trạng từ**; **autant** đi với **danh từ** (autant de) và **động từ**. So sánh: {{Ce studio est aussi cher que la chambre.}} nhưng {{Ce studio coûte autant que la chambre.}}"
+      ],
+      "table": {
+        "headers": ["So sánh", "+ danh từ", "+ động từ"],
+        "rows": [
+          ["hơn", "Il y a plus de bus le matin que le soir.", "Je marche plus qu'avant."],
+          ["kém", "J'ai moins de cours que l'année dernière.", "Je dépense moins qu'avant."],
+          ["bằng", "Il y a autant de place dans le studio que dans la chambre.", "Elle travaille autant que moi."]
+        ],
+        "speak": [1, 2]
+      },
+      "examples": [
+        { "fr": "En colocation, on a plus d'espace, mais moins de calme.", "vi": "Ở ghép thì có nhiều không gian hơn nhưng kém yên tĩnh hơn." },
+        { "fr": "Mon frère mange autant que moi.", "vi": "Anh trai tôi ăn nhiều bằng tôi." },
+        { "fr": "À dix heures, il y a moins de monde dans le tram.", "vi": "Lúc mười giờ, trên tàu điện ít người hơn." }
+      ],
+      "tip": "Người Việt nói « tôi có nhiều bạn hơn » nên hay dịch từng chữ thành « j'ai beaucoup amis plus » ✗. Hãy nhớ khung **plus de + danh từ**: **j'ai plus d'amis** ✓. Không thêm mạo từ sau de: « plus de les cours » ✗ → **plus de cours** ✓. Và đừng nhầm **aussi** với **autant**: « je travaille aussi que toi » ✗ → **je travaille autant que toi** ✓. Khi **plus** đứng sau động từ (« je travaille plus »), người Pháp thường đọc /plys/, có âm s."
+    },
+    {
+      "type": "grammar",
+      "title": "So sánh nhất và dạng đặc biệt: le plus, le meilleur, le mieux, le pire",
+      "body": [
+        "So sánh nhất (« … nhất ») = **le / la / les + plus / moins + tính từ**. Mạo từ hợp với danh từ. Muốn nói « nhất **trong** một nơi, một nhóm », dùng **de**: {{C'est le quartier le plus animé de la ville.}} / {{C'est la solution la moins chère.}}",
+        "Nếu tính từ đứng **sau** danh từ (đa số), phải **lặp lại mạo từ**: **la ville la plus calme**. Nếu tính từ đứng **trước** danh từ (grand, petit, beau, bon…), chỉ cần một mạo từ: {{le plus grand appartement}} / {{la plus petite chambre}}.",
+        "Dạng **bất quy tắc**: **bon** (tốt, ngon) → **meilleur** → **le meilleur**; **bien** (tốt, giỏi — trạng từ) → **mieux** → **le mieux**; **mauvais** (tệ) → **pire** (hoặc plus mauvais) → **le pire**. {{Ce restaurant est meilleur que la cantine.}} / {{Le pire, c'est le bruit.}}",
+        "Phân biệt: **meilleur** là **tính từ**, đi với danh từ và hợp giống, số (meilleur, meilleure, meilleurs, meilleures). **mieux** là **trạng từ**, đi với động từ và không đổi: {{Elle cuisine mieux que moi.}} Sau **c'est** để nói « (thì) tốt hơn », ta dùng **mieux**: {{C'est mieux en tram.}}"
+      ],
+      "table": {
+        "headers": ["Gốc", "So sánh hơn", "So sánh nhất"],
+        "rows": [
+          ["bon, bonne", "meilleur, meilleure", "le meilleur, la meilleure"],
+          ["bien", "mieux", "le mieux"],
+          ["mauvais, mauvaise", "pire", "le pire, la pire"],
+          ["rapide", "plus rapide", "le plus rapide"],
+          ["cher, chère", "moins cher", "le moins cher"]
+        ],
+        "speak": [0, 1, 2]
+      },
+      "examples": [
+        { "fr": "C'est le meilleur café du quartier.", "vi": "Đây là quán cà phê ngon nhất khu phố." },
+        { "fr": "Pour aller à la fac, le tram est le moyen de transport le plus pratique.", "vi": "Để đến trường, tàu điện là phương tiện tiện lợi nhất." },
+        { "fr": "C'est Lan qui parle le mieux français de la classe.", "vi": "Lan là người nói tiếng Pháp giỏi nhất lớp." }
+      ],
+      "tip": "Tiếng Việt chỉ cần thêm « hơn », « nhất » sau mọi tính từ (« tốt hơn », « tốt nhất »), nên người Việt hay nói « plus bon » ✗ → phải nói **meilleur** ✓; « plus bien » ✗ → **mieux** ✓. Mẹo: tự hỏi « tốt » ở đây là **một thứ tốt** (danh từ → meilleur) hay **làm tốt** (động từ → mieux)? **un meilleur logement**, nhưng **je dors mieux**. « Nhất trong… » dùng **de**, không dùng « dans »: **le café le plus calme du quartier** ✓."
+    },
+    {
+      "type": "dialogue",
+      "title": "Studio hay ở ghép?",
+      "context": "Minh vừa được nhận vào học thạc sĩ ở Lyon. Cậu đang phân vân giữa hai chỗ ở và hỏi ý kiến Léa, bạn cùng lớp người Pháp.",
+      "lines": [
+        { "speaker": "Léa", "fr": "Alors Minh, tu as trouvé un logement ?", "vi": "Thế Minh, cậu tìm được chỗ ở chưa?" },
+        { "speaker": "Minh", "fr": "J'hésite entre deux : un studio dans le centre et une chambre en colocation à Villeurbanne.", "vi": "Tớ đang phân vân giữa hai chỗ: một căn studio ở trung tâm và một phòng ở ghép ở Villeurbanne." },
+        { "speaker": "Léa", "fr": "Et quel est le moins cher ?", "vi": "Thế chỗ nào rẻ hơn?" },
+        { "speaker": "Minh", "fr": "La colocation : le loyer est de 420 euros. Le studio coûte 580 euros, c'est beaucoup plus cher.", "vi": "Chỗ ở ghép: tiền thuê 420 euro. Studio thì 580 euro, đắt hơn nhiều." },
+        { "speaker": "Léa", "fr": "Oui, mais le studio est plus près de la fac, non ?", "vi": "Ừ, nhưng studio gần trường hơn, đúng không?" },
+        { "speaker": "Minh", "fr": "Oui, à pied, je mets dix minutes. De Villeurbanne, en tram, c'est aussi rapide, mais il y a plus de monde le matin.", "vi": "Ừ, đi bộ tớ mất mười phút. Từ Villeurbanne đi tàu điện cũng nhanh bằng, nhưng buổi sáng đông người hơn." },
+        { "speaker": "Léa", "fr": "Et l'appartement de la colocation, il est comment ?", "vi": "Còn căn hộ ở ghép thì thế nào?" },
+        { "speaker": "Minh", "fr": "Il est plus spacieux et plus calme que le studio. Et les colocataires ont l'air sympas.", "vi": "Nó rộng hơn và yên tĩnh hơn căn studio. Mà mấy bạn ở chung trông có vẻ dễ mến." },
+        { "speaker": "Léa", "fr": "Franchement, pour moi, c'est la meilleure solution. Tu vas parler français tous les jours !", "vi": "Thật lòng, theo tớ đó là lựa chọn tốt nhất. Cậu sẽ được nói tiếng Pháp hằng ngày!" },
+        { "speaker": "Minh", "fr": "C'est vrai. Et avec 160 euros de moins par mois, je vais mieux manger !", "vi": "Đúng thế. Mà mỗi tháng bớt được 160 euro, tớ sẽ được ăn uống tốt hơn!" }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Đi đến trường bằng gì?",
+      "intro": "Hoa mới đến Pháp và hỏi Julien nên đi đến trường bằng phương tiện gì. Chú ý các câu so sánh hơn, kém, bằng và nhất. Nghe rồi trả lời câu hỏi.",
+      "script": "— Julien, je cherche le meilleur moyen pour aller à la fac. Tu prends quoi, toi ?\n— Moi, je prends le vélo. C'est le moyen de transport le moins cher : c'est gratuit !\n— Oui, mais c'est plus fatigant que le bus, non ?\n— Un peu. Mais à vélo, je mets vingt minutes. En bus, je mets plus de temps : trente minutes, parce qu'il y a beaucoup de circulation.\n— Et le métro ?\n— Le métro est plus rapide que le bus et que le vélo : quinze minutes seulement. Mais l'abonnement coûte trente euros par mois, et le matin, il y a autant de monde que dans le bus.\n— Hmm… Je n'aime pas beaucoup le vélo quand il pleut.\n— Alors prends le métro. C'est le plus pratique, et en hiver, c'est mieux !",
+      "questions": [
+        {
+          "prompt": "Selon Julien, quel est le moyen de transport le moins cher ?",
+          "options": ["Le bus.", "Le vélo.", "Le métro."],
+          "answer": 1,
+          "explain": "« Je prends le vélo. C'est le moyen de transport le moins cher : c'est gratuit ! »"
+        },
+        {
+          "prompt": "Combien de temps est-ce que Julien met à vélo ?",
+          "options": ["Quinze minutes.", "Trente minutes.", "Vingt minutes."],
+          "answer": 2,
+          "explain": "« À vélo, je mets vingt minutes. » Ba mươi phút là đi xe buýt, mười lăm phút là đi metro."
+        },
+        {
+          "prompt": "Pourquoi est-ce que le bus est plus lent ?",
+          "options": ["Parce qu'il y a beaucoup de circulation.", "Parce qu'il passe rarement.", "Parce que l'arrêt est loin."],
+          "answer": 0,
+          "explain": "« En bus, je mets plus de temps : trente minutes, parce qu'il y a beaucoup de circulation. »"
+        },
+        {
+          "prompt": "Qu'est-ce que Julien conseille finalement à Hoa ?",
+          "options": ["De prendre le bus.", "De prendre le métro.", "D'aller à pied."],
+          "answer": 1,
+          "explain": "« Alors prends le métro. C'est le plus pratique, et en hiver, c'est mieux ! »"
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Đọc hiểu: Ký túc xá, studio hay ở ghép?",
+      "intro": "Thu, một sinh viên Việt Nam ở Rennes, viết bài trên diễn đàn du học để so sánh ba kiểu chỗ ở cô đã biết. Đọc để hiểu ưu và nhược điểm của từng loại.",
+      "text": "Forum « Étudier en France » — Logement : quelle est la meilleure solution ?\nBonjour à tous ! Je m'appelle Thu, je suis étudiante en deuxième année à Rennes.\nPendant ma première année, j'ai habité dans une résidence universitaire. C'était la solution la moins chère : 280 euros par mois. Mais ma chambre était très petite (9 m²) et la cuisine était commune à tout l'étage.\nCette année, je partage un grand appartement avec trois colocataires. Je paie 390 euros, donc plus qu'avant, mais j'ai une chambre deux fois plus grande et un vrai salon. Le seul problème : il y a moins de calme, surtout le week-end !\nMon amie Linh, elle, a choisi un studio. Il coûte 550 euros : c'est le logement le plus cher des trois, mais elle est indépendante et c'est le plus calme.\nPour moi, la colocation, c'est le meilleur compromis. Et vous, qu'est-ce que vous en pensez ?",
+      "glossary": [
+        { "fr": "partager", "vi": "chia sẻ, dùng chung" },
+        { "fr": "commun, commune", "vi": "chung (cho nhiều người)" },
+        { "fr": "deux fois plus grand", "vi": "lớn gấp đôi" },
+        { "fr": "surtout", "vi": "nhất là" },
+        { "fr": "indépendant, indépendante", "vi": "tự lập, có không gian riêng" },
+        { "fr": "le compromis", "vi": "sự dung hòa" }
+      ],
+      "questions": [
+        {
+          "prompt": "Quel était l'avantage de la résidence universitaire ?",
+          "options": ["La cuisine commune.", "Le prix.", "La grande chambre."],
+          "answer": 1,
+          "explain": "« C'était la solution la moins chère : 280 euros par mois. » Phòng thì rất nhỏ (9 m²)."
+        },
+        {
+          "prompt": "Combien est-ce que Thu paie cette année ?",
+          "options": ["280 euros.", "550 euros.", "390 euros."],
+          "answer": 2,
+          "explain": "« Je paie 390 euros, donc plus qu'avant. » 280 euro là năm trước, 550 euro là studio của Linh."
+        },
+        {
+          "prompt": "Quel est le problème de la colocation ?",
+          "options": ["Il y a moins de calme.", "Le loyer est trop cher.", "La chambre est petite."],
+          "answer": 0,
+          "explain": "« Le seul problème : il y a moins de calme, surtout le week-end ! »"
+        },
+        {
+          "prompt": "Quel logement est le plus cher ?",
+          "options": ["Le studio de Linh.", "La colocation de Thu.", "La résidence universitaire."],
+          "answer": 0,
+          "explain": "« Il coûte 550 euros : c'est le logement le plus cher des trois. »"
+        },
+        {
+          "prompt": "« Les parents de Linh paient son studio. »",
+          "options": ["Vrai", "Faux", "On ne sait pas"],
+          "answer": 2,
+          "explain": "Bài chỉ nói giá studio (550 euro) và việc Linh được độc lập, không nói ai trả tiền."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu đúng cho « Metro nhanh hơn xe buýt »:",
+      "options": ["Le métro est rapide plus que le bus.", "Le métro est plus rapide que le bus.", "Le métro est plus rapide de le bus.", "Le métro est le plus rapide que le bus."],
+      "answer": 1,
+      "explain": "So sánh hơn: plus + tính từ + que. « plus » đứng trước tính từ, không đứng sau như « hơn » trong tiếng Việt."
+    },
+    {
+      "type": "fill",
+      "sentence": "Ce studio est ___ cher que la colocation : 580 euros contre 420.",
+      "answers": ["plus"],
+      "vi": "Căn studio này đắt hơn chỗ ở ghép: 580 euro so với 420.",
+      "hint": "hơn",
+      "explain": "580 > 420 nên studio đắt hơn: plus cher que."
+    },
+    {
+      "type": "fill",
+      "sentence": "Ce restaurant est ___ que la cantine.",
+      "answers": ["meilleur"],
+      "vi": "Nhà hàng này ngon hơn căng-tin.",
+      "hint": "so sánh hơn của « bon »",
+      "explain": "Không nói « plus bon ». So sánh hơn của bon là meilleur (giống đực vì « restaurant » là giống đực)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "« Elle parle français ___ que moi. » (cô ấy nói giỏi hơn tôi)",
+      "options": ["meilleur", "plus bien", "mieux", "meilleure"],
+      "answer": 2,
+      "explain": "« parler » là động từ nên dùng trạng từ: bien → mieux. « meilleur(e) » là tính từ, đi với danh từ."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "plus … que", "vi": "hơn" },
+        { "fr": "moins … que", "vi": "kém, không … bằng" },
+        { "fr": "aussi … que", "vi": "bằng (với tính từ)" },
+        { "fr": "autant de … que", "vi": "nhiều bằng (với danh từ)" },
+        { "fr": "le plus …", "vi": "… nhất" },
+        { "fr": "pire", "vi": "tệ hơn" }
+      ]
+    },
+    {
+      "type": "fill",
+      "sentence": "Il y a ___ de bruit ici que dans le centre-ville.",
+      "answers": ["moins"],
+      "vi": "Ở đây ít ồn hơn ở trung tâm thành phố.",
+      "hint": "kém, ít hơn",
+      "explain": "So sánh số lượng: moins de + danh từ + que."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Le vélo est le moyen de transport le moins cher.",
+      "options": ["Xe đạp là phương tiện đắt nhất.", "Xe đạp rẻ bằng xe buýt.", "Xe đạp không rẻ lắm.", "Xe đạp là phương tiện rẻ nhất."],
+      "answer": 3,
+      "explain": "« le moins cher » = ít đắt nhất, tức là rẻ nhất."
+    },
+    {
+      "type": "fill",
+      "sentence": "Je travaille ___ que toi : nous avons tous les deux vingt heures de cours.",
+      "answers": ["autant"],
+      "vi": "Tôi học nhiều bằng bạn: cả hai chúng ta đều có hai mươi giờ học.",
+      "hint": "bằng, đứng sau động từ",
+      "explain": "So sánh bằng với động từ dùng autant (không dùng aussi): je travaille autant que toi."
+    },
+    {
+      "type": "reorder",
+      "fr": "C'est le quartier le plus calme de la ville.",
+      "vi": "Đây là khu phố yên tĩnh nhất thành phố."
+    },
+    {
+      "type": "dictation",
+      "fr": "Le métro est plus rapide que le bus.",
+      "vi": "Metro nhanh hơn xe buýt."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Chọn câu đúng cho « Đây là căn phòng yên tĩnh nhất »:",
+      "options": ["C'est la chambre la plus calme.", "C'est la plus chambre calme.", "C'est la chambre plus la calme.", "C'est le plus calme chambre."],
+      "answer": 0,
+      "explain": "Tính từ « calme » đứng sau danh từ nên lặp lại mạo từ: la chambre la plus calme."
+    },
+    {
+      "type": "speak",
+      "fr": "Pour moi, la colocation, c'est la meilleure solution.",
+      "vi": "Với tôi, ở ghép là lựa chọn tốt nhất."
+    }
+  ]
+}

@@ -268,6 +268,8 @@ export const SyllabusSchema = z.object({
             title: z.string(),
           }),
         ),
+        /** Từ vựng mở rộng theo chủ đề của unit — không bắt buộc học trong bài, hiện ở /tu-vung */
+        extraVocab: z.array(VocabSchema).optional(),
       }),
     )
     .min(1),

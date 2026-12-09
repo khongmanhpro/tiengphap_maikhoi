@@ -15,8 +15,303 @@
       "title": "Một ngày của tôi",
       "titleFr": "Ma journée",
       "lessons": [
-        { "slug": "thoi-quen-hang-ngay", "title": "Thói quen hằng ngày (động từ phản thân)" },
-        { "slug": "so-thich-thoi-gian-ranh", "title": "Sở thích & thời gian rảnh" }
+        {
+          "slug": "thoi-quen-hang-ngay",
+          "title": "Thói quen hằng ngày (động từ phản thân)"
+        },
+        {
+          "slug": "so-thich-thoi-gian-ranh",
+          "title": "Sở thích & thời gian rảnh"
+        }
+      ],
+      "extraVocab": [
+        {
+          "fr": "prendre le petit-déjeuner",
+          "vi": "ăn sáng",
+          "ipa": "/pʁɑ̃dʁ lə pə.ti.de.ʒœ.ne/",
+          "pos": "expr",
+          "example": {
+            "fr": "Je prends le petit-déjeuner à sept heures.",
+            "vi": "Tôi ăn sáng lúc bảy giờ."
+          }
+        },
+        {
+          "fr": "déjeuner",
+          "vi": "ăn trưa",
+          "ipa": "/de.ʒœ.ne/",
+          "pos": "v",
+          "example": {
+            "fr": "Le midi, je déjeune au restaurant universitaire.",
+            "vi": "Buổi trưa, tôi ăn ở căng-tin trường."
+          }
+        },
+        {
+          "fr": "dîner",
+          "vi": "ăn tối",
+          "ipa": "/di.ne/",
+          "pos": "v",
+          "example": {
+            "fr": "Nous dînons vers vingt heures.",
+            "vi": "Chúng tôi ăn tối khoảng tám giờ tối."
+          }
+        },
+        {
+          "fr": "se raser",
+          "vi": "cạo râu",
+          "ipa": "/sə ʁa.ze/",
+          "pos": "v",
+          "example": {
+            "fr": "Mon frère se rase tous les matins.",
+            "vi": "Anh trai tôi cạo râu mỗi sáng."
+          }
+        },
+        {
+          "fr": "se maquiller",
+          "vi": "trang điểm",
+          "ipa": "/sə ma.ki.je/",
+          "pos": "v"
+        },
+        {
+          "fr": "se coiffer",
+          "vi": "chải tóc, làm tóc",
+          "ipa": "/sə kwa.fe/",
+          "pos": "v"
+        },
+        {
+          "fr": "se reposer",
+          "vi": "nghỉ ngơi",
+          "ipa": "/sə ʁə.po.ze/",
+          "pos": "v",
+          "example": {
+            "fr": "Le dimanche, je me repose.",
+            "vi": "Chủ nhật tôi nghỉ ngơi."
+          }
+        },
+        {
+          "fr": "s'endormir",
+          "vi": "ngủ thiếp đi",
+          "ipa": "/sɑ̃.dɔʁ.miʁ/",
+          "pos": "v",
+          "example": {
+            "fr": "Je m'endors souvent devant un film.",
+            "vi": "Tôi hay ngủ quên khi đang xem phim."
+          }
+        },
+        {
+          "fr": "faire la sieste",
+          "vi": "ngủ trưa",
+          "ipa": "/fɛʁ la sjɛst/",
+          "pos": "expr",
+          "example": {
+            "fr": "Après le déjeuner, mon grand-père fait la sieste.",
+            "vi": "Sau bữa trưa, ông tôi ngủ trưa."
+          }
+        },
+        {
+          "fr": "faire le ménage",
+          "vi": "dọn dẹp nhà cửa",
+          "ipa": "/fɛʁ lə me.naʒ/",
+          "pos": "expr",
+          "example": {
+            "fr": "Je fais le ménage le samedi matin.",
+            "vi": "Tôi dọn nhà vào sáng thứ Bảy."
+          }
+        },
+        {
+          "fr": "faire la vaisselle",
+          "vi": "rửa bát",
+          "ipa": "/fɛʁ la vɛ.sɛl/",
+          "pos": "expr"
+        },
+        {
+          "fr": "faire la lessive",
+          "vi": "giặt quần áo",
+          "ipa": "/fɛʁ la le.siv/",
+          "pos": "expr",
+          "example": {
+            "fr": "Je fais la lessive une fois par semaine.",
+            "vi": "Tôi giặt quần áo mỗi tuần một lần."
+          }
+        },
+        {
+          "fr": "emploi du temps",
+          "vi": "thời khóa biểu, lịch sinh hoạt",
+          "ipa": "/ɑ̃.plwa dy tɑ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Mon emploi du temps est très chargé ce semestre.",
+            "vi": "Học kỳ này thời khóa biểu của tôi rất dày."
+          }
+        },
+        {
+          "fr": "matinée",
+          "vi": "buổi sáng (cả quãng thời gian)",
+          "ipa": "/ma.ti.ne/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "J'ai cours toute la matinée.",
+            "vi": "Tôi có tiết học cả buổi sáng."
+          }
+        },
+        {
+          "fr": "tôt",
+          "vi": "sớm",
+          "ipa": "/to/",
+          "pos": "adv",
+          "example": {
+            "fr": "Je me lève tôt pour aller à la bibliothèque.",
+            "vi": "Tôi dậy sớm để đi thư viện."
+          }
+        },
+        {
+          "fr": "tard",
+          "vi": "muộn",
+          "ipa": "/taʁ/",
+          "pos": "adv"
+        },
+        {
+          "fr": "à l'heure",
+          "vi": "đúng giờ",
+          "ipa": "/a lœʁ/",
+          "pos": "expr",
+          "example": {
+            "fr": "Le professeur arrive toujours à l'heure.",
+            "vi": "Thầy giáo luôn đến đúng giờ."
+          }
+        },
+        {
+          "fr": "rarement",
+          "vi": "hiếm khi",
+          "ipa": "/ʁaʁ.mɑ̃/",
+          "pos": "adv",
+          "example": {
+            "fr": "Je regarde rarement la télévision.",
+            "vi": "Tôi hiếm khi xem tivi."
+          }
+        },
+        {
+          "fr": "de temps en temps",
+          "vi": "thỉnh thoảng",
+          "ipa": "/də tɑ̃.zɑ̃ tɑ̃/",
+          "pos": "expr",
+          "example": {
+            "fr": "De temps en temps, je cuisine des plats vietnamiens.",
+            "vi": "Thỉnh thoảng tôi nấu món Việt."
+          }
+        },
+        {
+          "fr": "peinture",
+          "vi": "hội họa, vẽ tranh; sơn",
+          "ipa": "/pɛ̃.tyʁ/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "dessin",
+          "vi": "môn vẽ, bức vẽ",
+          "ipa": "/de.sɛ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Ma sœur fait du dessin le mercredi.",
+            "vi": "Em gái tôi học vẽ vào thứ Tư."
+          }
+        },
+        {
+          "fr": "danse",
+          "vi": "khiêu vũ, nhảy",
+          "ipa": "/dɑ̃s/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Je fais de la danse depuis deux ans.",
+            "vi": "Tôi học nhảy được hai năm rồi."
+          }
+        },
+        {
+          "fr": "musée",
+          "vi": "bảo tàng",
+          "ipa": "/my.ze/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "J'aime visiter les musées le week-end.",
+            "vi": "Tôi thích đi thăm bảo tàng vào cuối tuần."
+          }
+        },
+        {
+          "fr": "concert",
+          "vi": "buổi hòa nhạc",
+          "ipa": "/kɔ̃.sɛʁ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Ce soir, on va à un concert de jazz.",
+            "vi": "Tối nay bọn mình đi nghe hòa nhạc jazz."
+          }
+        },
+        {
+          "fr": "série",
+          "vi": "phim bộ",
+          "ipa": "/se.ʁi/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Je regarde une série française pour progresser.",
+            "vi": "Tôi xem phim bộ Pháp để tiến bộ."
+          }
+        },
+        {
+          "fr": "jardinage",
+          "vi": "làm vườn",
+          "ipa": "/ʒaʁ.di.naʒ/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "échecs",
+          "vi": "cờ vua (luôn ở số nhiều)",
+          "ipa": "/e.ʃɛk/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Tu sais jouer aux échecs ?",
+            "vi": "Bạn biết chơi cờ vua không?"
+          }
+        },
+        {
+          "fr": "s'intéresser à",
+          "vi": "quan tâm đến, thích tìm hiểu",
+          "ipa": "/sɛ̃.te.ʁe.se a/",
+          "pos": "v",
+          "example": {
+            "fr": "Je m'intéresse beaucoup au cinéma français.",
+            "vi": "Tôi rất quan tâm đến điện ảnh Pháp."
+          }
+        },
+        {
+          "fr": "passionné, passionnée",
+          "vi": "say mê",
+          "ipa": "/pa.sjɔ.ne/",
+          "pos": "adj",
+          "example": {
+            "fr": "Il est passionné de photographie.",
+            "vi": "Anh ấy say mê nhiếp ảnh."
+          }
+        },
+        {
+          "fr": "salle de sport",
+          "vi": "phòng tập thể hình",
+          "ipa": "/sal də spɔʁ/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Je vais à la salle de sport trois fois par semaine.",
+            "vi": "Tôi đi phòng tập ba lần một tuần."
+          }
+        }
       ]
     },
     {
@@ -24,8 +319,289 @@
       "title": "Kể chuyện quá khứ",
       "titleFr": "Raconter le passé",
       "lessons": [
-        { "slug": "ke-chuyen-qua-khu", "title": "Cuối tuần trước (passé composé)" },
-        { "slug": "ky-niem-tuoi-tho", "title": "Kỷ niệm tuổi thơ (imparfait)" }
+        {
+          "slug": "ke-chuyen-qua-khu",
+          "title": "Cuối tuần trước (passé composé)"
+        },
+        {
+          "slug": "ky-niem-tuoi-tho",
+          "title": "Kỷ niệm tuổi thơ (imparfait)"
+        }
+      ],
+      "extraVocab": [
+        {
+          "fr": "avant-hier",
+          "vi": "hôm kia",
+          "ipa": "/a.vɑ̃.tjɛʁ/",
+          "pos": "adv",
+          "example": {
+            "fr": "Avant-hier, j'ai vu Minh à la bibliothèque.",
+            "vi": "Hôm kia tôi gặp Minh ở thư viện."
+          }
+        },
+        {
+          "fr": "la semaine dernière",
+          "vi": "tuần trước",
+          "ipa": "/la sə.mɛn dɛʁ.njɛʁ/",
+          "pos": "expr",
+          "example": {
+            "fr": "La semaine dernière, nous avons visité Lyon.",
+            "vi": "Tuần trước chúng tôi đi thăm Lyon."
+          }
+        },
+        {
+          "fr": "l'année dernière",
+          "vi": "năm ngoái",
+          "ipa": "/la.ne dɛʁ.njɛʁ/",
+          "pos": "expr",
+          "example": {
+            "fr": "L'année dernière, j'habitais encore à Đà Nẵng.",
+            "vi": "Năm ngoái tôi vẫn còn sống ở Đà Nẵng."
+          }
+        },
+        {
+          "fr": "le mois dernier",
+          "vi": "tháng trước",
+          "ipa": "/lə mwa dɛʁ.nje/",
+          "pos": "expr"
+        },
+        {
+          "fr": "à cette époque",
+          "vi": "vào thời đó, hồi ấy",
+          "ipa": "/a sɛt e.pɔk/",
+          "pos": "expr",
+          "example": {
+            "fr": "À cette époque, mes parents n'avaient pas de voiture.",
+            "vi": "Hồi ấy bố mẹ tôi chưa có ô tô."
+          }
+        },
+        {
+          "fr": "tout à coup",
+          "vi": "bỗng nhiên",
+          "ipa": "/tu.ta.ku/",
+          "pos": "adv",
+          "example": {
+            "fr": "Tout à coup, il a commencé à pleuvoir.",
+            "vi": "Bỗng nhiên trời bắt đầu mưa."
+          }
+        },
+        {
+          "fr": "puis",
+          "vi": "rồi, sau đó",
+          "ipa": "/pɥi/",
+          "pos": "adv",
+          "example": {
+            "fr": "J'ai dîné, puis je suis sorti.",
+            "vi": "Tôi ăn tối, rồi đi ra ngoài."
+          }
+        },
+        {
+          "fr": "finalement",
+          "vi": "cuối cùng, rốt cuộc",
+          "ipa": "/fi.nal.mɑ̃/",
+          "pos": "adv"
+        },
+        {
+          "fr": "pendant",
+          "vi": "trong (một khoảng thời gian)",
+          "ipa": "/pɑ̃.dɑ̃/",
+          "pos": "prep",
+          "example": {
+            "fr": "J'ai habité à Huế pendant cinq ans.",
+            "vi": "Tôi đã sống ở Huế năm năm."
+          }
+        },
+        {
+          "fr": "naître",
+          "vi": "sinh ra",
+          "ipa": "/nɛtʁ/",
+          "pos": "v",
+          "example": {
+            "fr": "Je suis né à Cần Thơ en 2003.",
+            "vi": "Tôi sinh ra ở Cần Thơ năm 2003."
+          }
+        },
+        {
+          "fr": "tomber",
+          "vi": "ngã, rơi",
+          "ipa": "/tɔ̃.be/",
+          "pos": "v",
+          "example": {
+            "fr": "Il est tombé de vélo.",
+            "vi": "Cậu ấy bị ngã xe đạp."
+          }
+        },
+        {
+          "fr": "oublier",
+          "vi": "quên",
+          "ipa": "/u.bli.je/",
+          "pos": "v",
+          "example": {
+            "fr": "J'ai oublié mon parapluie dans le bus.",
+            "vi": "Tôi để quên ô trên xe buýt."
+          }
+        },
+        {
+          "fr": "perdre",
+          "vi": "đánh mất",
+          "ipa": "/pɛʁdʁ/",
+          "pos": "v",
+          "example": {
+            "fr": "Elle a perdu ses clés hier soir.",
+            "vi": "Tối qua cô ấy làm mất chìa khóa."
+          }
+        },
+        {
+          "fr": "rencontrer",
+          "vi": "gặp (lần đầu), quen",
+          "ipa": "/ʁɑ̃.kɔ̃.tʁe/",
+          "pos": "v",
+          "example": {
+            "fr": "J'ai rencontré mes meilleurs amis au lycée.",
+            "vi": "Tôi quen những người bạn thân nhất ở trường cấp ba."
+          }
+        },
+        {
+          "fr": "se souvenir de",
+          "vi": "nhớ (lại)",
+          "ipa": "/sə suv.niʁ də/",
+          "pos": "v",
+          "example": {
+            "fr": "Tu te souviens de notre premier jour en France ?",
+            "vi": "Cậu còn nhớ ngày đầu tiên của chúng mình ở Pháp không?"
+          }
+        },
+        {
+          "fr": "se marier",
+          "vi": "kết hôn",
+          "ipa": "/sə ma.ʁje/",
+          "pos": "v"
+        },
+        {
+          "fr": "anniversaire",
+          "vi": "sinh nhật",
+          "ipa": "/a.ni.vɛʁ.sɛʁ/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "grands-parents",
+          "vi": "ông bà (số nhiều)",
+          "ipa": "/ɡʁɑ̃.pa.ʁɑ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Pendant les vacances, j'allais chez mes grands-parents.",
+            "vi": "Hồi đó, mỗi kỳ nghỉ tôi lại về nhà ông bà."
+          }
+        },
+        {
+          "fr": "cousin",
+          "vi": "anh / em họ (nữ: cousine)",
+          "ipa": "/ku.zɛ̃/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "voisin",
+          "vi": "hàng xóm (nữ: voisine)",
+          "ipa": "/vwa.zɛ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Nos voisins étaient très gentils.",
+            "vi": "Hàng xóm nhà tôi hồi đó rất tốt bụng."
+          }
+        },
+        {
+          "fr": "camarade de classe",
+          "vi": "bạn cùng lớp (nam hoặc nữ)",
+          "ipa": "/ka.ma.ʁad də klas/",
+          "pos": "n",
+          "example": {
+            "fr": "Je suis toujours en contact avec mes camarades de classe.",
+            "vi": "Tôi vẫn liên lạc với các bạn cùng lớp."
+          }
+        },
+        {
+          "fr": "maîtresse",
+          "vi": "cô giáo (tiểu học)",
+          "ipa": "/mɛ.tʁɛs/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Notre maîtresse nous racontait des histoires.",
+            "vi": "Cô giáo hồi đó hay kể chuyện cho chúng tôi nghe."
+          }
+        },
+        {
+          "fr": "cour de récréation",
+          "vi": "sân chơi ở trường",
+          "ipa": "/kuʁ də ʁe.kʁe.a.sjɔ̃/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "jouet",
+          "vi": "đồ chơi",
+          "ipa": "/ʒwɛ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Je n'avais pas beaucoup de jouets.",
+            "vi": "Hồi nhỏ tôi không có nhiều đồ chơi."
+          }
+        },
+        {
+          "fr": "poupée",
+          "vi": "búp bê",
+          "ipa": "/pu.pe/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "faire des bêtises",
+          "vi": "nghịch dại, nghịch ngợm",
+          "ipa": "/fɛʁ de be.tiz/",
+          "pos": "expr",
+          "example": {
+            "fr": "Quand j'étais petit, je faisais beaucoup de bêtises.",
+            "vi": "Hồi nhỏ tôi nghịch lắm."
+          }
+        },
+        {
+          "fr": "campagne",
+          "vi": "nông thôn, miền quê",
+          "ipa": "/kɑ̃.paɲ/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Mes grands-parents habitaient à la campagne.",
+            "vi": "Ông bà tôi sống ở quê."
+          }
+        },
+        {
+          "fr": "heureux, heureuse",
+          "vi": "hạnh phúc, vui",
+          "ipa": "/œ.ʁø, œ.ʁøz/",
+          "pos": "adj"
+        },
+        {
+          "fr": "sage",
+          "vi": "ngoan",
+          "ipa": "/saʒ/",
+          "pos": "adj",
+          "example": {
+            "fr": "Tu étais un enfant sage ?",
+            "vi": "Hồi nhỏ cậu có ngoan không?"
+          }
+        },
+        {
+          "fr": "raconter",
+          "vi": "kể (chuyện)",
+          "ipa": "/ʁa.kɔ̃.te/",
+          "pos": "v"
+        }
       ]
     },
     {
@@ -33,9 +609,299 @@
       "title": "Dịch vụ & di chuyển",
       "titleFr": "Services et transports",
       "lessons": [
-        { "slug": "di-tau-xe", "title": "Đi tàu, metro, xe buýt" },
-        { "slug": "kham-benh", "title": "Đi khám bệnh" },
-        { "slug": "dat-phong-khach-san", "title": "Đặt phòng khách sạn" }
+        {
+          "slug": "di-tau-xe",
+          "title": "Đi tàu, metro, xe buýt"
+        },
+        {
+          "slug": "kham-benh",
+          "title": "Đi khám bệnh"
+        },
+        {
+          "slug": "dat-phong-khach-san",
+          "title": "Đặt phòng khách sạn"
+        }
+      ],
+      "extraVocab": [
+        {
+          "fr": "abonnement",
+          "vi": "vé tháng, gói thuê bao",
+          "ipa": "/a.bɔn.mɑ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "J'ai un abonnement mensuel pour le tram.",
+            "vi": "Tôi có vé tháng đi tàu điện."
+          }
+        },
+        {
+          "fr": "guichet",
+          "vi": "quầy (bán vé, giao dịch)",
+          "ipa": "/ɡi.ʃɛ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Vous pouvez acheter votre billet au guichet.",
+            "vi": "Anh/chị có thể mua vé ở quầy."
+          }
+        },
+        {
+          "fr": "composter",
+          "vi": "bấm (dập) vé",
+          "ipa": "/kɔ̃.pɔs.te/",
+          "pos": "v"
+        },
+        {
+          "fr": "contrôleur",
+          "vi": "nhân viên soát vé",
+          "ipa": "/kɔ̃.tʁo.lœʁ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Le contrôleur vérifie les billets dans le train.",
+            "vi": "Nhân viên soát vé kiểm tra vé trên tàu."
+          }
+        },
+        {
+          "fr": "amende",
+          "vi": "tiền phạt",
+          "ipa": "/a.mɑ̃d/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Sans billet, on peut avoir une amende.",
+            "vi": "Không có vé thì có thể bị phạt."
+          }
+        },
+        {
+          "fr": "ligne",
+          "vi": "tuyến (xe buýt, metro)",
+          "ipa": "/liɲ/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Prenez la ligne 2 jusqu'au terminus.",
+            "vi": "Hãy đi tuyến 2 đến bến cuối."
+          }
+        },
+        {
+          "fr": "terminus",
+          "vi": "bến cuối",
+          "ipa": "/tɛʁ.mi.nys/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "annuler",
+          "vi": "hủy",
+          "ipa": "/a.ny.le/",
+          "pos": "v",
+          "example": {
+            "fr": "Mon train est annulé à cause de la grève.",
+            "vi": "Chuyến tàu của tôi bị hủy vì đình công."
+          }
+        },
+        {
+          "fr": "grève",
+          "vi": "cuộc đình công",
+          "ipa": "/ɡʁɛv/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Il y a une grève des transports demain.",
+            "vi": "Ngày mai giao thông công cộng đình công."
+          }
+        },
+        {
+          "fr": "valise",
+          "vi": "va li",
+          "ipa": "/va.liz/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "bagages",
+          "vi": "hành lý (thường ở số nhiều)",
+          "ipa": "/ba.ɡaʒ/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "urgences",
+          "vi": "phòng cấp cứu (luôn ở số nhiều)",
+          "ipa": "/yʁ.ʒɑ̃s/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "La nuit, il faut aller aux urgences de l'hôpital.",
+            "vi": "Ban đêm thì phải đến phòng cấp cứu của bệnh viện."
+          }
+        },
+        {
+          "fr": "infirmier",
+          "vi": "y tá, điều dưỡng (nữ: infirmière)",
+          "ipa": "/ɛ̃.fiʁ.mje/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "carte Vitale",
+          "vi": "thẻ bảo hiểm y tế của Pháp",
+          "ipa": "/kaʁt vi.tal/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "N'oubliez pas votre carte Vitale chez le médecin.",
+            "vi": "Đừng quên mang thẻ Vitale khi đi khám."
+          }
+        },
+        {
+          "fr": "mutuelle",
+          "vi": "bảo hiểm y tế bổ sung",
+          "ipa": "/my.tɥɛl/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "La mutuelle rembourse une partie des frais.",
+            "vi": "Bảo hiểm bổ sung hoàn trả một phần chi phí."
+          }
+        },
+        {
+          "fr": "allergie",
+          "vi": "dị ứng",
+          "ipa": "/a.lɛʁ.ʒi/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "J'ai une allergie aux cacahuètes.",
+            "vi": "Tôi bị dị ứng lạc."
+          }
+        },
+        {
+          "fr": "grippe",
+          "vi": "bệnh cúm",
+          "ipa": "/ɡʁip/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "se blesser",
+          "vi": "bị thương",
+          "ipa": "/sə ble.se/",
+          "pos": "v",
+          "example": {
+            "fr": "Je me suis blessé à la main.",
+            "vi": "Tôi bị thương ở tay."
+          }
+        },
+        {
+          "fr": "comprimé",
+          "vi": "viên thuốc (nén)",
+          "ipa": "/kɔ̃.pʁi.me/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Prenez un comprimé matin et soir.",
+            "vi": "Uống một viên vào buổi sáng và buổi tối."
+          }
+        },
+        {
+          "fr": "dentiste",
+          "vi": "nha sĩ (nam hoặc nữ)",
+          "ipa": "/dɑ̃.tist/",
+          "pos": "n"
+        },
+        {
+          "fr": "malade",
+          "vi": "ốm, bệnh",
+          "ipa": "/ma.lad/",
+          "pos": "adj",
+          "example": {
+            "fr": "Je suis malade, je reste à la maison.",
+            "vi": "Tôi bị ốm nên ở nhà."
+          }
+        },
+        {
+          "fr": "guérir",
+          "vi": "khỏi bệnh; chữa khỏi",
+          "ipa": "/ɡe.ʁiʁ/",
+          "pos": "v"
+        },
+        {
+          "fr": "auberge de jeunesse",
+          "vi": "nhà nghỉ thanh niên (hostel)",
+          "ipa": "/o.bɛʁʒ də ʒœ.nɛs/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Nous dormons dans une auberge de jeunesse à Marseille.",
+            "vi": "Chúng tôi ngủ ở một nhà nghỉ thanh niên ở Marseille."
+          }
+        },
+        {
+          "fr": "accueil",
+          "vi": "quầy tiếp đón",
+          "ipa": "/a.kœj/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Demandez la clé à l'accueil.",
+            "vi": "Hãy hỏi lấy chìa khóa ở quầy tiếp đón."
+          }
+        },
+        {
+          "fr": "draps",
+          "vi": "ga trải giường (số nhiều)",
+          "ipa": "/dʁa/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "serviette",
+          "vi": "khăn tắm; khăn ăn",
+          "ipa": "/sɛʁ.vjɛt/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "facture",
+          "vi": "hóa đơn",
+          "ipa": "/fak.tyʁ/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Vous pouvez me donner une facture, s'il vous plaît ?",
+            "vi": "Anh/chị cho tôi xin hóa đơn được không?"
+          }
+        },
+        {
+          "fr": "bureau de poste",
+          "vi": "bưu điện",
+          "ipa": "/by.ʁo də pɔst/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "colis",
+          "vi": "bưu kiện",
+          "ipa": "/kɔ.li/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "J'envoie un colis à ma famille au Vietnam.",
+            "vi": "Tôi gửi một bưu kiện về cho gia đình ở Việt Nam."
+          }
+        },
+        {
+          "fr": "ouvrir un compte",
+          "vi": "mở tài khoản (ngân hàng)",
+          "ipa": "/u.vʁiʁ œ̃ kɔ̃t/",
+          "pos": "expr",
+          "example": {
+            "fr": "Pour ouvrir un compte, il faut un justificatif de domicile.",
+            "vi": "Để mở tài khoản, cần giấy tờ chứng minh nơi ở."
+          }
+        }
       ]
     },
     {
@@ -43,8 +909,583 @@
       "title": "Dự định & tương lai",
       "titleFr": "Projets et avenir",
       "lessons": [
-        { "slug": "tuong-lai-gan", "title": "Tương lai gần (futur proche)" },
-        { "slug": "viet-email-ngan", "title": "Viết email ngắn" }
+        {
+          "slug": "tuong-lai-gan",
+          "title": "Tương lai gần (futur proche)"
+        },
+        {
+          "slug": "viet-email-ngan",
+          "title": "Viết email ngắn"
+        }
+      ],
+      "extraVocab": [
+        {
+          "fr": "avoir l'intention de",
+          "vi": "có ý định",
+          "ipa": "/a.vwaʁ lɛ̃.tɑ̃.sjɔ̃ də/",
+          "pos": "expr",
+          "example": {
+            "fr": "J'ai l'intention de faire un master à Paris.",
+            "vi": "Tôi có ý định học thạc sĩ ở Paris."
+          }
+        },
+        {
+          "fr": "prévoir",
+          "vi": "dự kiến, lên kế hoạch",
+          "ipa": "/pʁe.vwaʁ/",
+          "pos": "v",
+          "example": {
+            "fr": "Qu'est-ce que tu prévois pour les vacances ?",
+            "vi": "Kỳ nghỉ này cậu dự định làm gì?"
+          }
+        },
+        {
+          "fr": "organiser",
+          "vi": "tổ chức",
+          "ipa": "/ɔʁ.ɡa.ni.ze/",
+          "pos": "v",
+          "example": {
+            "fr": "On organise une fête samedi.",
+            "vi": "Thứ Bảy bọn mình tổ chức tiệc."
+          }
+        },
+        {
+          "fr": "s'inscrire à",
+          "vi": "đăng ký (vào)",
+          "ipa": "/sɛ̃s.kʁiʁ a/",
+          "pos": "v",
+          "example": {
+            "fr": "Je vais m'inscrire à l'université en septembre.",
+            "vi": "Tháng Chín tôi sẽ đăng ký vào đại học."
+          }
+        },
+        {
+          "fr": "inscription",
+          "vi": "sự đăng ký, thủ tục nhập học",
+          "ipa": "/ɛ̃s.kʁip.sjɔ̃/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "préparer",
+          "vi": "chuẩn bị; ôn thi",
+          "ipa": "/pʁe.pa.ʁe/",
+          "pos": "v",
+          "example": {
+            "fr": "Je prépare le DELF B1.",
+            "vi": "Tôi đang ôn thi DELF B1."
+          }
+        },
+        {
+          "fr": "rêver de",
+          "vi": "mơ ước",
+          "ipa": "/ʁɛ.ve də/",
+          "pos": "v",
+          "example": {
+            "fr": "Je rêve de travailler en France.",
+            "vi": "Tôi mơ ước được làm việc ở Pháp."
+          }
+        },
+        {
+          "fr": "avenir",
+          "vi": "tương lai",
+          "ipa": "/av.niʁ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Je pense souvent à mon avenir.",
+            "vi": "Tôi thường nghĩ về tương lai của mình."
+          }
+        },
+        {
+          "fr": "stage",
+          "vi": "kỳ thực tập",
+          "ipa": "/staʒ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Je vais faire un stage de six mois.",
+            "vi": "Tôi sẽ đi thực tập sáu tháng."
+          }
+        },
+        {
+          "fr": "master",
+          "vi": "chương trình / bằng thạc sĩ",
+          "ipa": "/mas.tœʁ/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "licence",
+          "vi": "bằng cử nhân (ở Pháp)",
+          "ipa": "/li.sɑ̃s/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Après ma licence, je vais faire un master.",
+            "vi": "Sau khi có bằng cử nhân, tôi sẽ học thạc sĩ."
+          }
+        },
+        {
+          "fr": "diplôme",
+          "vi": "bằng cấp",
+          "ipa": "/di.plom/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "dossier",
+          "vi": "hồ sơ",
+          "ipa": "/do.sje/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Il faut envoyer le dossier avant le 15 mars.",
+            "vi": "Phải gửi hồ sơ trước ngày 15 tháng Ba."
+          }
+        },
+        {
+          "fr": "visa",
+          "vi": "thị thực",
+          "ipa": "/vi.za/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "titre de séjour",
+          "vi": "thẻ cư trú",
+          "ipa": "/titʁ də se.ʒuʁ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Je dois renouveler mon titre de séjour.",
+            "vi": "Tôi phải gia hạn thẻ cư trú."
+          }
+        },
+        {
+          "fr": "le mois prochain",
+          "vi": "tháng sau",
+          "ipa": "/lə mwa pʁɔ.ʃɛ̃/",
+          "pos": "expr"
+        },
+        {
+          "fr": "plus tard",
+          "vi": "sau này",
+          "ipa": "/ply taʁ/",
+          "pos": "adv",
+          "example": {
+            "fr": "Plus tard, je voudrais être ingénieur.",
+            "vi": "Sau này tôi muốn làm kỹ sư."
+          }
+        },
+        {
+          "fr": "peut-être",
+          "vi": "có lẽ",
+          "ipa": "/pø.tɛtʁ/",
+          "pos": "adv",
+          "example": {
+            "fr": "Je vais peut-être rentrer au Vietnam en août.",
+            "vi": "Có lẽ tháng Tám tôi sẽ về Việt Nam."
+          }
+        },
+        {
+          "fr": "sûrement",
+          "vi": "chắc chắn, hẳn là",
+          "ipa": "/syʁ.mɑ̃/",
+          "pos": "adv"
+        },
+        {
+          "fr": "espérer",
+          "vi": "hy vọng",
+          "ipa": "/ɛs.pe.ʁe/",
+          "pos": "v",
+          "example": {
+            "fr": "J'espère réussir mon examen.",
+            "vi": "Tôi hy vọng sẽ thi đỗ."
+          }
+        },
+        {
+          "fr": "chercher un emploi",
+          "vi": "tìm việc làm",
+          "ipa": "/ʃɛʁ.ʃe œ̃.nɑ̃.plwa/",
+          "pos": "expr"
+        },
+        {
+          "fr": "destinataire",
+          "vi": "người nhận (nam hoặc nữ)",
+          "ipa": "/dɛs.ti.na.tɛʁ/",
+          "pos": "n"
+        },
+        {
+          "fr": "expéditeur",
+          "vi": "người gửi",
+          "ipa": "/ɛks.pe.di.tœʁ/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "brouillon",
+          "vi": "bản nháp",
+          "ipa": "/bʁu.jɔ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Mon message est encore dans les brouillons.",
+            "vi": "Tin nhắn của tôi vẫn còn trong mục bản nháp."
+          }
+        },
+        {
+          "fr": "transférer",
+          "vi": "chuyển tiếp (email)",
+          "ipa": "/tʁɑ̃s.fe.ʁe/",
+          "pos": "v",
+          "example": {
+            "fr": "Tu peux me transférer le message du professeur ?",
+            "vi": "Cậu chuyển tiếp cho tớ thư của thầy được không?"
+          }
+        },
+        {
+          "fr": "joindre",
+          "vi": "đính kèm",
+          "ipa": "/ʒwɛ̃dʁ/",
+          "pos": "v",
+          "example": {
+            "fr": "Je joins mon CV à ce message.",
+            "vi": "Tôi xin đính kèm CV trong thư này."
+          }
+        },
+        {
+          "fr": "demande",
+          "vi": "yêu cầu, đơn",
+          "ipa": "/də.mɑ̃d/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "confirmer",
+          "vi": "xác nhận",
+          "ipa": "/kɔ̃.fiʁ.me/",
+          "pos": "v",
+          "example": {
+            "fr": "Je vous confirme ma présence à la réunion.",
+            "vi": "Tôi xin xác nhận sẽ có mặt tại buổi họp."
+          }
+        },
+        {
+          "fr": "Bien à vous",
+          "vi": "Trân trọng (câu kết thư lịch sự)",
+          "ipa": "/bjɛ̃.na.vu/",
+          "pos": "expr"
+        },
+        {
+          "fr": "urgent, urgente",
+          "vi": "khẩn, gấp",
+          "ipa": "/yʁ.ʒɑ̃, yʁ.ʒɑ̃t/",
+          "pos": "adj"
+        }
+      ]
+    },
+    {
+      "slug": "so-sanh-lua-chon",
+      "title": "So sánh & lựa chọn",
+      "titleFr": "Comparer et choisir",
+      "lessons": [
+        {
+          "slug": "so-sanh",
+          "title": "So sánh hơn, kém, bằng & nhất"
+        },
+        {
+          "slug": "dai-tu-chi-dinh-so-huu",
+          "title": "Đại từ chỉ định & sở hữu"
+        }
+      ],
+      "extraVocab": [
+        {
+          "fr": "prix",
+          "vi": "giá",
+          "ipa": "/pʁi/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Quel est le prix de ce manteau ?",
+            "vi": "Cái áo khoác này giá bao nhiêu?"
+          }
+        },
+        {
+          "fr": "promotion",
+          "vi": "khuyến mãi",
+          "ipa": "/pʁɔ.mo.sjɔ̃/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Ces chaussures sont en promotion cette semaine.",
+            "vi": "Tuần này đôi giày này đang khuyến mãi."
+          }
+        },
+        {
+          "fr": "soldes",
+          "vi": "đợt giảm giá lớn (số nhiều)",
+          "ipa": "/sɔld/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Pendant les soldes, les vêtements sont moins chers.",
+            "vi": "Trong mùa giảm giá, quần áo rẻ hơn."
+          }
+        },
+        {
+          "fr": "réduction",
+          "vi": "sự giảm giá",
+          "ipa": "/ʁe.dyk.sjɔ̃/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Avec la carte étudiante, on a une réduction de 10 %.",
+            "vi": "Có thẻ sinh viên thì được giảm 10 %."
+          }
+        },
+        {
+          "fr": "rapport qualité-prix",
+          "vi": "chất lượng so với giá (đáng tiền hay không)",
+          "ipa": "/ʁa.pɔʁ ka.li.te.pʁi/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Ce restaurant a un très bon rapport qualité-prix.",
+            "vi": "Nhà hàng này rất đáng đồng tiền."
+          }
+        },
+        {
+          "fr": "avantage",
+          "vi": "ưu điểm",
+          "ipa": "/a.vɑ̃.taʒ/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "Le principal avantage du studio, c'est le calme.",
+            "vi": "Ưu điểm chính của căn studio là yên tĩnh."
+          }
+        },
+        {
+          "fr": "inconvénient",
+          "vi": "nhược điểm",
+          "ipa": "/ɛ̃.kɔ̃.ve.njɑ̃/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "L'inconvénient, c'est le prix.",
+            "vi": "Nhược điểm là giá cả."
+          }
+        },
+        {
+          "fr": "différence",
+          "vi": "sự khác biệt",
+          "ipa": "/di.fe.ʁɑ̃s/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "le même, la même",
+          "vi": "giống, cùng một (cái)",
+          "ipa": "/lə mɛm, la mɛm/",
+          "pos": "adj",
+          "example": {
+            "fr": "On a le même téléphone !",
+            "vi": "Bọn mình dùng cùng một loại điện thoại!"
+          }
+        },
+        {
+          "fr": "plutôt",
+          "vi": "đúng hơn; thì… hơn",
+          "ipa": "/ply.to/",
+          "pos": "adv",
+          "example": {
+            "fr": "Je prends plutôt le bus.",
+            "vi": "Tôi thì đi xe buýt hơn."
+          }
+        },
+        {
+          "fr": "économique",
+          "vi": "tiết kiệm",
+          "ipa": "/e.kɔ.nɔ.mik/",
+          "pos": "adj"
+        },
+        {
+          "fr": "coûteux, coûteuse",
+          "vi": "tốn kém",
+          "ipa": "/ku.tø, ku.tøz/",
+          "pos": "adj"
+        },
+        {
+          "fr": "gratuit, gratuite",
+          "vi": "miễn phí",
+          "ipa": "/ɡʁa.tɥi, ɡʁa.tɥit/",
+          "pos": "adj",
+          "example": {
+            "fr": "L'entrée est gratuite pour les étudiants.",
+            "vi": "Vào cửa miễn phí cho sinh viên."
+          }
+        },
+        {
+          "fr": "neuf, neuve",
+          "vi": "mới (chưa dùng)",
+          "ipa": "/nœf, nœv/",
+          "pos": "adj",
+          "example": {
+            "fr": "Mon vélo est neuf.",
+            "vi": "Xe đạp của tôi mới tinh."
+          }
+        },
+        {
+          "fr": "d'occasion",
+          "vi": "đồ cũ, đã qua sử dụng",
+          "ipa": "/dɔ.ka.zjɔ̃/",
+          "pos": "expr",
+          "example": {
+            "fr": "J'ai acheté un frigo d'occasion.",
+            "vi": "Tôi đã mua một cái tủ lạnh cũ."
+          }
+        },
+        {
+          "fr": "ancien, ancienne",
+          "vi": "cũ, cổ",
+          "ipa": "/ɑ̃.sjɛ̃, ɑ̃.sjɛn/",
+          "pos": "adj",
+          "example": {
+            "fr": "C'est un immeuble ancien, mais très joli.",
+            "vi": "Đó là một tòa nhà cổ nhưng rất đẹp."
+          }
+        },
+        {
+          "fr": "moderne",
+          "vi": "hiện đại",
+          "ipa": "/mɔ.dɛʁn/",
+          "pos": "adj"
+        },
+        {
+          "fr": "confortable",
+          "vi": "thoải mái, êm",
+          "ipa": "/kɔ̃.fɔʁ.tabl/",
+          "pos": "adj"
+        },
+        {
+          "fr": "ensoleillé, ensoleillée",
+          "vi": "nhiều nắng",
+          "ipa": "/ɑ̃.sɔ.le.je/",
+          "pos": "adj",
+          "example": {
+            "fr": "Je cherche un appartement ensoleillé.",
+            "vi": "Tôi tìm một căn hộ nhiều nắng."
+          }
+        },
+        {
+          "fr": "meublé, meublée",
+          "vi": "có sẵn nội thất",
+          "ipa": "/mœ.ble/",
+          "pos": "adj",
+          "example": {
+            "fr": "Le studio est meublé : il y a un lit, une table et un frigo.",
+            "vi": "Căn studio có sẵn nội thất: có giường, bàn và tủ lạnh."
+          }
+        },
+        {
+          "fr": "superficie",
+          "vi": "diện tích",
+          "ipa": "/sy.pɛʁ.fi.si/",
+          "gender": "f",
+          "pos": "n"
+        },
+        {
+          "fr": "mètre carré",
+          "vi": "mét vuông",
+          "ipa": "/mɛtʁ ka.ʁe/",
+          "gender": "m",
+          "pos": "n",
+          "example": {
+            "fr": "La chambre fait douze mètres carrés.",
+            "vi": "Căn phòng rộng mười hai mét vuông."
+          }
+        },
+        {
+          "fr": "centre-ville",
+          "vi": "trung tâm thành phố",
+          "ipa": "/sɑ̃.tʁə.vil/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "banlieue",
+          "vi": "ngoại ô",
+          "ipa": "/bɑ̃.ljø/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Les loyers sont souvent moins chers en banlieue.",
+            "vi": "Tiền thuê nhà ở ngoại ô thường rẻ hơn."
+          }
+        },
+        {
+          "fr": "proche de",
+          "vi": "gần",
+          "ipa": "/pʁɔʃ də/",
+          "pos": "adj",
+          "example": {
+            "fr": "Mon logement est proche de la fac.",
+            "vi": "Chỗ ở của tôi gần trường."
+          }
+        },
+        {
+          "fr": "loin de",
+          "vi": "xa",
+          "ipa": "/lwɛ̃ də/",
+          "pos": "prep"
+        },
+        {
+          "fr": "animé, animée",
+          "vi": "nhộn nhịp",
+          "ipa": "/a.ni.me/",
+          "pos": "adj"
+        },
+        {
+          "fr": "marque",
+          "vi": "nhãn hiệu",
+          "ipa": "/maʁk/",
+          "gender": "f",
+          "pos": "n",
+          "example": {
+            "fr": "Ce n'est pas une grande marque, mais c'est de bonne qualité.",
+            "vi": "Không phải nhãn hiệu lớn, nhưng chất lượng tốt."
+          }
+        },
+        {
+          "fr": "modèle",
+          "vi": "mẫu, kiểu",
+          "ipa": "/mɔ.dɛl/",
+          "gender": "m",
+          "pos": "n"
+        },
+        {
+          "fr": "léger, légère",
+          "vi": "nhẹ",
+          "ipa": "/le.ʒe, le.ʒɛʁ/",
+          "pos": "adj"
+        },
+        {
+          "fr": "lourd, lourde",
+          "vi": "nặng",
+          "ipa": "/luʁ, luʁd/",
+          "pos": "adj",
+          "example": {
+            "fr": "Ce sac à dos est trop lourd.",
+            "vi": "Cái ba lô này nặng quá."
+          }
+        },
+        {
+          "fr": "à la mode",
+          "vi": "hợp thời trang",
+          "ipa": "/a la mɔd/",
+          "pos": "expr"
+        }
       ]
     }
   ]

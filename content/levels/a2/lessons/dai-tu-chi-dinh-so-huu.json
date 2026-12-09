@@ -1,0 +1,304 @@
+{
+  "slug": "dai-tu-chi-dinh-so-huu",
+  "level": "a2",
+  "unit": "so-sanh-lua-chon",
+  "title": "Đại từ chỉ định & sở hữu",
+  "titleFr": "Celui-ci ou celui-là ? C'est le mien !",
+  "summary": "Chọn đồ khi đi mua sắm và phân biệt đồ của ai trong nhà ở ghép: celui, celle, ceux, celles (+ -ci / -là, + de, + qui / que) và le mien, la tienne, le sien, le nôtre, le vôtre, le leur…",
+  "minutes": 20,
+  "objectives": [
+    "Dùng celui / celle / ceux / celles để khỏi lặp lại danh từ, kèm -ci / -là khi chọn giữa hai món",
+    "Nói đồ của ai bằng celui de… và chỉ rõ món nào bằng celui qui… / celui que…",
+    "Dùng đại từ sở hữu le mien, la tienne, les siens, le nôtre, la vôtre, les leurs… hợp giống, số với vật được sở hữu",
+    "Đi mua quần áo, chọn món đồ và phân biệt đồ dùng chung với bạn ở ghép"
+  ],
+  "vocab": [
+    { "fr": "choisir", "vi": "chọn", "ipa": "/ʃwa.ziʁ/", "pos": "v", "example": { "fr": "Je n'arrive pas à choisir entre ces deux vestes.", "vi": "Tôi không chọn được giữa hai chiếc áo khoác này." } },
+    { "fr": "hésiter", "vi": "phân vân, do dự", "ipa": "/e.zi.te/", "pos": "v", "example": { "fr": "J'hésite entre celui-ci et celui-là.", "vi": "Tôi phân vân giữa cái này và cái kia." } },
+    { "fr": "essayer", "vi": "thử (quần áo, giày)", "ipa": "/e.se.je/", "pos": "v", "example": { "fr": "Est-ce que je peux essayer ce pantalon ?", "vi": "Tôi thử cái quần này được không?" } },
+    { "fr": "taille", "vi": "cỡ (quần áo)", "ipa": "/taj/", "gender": "f", "pos": "n", "example": { "fr": "Vous avez cette veste en taille M ?", "vi": "Chị có chiếc áo khoác này cỡ M không?" } },
+    { "fr": "pointure", "vi": "cỡ giày", "ipa": "/pwɛ̃.tyʁ/", "gender": "f", "pos": "n", "example": { "fr": "Quelle est votre pointure ? — Je fais du 38.", "vi": "Anh/chị đi giày cỡ mấy? — Tôi đi cỡ 38." } },
+    { "fr": "cabine d'essayage", "vi": "phòng thử đồ", "ipa": "/ka.bin de.sɛ.jaʒ/", "gender": "f", "pos": "n", "example": { "fr": "Les cabines d'essayage sont au fond du magasin.", "vi": "Phòng thử đồ ở cuối cửa hàng." } },
+    { "fr": "vendeur", "vi": "người bán hàng (nữ: vendeuse)", "ipa": "/vɑ̃.dœʁ/", "gender": "m", "pos": "n", "example": { "fr": "Le vendeur est très sympa : il m'a aidé à choisir.", "vi": "Anh bán hàng rất dễ mến: anh ấy đã giúp tôi chọn." } },
+    { "fr": "caisse", "vi": "quầy thu ngân", "ipa": "/kɛs/", "gender": "f", "pos": "n", "example": { "fr": "On paie à la caisse, près de la sortie.", "vi": "Thanh toán ở quầy thu ngân, gần lối ra." } },
+    { "fr": "sac à dos", "vi": "ba lô", "ipa": "/sak a do/", "gender": "m", "pos": "n", "example": { "fr": "Ce sac à dos est à toi ? — Non, ce n'est pas le mien.", "vi": "Ba lô này của cậu à? — Không, không phải của tớ." } },
+    { "fr": "chargeur", "vi": "cục sạc", "ipa": "/ʃaʁ.ʒœʁ/", "gender": "m", "pos": "n", "example": { "fr": "J'ai oublié mon chargeur. Tu peux me prêter le tien ?", "vi": "Tớ quên sạc rồi. Cậu cho tớ mượn cái của cậu được không?" } },
+    { "fr": "casque", "vi": "tai nghe chụp tai; mũ bảo hiểm", "ipa": "/kask/", "gender": "m", "pos": "n", "example": { "fr": "Ce casque est plus confortable que celui-là.", "vi": "Cái tai nghe này đeo dễ chịu hơn cái kia." } },
+    { "fr": "parapluie", "vi": "cái ô", "ipa": "/pa.ʁa.plɥi/", "gender": "m", "pos": "n", "example": { "fr": "Prends mon parapluie, il pleut !", "vi": "Cầm ô của tớ đi, trời đang mưa!" } },
+    { "fr": "colocataire", "vi": "bạn ở ghép (nam hoặc nữ)", "ipa": "/kɔ.lɔ.ka.tɛʁ/", "pos": "n", "example": { "fr": "Mes colocataires sont français et italiens.", "vi": "Các bạn ở ghép của tôi là người Pháp và người Ý." } },
+    { "fr": "frigo", "vi": "tủ lạnh (cách nói thân mật của réfrigérateur)", "ipa": "/fʁi.ɡo/", "gender": "m", "pos": "n", "example": { "fr": "Dans le frigo, chaque colocataire a son étagère.", "vi": "Trong tủ lạnh, mỗi người ở ghép có một ngăn riêng." } },
+    { "fr": "étagère", "vi": "kệ, ngăn (tủ)", "ipa": "/e.ta.ʒɛʁ/", "gender": "f", "pos": "n", "example": { "fr": "Cette étagère est la mienne, celle du bas est à Hugo.", "vi": "Ngăn này là của tớ, ngăn dưới là của Hugo." } },
+    { "fr": "prêter", "vi": "cho mượn", "ipa": "/pʁɛ.te/", "pos": "v", "example": { "fr": "Tu me prêtes ton vélo ce week-end ?", "vi": "Cuối tuần này cậu cho tớ mượn xe đạp nhé?" } },
+    { "fr": "emprunter", "vi": "mượn", "ipa": "/ɑ̃.pʁœ̃.te/", "pos": "v", "example": { "fr": "J'ai emprunté le casque de Léa.", "vi": "Tớ đã mượn tai nghe của Léa." } },
+    { "fr": "appartenir à", "vi": "thuộc về, là của", "ipa": "/a.paʁ.tə.niʁ a/", "pos": "v", "example": { "fr": "Ces assiettes appartiennent à Chloé.", "vi": "Mấy cái đĩa này là của Chloé." } },
+    { "fr": "ressembler à", "vi": "giống (ai, cái gì)", "ipa": "/ʁə.sɑ̃.ble a/", "pos": "v", "example": { "fr": "Ton manteau ressemble beaucoup au mien !", "vi": "Áo khoác của cậu trông giống hệt của tớ!" } },
+    { "fr": "pareil, pareille", "vi": "giống nhau, như nhau", "ipa": "/pa.ʁɛj/", "pos": "adj", "example": { "fr": "Nos tasses sont pareilles : laquelle est la tienne ?", "vi": "Cốc của chúng mình giống nhau: cái nào là của cậu?" } }
+  ],
+  "sections": [
+    {
+      "type": "grammar",
+      "title": "Đại từ chỉ định: celui, celle, ceux, celles (+ -ci / -là)",
+      "body": [
+        "Khi đang nói về một món đồ mà **không muốn lặp lại danh từ**, tiếng Pháp dùng **đại từ chỉ định**. Nó hợp giống và số với danh từ được thay thế: **celui** (giống đực, số ít), **celle** (giống cái, số ít), **ceux** (giống đực, số nhiều), **celles** (giống cái, số nhiều).",
+        "Đại từ chỉ định **không đứng một mình**. Cách đơn giản nhất là thêm **-ci** (cái này, ở gần) hoặc **-là** (cái kia, ở xa hơn): {{Quel sac est-ce que tu prends ? — Celui-ci.}} / {{Cette veste ou celle-là ?}}",
+        "Trong văn nói, người Pháp dùng **celui-là / celle-là** rất thường xuyên, kể cả khi chỉ có một món: {{Je voudrais celle-là, la rouge.}}",
+        "Đừng nhầm với **tính từ chỉ định** (đã học): **ce sac, cette veste, ces chaussures** đi **kèm** danh từ; còn **celui-ci, celle-ci, celles-ci** **thay thế** danh từ."
+      ],
+      "table": {
+        "headers": ["Danh từ", "Đại từ", "Ví dụ"],
+        "rows": [
+          ["le pull (đực, ít)", "celui", "Tu préfères ce pull ou celui-là ?"],
+          ["la veste (cái, ít)", "celle", "Je vais essayer celle-ci."],
+          ["les gants (đực, nhiều)", "ceux", "Ces gants sont trop petits. Ceux-là sont parfaits."],
+          ["les chaussures (cái, nhiều)", "celles", "Je prends celles-ci, en 38."]
+        ],
+        "speak": [1, 2]
+      },
+      "examples": [
+        { "fr": "Ce casque-là est cher. Celui-ci est moins cher et aussi bon.", "vi": "Cái tai nghe kia đắt. Cái này rẻ hơn mà tốt không kém." },
+        { "fr": "Quelles chaussures est-ce que tu préfères ? — Celles-là, les noires.", "vi": "Cậu thích đôi giày nào hơn? — Đôi kia, đôi màu đen." },
+        { "fr": "Il y a deux cabines d'essayage : celle-ci est libre.", "vi": "Có hai phòng thử đồ: phòng này đang trống." }
+      ],
+      "tip": "Tiếng Việt chỉ cần « cái này / cái kia » cho mọi đồ vật. Tiếng Pháp phải **nhìn giống và số của danh từ**: **la veste → celle-ci**, **le pantalon → celui-ci**, **les chaussures → celles-ci**. Lỗi hay gặp: dùng « celui-ci » cho mọi thứ (nói về **la** jupe mà dùng « celui-ci » ✗ → **celle-ci** ✓), hoặc để celui đứng trơn cuối câu: « je prends celui » ✗ → **je prends celui-ci** ✓. Phát âm: **ceux** /sø/, **celle** /sɛl/, **celui** /sə.lɥi/."
+    },
+    {
+      "type": "grammar",
+      "title": "celui de, celui qui, celui que: chỉ rõ món nào, của ai",
+      "body": [
+        "**celui / celle / ceux / celles + de + người** = « cái của… »: {{Ce n'est pas mon chargeur, c'est celui de Hugo.}} / {{Ma chambre est petite, mais celle de Lan est grande.}} Nhớ **de + le = du**, **de + les = des**: {{celle du voisin}}, {{ceux des colocataires}}.",
+        "**celui / celle… + qui + động từ**: **qui** làm **chủ ngữ** của phần sau: {{Je prends celle qui est en promotion.}} / {{Ceux qui sont sur la table sont à moi.}}",
+        "**celui / celle… + que + chủ ngữ + động từ**: **que** làm **tân ngữ**: {{Le pull que je préfère, c'est celui que tu portes.}} / {{C'est celle que je veux.}}",
+        "Mẹo phân biệt: sau **qui** là **động từ** ngay (celle qui **est**…), sau **que** là **chủ ngữ** (celle que **je**…). **que** thành **qu'** trước nguyên âm: {{celui qu'il veut}}."
+      ],
+      "table": {
+        "headers": ["Cấu trúc", "Nghĩa", "Ví dụ"],
+        "rows": [
+          ["celui de…", "cái của…", "C'est celui de Hugo."],
+          ["celle du… / de la…", "cái của (ai / cái gì)…", "C'est celle de la voisine."],
+          ["celui qui + động từ", "cái (mà) …", "Je prends celui qui coûte vingt euros."],
+          ["celle que + chủ ngữ", "cái mà (ai đó) …", "C'est celle que je préfère."],
+          ["ceux / celles de…", "những cái của…", "Ces assiettes ? Ce sont celles de Chloé."]
+        ],
+        "speak": [2]
+      },
+      "examples": [
+        { "fr": "Mon vélo est vieux. Celui de Hugo est plus récent.", "vi": "Xe đạp của tôi cũ rồi. Xe của Hugo mới hơn." },
+        { "fr": "Tu vois la veste bleue ? C'est celle que je voudrais essayer.", "vi": "Cậu thấy cái áo khoác xanh không? Đó là cái tớ muốn thử." },
+        { "fr": "Les chaussures qui sont devant la porte, ce sont celles de Lan.", "vi": "Đôi giày ở trước cửa là của Lan." }
+      ],
+      "tip": "Người Việt nói « cái của Hugo », nên hay dịch thành « le de Hugo » ✗. Tiếng Pháp phải dùng **celui de Hugo** (hoặc celle, ceux, celles tùy giống, số). Khi chỉ muốn nói đồ **thuộc về ai**, còn có cách rất ngắn: **être à + người / đại từ nhấn mạnh**: {{C'est à Hugo.}} (Cái đó của Hugo.) / {{Ce sac est à moi.}} (Cái túi này của tôi.)"
+    },
+    {
+      "type": "grammar",
+      "title": "Đại từ sở hữu: le mien, la tienne, les nôtres…",
+      "body": [
+        "**Đại từ sở hữu** thay cho **tính từ sở hữu + danh từ**: **mon chargeur → le mien**, **ta valise → la tienne**, **nos clés → les nôtres**. Nó luôn có **mạo từ le / la / les** đi kèm.",
+        "Quan trọng: đại từ sở hữu **hợp giống và số với vật được sở hữu**, **không phải với người sở hữu**. **La chambre de Hugo → la sienne** (dù Hugo là nam), **le sac de Lan → le sien** (dù Lan là nữ).",
+        "Với **nous, vous, ils / elles**: **le nôtre / la nôtre / les nôtres**, **le vôtre / la vôtre / les vôtres**, **le leur / la leur / les leurs**. Chú ý dấu mũ: **notre** (tính từ) đọc /nɔtʁ/, còn **le nôtre** (đại từ) đọc /notʁ/ với âm « ô » khép hơn: {{notre appartement}} → {{le nôtre}}.",
+        "**à + le mien = au mien**, **de + le mien = du mien** (tương tự au tien, du sien…): {{Ton téléphone ressemble au mien.}} / {{Je parle de ton vélo, pas du mien.}}"
+      ],
+      "table": {
+        "headers": ["Người sở hữu", "đực, ít", "cái, ít", "đực, nhiều", "cái, nhiều"],
+        "rows": [
+          ["je", "le mien", "la mienne", "les miens", "les miennes"],
+          ["tu", "le tien", "la tienne", "les tiens", "les tiennes"],
+          ["il / elle", "le sien", "la sienne", "les siens", "les siennes"],
+          ["nous", "le nôtre", "la nôtre", "les nôtres", "les nôtres"],
+          ["vous", "le vôtre", "la vôtre", "les vôtres", "les vôtres"],
+          ["ils / elles", "le leur", "la leur", "les leurs", "les leurs"]
+        ],
+        "speak": [1, 2, 3, 4]
+      },
+      "examples": [
+        { "fr": "C'est ton parapluie ? — Non, ce n'est pas le mien, c'est celui de Chloé.", "vi": "Đây là ô của cậu à? — Không, không phải của tớ, của Chloé đấy." },
+        { "fr": "Leur chambre est grande, mais la nôtre est plus calme.", "vi": "Phòng của họ rộng, nhưng phòng của chúng tôi yên tĩnh hơn." },
+        { "fr": "J'ai oublié mes clés. Tu peux me prêter les tiennes ?", "vi": "Tớ quên chìa khóa rồi. Cậu cho tớ mượn chìa của cậu được không?" }
+      ],
+      "tip": "Tiếng Việt chỉ có « của tôi, của anh ấy, của cô ấy… » và không bao giờ đổi hình thức. Tiếng Pháp thì đại từ sở hữu **đổi theo đồ vật**: **ma valise → la mienne**, **mon sac → le mien** — người nói là nam hay nữ cũng vậy. « Của anh ấy » hay « của cô ấy » đều là **le sien / la sienne**: nhìn vào **đồ vật** để chọn, không nhìn người. Phát âm: **mienne, tienne, sienne** đọc rõ âm /n/ cuối (/mjɛn/), còn **mien, tien, sien** kết thúc bằng nguyên âm mũi /ɛ̃/."
+    },
+    {
+      "type": "dialogue",
+      "title": "Đồ của ai đây?",
+      "context": "Linh sắp chuyển khỏi căn hộ ở ghép ở Bordeaux để sang một căn hộ mới. Cô và Chloé, bạn ở cùng, đang chia lại đồ trong bếp và phòng khách.",
+      "lines": [
+        { "speaker": "Chloé", "fr": "Linh, tu emportes quoi ? On trie ensemble ?", "vi": "Linh ơi, cậu mang theo những gì? Mình cùng phân loại nhé?" },
+        { "speaker": "Linh", "fr": "Oui ! Alors… cette casserole, c'est la tienne ou la mienne ?", "vi": "Ừ! Vậy… cái nồi này của cậu hay của tớ?" },
+        { "speaker": "Chloé", "fr": "C'est la mienne. La tienne, c'est celle-là, la rouge.", "vi": "Của tớ. Cái của cậu là cái kia, cái màu đỏ." },
+        { "speaker": "Linh", "fr": "Ah oui, c'est vrai. Et ces tasses ? Elles sont toutes pareilles…", "vi": "À đúng rồi. Còn mấy cái cốc này? Cái nào cũng giống nhau…" },
+        { "speaker": "Chloé", "fr": "Celles qui sont sur l'étagère sont à moi. Les tiennes sont dans le placard.", "vi": "Mấy cái ở trên kệ là của tớ. Cốc của cậu ở trong tủ." },
+        { "speaker": "Linh", "fr": "Parfait. Et ce chargeur, il est à Hugo ?", "vi": "Tốt quá. Còn cái sạc này, của Hugo à?" },
+        { "speaker": "Chloé", "fr": "Non, celui de Hugo est blanc. Celui-ci est à Margot : elle le cherche depuis une semaine !", "vi": "Không, cái của Hugo màu trắng. Cái này là của Margot: cậu ấy tìm nó cả tuần nay rồi!" },
+        { "speaker": "Linh", "fr": "Et le grand miroir ? On l'a acheté ensemble, c'est le nôtre !", "vi": "Còn cái gương to? Bọn mình mua chung mà, là đồ của cả hai đứa!" },
+        { "speaker": "Chloé", "fr": "Garde-le ! Ta nouvelle chambre est plus grande que la mienne.", "vi": "Cậu giữ đi! Phòng mới của cậu rộng hơn phòng tớ." },
+        { "speaker": "Linh", "fr": "Merci, Chloé ! Tu vas me manquer, tu sais.", "vi": "Cảm ơn Chloé! Tớ sẽ nhớ cậu lắm đấy." }
+      ]
+    },
+    {
+      "type": "listening",
+      "title": "Nghe hiểu: Chọn áo khoác",
+      "intro": "Lan đi mua áo khoác mùa đông ở một cửa hàng quần áo. Chú ý các đại từ celle-ci, celle-là, celle que, celles qui. Nghe rồi trả lời câu hỏi.",
+      "script": "— Bonjour, je peux vous aider ?\n— Oui, je cherche une veste chaude pour l'hiver.\n— Nous avons ces deux modèles. Celle-ci coûte quatre-vingts euros, et celle-là cent vingt euros.\n— Quelle est la différence ?\n— Celle-là est plus chaude et plus légère. C'est celle que je préfère.\n— Je peux d'abord essayer celle-ci ? Je fais du M.\n— Bien sûr, les cabines sont au fond du magasin.\n— Hmm… elle est un peu petite. Vous l'avez en L ?\n— Non, désolée. Nous avons seulement celles qui sont sur cette table, en S et en M.\n— Bon, alors je vais essayer celle à cent vingt euros.\n— Elle vous va très bien !\n— Oui, c'est vrai. Je la prends. Je paie à la caisse ?\n— Oui, juste à côté de l'entrée.",
+      "questions": [
+        {
+          "prompt": "Qu'est-ce que Lan cherche ?",
+          "options": ["Un pull léger.", "Une veste chaude.", "Des chaussures d'hiver."],
+          "answer": 1,
+          "explain": "« Je cherche une veste chaude pour l'hiver. »"
+        },
+        {
+          "prompt": "Combien coûte la veste que la vendeuse préfère ?",
+          "options": ["Cent vingt euros.", "Quatre-vingts euros.", "Cent euros."],
+          "answer": 0,
+          "explain": "« … et celle-là cent vingt euros. » rồi « Celle-là est plus chaude et plus légère. C'est celle que je préfère. »"
+        },
+        {
+          "prompt": "Pourquoi est-ce que Lan n'achète pas la première veste ?",
+          "options": ["Elle est trop chère.", "La couleur ne lui plaît pas.", "Elle est un peu petite."],
+          "answer": 2,
+          "explain": "« Hmm… elle est un peu petite. Vous l'avez en L ? » — và cửa hàng không còn cỡ L."
+        },
+        {
+          "prompt": "Où est la caisse ?",
+          "options": ["Au fond du magasin.", "À côté de l'entrée.", "Près des cabines."],
+          "answer": 1,
+          "explain": "« Juste à côté de l'entrée. » Cuối cửa hàng (au fond du magasin) là phòng thử đồ."
+        }
+      ]
+    },
+    {
+      "type": "reading",
+      "title": "Đọc hiểu: Tin nhắn chào bạn ở ghép mới",
+      "intro": "Margot, bạn ở ghép người Pháp, viết tin nhắn chào đón Nam — người vừa chuyển đến — và giải thích đồ nào của ai trong căn hộ. Đọc để biết Nam được dùng những gì.",
+      "text": "Salut Nam,\nBienvenue dans la coloc ! Voici quelques infos pour bien commencer.\nDans le frigo, chaque personne a son étagère : celle du haut est à Hugo, celle du milieu est la mienne, et celle du bas est la tienne. Les boissons dans la porte sont à tout le monde.\nDans la salle de bains, les serviettes bleues sont à Hugo, les vertes sont les miennes. Les tiennes, tu peux les mettre sur le petit meuble à côté de la douche.\nPour la vaisselle, c'est simple : les assiettes et les verres sont les nôtres, à nous trois. Mais attention : la grande poêle, c'est celle de Hugo, et il ne la prête pas !\nAh, et le vélo dans l'entrée, ce n'est pas le mien : c'est celui du propriétaire. Il ne faut pas le prendre.\nSi tu as une question, demande-moi !\nÀ ce soir,\nMargot",
+      "glossary": [
+        { "fr": "la coloc", "vi": "nhà ở ghép (cách nói tắt của colocation)" },
+        { "fr": "à tout le monde", "vi": "của mọi người, dùng chung" },
+        { "fr": "la serviette", "vi": "khăn tắm" },
+        { "fr": "le meuble", "vi": "đồ nội thất (tủ, kệ…)" },
+        { "fr": "la poêle", "vi": "cái chảo" },
+        { "fr": "le propriétaire", "vi": "chủ nhà" }
+      ],
+      "questions": [
+        {
+          "prompt": "Quelle étagère du frigo est pour Nam ?",
+          "options": ["Celle du milieu.", "Celle du bas.", "Celle du haut."],
+          "answer": 1,
+          "explain": "« Celle du bas est la tienne. » Ngăn trên là của Hugo, ngăn giữa là của Margot."
+        },
+        {
+          "prompt": "À qui sont les serviettes vertes ?",
+          "options": ["À Margot.", "À Hugo.", "À Nam."],
+          "answer": 0,
+          "explain": "« Les vertes sont les miennes » — người viết là Margot."
+        },
+        {
+          "prompt": "Qu'est-ce que les trois colocataires partagent ?",
+          "options": ["Le vélo dans l'entrée.", "La grande poêle.", "Les assiettes et les verres."],
+          "answer": 2,
+          "explain": "« Les assiettes et les verres sont les nôtres, à nous trois. »"
+        },
+        {
+          "prompt": "À qui est le vélo dans l'entrée ?",
+          "options": ["Au propriétaire.", "À Hugo.", "À Margot."],
+          "answer": 0,
+          "explain": "« Ce n'est pas le mien : c'est celui du propriétaire. »"
+        },
+        {
+          "prompt": "« Hugo prête souvent sa grande poêle. »",
+          "options": ["Vrai", "Faux", "On ne sait pas"],
+          "answer": 1,
+          "explain": "Sai: « la grande poêle, c'est celle de Hugo, et il ne la prête pas ! »"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "prompt": "« Cette veste ou ___ ? » (cái kia)",
+      "options": ["celui-là", "celle-là", "ceux-là", "celles-là"],
+      "answer": 1,
+      "explain": "« veste » là giống cái, số ít → celle-là."
+    },
+    {
+      "type": "fill",
+      "sentence": "Ce n'est pas mon chargeur, c'est ___ de Hugo.",
+      "answers": ["celui"],
+      "vi": "Đây không phải sạc của tôi, là của Hugo.",
+      "hint": "« chargeur » giống đực, số ít",
+      "explain": "Thay cho « le chargeur » (đực, ít): celui de Hugo."
+    },
+    {
+      "type": "fill",
+      "sentence": "Ta chambre est grande, mais la ___ est petite.",
+      "answers": ["mienne"],
+      "vi": "Phòng của cậu rộng, nhưng phòng của tớ thì nhỏ.",
+      "hint": "của tôi — « chambre » giống cái",
+      "explain": "« ma chambre » → la mienne (giống cái, số ít)."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        { "fr": "le mien", "vi": "cái của tôi (đực, ít)" },
+        { "fr": "la tienne", "vi": "cái của bạn (cái, ít)" },
+        { "fr": "les siens", "vi": "những cái của anh ấy / cô ấy (đực, nhiều)" },
+        { "fr": "la nôtre", "vi": "cái của chúng tôi (cái, ít)" },
+        { "fr": "les vôtres", "vi": "những cái của các bạn" },
+        { "fr": "le leur", "vi": "cái của họ (đực, ít)" }
+      ]
+    },
+    {
+      "type": "mcq",
+      "prompt": "Lan nói về xe đạp của cô ấy (le vélo de Lan). Chọn đại từ đúng:",
+      "options": ["la sienne", "le leur", "la mienne", "le sien"],
+      "answer": 3,
+      "explain": "« vélo » giống đực, số ít → le sien. Đại từ sở hữu hợp với đồ vật, không hợp với người (Lan là nữ nhưng vẫn dùng le sien)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nghe và chọn nghĩa đúng:",
+      "audio": "Celles qui sont sur la table sont à moi.",
+      "options": ["Những cái ở trên bàn là của tôi.", "Cái ở trên bàn là của tôi.", "Những cái tôi để trên bàn là của bạn.", "Tôi muốn những cái ở trên bàn."],
+      "answer": 0,
+      "explain": "« Celles qui sont » là số nhiều (những cái); « sont à moi » = là của tôi."
+    },
+    {
+      "type": "fill",
+      "sentence": "Le pull que je préfère, c'est celui ___ tu portes.",
+      "answers": ["que"],
+      "vi": "Cái áo len tôi thích nhất là cái bạn đang mặc.",
+      "hint": "sau chỗ trống là chủ ngữ « tu »",
+      "explain": "Sau chỗ trống là chủ ngữ + động từ (tu portes) → dùng que."
+    },
+    {
+      "type": "fill",
+      "sentence": "Je prends celle ___ est en promotion.",
+      "answers": ["qui"],
+      "vi": "Tôi lấy cái đang được khuyến mãi.",
+      "hint": "sau chỗ trống là động từ « est »",
+      "explain": "Sau chỗ trống là động từ ngay (est) → dùng qui (làm chủ ngữ)."
+    },
+    {
+      "type": "reorder",
+      "fr": "Ce n'est pas le mien, c'est celui de Chloé.",
+      "vi": "Không phải của tớ, là của Chloé."
+    },
+    {
+      "type": "dictation",
+      "fr": "Tu peux me prêter le tien ?",
+      "vi": "Cậu cho tớ mượn cái của cậu được không?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "« Notre appartement est petit, mais ___ est grand. » (căn hộ của họ)",
+      "options": ["la leur", "les leurs", "le leur", "le nôtre"],
+      "answer": 2,
+      "explain": "« appartement » giống đực, số ít; của họ → le leur."
+    },
+    {
+      "type": "speak",
+      "fr": "Cette casserole, c'est la tienne ou la mienne ?",
+      "vi": "Cái nồi này là của cậu hay của tớ?"
+    }
+  ]
+}
