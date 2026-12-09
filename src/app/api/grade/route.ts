@@ -10,7 +10,9 @@ import { countWords } from "@/lib/utils";
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
-const MODEL = process.env.AI_GRADE_MODEL || "claude-opus-5-5";
+const MODEL = process.env.AI_GRADE_MODEL || "claude-haiku-5-5";
+/** Haiku không có server-side fallback (gửi `fallbacks` sẽ bị 400) — chỉ bật cho các model hỗ trợ */
+const FALLBACK = /haiku/.test(MODEL) ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" as const };
 
 let client: Anthropic | null = null;
 function getClient() {
@@ -116,8 +118,7 @@ ${text}
     const msg = await anthropic.beta.messages.parse({
       model: MODEL,
       max_tokens: 16000,
-      betas: ["server-side-fallback-2026-07-01"],
-      fallbacks: "default",
+      ...FALLBACK,
       system: SYSTEM,
       messages: [{ role: "user", content: prompt }],
       output_config: { effort: "medium", format: betaZodOutputFormat(GradeOutput) },
