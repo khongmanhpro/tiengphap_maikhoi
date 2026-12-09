@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 import { SayChip } from "@/components/ui/SayChip";
+import { splitChip } from "@/lib/audio/hash";
 
 /**
  * Hiển thị văn bản có định dạng đơn giản:
@@ -18,7 +19,7 @@ export function Rich({ text }: { text: string }) {
             </strong>
           );
         if (p.startsWith("{{") && p.endsWith("}}")) {
-          const [shown, speech] = p.slice(2, -2).split("|");
+          const { shown, speech } = splitChip(p.slice(2, -2));
           return <SayChip key={i} text={shown} speech={speech} />;
         }
         return <Fragment key={i}>{p}</Fragment>;

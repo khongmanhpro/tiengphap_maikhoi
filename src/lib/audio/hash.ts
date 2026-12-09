@@ -59,16 +59,26 @@ export function tableCellSpeech(table: SpeakTable, ri: number, ci: number) {
   return cleanForSpeech(t);
 }
 
+/**
+ * Tách nội dung chip {{hiển thị|câu đọc}} theo dấu "|" CUỐI CÙNG,
+ * để phần hiển thị vẫn được chứa "|" (vd. "un garçon et | une fille").
+ */
+export function splitChip(inner: string): { shown: string; speech?: string } {
+  const k = inner.lastIndexOf("|");
+  if (k < 0) return { shown: inner };
+  return { shown: inner.slice(0, k).trim(), speech: inner.slice(k + 1).trim() };
+}
+
 /** Các câu cần đọc trong cú pháp {{hiển thị}} / {{hiển thị|câu đọc}} của văn bản bài học */
 export function inlineSpeech(text: string | undefined): string[] {
   if (!text) return [];
   return [...text.matchAll(/\{\{([^}]+)\}\}/g)].map((m) => {
-    const [shown, speech] = m[1].split("|");
+    const { shown, speech } = splitChip(m[1]);
     return cleanForSpeech(speech ?? shown);
   });
 }
 
 /** Bỏ định dạng **in đậm** và {{…}} để hiện văn bản thường (mô tả SEO, đoạn tóm tắt) */
 export function plainText(text: string) {
-  return text.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\{\{([^}|]+)(?:\|[^}]*)?\}\}/g, "« $1 »");
+  return text.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\{\{([^}]+)\}\}/g, (_, c: string) => `« ${splitChip(c).shown} »`);
 }

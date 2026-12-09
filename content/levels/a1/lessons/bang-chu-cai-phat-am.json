@@ -33,8 +33,8 @@
       "title": "26 chữ cái và cách đánh vần",
       "body": [
         "Tiếng Pháp dùng 26 chữ cái Latinh giống tiếng Việt, nhưng **tên chữ cái đọc khác**. Bạn sẽ cần đánh vần rất thường xuyên ở Pháp: khi làm hồ sơ nhập học, ở préfecture, ngân hàng, khi đặt lịch hẹn qua điện thoại…",
-        "Những chữ dễ nhầm nhất: **E** đọc là « ơ », **I** đọc là « i »; **G** đọc là « giê » /ʒe/ còn **J** đọc là « gi » /ʒi/ (ngược với tiếng Anh!); **U** đọc chu môi /y/; **R** đọc /ɛʁ/ với âm r từ cổ họng; **W** là « double vé », **Y** là « i grec ».",
-        "Khi đánh vần chữ có dấu, người Pháp nói tên dấu sau chữ cái: **é** = « e accent aigu », **è** = « e accent grave », **ê** = « e accent circonflexe », **ç** = « c cédille ». Hai chữ giống nhau liền nhau thì nói « deux »: « ll » = « deux l »."
+        "Những chữ dễ nhầm nhất: **E** đọc là « ơ », **I** đọc là « i »; **G** đọc là « giê » /ʒe/ còn **J** đọc là « gi » /ʒi/ (ngược với tiếng Anh!); **U** đọc chu môi /y/; **R** đọc /ɛʁ/ với âm r từ cổ họng; **W** là {{double vé}}, **Y** là {{i grec}}.",
+        "Khi đánh vần chữ có dấu, người Pháp nói tên dấu sau chữ cái: **é** = {{e accent aigu}}, **è** = {{e accent grave}}, **ê** = {{e accent circonflexe}}, **ç** = {{c cédille}}. Hai chữ giống nhau liền nhau thì nói {{deux}}: « ll » = {{deux l}}."
       ],
       "table": {
         "headers": ["Chữ", "Cách đọc", "Chữ", "Cách đọc"],
@@ -87,16 +87,16 @@
         { "fr": "Ça s'écrit comment ?", "vi": "Viết như thế nào?" },
         { "fr": "Vous pouvez épeler, s'il vous plaît ?", "vi": "Anh/chị đánh vần giúp được không?" }
       ],
-      "tip": "Trên giấy tờ Pháp, tên Việt được viết không dấu và họ thường viết in hoa: NGUYEN Van Minh. Hãy tập đánh vần thật trôi chảy họ và tên của mình trước khi sang Pháp, vì câu « Ça s'écrit comment ? » bạn sẽ nghe hằng ngày trong những tuần đầu."
+      "tip": "Trên giấy tờ Pháp, tên Việt được viết không dấu và họ thường viết in hoa: NGUYEN Van Minh. Hãy tập đánh vần thật trôi chảy họ và tên của mình trước khi sang Pháp, vì câu {{Ça s'écrit comment ?}} bạn sẽ nghe hằng ngày trong những tuần đầu."
     },
     {
       "type": "grammar",
       "title": "Các âm và tổ hợp chữ cơ bản",
       "body": [
         "Tiếng Pháp có nhiều chữ cái ghép lại để tạo **một âm duy nhất**. Đừng đọc từng chữ một: « ou » không phải « o » + « u », mà là một âm /u/.",
-        "**Phụ âm cuối từ thường không đọc**: Paris /pa.ʁi/, petit /pə.ti/, deux /dø/, vous /vu/. Ngoại lệ hay gặp là các chữ **c, r, f, l** (mẹo nhớ: « CaReFuL »): avec /a.vɛk/, bonjour /bɔ̃.ʒuʁ/, neuf /nœf/, hôtel /o.tɛl/. Tuy nhiên đuôi **-er** của động từ thì không đọc « r »: parler /paʁ.le/.",
-        "Chữ **e** không dấu ở cuối từ cũng không đọc, nhưng nó làm cho phụ âm đứng trước **được đọc lên**: petit /pə.ti/ → petite /pə.tit/, madame /ma.dam/.",
-        "Chữ **h** trong tiếng Pháp **không bao giờ được đọc**: hôtel /o.tɛl/, homme /ɔm/, habiter /a.bi.te/. Vì vậy người ta viết « l'hôtel », « j'habite » như thể từ bắt đầu bằng nguyên âm."
+        "**Phụ âm cuối từ thường không đọc**: {{Paris}} /pa.ʁi/, {{petit}} /pə.ti/, {{deux}} /dø/, {{vous}} /vu/. Ngoại lệ hay gặp là các chữ **c, r, f, l** (mẹo nhớ: « CaReFuL »): {{avec}} /a.vɛk/, {{bonjour}} /bɔ̃.ʒuʁ/, {{neuf}} /nœf/, {{hôtel}} /o.tɛl/. Tuy nhiên đuôi **-er** của động từ thì không đọc « r »: {{parler}} /paʁ.le/.",
+        "Chữ **e** không dấu ở cuối từ cũng không đọc, nhưng nó làm cho phụ âm đứng trước **được đọc lên**: {{petit}} /pə.ti/ → {{petite}} /pə.tit/, {{madame}} /ma.dam/.",
+        "Chữ **h** trong tiếng Pháp **không bao giờ được đọc**: {{hôtel}} /o.tɛl/, {{homme}} /ɔm/, {{habiter}} /a.bi.te/. Vì vậy người ta viết {{l'hôtel}}, {{j'habite}} như thể từ bắt đầu bằng nguyên âm."
       ],
       "table": {
         "headers": ["Chữ viết", "Âm", "Ví dụ", "Gợi ý cho người Việt"],
@@ -119,7 +119,7 @@
         { "fr": "Tu habites à Paris ?", "vi": "Bạn sống ở Paris à?" },
         { "fr": "Il est petit. Elle est petite.", "vi": "Anh ấy thấp bé. Cô ấy thấp bé." }
       ],
-      "tip": "Ba lỗi người Việt hay mắc: (1) đọc « u » thành « ou » — nhưng « tu » (bạn) khác « tout » (tất cả), « rue » (phố) khác « roue » (bánh xe); (2) đọc cả phụ âm câm, ví dụ « Paris » thành « pa-rít »; (3) ngược lại, nuốt mất phụ âm cuối cần đọc như trong « petite », « madame » — hãy bật rõ âm « t », « m » ở cuối."
+      "tip": "Ba lỗi người Việt hay mắc: (1) đọc « u » thành « ou » — nhưng {{tu}} (bạn) khác {{tout}} (tất cả), {{rue}} (phố) khác {{roue}} (bánh xe); (2) đọc cả phụ âm câm, ví dụ {{Paris}} thành « pa-rít »; (3) ngược lại, nuốt mất phụ âm cuối cần đọc như trong {{petite}}, {{madame}} — hãy bật rõ âm « t », « m » ở cuối."
     },
     {
       "type": "dialogue",

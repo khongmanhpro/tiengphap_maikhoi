@@ -34,9 +34,9 @@
       "title": "Bốn nguyên âm mũi",
       "body": [
         "Nguyên âm mũi là « đặc sản » của tiếng Pháp: khi đọc, hơi đi ra **cả đằng miệng lẫn đằng mũi**, và **lưỡi không chạm vào đâu cả** ở cuối âm. Chữ n hoặc m chỉ là dấu hiệu cho biết nguyên âm đứng trước nó được đọc bằng mũi; bản thân n, m **không được đọc**.",
-        "Có bốn cách viết chính: **an, am, en, em** → /ɑ̃/ (enfant, chambre, temps); **on, om** → /ɔ̃/ (bonbon, garçon, nom); **in, im, ain, ein** → /ɛ̃/ (vin, pain, jardin); **un, um** → /œ̃/ (un, parfum). Ngày nay rất nhiều người Pháp đọc /œ̃/ giống hệt /ɛ̃/, nên bạn chỉ cần phân biệt rõ ba âm đầu.",
-        "**Khi nào KHÔNG còn âm mũi?** Khi sau n/m là **một nguyên âm**, hoặc khi có **nn / mm**. Lúc đó nguyên âm đọc bình thường và chữ n/m được đọc rõ: bon /bɔ̃/ → bonne /bɔn/; un /œ̃/ → une /yn/; ami /a.mi/ (không phải « ăng-mi »).",
-        "Ba từ chỉ khác nhau ở âm mũi: **vin** /vɛ̃/ (rượu vang) – **vent** /vɑ̃/ (gió) – **vont** /vɔ̃/ (họ đi). Nghe nhầm âm mũi là hiểu nhầm nghĩa!"
+        "Có bốn cách viết chính: **an, am, en, em** → /ɑ̃/ ({{enfant}}, {{chambre}}, {{temps}}); **on, om** → /ɔ̃/ ({{bonbon}}, {{garçon}}, {{nom}}); **in, im, ain, ein** → /ɛ̃/ ({{vin}}, {{pain}}, {{jardin}}); **un, um** → /œ̃/ ({{un}}, {{parfum}}). Ngày nay rất nhiều người Pháp đọc /œ̃/ giống hệt /ɛ̃/, nên bạn chỉ cần phân biệt rõ ba âm đầu.",
+        "**Khi nào KHÔNG còn âm mũi?** Khi sau n/m là **một nguyên âm**, hoặc khi có **nn / mm**. Lúc đó nguyên âm đọc bình thường và chữ n/m được đọc rõ: {{bon}} /bɔ̃/ → {{bonne}} /bɔn/; {{un}} /œ̃/ → {{une}} /yn/; {{ami}} /a.mi/ (không phải « ăng-mi »).",
+        "Ba từ chỉ khác nhau ở âm mũi: {{vin}} /vɛ̃/ (rượu vang) – {{vent}} /vɑ̃/ (gió) – {{vont}} /vɔ̃/ (họ đi). Nghe nhầm âm mũi là hiểu nhầm nghĩa!"
       ],
       "table": {
         "headers": ["Âm", "Cách viết", "Ví dụ", "Gợi ý cho người Việt"],
@@ -54,16 +54,16 @@
         { "fr": "Le pain est très bon.", "vi": "Bánh mì rất ngon." },
         { "fr": "un bon garçon, une bonne amie", "vi": "một cậu bé ngoan, một người bạn (nữ) tốt — so sánh âm mũi và không mũi" }
       ],
-      "tip": "Người Việt hay thêm « ng » hoặc « nh » vào cuối âm mũi: « bonjour » thành « bông-giua », « enfant » thành « ăng-phăng », « vin » thành « vanh ». Mẹo: bịt nhẹ mũi khi đọc — nếu âm bị « tắc » thì bạn đọc đúng là âm mũi; đồng thời giữ lưỡi nằm yên, đừng để cuống lưỡi nâng lên như khi đọc « ng »."
+      "tip": "Người Việt hay thêm « ng » hoặc « nh » vào cuối âm mũi: {{bonjour}} thành « bông-giua », {{enfant}} thành « ăng-phăng », {{vin}} thành « vanh ». Mẹo: bịt nhẹ mũi khi đọc — nếu âm bị « tắc » thì bạn đọc đúng là âm mũi; đồng thời giữ lưỡi nằm yên, đừng để cuống lưỡi nâng lên như khi đọc « ng »."
     },
     {
       "type": "grammar",
       "title": "Nối âm: liaison, enchaînement và élision",
       "body": [
-        "Ở bài trước bạn đã biết phụ âm cuối từ thường **câm**: les /le/, vous /vu/, un /œ̃/. Nhưng khi từ đứng sau bắt đầu bằng **nguyên âm hoặc h câm**, phụ âm câm ấy có thể « sống lại » và nối sang từ sau. Đó là **liaison**: les amis /le.za.mi/, vous avez /vu.za.ve/.",
-        "Khi nối, âm có thể thay đổi: **s, x → /z/** (les‿amis, deux‿enfants); **t, d → /t/** (petit‿ami, grand‿homme); **n → /n/** (un‿enfant, mon‿ami — âm mũi vẫn giữ).",
-        "**Phải nối**: giữa mạo từ, số, tính từ sở hữu và danh từ (les‿enfants, un‿ami, deux‿heures, mon‿ami); giữa đại từ và động từ (vous‿avez, nous‿avons, ils‿ont); sau các từ ngắn như très, chez, dans, en (très‿important). **Không được nối**: sau **et** — « un garçon et | une fille », không đọc « et‿une ».",
-        "Còn hai hiện tượng nữa: **enchaînement** — phụ âm cuối vốn được đọc thì luôn dính sang nguyên âm sau: il‿est /i.lɛ/, une‿amie /y.na.mi/; và **élision** — le, la, je bỏ nguyên âm và thêm dấu nháy trước nguyên âm: l'enfant, l'amie, j'habite."
+        "Ở bài trước bạn đã biết phụ âm cuối từ thường **câm**: {{les}} /le/, {{vous}} /vu/, {{un}} /œ̃/. Nhưng khi từ đứng sau bắt đầu bằng **nguyên âm hoặc h câm**, phụ âm câm ấy có thể « sống lại » và nối sang từ sau. Đó là **liaison**: {{les amis}} /le.za.mi/, {{vous avez}} /vu.za.ve/.",
+        "Khi nối, âm có thể thay đổi: **s, x → /z/** ({{les‿amis|les amis}}, {{deux‿enfants|deux enfants}}); **t, d → /t/** ({{petit‿ami|petit ami}}, {{grand‿homme|grand homme}}); **n → /n/** ({{un‿enfant|un enfant}}, {{mon‿ami|mon ami}} — âm mũi vẫn giữ).",
+        "**Phải nối**: giữa mạo từ, số, tính từ sở hữu và danh từ ({{les‿enfants|les enfants}}, {{un‿ami|un ami}}, {{deux‿heures|deux heures}}, {{mon‿ami|mon ami}}); giữa đại từ và động từ ({{vous‿avez|vous avez}}, {{nous‿avons|nous avons}}, {{ils‿ont|ils ont}}); sau các từ ngắn như {{très}}, {{chez}}, {{dans}}, {{en}} ({{très‿important|très important}}). **Không được nối**: sau **et** — {{un garçon et | une fille|un garçon et une fille}}, không đọc « et‿une ».",
+        "Còn hai hiện tượng nữa: **enchaînement** — phụ âm cuối vốn được đọc thì luôn dính sang nguyên âm sau: {{il‿est|il est}} /i.lɛ/, {{une‿amie|une amie}} /y.na.mi/; và **élision** — le, la, je bỏ nguyên âm và thêm dấu nháy trước nguyên âm: {{l'enfant}}, {{l'amie}}, {{j'habite}}."
       ],
       "table": {
         "headers": ["Viết", "Đọc", "Âm nối"],
